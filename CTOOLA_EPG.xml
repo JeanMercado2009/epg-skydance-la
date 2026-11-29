@@ -9,636 +9,6 @@
   <channel id="CTOO_BR.br">
     <display-name>Cartoonito Brasil</display-name>
   </channel>
-  <programme start="20261125225400 -0500" stop="20261125230100 -0500" air_time_start="20261125225400 -0500" air_time_end="20261125230100 -0500" start_utc="20261126035400 +0000" stop_utc="20261126040100 +0000" air_time_start_utc="20261126035400 +0000" air_time_end_utc="20261126040100 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Pocoyo</title>
-    <sub-title lang="es">Pato aceitoso</sub-title>
-    <sub-title lang="en">SLIPPERY PATO</sub-title>
-    <desc lang="es">A Pato le gusta tanto echarse aceite hidratante después de la ducha… ¡que no puede parar!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">3.27.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/56RFPQsF7T7SLcXfz31xMKRJK6u.jpg" />
-  </programme>
-  <programme start="20261125225400 -0500" stop="20261125230100 -0500" air_time_start="20261125225400 -0500" air_time_end="20261125230100 -0500" start_utc="20261126035400 +0000" stop_utc="20261126040100 +0000" air_time_start_utc="20261126035400 +0000" air_time_end_utc="20261126040100 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Pocoyo</title>
-    <sub-title lang="es">Pato aceitoso</sub-title>
-    <sub-title lang="en">SLIPPERY PATO</sub-title>
-    <desc lang="es">A Pato le gusta tanto echarse aceite hidratante después de la ducha… ¡que no puede parar!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">3.27.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/56RFPQsF7T7SLcXfz31xMKRJK6u.jpg" />
-  </programme>
-  <programme start="20261125230100 -0500" stop="20261125230900 -0500" air_time_start="20261125230100 -0500" air_time_end="20261125230900 -0500" start_utc="20261126040100 +0000" stop_utc="20261126040900 +0000" air_time_start_utc="20261126040100 +0000" air_time_end_utc="20261126040900 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">La Araña Lucas</title>
-    <sub-title lang="es">The Mighty Boop And Fly Wonder</sub-title>
-    <desc lang="es">Lucas enthusiastically boops various objects and friends while cutely uttering his famous trademark catchphrase.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.62.</episode-num>
-  </programme>
-  <programme start="20261125230100 -0500" stop="20261125230900 -0500" air_time_start="20261125230100 -0500" air_time_end="20261125230900 -0500" start_utc="20261126040100 +0000" stop_utc="20261126040900 +0000" air_time_start_utc="20261126040100 +0000" air_time_end_utc="20261126040900 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">La Araña Lucas</title>
-    <sub-title lang="es">The Mighty Boop And Fly Wonder</sub-title>
-    <desc lang="es">Lucas enthusiastically boops various objects and friends while cutely uttering his famous trademark catchphrase.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.62.</episode-num>
-  </programme>
-  <programme start="20261125230900 -0500" stop="20261125231700 -0500" air_time_start="20261125230900 -0500" air_time_end="20261125231700 -0500" start_utc="20261126040900 +0000" stop_utc="20261126041700 +0000" air_time_start_utc="20261126040900 +0000" air_time_end_utc="20261126041700 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">La Araña Lucas</title>
-    <sub-title lang="es">Findley the Brave</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.72.</episode-num>
-  </programme>
-  <programme start="20261125230900 -0500" stop="20261125231700 -0500" air_time_start="20261125230900 -0500" air_time_end="20261125231700 -0500" start_utc="20261126040900 +0000" stop_utc="20261126041700 +0000" air_time_start_utc="20261126040900 +0000" air_time_end_utc="20261126041700 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">La Araña Lucas</title>
-    <sub-title lang="es">Findley the Brave</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.72.</episode-num>
-  </programme>
-  <programme start="20261125231700 -0500" stop="20261125232400 -0500" air_time_start="20261125231700 -0500" air_time_end="20261125232400 -0500" start_utc="20261126041700 +0000" stop_utc="20261126042400 +0000" air_time_start_utc="20261126041700 +0000" air_time_end_utc="20261126042400 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">La Araña Lucas</title>
-    <sub-title lang="es">Tanks Giving</sub-title>
-    <desc lang="es">Lucas meets Maizie the Bee, who's going to make the perfect landing… some day.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.28.</episode-num>
-  </programme>
-  <programme start="20261125231700 -0500" stop="20261125232400 -0500" air_time_start="20261125231700 -0500" air_time_end="20261125232400 -0500" start_utc="20261126041700 +0000" stop_utc="20261126042400 +0000" air_time_start_utc="20261126041700 +0000" air_time_end_utc="20261126042400 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">La Araña Lucas</title>
-    <sub-title lang="es">Tanks Giving</sub-title>
-    <desc lang="es">Lucas meets Maizie the Bee, who's going to make the perfect landing… some day.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.28.</episode-num>
-  </programme>
-  <programme start="20261125232400 -0500" stop="20261125233200 -0500" air_time_start="20261125232400 -0500" air_time_end="20261125233200 -0500" start_utc="20261126042400 +0000" stop_utc="20261126043200 +0000" air_time_start_utc="20261126042400 +0000" air_time_end_utc="20261126043200 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">La Araña Lucas</title>
-    <sub-title lang="es">I Can't See You</sub-title>
-    <desc lang="es">Lucas the Spider enters a village with wooden people.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-  </programme>
-  <programme start="20261125232400 -0500" stop="20261125233200 -0500" air_time_start="20261125232400 -0500" air_time_end="20261125233200 -0500" start_utc="20261126042400 +0000" stop_utc="20261126043200 +0000" air_time_start_utc="20261126042400 +0000" air_time_end_utc="20261126043200 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">La Araña Lucas</title>
-    <sub-title lang="es">I Can't See You</sub-title>
-    <desc lang="es">Lucas the Spider enters a village with wooden people.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-  </programme>
-  <programme start="20261125233200 -0500" stop="20261125233800 -0500" air_time_start="20261125233200 -0500" air_time_end="20261125233800 -0500" start_utc="20261126043200 +0000" stop_utc="20261126043800 +0000" air_time_start_utc="20261126043200 +0000" air_time_end_utc="20261126043800 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">CUQUIN</title>
-    <sub-title lang="es">PLANE</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.16.</episode-num>
-  </programme>
-  <programme start="20261125233200 -0500" stop="20261125233800 -0500" air_time_start="20261125233200 -0500" air_time_end="20261125233800 -0500" start_utc="20261126043200 +0000" stop_utc="20261126043800 +0000" air_time_start_utc="20261126043200 +0000" air_time_end_utc="20261126043800 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">CUQUIN</title>
-    <sub-title lang="es">PLANE</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.16.</episode-num>
-  </programme>
-  <programme start="20261125233800 -0500" stop="20261125234500 -0500" air_time_start="20261125233800 -0500" air_time_end="20261125234500 -0500" start_utc="20261126043800 +0000" stop_utc="20261126044500 +0000" air_time_start_utc="20261126043800 +0000" air_time_end_utc="20261126044500 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">CUQUIN</title>
-    <sub-title lang="es">SURPRISE EGG</sub-title>
-    <desc lang="es">Clementina's impatient for an egg to hatch in the classroom. In a fun adventure, she and her friends rescue a runaway egg, escaping a protective mama dinosaur along the way! On her return, Clementina discovers her egg is ready to hatch!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.14.</episode-num>
-  </programme>
-  <programme start="20261125233800 -0500" stop="20261125234500 -0500" air_time_start="20261125233800 -0500" air_time_end="20261125234500 -0500" start_utc="20261126043800 +0000" stop_utc="20261126044500 +0000" air_time_start_utc="20261126043800 +0000" air_time_end_utc="20261126044500 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">CUQUIN</title>
-    <sub-title lang="es">SURPRISE EGG</sub-title>
-    <desc lang="es">Clementina's impatient for an egg to hatch in the classroom. In a fun adventure, she and her friends rescue a runaway egg, escaping a protective mama dinosaur along the way! On her return, Clementina discovers her egg is ready to hatch!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.14.</episode-num>
-  </programme>
-  <programme start="20261125234500 -0500" stop="20261125235100 -0500" air_time_start="20261125234500 -0500" air_time_end="20261125235100 -0500" start_utc="20261126044500 +0000" stop_utc="20261126045100 +0000" air_time_start_utc="20261126044500 +0000" air_time_end_utc="20261126045100 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">CUQUIN</title>
-    <sub-title lang="es">FISH FOOD</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.18.</episode-num>
-  </programme>
-  <programme start="20261125234500 -0500" stop="20261125235100 -0500" air_time_start="20261125234500 -0500" air_time_end="20261125235100 -0500" start_utc="20261126044500 +0000" stop_utc="20261126045100 +0000" air_time_start_utc="20261126044500 +0000" air_time_end_utc="20261126045100 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">CUQUIN</title>
-    <sub-title lang="es">FISH FOOD</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.18.</episode-num>
-  </programme>
-  <programme start="20261125235100 -0500" stop="20261125235700 -0500" air_time_start="20261125235100 -0500" air_time_end="20261125235700 -0500" start_utc="20261126045100 +0000" stop_utc="20261126045700 +0000" air_time_start_utc="20261126045100 +0000" air_time_end_utc="20261126045700 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Cuquín</title>
-    <sub-title lang="es">Double Plié</sub-title>
-    <sub-title lang="en">UNDERWATER</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261125235100 -0500" stop="20261125235700 -0500" air_time_start="20261125235100 -0500" air_time_end="20261125235700 -0500" start_utc="20261126045100 +0000" stop_utc="20261126045700 +0000" air_time_start_utc="20261126045100 +0000" air_time_end_utc="20261126045700 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Cuquín</title>
-    <sub-title lang="es">Double Plié</sub-title>
-    <sub-title lang="en">UNDERWATER</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-  </programme>
-  <programme start="20261125235700 -0500" stop="20261126000400 -0500" air_time_start="20261125235700 -0500" air_time_end="20261126000400 -0500" start_utc="20261126045700 +0000" stop_utc="20261126050400 +0000" air_time_start_utc="20261126045700 +0000" air_time_end_utc="20261126050400 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">CUQUIN</title>
-    <sub-title lang="es">CAR RACE</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.10.</episode-num>
-  </programme>
-  <programme start="20261125235700 -0500" stop="20261126000400 -0500" air_time_start="20261125235700 -0500" air_time_end="20261126000400 -0500" start_utc="20261126045700 +0000" stop_utc="20261126050400 +0000" air_time_start_utc="20261126045700 +0000" air_time_end_utc="20261126050400 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">CUQUIN</title>
-    <sub-title lang="es">CAR RACE</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.10.</episode-num>
-  </programme>
-  <programme start="20261126000400 -0500" stop="20261126000900 -0500" air_time_start="20261126000400 -0500" air_time_end="20261126000900 -0500" start_utc="20261126050400 +0000" stop_utc="20261126050900 +0000" air_time_start_utc="20261126050400 +0000" air_time_end_utc="20261126050900 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">NUMBER RESCUE, GO!</sub-title>
-    <desc lang="es">The Numberland Rescue Team take on a series of urgent missions for the Numberblobs.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.8.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/mPZ2OGeIi3aHDC7SX8x10jayOGW.jpg" />
-  </programme>
-  <programme start="20261126000400 -0500" stop="20261126000900 -0500" air_time_start="20261126000400 -0500" air_time_end="20261126000900 -0500" start_utc="20261126050400 +0000" stop_utc="20261126050900 +0000" air_time_start_utc="20261126050400 +0000" air_time_end_utc="20261126050900 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">NUMBER RESCUE, GO!</sub-title>
-    <desc lang="es">The Numberland Rescue Team take on a series of urgent missions for the Numberblobs.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.8.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/mPZ2OGeIi3aHDC7SX8x10jayOGW.jpg" />
-  </programme>
-  <programme start="20261126000900 -0500" stop="20261126001400 -0500" air_time_start="20261126000900 -0500" air_time_end="20261126001400 -0500" start_utc="20261126050900 +0000" stop_utc="20261126051400 +0000" air_time_start_utc="20261126050900 +0000" air_time_end_utc="20261126051400 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">FIVE'S SUPER SORTER</sub-title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.15.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/fSp4Ml3xG4cHHRPItLpvM7jfVbu.jpg" />
-  </programme>
-  <programme start="20261126000900 -0500" stop="20261126001400 -0500" air_time_start="20261126000900 -0500" air_time_end="20261126001400 -0500" start_utc="20261126050900 +0000" stop_utc="20261126051400 +0000" air_time_start_utc="20261126050900 +0000" air_time_end_utc="20261126051400 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">FIVE'S SUPER SORTER</sub-title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.15.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/fSp4Ml3xG4cHHRPItLpvM7jfVbu.jpg" />
-  </programme>
-  <programme start="20261126001400 -0500" stop="20261126002000 -0500" air_time_start="20261126001400 -0500" air_time_end="20261126002000 -0500" start_utc="20261126051400 +0000" stop_utc="20261126052000 +0000" air_time_start_utc="20261126051400 +0000" air_time_end_utc="20261126052000 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">HOW MANY SMOOTHIES?</sub-title>
-    <desc lang="es">Five's new smoothie café is open! Can the Numberblocks get the orders right?</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/wFZ0JlBz8NJTeEYo7L7pg8dpzbX.jpg" />
-  </programme>
-  <programme start="20261126001400 -0500" stop="20261126002000 -0500" air_time_start="20261126001400 -0500" air_time_end="20261126002000 -0500" start_utc="20261126051400 +0000" stop_utc="20261126052000 +0000" air_time_start_utc="20261126051400 +0000" air_time_end_utc="20261126052000 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">HOW MANY SMOOTHIES?</sub-title>
-    <desc lang="es">Five's new smoothie café is open! Can the Numberblocks get the orders right?</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/wFZ0JlBz8NJTeEYo7L7pg8dpzbX.jpg" />
-  </programme>
-  <programme start="20261126002000 -0500" stop="20261126002500 -0500" air_time_start="20261126002000 -0500" air_time_end="20261126002500 -0500" start_utc="20261126052000 +0000" stop_utc="20261126052500 +0000" air_time_start_utc="20261126052000 +0000" air_time_end_utc="20261126052500 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">BACK IN THE BOX!</sub-title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/51n8BH61Wzfu5O2D70zTtcMdCEh.jpg" />
-  </programme>
-  <programme start="20261126002000 -0500" stop="20261126002500 -0500" air_time_start="20261126002000 -0500" air_time_end="20261126002500 -0500" start_utc="20261126052000 +0000" stop_utc="20261126052500 +0000" air_time_start_utc="20261126052000 +0000" air_time_end_utc="20261126052500 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">BACK IN THE BOX!</sub-title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/51n8BH61Wzfu5O2D70zTtcMdCEh.jpg" />
-  </programme>
-  <programme start="20261126002500 -0500" stop="20261126003000 -0500" air_time_start="20261126002500 -0500" air_time_end="20261126003000 -0500" start_utc="20261126052500 +0000" stop_utc="20261126053000 +0000" air_time_start_utc="20261126052500 +0000" air_time_end_utc="20261126053000 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">THE SPACE SIGNAL</sub-title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.29.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/5Ffg9dhRW946fdHp2mgc7fzHA0n.jpg" />
-  </programme>
-  <programme start="20261126002500 -0500" stop="20261126003000 -0500" air_time_start="20261126002500 -0500" air_time_end="20261126003000 -0500" start_utc="20261126052500 +0000" stop_utc="20261126053000 +0000" air_time_start_utc="20261126052500 +0000" air_time_end_utc="20261126053000 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">THE SPACE SIGNAL</sub-title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.29.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/5Ffg9dhRW946fdHp2mgc7fzHA0n.jpg" />
-  </programme>
-  <programme start="20261126003000 -0500" stop="20261126003500 -0500" air_time_start="20261126003000 -0500" air_time_end="20261126003500 -0500" start_utc="20261126053000 +0000" stop_utc="20261126053500 +0000" air_time_start_utc="20261126053000 +0000" air_time_end_utc="20261126053500 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">DOUBLE DUETS</sub-title>
-    <desc lang="es">When it's karaoke time in Numberland, One to Five make it twice as fun by doubling up.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.10.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/26XQbQ5VJZpuYTvPZX4Vk9wGMtF.jpg" />
-  </programme>
-  <programme start="20261126003000 -0500" stop="20261126003500 -0500" air_time_start="20261126003000 -0500" air_time_end="20261126003500 -0500" start_utc="20261126053000 +0000" stop_utc="20261126053500 +0000" air_time_start_utc="20261126053000 +0000" air_time_end_utc="20261126053500 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Numberblocks</title>
-    <sub-title lang="es">DOUBLE DUETS</sub-title>
-    <desc lang="es">When it's karaoke time in Numberland, One to Five make it twice as fun by doubling up.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">5.10.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/26XQbQ5VJZpuYTvPZX4Vk9wGMtF.jpg" />
-  </programme>
-  <programme start="20261126003500 -0500" stop="20261126004200 -0500" air_time_start="20261126003500 -0500" air_time_end="20261126004200 -0500" start_utc="20261126053500 +0000" stop_utc="20261126054200 +0000" air_time_start_utc="20261126053500 +0000" air_time_end_utc="20261126054200 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">Stone Age</sub-title>
-    <desc lang="es">Booba travels back in time to help his friends build a mysterious structure. Look what Booba brought with him to the Stone Age!</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.1.</episode-num>
-  </programme>
-  <programme start="20261126003500 -0500" stop="20261126004200 -0500" air_time_start="20261126003500 -0500" air_time_end="20261126004200 -0500" start_utc="20261126053500 +0000" stop_utc="20261126054200 +0000" air_time_start_utc="20261126053500 +0000" air_time_end_utc="20261126054200 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">Stone Age</sub-title>
-    <desc lang="es">Booba travels back in time to help his friends build a mysterious structure. Look what Booba brought with him to the Stone Age!</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.1.</episode-num>
-  </programme>
-  <programme start="20261126004200 -0500" stop="20261126005000 -0500" air_time_start="20261126004200 -0500" air_time_end="20261126005000 -0500" start_utc="20261126054200 +0000" stop_utc="20261126055000 +0000" air_time_start_utc="20261126054200 +0000" air_time_end_utc="20261126055000 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">The Footprint</sub-title>
-    <desc lang="es">Booba and his friend Prehistoric Booba find a giant footprint! They decide to embark on an exciting adventure to find out who it belongs to.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.17.</episode-num>
-  </programme>
-  <programme start="20261126004200 -0500" stop="20261126005000 -0500" air_time_start="20261126004200 -0500" air_time_end="20261126005000 -0500" start_utc="20261126054200 +0000" stop_utc="20261126055000 +0000" air_time_start_utc="20261126054200 +0000" air_time_end_utc="20261126055000 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">The Footprint</sub-title>
-    <desc lang="es">Booba and his friend Prehistoric Booba find a giant footprint! They decide to embark on an exciting adventure to find out who it belongs to.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.17.</episode-num>
-  </programme>
-  <programme start="20261126005000 -0500" stop="20261126005700 -0500" air_time_start="20261126005000 -0500" air_time_end="20261126005700 -0500" start_utc="20261126055000 +0000" stop_utc="20261126055700 +0000" air_time_start_utc="20261126055000 +0000" air_time_end_utc="20261126055700 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">Hiccups</sub-title>
-    <desc lang="es">Booba's got hiccups! His friends know effective ways to get rid of them. But who will manage to cure Booba?</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.4.</episode-num>
-  </programme>
-  <programme start="20261126005000 -0500" stop="20261126005700 -0500" air_time_start="20261126005000 -0500" air_time_end="20261126005700 -0500" start_utc="20261126055000 +0000" stop_utc="20261126055700 +0000" air_time_start_utc="20261126055000 +0000" air_time_end_utc="20261126055700 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">Hiccups</sub-title>
-    <desc lang="es">Booba's got hiccups! His friends know effective ways to get rid of them. But who will manage to cure Booba?</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.4.</episode-num>
-  </programme>
-  <programme start="20261126005100 -0300" stop="20261126005800 -0300" air_time_start="20261126005100 -0300" air_time_end="20261126005800 -0300" start_utc="20261126035100 +0000" stop_utc="20261126035800 +0000" air_time_start_utc="20261126035100 +0000" air_time_end_utc="20261126035800 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">BOOBA - SEASON 5</title>
-    <sub-title lang="pt">Episódio 19</sub-title>
-    <sub-title lang="en">The Funny Sound</sub-title>
-    <desc lang="pt">Booba meets the Echo and embarks on an exciting adventure with him.</desc>
-    <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">4.18.</episode-num>
-  </programme>
-  <programme start="20261126005700 -0500" stop="20261126010400 -0500" air_time_start="20261126005700 -0500" air_time_end="20261126010400 -0500" start_utc="20261126055700 +0000" stop_utc="20261126060400 +0000" air_time_start_utc="20261126055700 +0000" air_time_end_utc="20261126060400 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">The Funny Sound</sub-title>
-    <desc lang="es">Booba meets the Echo and embarks on an exciting adventure with him.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.18.</episode-num>
-  </programme>
-  <programme start="20261126005700 -0500" stop="20261126010400 -0500" air_time_start="20261126005700 -0500" air_time_end="20261126010400 -0500" start_utc="20261126055700 +0000" stop_utc="20261126060400 +0000" air_time_start_utc="20261126055700 +0000" air_time_end_utc="20261126060400 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">The Funny Sound</sub-title>
-    <desc lang="es">Booba meets the Echo and embarks on an exciting adventure with him.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.18.</episode-num>
-  </programme>
-  <programme start="20261126005800 -0300" stop="20261126010400 -0300" air_time_start="20261126005800 -0300" air_time_end="20261126010400 -0300" start_utc="20261126035800 +0000" stop_utc="20261126040400 +0000" air_time_start_utc="20261126035800 +0000" air_time_end_utc="20261126040400 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">BOOBA - SEASON 5</title>
-    <sub-title lang="pt">Episódio 15</sub-title>
-    <sub-title lang="en">Pizza</sub-title>
-    <desc lang="pt">Booba and Twinkle decide to make pizza, but they lack ingredients. Friends from other worlds come to their aid. What ingredients will make it into this unusual dish? Write down the recipe!</desc>
-    <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">4.14.</episode-num>
-  </programme>
-  <programme start="20261126010400 -0300" stop="20261126011100 -0300" air_time_start="20261126010400 -0300" air_time_end="20261126011100 -0300" start_utc="20261126040400 +0000" stop_utc="20261126041100 +0000" air_time_start_utc="20261126040400 +0000" air_time_end_utc="20261126041100 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Mundo Bita: Imagine-se</title>
-    <sub-title lang="pt">Episódio 8</sub-title>
-    <sub-title lang="en">WHAT ANIMAL IS THIS?</sub-title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Infantil</category>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/onG6M0fo5dJh3FVHg9yf4LoLSNb.jpg" />
-  </programme>
-  <programme start="20261126010400 -0500" stop="20261126011100 -0500" air_time_start="20261126010400 -0500" air_time_end="20261126011100 -0500" start_utc="20261126060400 +0000" stop_utc="20261126061100 +0000" air_time_start_utc="20261126060400 +0000" air_time_end_utc="20261126061100 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">Pizza</sub-title>
-    <desc lang="es">Booba and Twinkle decide to make pizza, but they lack ingredients. Friends from other worlds come to their aid. What ingredients will make it into this unusual dish? Write down the recipe!</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.14.</episode-num>
-  </programme>
-  <programme start="20261126010400 -0500" stop="20261126011100 -0500" air_time_start="20261126010400 -0500" air_time_end="20261126011100 -0500" start_utc="20261126060400 +0000" stop_utc="20261126061100 +0000" air_time_start_utc="20261126060400 +0000" air_time_end_utc="20261126061100 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">BOOBA - SEASON 5</title>
-    <sub-title lang="es">Pizza</sub-title>
-    <desc lang="es">Booba and Twinkle decide to make pizza, but they lack ingredients. Friends from other worlds come to their aid. What ingredients will make it into this unusual dish? Write down the recipe!</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">4.14.</episode-num>
-  </programme>
-  <programme start="20261126011100 -0300" stop="20261126011900 -0300" air_time_start="20261126011100 -0300" air_time_end="20261126011900 -0300" start_utc="20261126041100 +0000" stop_utc="20261126041900 +0000" air_time_start_utc="20261126041100 +0000" air_time_end_utc="20261126041900 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Mundo Bita Imagine-Se</title>
-    <sub-title lang="pt">Episódio 8</sub-title>
-    <sub-title lang="en">Try It Again</sub-title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Infantil</category>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/qFfIKFoYErfUZpYLpiKalLw9ykh.jpg" />
-  </programme>
-  <programme start="20261126011100 -0500" stop="20261126011800 -0500" air_time_start="20261126011100 -0500" air_time_end="20261126011800 -0500" start_utc="20261126061100 +0000" stop_utc="20261126061800 +0000" air_time_start_utc="20261126061100 +0000" air_time_end_utc="20261126061800 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Mundo Bita: Imagínate</title>
-    <sub-title lang="es">¿Qué Insecto Es Ese?</sub-title>
-    <sub-title lang="en">WHAT ANIMAL IS THIS?</sub-title>
-    <desc lang="es">Pepe está molesto por no poder crear un artilugio. En el Planeta Tierra, el parque de diversiones cerrado impide los planes de Lila y esta recibe la ayuda de Bita para lidiar con la frustración.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/onG6M0fo5dJh3FVHg9yf4LoLSNb.jpg" />
-  </programme>
-  <programme start="20261126011100 -0500" stop="20261126011800 -0500" air_time_start="20261126011100 -0500" air_time_end="20261126011800 -0500" start_utc="20261126061100 +0000" stop_utc="20261126061800 +0000" air_time_start_utc="20261126061100 +0000" air_time_end_utc="20261126061800 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Mundo Bita: Imagínate</title>
-    <sub-title lang="es">¿Qué Insecto Es Ese?</sub-title>
-    <sub-title lang="en">WHAT ANIMAL IS THIS?</sub-title>
-    <desc lang="es">Pepe está molesto por no poder crear un artilugio. En el Planeta Tierra, el parque de diversiones cerrado impide los planes de Lila y esta recibe la ayuda de Bita para lidiar con la frustración.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/onG6M0fo5dJh3FVHg9yf4LoLSNb.jpg" />
-  </programme>
-  <programme start="20261126011800 -0500" stop="20261126012500 -0500" air_time_start="20261126011800 -0500" air_time_end="20261126012500 -0500" start_utc="20261126061800 +0000" stop_utc="20261126062500 +0000" air_time_start_utc="20261126061800 +0000" air_time_end_utc="20261126062500 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Mundo Bita: ¡Imagínate!</title>
-    <sub-title lang="es">Inténtalo Otra Vez</sub-title>
-    <sub-title lang="en">Try It Again</sub-title>
-    <desc lang="es">En Mundo Bita, Pepe está perdiendo una partida de Plotball y Pipa intenta convencerlo para que siga jugando. En el Planeta Tierra, Flora toca la guitarra. En Mundo de la Imaginación, Bita guía a los niños por el río Sinfonía.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/qFfIKFoYErfUZpYLpiKalLw9ykh.jpg" />
-  </programme>
-  <programme start="20261126011800 -0500" stop="20261126012500 -0500" air_time_start="20261126011800 -0500" air_time_end="20261126012500 -0500" start_utc="20261126061800 +0000" stop_utc="20261126062500 +0000" air_time_start_utc="20261126061800 +0000" air_time_end_utc="20261126062500 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Mundo Bita: ¡Imagínate!</title>
-    <sub-title lang="es">Inténtalo Otra Vez</sub-title>
-    <sub-title lang="en">Try It Again</sub-title>
-    <desc lang="es">En Mundo Bita, Pepe está perdiendo una partida de Plotball y Pipa intenta convencerlo para que siga jugando. En el Planeta Tierra, Flora toca la guitarra. En Mundo de la Imaginación, Bita guía a los niños por el río Sinfonía.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/qFfIKFoYErfUZpYLpiKalLw9ykh.jpg" />
-  </programme>
-  <programme start="20261126011900 -0300" stop="20261126012100 -0300" air_time_start="20261126011900 -0300" air_time_end="20261126012100 -0300" start_utc="20261126041900 +0000" stop_utc="20261126042100 +0000" air_time_start_utc="20261126041900 +0000" air_time_end_utc="20261126042100 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Vídeos Musicais do Bita</title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Família</category>
-    <episode-num system="xmltv_ns">0.49.</episode-num>
-  </programme>
-  <programme start="20261126012100 -0300" stop="20261126012400 -0300" air_time_start="20261126012100 -0300" air_time_end="20261126012400 -0300" start_utc="20261126042100 +0000" stop_utc="20261126042400 +0000" air_time_start_utc="20261126042100 +0000" air_time_end_utc="20261126042400 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Vídeos Musicais do Bita</title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Família</category>
-    <episode-num system="xmltv_ns">0.50.</episode-num>
-  </programme>
-  <programme start="20261126012400 -0300" stop="20261126012700 -0300" air_time_start="20261126012400 -0300" air_time_end="20261126012700 -0300" start_utc="20261126042400 +0000" stop_utc="20261126042700 +0000" air_time_start_utc="20261126042400 +0000" air_time_end_utc="20261126042700 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Vídeos Musicais do Bita</title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Família</category>
-    <episode-num system="xmltv_ns">0.51.</episode-num>
-  </programme>
-  <programme start="20261126012500 -0500" stop="20261126012800 -0500" air_time_start="20261126012500 -0500" air_time_end="20261126012800 -0500" start_utc="20261126062500 +0000" stop_utc="20261126062800 +0000" air_time_start_utc="20261126062500 +0000" air_time_end_utc="20261126062800 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Mundo Bita Tv Shorts</title>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.49.</episode-num>
-  </programme>
-  <programme start="20261126012500 -0500" stop="20261126012800 -0500" air_time_start="20261126012500 -0500" air_time_end="20261126012800 -0500" start_utc="20261126062500 +0000" stop_utc="20261126062800 +0000" air_time_start_utc="20261126062500 +0000" air_time_end_utc="20261126062800 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Mundo Bita Tv Shorts</title>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.49.</episode-num>
-  </programme>
-  <programme start="20261126012700 -0300" stop="20261126013900 -0300" air_time_start="20261126012700 -0300" air_time_end="20261126013900 -0300" start_utc="20261126042700 +0000" stop_utc="20261126043900 +0000" air_time_start_utc="20261126042700 +0000" air_time_end_utc="20261126043900 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Perninha em Obras</title>
-    <sub-title lang="pt">Episódio 29</sub-title>
-    <sub-title lang="en">Bright Light</sub-title>
-    <desc lang="pt">When Mayor Foghorn Leghorn hires The Looney Builders to build a lighthouse for Looneyburg, Lola's tablet breaks and she must rely on herself.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.32.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9QZEIjq0jHkCBrFNPI9OZJ3LlVj.jpg" />
-  </programme>
-  <programme start="20261126012800 -0500" stop="20261126013000 -0500" air_time_start="20261126012800 -0500" air_time_end="20261126013000 -0500" start_utc="20261126062800 +0000" stop_utc="20261126063000 +0000" air_time_start_utc="20261126062800 +0000" air_time_end_utc="20261126063000 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Mundo Bita Tv Shorts</title>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.50.</episode-num>
-  </programme>
-  <programme start="20261126012800 -0500" stop="20261126013000 -0500" air_time_start="20261126012800 -0500" air_time_end="20261126013000 -0500" start_utc="20261126062800 +0000" stop_utc="20261126063000 +0000" air_time_start_utc="20261126062800 +0000" air_time_end_utc="20261126063000 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Mundo Bita Tv Shorts</title>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.50.</episode-num>
-  </programme>
-  <programme start="20261126013000 -0500" stop="20261126013300 -0500" air_time_start="20261126013000 -0500" air_time_end="20261126013300 -0500" start_utc="20261126063000 +0000" stop_utc="20261126063300 +0000" air_time_start_utc="20261126063000 +0000" air_time_end_utc="20261126063300 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Mundo Bita Tv Shorts</title>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.51.</episode-num>
-  </programme>
-  <programme start="20261126013000 -0500" stop="20261126013300 -0500" air_time_start="20261126013000 -0500" air_time_end="20261126013300 -0500" start_utc="20261126063000 +0000" stop_utc="20261126063300 +0000" air_time_start_utc="20261126063000 +0000" air_time_end_utc="20261126063300 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Mundo Bita Tv Shorts</title>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.51.</episode-num>
-  </programme>
-  <programme start="20261126013300 -0500" stop="20261126014600 -0500" air_time_start="20261126013300 -0500" air_time_end="20261126014600 -0500" start_utc="20261126063300 +0000" stop_utc="20261126064600 +0000" air_time_start_utc="20261126063300 +0000" air_time_end_utc="20261126064600 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Bugs y sus amigos a la obra</title>
-    <sub-title lang="es">Bright Light</sub-title>
-    <desc lang="es">When Mayor Foghorn Leghorn hires The Looney Builders to build a lighthouse for Looneyburg, Lola's tablet breaks and she must rely on herself.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.32.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9QZEIjq0jHkCBrFNPI9OZJ3LlVj.jpg" />
-  </programme>
-  <programme start="20261126013300 -0500" stop="20261126014600 -0500" air_time_start="20261126013300 -0500" air_time_end="20261126014600 -0500" start_utc="20261126063300 +0000" stop_utc="20261126064600 +0000" air_time_start_utc="20261126063300 +0000" air_time_end_utc="20261126064600 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Bugs y sus amigos a la obra</title>
-    <sub-title lang="es">Bright Light</sub-title>
-    <desc lang="es">When Mayor Foghorn Leghorn hires The Looney Builders to build a lighthouse for Looneyburg, Lola's tablet breaks and she must rely on herself.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.32.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9QZEIjq0jHkCBrFNPI9OZJ3LlVj.jpg" />
-  </programme>
-  <programme start="20261126013900 -0300" stop="20261126015100 -0300" air_time_start="20261126013900 -0300" air_time_end="20261126015100 -0300" start_utc="20261126043900 +0000" stop_utc="20261126045100 +0000" air_time_start_utc="20261126043900 +0000" air_time_end_utc="20261126045100 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Perninha em Obras</title>
-    <sub-title lang="pt">Episódio 14</sub-title>
-    <sub-title lang="en">HARE BALL</sub-title>
-    <desc lang="pt">Marvin the Martian hires The Looney Builders to build an outer space ball court on Mars. Bugs is a big fan of the sport.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Família</category>
-    <episode-num system="xmltv_ns">1.15.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/zWJ8H1dZF3Lw0qKZMYsuwb4iSLP.jpg" />
-  </programme>
-  <programme start="20261126014600 -0500" stop="20261126015700 -0500" air_time_start="20261126014600 -0500" air_time_end="20261126015700 -0500" start_utc="20261126064600 +0000" stop_utc="20261126065700 +0000" air_time_start_utc="20261126064600 +0000" air_time_end_utc="20261126065700 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Bugs y sus amigos a la obra</title>
-    <sub-title lang="es">Buzz in</sub-title>
-    <desc lang="es">Bizzy Buzzard’s mom hires The Looney Builders to build her family a new nest. Bizzy wants to help but keeps getting in the way creating all sorts of problems for the crew.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/90fYCjxURlXGUTV7T8Dt5XM07vM.jpg" />
-  </programme>
-  <programme start="20261126014600 -0500" stop="20261126015700 -0500" air_time_start="20261126014600 -0500" air_time_end="20261126015700 -0500" start_utc="20261126064600 +0000" stop_utc="20261126065700 +0000" air_time_start_utc="20261126064600 +0000" air_time_end_utc="20261126065700 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Bugs y sus amigos a la obra</title>
-    <sub-title lang="es">Buzz in</sub-title>
-    <desc lang="es">Bizzy Buzzard’s mom hires The Looney Builders to build her family a new nest. Bizzy wants to help but keeps getting in the way creating all sorts of problems for the crew.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/90fYCjxURlXGUTV7T8Dt5XM07vM.jpg" />
-  </programme>
-  <programme start="20261126015100 -0300" stop="20261126020200 -0300" air_time_start="20261126015100 -0300" air_time_end="20261126020200 -0300" start_utc="20261126045100 +0000" stop_utc="20261126050200 +0000" air_time_start_utc="20261126045100 +0000" air_time_end_utc="20261126050200 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Perninha em Obras</title>
-    <sub-title lang="pt">Episódio 10</sub-title>
-    <sub-title lang="en">Buzz in</sub-title>
-    <desc lang="pt">Bizzy Buzzard’s mom hires The Looney Builders to build her family a new nest. Bizzy wants to help but keeps getting in the way creating all sorts of problems for the crew.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/90fYCjxURlXGUTV7T8Dt5XM07vM.jpg" />
-  </programme>
-  <programme start="20261126015700 -0500" stop="20261126020800 -0500" air_time_start="20261126015700 -0500" air_time_end="20261126020800 -0500" start_utc="20261126065700 +0000" stop_utc="20261126070800 +0000" air_time_start_utc="20261126065700 +0000" air_time_end_utc="20261126070800 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Rev and Let Rev</sub-title>
-    <desc lang="es">Redbird sacrifices his stealth muffler tech to sound as loud as the other Batwheels but his modifications backfire when Robin needs his stealthy skills to catch the elusive Catwoman!</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dm7ekArFvtRLWYnOYFvLv7G16ru.jpg" />
-  </programme>
-  <programme start="20261126015700 -0500" stop="20261126020800 -0500" air_time_start="20261126015700 -0500" air_time_end="20261126020800 -0500" start_utc="20261126065700 +0000" stop_utc="20261126070800 +0000" air_time_start_utc="20261126065700 +0000" air_time_end_utc="20261126070800 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Rev and Let Rev</sub-title>
-    <desc lang="es">Redbird sacrifices his stealth muffler tech to sound as loud as the other Batwheels but his modifications backfire when Robin needs his stealthy skills to catch the elusive Catwoman!</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dm7ekArFvtRLWYnOYFvLv7G16ru.jpg" />
-  </programme>
-  <programme start="20261126020200 -0300" stop="20261126021300 -0300" air_time_start="20261126020200 -0300" air_time_end="20261126021300 -0300" start_utc="20261126050200 +0000" stop_utc="20261126051300 +0000" air_time_start_utc="20261126050200 +0000" air_time_end_utc="20261126051300 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Batwheels</title>
-    <sub-title lang="pt">Episódio 14</sub-title>
-    <sub-title lang="en">Rev and Let Rev</sub-title>
-    <desc lang="pt">Redbird sacrifices his stealth muffler tech to sound as loud as the other Batwheels but his modifications backfire when Robin needs his stealthy skills to catch the elusive Catwoman!</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dm7ekArFvtRLWYnOYFvLv7G16ru.jpg" />
-  </programme>
-  <programme start="20261126020800 -0500" stop="20261126022000 -0500" air_time_start="20261126020800 -0500" air_time_end="20261126022000 -0500" start_utc="20261126070800 +0000" stop_utc="20261126072000 +0000" air_time_start_utc="20261126070800 +0000" air_time_end_utc="20261126072000 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Detengan al patito</sub-title>
-    <sub-title lang="en">Stop That Ducky!</sub-title>
-    <desc lang="es">La celda de combustible de Patitobote recibe una mejora que lo convierte en el vehículo más rápido de Ciudad Gótica.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/jrhr3HFh8CwDYDsG3uQDM9O6zos.jpg" />
-  </programme>
-  <programme start="20261126020800 -0500" stop="20261126022000 -0500" air_time_start="20261126020800 -0500" air_time_end="20261126022000 -0500" start_utc="20261126070800 +0000" stop_utc="20261126072000 +0000" air_time_start_utc="20261126070800 +0000" air_time_end_utc="20261126072000 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Detengan al patito</sub-title>
-    <sub-title lang="en">Stop That Ducky!</sub-title>
-    <desc lang="es">La celda de combustible de Patitobote recibe una mejora que lo convierte en el vehículo más rápido de Ciudad Gótica.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/jrhr3HFh8CwDYDsG3uQDM9O6zos.jpg" />
-  </programme>
-  <programme start="20261126021300 -0300" stop="20261126022500 -0300" air_time_start="20261126021300 -0300" air_time_end="20261126022500 -0300" start_utc="20261126051300 +0000" stop_utc="20261126052500 +0000" air_time_start_utc="20261126051300 +0000" air_time_end_utc="20261126052500 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Batwheels</title>
-    <sub-title lang="pt">Episódio 2</sub-title>
-    <sub-title lang="en">Stop That Ducky!</sub-title>
-    <desc lang="pt">After snagging an ultra-fuel-cell upgrade, Penguin's Ducky Boat suddenly becomes the fastest vehicle in Gotham City. Confident leader Bam must rally the Batwheels to stop the turbo-Ducky!</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/jrhr3HFh8CwDYDsG3uQDM9O6zos.jpg" />
-  </programme>
-  <programme start="20261126022000 -0500" stop="20261126023200 -0500" air_time_start="20261126022000 -0500" air_time_end="20261126023200 -0500" start_utc="20261126072000 +0000" stop_utc="20261126073200 +0000" air_time_start_utc="20261126072000 +0000" air_time_end_utc="20261126073200 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Kitty Kong</sub-title>
-    <desc lang="es">Cuando Kitty se salpica con un producto para crecer, se hace enorme.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">2.4.</episode-num>
-  </programme>
-  <programme start="20261126022000 -0500" stop="20261126023200 -0500" air_time_start="20261126022000 -0500" air_time_end="20261126023200 -0500" start_utc="20261126072000 +0000" stop_utc="20261126073200 +0000" air_time_start_utc="20261126072000 +0000" air_time_end_utc="20261126073200 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Kitty Kong</sub-title>
-    <desc lang="es">Cuando Kitty se salpica con un producto para crecer, se hace enorme.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">2.4.</episode-num>
-  </programme>
-  <programme start="20261126022500 -0300" stop="20261126023700 -0300" air_time_start="20261126022500 -0300" air_time_end="20261126023700 -0300" start_utc="20261126052500 +0000" stop_utc="20261126053700 +0000" air_time_start_utc="20261126052500 +0000" air_time_end_utc="20261126053700 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Batwheels</title>
-    <sub-title lang="pt">Episódio 5</sub-title>
-    <sub-title lang="en">Kitty Kong</sub-title>
-    <desc lang="pt">When Kitty splashes in Ultra Grow-Gas, she grows enormous. Now, the Batwheels must keep her, and Gotham, safe until she shrinks back down to normal.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <episode-num system="xmltv_ns">2.4.</episode-num>
-  </programme>
-  <programme start="20261126023200 -0500" stop="20261126024300 -0500" air_time_start="20261126023200 -0500" air_time_end="20261126024300 -0500" start_utc="20261126073200 +0000" stop_utc="20261126074300 +0000" air_time_start_utc="20261126073200 +0000" air_time_end_utc="20261126074300 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Tercero en Discordia</sub-title>
-    <sub-title lang="en">Third Wheel</sub-title>
-    <desc lang="es">Buff se siente excluido de una reunión para jugar entre Snowy y Grundy y se va por su cuenta.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">2.24.</episode-num>
-  </programme>
-  <programme start="20261126023200 -0500" stop="20261126024300 -0500" air_time_start="20261126023200 -0500" air_time_end="20261126024300 -0500" start_utc="20261126073200 +0000" stop_utc="20261126074300 +0000" air_time_start_utc="20261126073200 +0000" air_time_end_utc="20261126074300 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Tercero en Discordia</sub-title>
-    <sub-title lang="en">Third Wheel</sub-title>
-    <desc lang="es">Buff se siente excluido de una reunión para jugar entre Snowy y Grundy y se va por su cuenta.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">2.24.</episode-num>
-  </programme>
-  <programme start="20261126023700 -0300" stop="20261126024800 -0300" air_time_start="20261126023700 -0300" air_time_end="20261126024800 -0300" start_utc="20261126053700 +0000" stop_utc="20261126054800 +0000" air_time_start_utc="20261126053700 +0000" air_time_end_utc="20261126054800 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Batwheels</title>
-    <sub-title lang="pt">Episódio 16</sub-title>
-    <sub-title lang="en">Third Wheel</sub-title>
-    <desc lang="pt">Buff feels left out at a playdate with Snowy and Grundy, and he goes off on his own. When Banebuggy shows up, Buff needs his friends more than ever.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <episode-num system="xmltv_ns">2.24.</episode-num>
-  </programme>
   <programme start="20261126024300 -0500" stop="20261126030500 -0500" air_time_start="20261126024300 -0500" air_time_end="20261126030500 -0500" start_utc="20261126074300 +0000" stop_utc="20261126080500 +0000" air_time_start_utc="20261126074300 +0000" air_time_end_utc="20261126080500 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">Batwheels</title>
     <sub-title lang="es">El Bati-mago</sub-title>
@@ -655,26 +25,6 @@
     <category lang="es">Acción</category>
     <category lang="es">Animación</category>
   </programme>
-  <programme start="20261126024800 -0300" stop="20261126030000 -0300" air_time_start="20261126024800 -0300" air_time_end="20261126030000 -0300" start_utc="20261126054800 +0000" stop_utc="20261126060000 +0000" air_time_start_utc="20261126054800 +0000" air_time_end_utc="20261126060000 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Batwheels</title>
-    <sub-title lang="pt">Episódio 7</sub-title>
-    <sub-title lang="en">AIR-SHOW, DON'T TELL</sub-title>
-    <desc lang="pt">Batwing and Goldie secretly decide to participate in the Gotham Air-Show, but when Batman needs their help, they must choose between winning the competition and their responsibilities to fight crime.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">1.46.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/x1XCqxXfJZIODY8mB0g3QzhHEAJ.jpg" />
-  </programme>
-  <programme start="20261126030000 -0300" stop="20261126030700 -0300" air_time_start="20261126030000 -0300" air_time_end="20261126030700 -0300" start_utc="20261126060000 +0000" stop_utc="20261126060700 +0000" air_time_start_utc="20261126060000 +0000" air_time_end_utc="20261126060700 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">GRIZZY AND THE LEMMINGS</title>
-    <sub-title lang="pt">Episódio 1</sub-title>
-    <sub-title lang="en">STAR OF THE DAY</sub-title>
-    <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal. Pelo fato de ele ser (segundo ele mesmo) o animal mais evoluído da Terra, o urso Grizzy acha perfeitamente aceitável que a casa do guarda se torne seu território cada vez que o proprietário sai. Nenhum animal ousa contestar esse privilégio do urso, exceto a mais inofensiva, estúpida e ridícula família de mamíferos que existe: os Lemmings - que também invadem a casa quando o guarda sai. Grizzy e os Lemmings protagonizam um combate impiedoso, em meio a uma atmosfera totalmente maluca, na qual os dois adversários tentam constantemente passar a perna um no outro!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.242.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/kadcBKUsRveQLd22L99LIXiuQyk.jpg" />
-  </programme>
   <programme start="20261126030500 -0500" stop="20261126031200 -0500" air_time_start="20261126030500 -0500" air_time_end="20261126031200 -0500" start_utc="20261126080500 +0000" stop_utc="20261126081200 +0000" air_time_start_utc="20261126080500 +0000" air_time_end_utc="20261126081200 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">GRIZZY AND THE LEMMINGS</title>
     <sub-title lang="es">GOOD FAIRY, BAD FAIRY</sub-title>
@@ -690,16 +40,6 @@
     <desc lang="es">En una enorme reserva natural perdida en medio de un territorio salvaje, el único núcleo de civilización humana es la casa del guardabosque. Por considerarse el animal más evolucionado del planeta, el oso Grizzy cree que es completamente lógico que esta casa se convierta en su propio hogar cada vez que el guardabosque no está. Ningún animal se atreve a cuestionarlo, a excepción de la especie de mamíferos más inofensiva, tonta y ridícula que existe: los Lemmings, que también se instalan en la casa tan pronto como el guardabosque se ausenta. Grizzy y los Lemmings pelean en una batalla feroz por apropiarse del lugar en un contexto de locura total ¡y de bromas tan traviesas como desopilantes!</desc>
     <category lang="es">Animación</category>
     <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.286.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/4gyjN2AUZIruChdhzd6etQoqjjR.jpg" />
-  </programme>
-  <programme start="20261126030700 -0300" stop="20261126031400 -0300" air_time_start="20261126030700 -0300" air_time_end="20261126031400 -0300" start_utc="20261126060700 +0000" stop_utc="20261126061400 +0000" air_time_start_utc="20261126060700 +0000" air_time_end_utc="20261126061400 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">GRIZZY AND THE LEMMINGS</title>
-    <sub-title lang="pt">Episódio 69</sub-title>
-    <sub-title lang="en">GOOD FAIRY, BAD FAIRY</sub-title>
-    <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal. Pelo fato de ele ser (segundo ele mesmo) o animal mais evoluído da Terra, o urso Grizzy acha perfeitamente aceitável que a casa do guarda se torne seu território cada vez que o proprietário sai. Nenhum animal ousa contestar esse privilégio do urso, exceto a mais inofensiva, estúpida e ridícula família de mamíferos que existe: os Lemmings - que também invadem a casa quando o guarda sai. Grizzy e os Lemmings protagonizam um combate impiedoso, em meio a uma atmosfera totalmente maluca, na qual os dois adversários tentam constantemente passar a perna um no outro!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
     <episode-num system="xmltv_ns">3.286.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/4gyjN2AUZIruChdhzd6etQoqjjR.jpg" />
   </programme>
@@ -721,16 +61,6 @@
     <episode-num system="xmltv_ns">3.272.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/4YHTV4Wyyj7X2i4tlVsaFSQYBfv.jpg" />
   </programme>
-  <programme start="20261126031400 -0300" stop="20261126032100 -0300" air_time_start="20261126031400 -0300" air_time_end="20261126032100 -0300" start_utc="20261126061400 +0000" stop_utc="20261126062100 +0000" air_time_start_utc="20261126061400 +0000" air_time_end_utc="20261126062100 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">GRIZZY AND THE LEMMINGS</title>
-    <sub-title lang="pt">Episódio 49</sub-title>
-    <sub-title lang="en">SANDBOX GAMES</sub-title>
-    <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal. Pelo fato de ele ser (segundo ele mesmo) o animal mais evoluído da Terra, o urso Grizzy acha perfeitamente aceitável que a casa do guarda se torne seu território cada vez que o proprietário sai. Nenhum animal ousa contestar esse privilégio do urso, exceto a mais inofensiva, estúpida e ridícula família de mamíferos que existe: os Lemmings - que também invadem a casa quando o guarda sai. Grizzy e os Lemmings protagonizam um combate impiedoso, em meio a uma atmosfera totalmente maluca, na qual os dois adversários tentam constantemente passar a perna um no outro!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.272.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/4YHTV4Wyyj7X2i4tlVsaFSQYBfv.jpg" />
-  </programme>
   <programme start="20261126031900 -0500" stop="20261126032600 -0500" air_time_start="20261126031900 -0500" air_time_end="20261126032600 -0500" start_utc="20261126081900 +0000" stop_utc="20261126082600 +0000" air_time_start_utc="20261126081900 +0000" air_time_end_utc="20261126082600 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">GRIZZY AND THE LEMMINGS</title>
     <sub-title lang="es">QUICK MEAL</sub-title>
@@ -746,16 +76,6 @@
     <desc lang="es">En una enorme reserva natural perdida en medio de un territorio salvaje, el único núcleo de civilización humana es la casa del guardabosque. Por considerarse el animal más evolucionado del planeta, el oso Grizzy cree que es completamente lógico que esta casa se convierta en su propio hogar cada vez que el guardabosque no está. Ningún animal se atreve a cuestionarlo, a excepción de la especie de mamíferos más inofensiva, tonta y ridícula que existe: los Lemmings, que también se instalan en la casa tan pronto como el guardabosque se ausenta. Grizzy y los Lemmings pelean en una batalla feroz por apropiarse del lugar en un contexto de locura total ¡y de bromas tan traviesas como desopilantes!</desc>
     <category lang="es">Animación</category>
     <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.248.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yRd7fBTqjw4XsIBIj6vEu3bbFFl.jpg" />
-  </programme>
-  <programme start="20261126032100 -0300" stop="20261126032800 -0300" air_time_start="20261126032100 -0300" air_time_end="20261126032800 -0300" start_utc="20261126062100 +0000" stop_utc="20261126062800 +0000" air_time_start_utc="20261126062100 +0000" air_time_end_utc="20261126062800 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">GRIZZY AND THE LEMMINGS</title>
-    <sub-title lang="pt">Episódio 19</sub-title>
-    <sub-title lang="en">QUICK MEAL</sub-title>
-    <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal. Pelo fato de ele ser (segundo ele mesmo) o animal mais evoluído da Terra, o urso Grizzy acha perfeitamente aceitável que a casa do guarda se torne seu território cada vez que o proprietário sai. Nenhum animal ousa contestar esse privilégio do urso, exceto a mais inofensiva, estúpida e ridícula família de mamíferos que existe: os Lemmings - que também invadem a casa quando o guarda sai. Grizzy e os Lemmings protagonizam um combate impiedoso, em meio a uma atmosfera totalmente maluca, na qual os dois adversários tentam constantemente passar a perna um no outro!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
     <episode-num system="xmltv_ns">3.248.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/yRd7fBTqjw4XsIBIj6vEu3bbFFl.jpg" />
   </programme>
@@ -777,26 +97,6 @@
     <episode-num system="xmltv_ns">3.285.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/uTbPUMDSwIIqYdkA1OqZA4XjZGy.jpg" />
   </programme>
-  <programme start="20261126032800 -0300" stop="20261126033500 -0300" air_time_start="20261126032800 -0300" air_time_end="20261126033500 -0300" start_utc="20261126062800 +0000" stop_utc="20261126063500 +0000" air_time_start_utc="20261126062800 +0000" air_time_end_utc="20261126063500 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">GRIZZY AND THE LEMMINGS</title>
-    <sub-title lang="pt">Episódio 74</sub-title>
-    <sub-title lang="en">EVER HIGHER</sub-title>
-    <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal. Pelo fato de ele ser (segundo ele mesmo) o animal mais evoluído da Terra, o urso Grizzy acha perfeitamente aceitável que a casa do guarda se torne seu território cada vez que o proprietário sai. Nenhum animal ousa contestar esse privilégio do urso, exceto a mais inofensiva, estúpida e ridícula família de mamíferos que existe: os Lemmings - que também invadem a casa quando o guarda sai. Grizzy e os Lemmings protagonizam um combate impiedoso, em meio a uma atmosfera totalmente maluca, na qual os dois adversários tentam constantemente passar a perna um no outro!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.285.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/uTbPUMDSwIIqYdkA1OqZA4XjZGy.jpg" />
-  </programme>
-  <programme start="20261126033500 -0300" stop="20261126034200 -0300" air_time_start="20261126033500 -0300" air_time_end="20261126034200 -0300" start_utc="20261126063500 +0000" stop_utc="20261126064200 +0000" air_time_start_utc="20261126063500 +0000" air_time_end_utc="20261126064200 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">GRIZZY AND THE LEMMINGS</title>
-    <sub-title lang="pt">Episódio 10</sub-title>
-    <sub-title lang="en">COCOA TREE SPREAD</sub-title>
-    <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal. Pelo fato de ele ser (segundo ele mesmo) o animal mais evoluído da Terra, o urso Grizzy acha perfeitamente aceitável que a casa do guarda se torne seu território cada vez que o proprietário sai. Nenhum animal ousa contestar esse privilégio do urso, exceto a mais inofensiva, estúpida e ridícula família de mamíferos que existe: os Lemmings - que também invadem a casa quando o guarda sai. Grizzy e os Lemmings protagonizam um combate impiedoso, em meio a uma atmosfera totalmente maluca, na qual os dois adversários tentam constantemente passar a perna um no outro!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.257.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dXgfRlVkJ6TVAUMDKt0oaQvMM8y.jpg" />
-  </programme>
   <programme start="20261126033500 -0500" stop="20261126034200 -0500" air_time_start="20261126033500 -0500" air_time_end="20261126034200 -0500" start_utc="20261126083500 +0000" stop_utc="20261126084200 +0000" air_time_start_utc="20261126083500 +0000" air_time_end_utc="20261126084200 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">GRIZZY AND THE LEMMINGS</title>
     <sub-title lang="es">COCOA TREE SPREAD</sub-title>
@@ -814,16 +114,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">3.257.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/dXgfRlVkJ6TVAUMDKt0oaQvMM8y.jpg" />
-  </programme>
-  <programme start="20261126034200 -0300" stop="20261126034900 -0300" air_time_start="20261126034200 -0300" air_time_end="20261126034900 -0300" start_utc="20261126064200 +0000" stop_utc="20261126064900 +0000" air_time_start_utc="20261126064200 +0000" air_time_end_utc="20261126064900 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">GRIZZY AND THE LEMMINGS</title>
-    <sub-title lang="pt">Episódio 29</sub-title>
-    <sub-title lang="en">WINNING TOKENS</sub-title>
-    <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal. Pelo fato de ele ser (segundo ele mesmo) o animal mais evoluído da Terra, o urso Grizzy acha perfeitamente aceitável que a casa do guarda se torne seu território cada vez que o proprietário sai. Nenhum animal ousa contestar esse privilégio do urso, exceto a mais inofensiva, estúpida e ridícula família de mamíferos que existe: os Lemmings - que também invadem a casa quando o guarda sai. Grizzy e os Lemmings protagonizam um combate impiedoso, em meio a uma atmosfera totalmente maluca, na qual os dois adversários tentam constantemente passar a perna um no outro!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.266.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/oLOwV9RNecnIhFMCeB2gm0DFYY0.jpg" />
   </programme>
   <programme start="20261126034200 -0500" stop="20261126034900 -0500" air_time_start="20261126034200 -0500" air_time_end="20261126034900 -0500" start_utc="20261126084200 +0000" stop_utc="20261126084900 +0000" air_time_start_utc="20261126084200 +0000" air_time_end_utc="20261126084900 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">GRIZZY AND THE LEMMINGS</title>
@@ -843,14 +133,6 @@
     <episode-num system="xmltv_ns">3.266.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/oLOwV9RNecnIhFMCeB2gm0DFYY0.jpg" />
   </programme>
-  <programme start="20261126034900 -0300" stop="20261126035600 -0300" air_time_start="20261126034900 -0300" air_time_end="20261126035600 -0300" start_utc="20261126064900 +0000" stop_utc="20261126065600 +0000" air_time_start_utc="20261126064900 +0000" air_time_end_utc="20261126065600 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">GRIZZY AND THE LEMMINGS</title>
-    <sub-title lang="pt">LEMMING HOODS</sub-title>
-    <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal. Pelo fato de ele ser (segundo ele mesmo) o animal mais evoluído da Terra, o urso Grizzy acha perfeitamente aceitável que a casa do guarda se torne seu território cada vez que o proprietário sai. Nenhum animal ousa contestar esse privilégio do urso, exceto a mais inofensiva, estúpida e ridícula família de mamíferos que existe: os Lemmings - que também invadem a casa quando o guarda sai. Grizzy e os Lemmings protagonizam um combate impiedoso, em meio a uma atmosfera totalmente maluca, na qual os dois adversários tentam constantemente passar a perna um no outro!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.234.</episode-num>
-  </programme>
   <programme start="20261126034900 -0500" stop="20261126035600 -0500" air_time_start="20261126034900 -0500" air_time_end="20261126035600 -0500" start_utc="20261126084900 +0000" stop_utc="20261126085600 +0000" air_time_start_utc="20261126084900 +0000" air_time_end_utc="20261126085600 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">GRIZZY AND THE LEMMINGS</title>
     <sub-title lang="es">LEMMING HOODS</sub-title>
@@ -866,16 +148,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">3.234.</episode-num>
-  </programme>
-  <programme start="20261126035600 -0300" stop="20261126040400 -0300" air_time_start="20261126035600 -0300" air_time_end="20261126040400 -0300" start_utc="20261126065600 +0000" stop_utc="20261126070400 +0000" air_time_start_utc="20261126065600 +0000" air_time_end_utc="20261126070400 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">GRIZZY AND THE LEMMINGS</title>
-    <sub-title lang="pt">Episódio 3</sub-title>
-    <sub-title lang="en">COZY NEST</sub-title>
-    <desc lang="pt">Numa vasta reserva natural localizada no meio da floresta selvagem, há um pequeno núcleo de civilização humana: a casa do guarda-florestal. Pelo fato de ele ser (segundo ele mesmo) o animal mais evoluído da Terra, o urso Grizzy acha perfeitamente aceitável que a casa do guarda se torne seu território cada vez que o proprietário sai. Nenhum animal ousa contestar esse privilégio do urso, exceto a mais inofensiva, estúpida e ridícula família de mamíferos que existe: os Lemmings - que também invadem a casa quando o guarda sai. Grizzy e os Lemmings protagonizam um combate impiedoso, em meio a uma atmosfera totalmente maluca, na qual os dois adversários tentam constantemente passar a perna um no outro!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.240.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/xlLNv4Us05acJJB4kySRmmuX1N2.jpg" />
   </programme>
   <programme start="20261126035600 -0500" stop="20261126040300 -0500" air_time_start="20261126035600 -0500" air_time_end="20261126040300 -0500" start_utc="20261126085600 +0000" stop_utc="20261126090300 +0000" air_time_start_utc="20261126085600 +0000" air_time_end_utc="20261126090300 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">GRIZZY AND THE LEMMINGS</title>
@@ -911,14 +183,6 @@
     <category lang="es">Familiar</category>
     <episode-num system="xmltv_ns">0.109.</episode-num>
   </programme>
-  <programme start="20261126040400 -0300" stop="20261126041200 -0300" air_time_start="20261126040400 -0300" air_time_end="20261126041200 -0300" start_utc="20261126070400 +0000" stop_utc="20261126071200 +0000" air_time_start_utc="20261126070400 +0000" air_time_end_utc="20261126071200 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Lu e Seus Amigos</title>
-    <sub-title lang="pt">GREEN EYED BIRTHDAY MONSTER</sub-title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Educativo</category>
-    <category lang="pt">Família</category>
-    <episode-num system="xmltv_ns">0.109.</episode-num>
-  </programme>
   <programme start="20261126041100 -0500" stop="20261126042000 -0500" air_time_start="20261126041100 -0500" air_time_end="20261126042000 -0500" start_utc="20261126091100 +0000" stop_utc="20261126092000 +0000" air_time_start_utc="20261126091100 +0000" air_time_end_utc="20261126092000 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">Lu y sus Amigos</title>
     <sub-title lang="es">FIND THE BLUEBERRIES</sub-title>
@@ -935,16 +199,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Educativo</category>
     <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.109.</episode-num>
-  </programme>
-  <programme start="20261126041200 -0300" stop="20261126042100 -0300" air_time_start="20261126041200 -0300" air_time_end="20261126042100 -0300" start_utc="20261126071200 +0000" stop_utc="20261126072100 +0000" air_time_start_utc="20261126071200 +0000" air_time_end_utc="20261126072100 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Lu e Seus Amigos</title>
-    <sub-title lang="pt">Episódio 28</sub-title>
-    <sub-title lang="en">FIND THE BLUEBERRIES</sub-title>
-    <desc lang="pt">Lu and Biba accidentally rig their treasure hunt game.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Educativo</category>
-    <category lang="pt">Família</category>
     <episode-num system="xmltv_ns">0.109.</episode-num>
   </programme>
   <programme start="20261126042000 -0500" stop="20261126042800 -0500" air_time_start="20261126042000 -0500" air_time_end="20261126042800 -0500" start_utc="20261126092000 +0000" stop_utc="20261126092800 +0000" air_time_start_utc="20261126092000 +0000" air_time_end_utc="20261126092800 +0000" is_live="false" channel="CTOO_PAN.co">
@@ -965,16 +219,6 @@
     <category lang="es">Familiar</category>
     <episode-num system="xmltv_ns">0.119.</episode-num>
   </programme>
-  <programme start="20261126042100 -0300" stop="20261126042900 -0300" air_time_start="20261126042100 -0300" air_time_end="20261126042900 -0300" start_utc="20261126072100 +0000" stop_utc="20261126072900 +0000" air_time_start_utc="20261126072100 +0000" air_time_end_utc="20261126072900 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Lu e Seus Amigos</title>
-    <sub-title lang="pt">Episódio 60</sub-title>
-    <sub-title lang="en">NEW LIBRARY BOOK</sub-title>
-    <desc lang="pt">Lu has trouble finding a new book she enjoys as much as her last one.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Educativo</category>
-    <category lang="pt">Família</category>
-    <episode-num system="xmltv_ns">0.119.</episode-num>
-  </programme>
   <programme start="20261126042800 -0500" stop="20261126043600 -0500" air_time_start="20261126042800 -0500" air_time_end="20261126043600 -0500" start_utc="20261126092800 +0000" stop_utc="20261126093600 +0000" air_time_start_utc="20261126092800 +0000" air_time_end_utc="20261126093600 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">Lu y sus Amigos</title>
     <sub-title lang="es">THE BOX</sub-title>
@@ -991,16 +235,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Educativo</category>
     <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.107.</episode-num>
-  </programme>
-  <programme start="20261126042900 -0300" stop="20261126043700 -0300" air_time_start="20261126042900 -0300" air_time_end="20261126043700 -0300" start_utc="20261126072900 +0000" stop_utc="20261126073700 +0000" air_time_start_utc="20261126072900 +0000" air_time_end_utc="20261126073700 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Lu e Seus Amigos</title>
-    <sub-title lang="pt">Episódio 22</sub-title>
-    <sub-title lang="en">THE BOX</sub-title>
-    <desc lang="pt">Lu and Barnaby can't agree on how to play with a cardboard box.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Educativo</category>
-    <category lang="pt">Família</category>
     <episode-num system="xmltv_ns">0.107.</episode-num>
   </programme>
   <programme start="20261126043600 -0500" stop="20261126044300 -0500" air_time_start="20261126043600 -0500" air_time_end="20261126044300 -0500" start_utc="20261126093600 +0000" stop_utc="20261126094300 +0000" air_time_start_utc="20261126093600 +0000" air_time_end_utc="20261126094300 +0000" is_live="false" channel="CTOO_PAN.co">
@@ -1020,16 +254,6 @@
     <desc lang="es">Pocoyó va a buscar a Elly para jugar a la pelota, pero Elly se está dando un baño. Mientras Pocoyó espera, Elly juega con las burbujas del baño y con su patito de goma.</desc>
     <category lang="es">Animación</category>
     <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">2.15.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/qa85c6trsFdjOUQPC78Ri6xSfGh.jpg" />
-  </programme>
-  <programme start="20261126043700 -0300" stop="20261126044400 -0300" air_time_start="20261126043700 -0300" air_time_end="20261126044400 -0300" start_utc="20261126073700 +0000" stop_utc="20261126074400 +0000" air_time_start_utc="20261126073700 +0000" air_time_end_utc="20261126074400 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Pocoyo</title>
-    <sub-title lang="pt">Episódio 16</sub-title>
-    <sub-title lang="en">Elly's Bath</sub-title>
-    <desc lang="pt">Pocoyo wants to play ball with Elly but she’s too busy taking a bath with her rubber ducky and brush.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Infantil</category>
     <episode-num system="xmltv_ns">2.15.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/qa85c6trsFdjOUQPC78Ri6xSfGh.jpg" />
   </programme>

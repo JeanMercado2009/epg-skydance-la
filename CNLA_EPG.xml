@@ -6,400 +6,6 @@
   <channel id="CNLA_BR.br">
     <display-name>Cartoon Network Brasil</display-name>
   </channel>
-  <programme start="20261125225500 -0500" stop="20261125232038 -0500" air_time_start="20261125225500 -0500" air_time_end="20261125232038 -0500" start_utc="20261126035500 +0000" stop_utc="20261126042038 +0000" air_time_start_utc="20261126035500 +0000" air_time_end_utc="20261126042038 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">UN SHOW MÁS</title>
-    <sub-title lang="es">LA HISTORIA DE SKIPS</sub-title>
-    <sub-title lang="en">SKIPS' STORY</sub-title>
-    <desc lang="es">Skips les cuenta a Mordecai y Rigby cómo se volvió inmortal.</desc>
-    <date>2013</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">4.146.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/a6TUqXYdB40FLzCMKuUI87U8FSD.jpg" />
-  </programme>
-  <programme start="20261125232038 -0500" stop="20261125232137 -0500" air_time_start="20261125232038 -0500" air_time_end="20261125232137 -0500" start_utc="20261126042038 +0000" stop_utc="20261126042137 +0000" air_time_start_utc="20261126042038 +0000" air_time_end_utc="20261126042137 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261125232038 -0500" stop="20261125232137 -0500" air_time_start="20261125232038 -0500" air_time_end="20261125232137 -0500" start_utc="20261126042038 +0000" stop_utc="20261126042137 +0000" air_time_start_utc="20261126042038 +0000" air_time_end_utc="20261126042137 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261125232100 -0500" stop="20261125233200 -0500" air_time_start="20261125232100 -0500" air_time_end="20261125233200 -0500" start_utc="20261126042100 +0000" stop_utc="20261126043200 +0000" air_time_start_utc="20261126042100 +0000" air_time_end_utc="20261126043200 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">UN SHOW MÁS</title>
-    <sub-title lang="es">LUCHA REALMENTE REAL</sub-title>
-    <sub-title lang="en">REALLY REAL WRESTLING</sub-title>
-    <desc lang="es">Mordecai y Rigby luchan contra Papaleta y lo lastiman, y luego deben cuidarlo la noche que Papaleta tiene entradas para ver el campeonato de lucha.</desc>
-    <date>2011</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.31.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/uvKAm9cLyxALf56Cj1JV7DXxyru.jpg" />
-  </programme>
-  <programme start="20261125233200 -0500" stop="20261125234646 -0500" air_time_start="20261125233200 -0500" air_time_end="20261125234646 -0500" start_utc="20261126043200 +0000" stop_utc="20261126044646 +0000" air_time_start_utc="20261126043200 +0000" air_time_end_utc="20261126044646 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">UN SHOW MÁS</title>
-    <sub-title lang="es">LA GALLETA DE LA SUERTE</sub-title>
-    <sub-title lang="en">FORTUNE COOKIE</sub-title>
-    <desc lang="es">Benson invita al grupo a un almuerzo en un restaurante chino para celebrar su racha de buena suerte. Todos disfrutan del almuerzo, excepto Rigby, que tiene mala suerte. Cuando llegan las galletas de la fortuna, Benson no está en la mesa, Rigby abre su galleta y lee que el mensaje le avisa que se avecina la mala suerte a su vida.</desc>
-    <date>2011</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">2.53.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/us81FvB3kO4Miwyc5af4ZwjKAbw.jpg" />
-  </programme>
-  <programme start="20261125234646 -0500" stop="20261125234745 -0500" air_time_start="20261125234646 -0500" air_time_end="20261125234745 -0500" start_utc="20261126044646 +0000" stop_utc="20261126044745 +0000" air_time_start_utc="20261126044646 +0000" air_time_end_utc="20261126044745 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261125234646 -0500" stop="20261125234745 -0500" air_time_start="20261125234646 -0500" air_time_end="20261125234745 -0500" start_utc="20261126044646 +0000" stop_utc="20261126044745 +0000" air_time_start_utc="20261126044646 +0000" air_time_end_utc="20261126044745 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261125234700 -0500" stop="20261125235800 -0500" air_time_start="20261125234700 -0500" air_time_end="20261125235800 -0500" start_utc="20261126044700 +0000" stop_utc="20261126045800 +0000" air_time_start_utc="20261126044700 +0000" air_time_end_utc="20261126045800 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">UN SHOW MÁS</title>
-    <sub-title lang="es">VIAJE AL FONDO DEL POZO DE LOS AUTOS</sub-title>
-    <sub-title lang="en">JOURNEY TO THE BOTTOM OF THE CRASH PIT</sub-title>
-    <desc lang="es">Los chicos necesitan rescatar la cámara filmadora del parque que está en el fondo del pozo de juegos.</desc>
-    <date>2014</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">4.139.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/E5IgeyOpHHydJikBEIiO7gCSts.jpg" />
-  </programme>
-  <programme start="20261125235800 -0500" stop="20261126001000 -0500" air_time_start="20261125235800 -0500" air_time_end="20261126001000 -0500" start_utc="20261126045800 +0000" stop_utc="20261126051000 +0000" air_time_start_utc="20261126045800 +0000" air_time_end_utc="20261126051000 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">EL ÁRBOL PERFECTO</sub-title>
-    <sub-title lang="en">PERFECT TREE</sub-title>
-    <desc lang="es">Chloe y Polar conducen hacia el norte para encontrar el árbol de Navidad perfecto. Mientras tanto, Pardo y Panda quedan a cargo de la decoración de la casa de Chloe.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">2.89.</episode-num>
-  </programme>
-  <programme start="20261126001000 -0500" stop="20261126002309 -0500" air_time_start="20261126001000 -0500" air_time_end="20261126002309 -0500" start_utc="20261126051000 +0000" stop_utc="20261126052309 +0000" air_time_start_utc="20261126051000 +0000" air_time_end_utc="20261126052309 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">OSOS PADRINOS</sub-title>
-    <sub-title lang="en">BEST BEARS</sub-title>
-    <desc lang="es">Los Osos deben completar sus tareas de padrinos el día de la boda de Darrell.</desc>
-    <date>2018</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">2.111.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/cB8JdpiMo3r4Mmx2eOr8sMLoLAh.jpg" />
-  </programme>
-  <programme start="20261126002309 -0500" stop="20261126002408 -0500" air_time_start="20261126002309 -0500" air_time_end="20261126002408 -0500" start_utc="20261126052309 +0000" stop_utc="20261126052408 +0000" air_time_start_utc="20261126052309 +0000" air_time_end_utc="20261126052408 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261126002309 -0500" stop="20261126002408 -0500" air_time_start="20261126002309 -0500" air_time_end="20261126002408 -0500" start_utc="20261126052309 +0000" stop_utc="20261126052408 +0000" air_time_start_utc="20261126052309 +0000" air_time_end_utc="20261126052408 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261126002400 -0500" stop="20261126003500 -0500" air_time_start="20261126002400 -0500" air_time_end="20261126003500 -0500" start_utc="20261126052400 +0000" stop_utc="20261126053500 +0000" air_time_start_utc="20261126052400 +0000" air_time_end_utc="20261126053500 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">ACOMPAÑANTES</sub-title>
-    <sub-title lang="en">WINGMEN</sub-title>
-    <desc lang="es">Para poder dormir un poco, los Osos ayudan a un ave molesta a encontrar una nueva pareja.</desc>
-    <date>2019</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.125.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/7jRR3Ql4YVVRlYqeKsPaS90N90m.jpg" />
-  </programme>
-  <programme start="20261126003500 -0500" stop="20261126004748 -0500" air_time_start="20261126003500 -0500" air_time_end="20261126004748 -0500" start_utc="20261126053500 +0000" stop_utc="20261126054748 +0000" air_time_start_utc="20261126053500 +0000" air_time_end_utc="20261126054748 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">LA BANDA PIZZERA</sub-title>
-    <sub-title lang="en">PIZZA BAND</sub-title>
-    <desc lang="es">Los Osos compran pizza en el restaurante Pizza Cave de Papá Oso y terminan reemplazando a la banda animatrónica. ¡Son tan exitOsos que terminan saliendo de gira!</desc>
-    <date>2019</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.124.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/krwYYoPiFN5sK2U2lmEvuSDJwqd.jpg" />
-  </programme>
-  <programme start="20261126004748 -0500" stop="20261126004847 -0500" air_time_start="20261126004748 -0500" air_time_end="20261126004847 -0500" start_utc="20261126054748 +0000" stop_utc="20261126054847 +0000" air_time_start_utc="20261126054748 +0000" air_time_end_utc="20261126054847 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261126004748 -0500" stop="20261126004847 -0500" air_time_start="20261126004748 -0500" air_time_end="20261126004847 -0500" start_utc="20261126054748 +0000" stop_utc="20261126054847 +0000" air_time_start_utc="20261126054748 +0000" air_time_end_utc="20261126054847 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261126004800 -0500" stop="20261126010000 -0500" air_time_start="20261126004800 -0500" air_time_end="20261126010000 -0500" start_utc="20261126054800 +0000" stop_utc="20261126060000 +0000" air_time_start_utc="20261126054800 +0000" air_time_end_utc="20261126060000 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">PARDO, LA PELÍCULA</sub-title>
-    <sub-title lang="en">GRIZZLY THE MOVIE</sub-title>
-    <desc lang="es">¡Eligen a Pardo para que participe en una película sobre un oso pardo! Pero muy pronto,  Pardo se da cuenta de que la representación de los osos pardos de la película no se parece a lo que él tenía en mente.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.61.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dQAnzfW5iyaZ0aYkAcsAvJsCpyz.jpg" />
-  </programme>
-  <programme start="20261126005800 -0300" stop="20261126011000 -0300" air_time_start="20261126005800 -0300" air_time_end="20261126011000 -0300" start_utc="20261126035800 +0000" stop_utc="20261126041000 +0000" air_time_start_utc="20261126035800 +0000" air_time_end_utc="20261126041000 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">EL PADRE</sub-title>
-    <sub-title lang="en">THE FATHER</sub-title>
-    <desc lang="pt">Os meninos tentam ajudar o papai a se entender com Frankie.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">5.144.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/gm4RIoXp9gb1LKuBTnP1ANO7aRN.jpg" />
-  </programme>
-  <programme start="20261126010000 -0500" stop="20261126011100 -0500" air_time_start="20261126010000 -0500" air_time_end="20261126011100 -0500" start_utc="20261126060000 +0000" stop_utc="20261126061100 +0000" air_time_start_utc="20261126060000 +0000" air_time_end_utc="20261126061100 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">EL PADRE</sub-title>
-    <sub-title lang="en">THE FATHER</sub-title>
-    <desc lang="es">Los niños intentan ayudar a Papá a hacerse amigo de Frankie.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.144.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/gm4RIoXp9gb1LKuBTnP1ANO7aRN.jpg" />
-  </programme>
-  <programme start="20261126011000 -0300" stop="20261126012200 -0300" air_time_start="20261126011000 -0300" air_time_end="20261126012200 -0300" start_utc="20261126041000 +0000" stop_utc="20261126042200 +0000" air_time_start_utc="20261126041000 +0000" air_time_end_utc="20261126042200 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">EL ELEGIDO</sub-title>
-    <sub-title lang="en">THE ONE</sub-title>
-    <desc lang="pt">Tobias tenta ser o melhor amigo de Gumball</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">5.142.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9lTzFDZgb9WYgE3ae4h3Ylyw2u.jpg" />
-  </programme>
-  <programme start="20261126011100 -0500" stop="20261126012409 -0500" air_time_start="20261126011100 -0500" air_time_end="20261126012409 -0500" start_utc="20261126061100 +0000" stop_utc="20261126062409 +0000" air_time_start_utc="20261126061100 +0000" air_time_end_utc="20261126062409 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">EL AMOR</sub-title>
-    <sub-title lang="en">THE LOVE</sub-title>
-    <desc lang="es">Los habitantes de Elmore buscan el significado del amor.</desc>
-    <date>2014</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.83.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yBKMbGEK2AsmhDT9DDBoM9tIsnw.jpg" />
-  </programme>
-  <programme start="20261126012200 -0300" stop="20261126012409 -0300" air_time_start="20261126012200 -0300" air_time_end="20261126012409 -0300" start_utc="20261126042200 +0000" stop_utc="20261126042409 +0000" air_time_start_utc="20261126042200 +0000" air_time_end_utc="20261126042409 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">LA FABRICA</sub-title>
-    <sub-title lang="en">THE FACTORY</sub-title>
-    <desc lang="pt">Gumball e Darwin salvam o dia na Fábrica de Arco-Íris.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">5.171.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/3zZomlRbqgKU3pfb2kT6BSYW61S.jpg" />
-  </programme>
-  <programme start="20261126012409 -0300" stop="20261126012608 -0300" air_time_start="20261126012409 -0300" air_time_end="20261126012608 -0300" start_utc="20261126042409 +0000" stop_utc="20261126042608 +0000" air_time_start_utc="20261126042409 +0000" air_time_end_utc="20261126042608 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
-  </programme>
-  <programme start="20261126012409 -0300" stop="20261126012608 -0300" air_time_start="20261126012409 -0300" air_time_end="20261126012608 -0300" start_utc="20261126042409 +0000" stop_utc="20261126042608 +0000" air_time_start_utc="20261126042409 +0000" air_time_end_utc="20261126042608 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
-  </programme>
-  <programme start="20261126012409 -0500" stop="20261126012608 -0500" air_time_start="20261126012409 -0500" air_time_end="20261126012608 -0500" start_utc="20261126062409 +0000" stop_utc="20261126062608 +0000" air_time_start_utc="20261126062409 +0000" air_time_end_utc="20261126062608 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261126012409 -0500" stop="20261126012608 -0500" air_time_start="20261126012409 -0500" air_time_end="20261126012608 -0500" start_utc="20261126062409 +0000" stop_utc="20261126062608 +0000" air_time_start_utc="20261126062409 +0000" air_time_end_utc="20261126062608 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261126012600 -0500" stop="20261126013700 -0500" air_time_start="20261126012600 -0500" air_time_end="20261126013700 -0500" start_utc="20261126062600 +0000" stop_utc="20261126063700 +0000" air_time_start_utc="20261126062600 +0000" air_time_end_utc="20261126063700 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">EL ELEGIDO</sub-title>
-    <sub-title lang="en">THE ONE</sub-title>
-    <desc lang="es">Tobías intenta ser el mejor amigo de Gumball.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.142.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9lTzFDZgb9WYgE3ae4h3Ylyw2u.jpg" />
-  </programme>
-  <programme start="20261126013400 -0300" stop="20261126014500 -0300" air_time_start="20261126013400 -0300" air_time_end="20261126014500 -0300" start_utc="20261126043400 +0000" stop_utc="20261126044500 +0000" air_time_start_utc="20261126043400 +0000" air_time_end_utc="20261126044500 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">LA DAMA</sub-title>
-    <sub-title lang="en">THE LADY</sub-title>
-    <desc lang="pt">Os meninos descobrem que o papai tem se vestido de mulher para fazer amizades.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">5.138.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/bN1jvkT5d40vvKYpyFGMt3p13Gi.jpg" />
-  </programme>
-  <programme start="20261126013700 -0500" stop="20261126014900 -0500" air_time_start="20261126013700 -0500" air_time_end="20261126014900 -0500" start_utc="20261126063700 +0000" stop_utc="20261126064900 +0000" air_time_start_utc="20261126063700 +0000" air_time_end_utc="20261126064900 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">LA FABRICA</sub-title>
-    <sub-title lang="en">THE FACTORY</sub-title>
-    <desc lang="es">Gumball y Darwin salvan la Fábrica de Arcoíris.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.171.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/3zZomlRbqgKU3pfb2kT6BSYW61S.jpg" />
-  </programme>
-  <programme start="20261126014500 -0300" stop="20261126015800 -0300" air_time_start="20261126014500 -0300" air_time_end="20261126015800 -0300" start_utc="20261126044500 +0000" stop_utc="20261126045800 +0000" air_time_start_utc="20261126044500 +0000" air_time_end_utc="20261126045800 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">LA FURIA</sub-title>
-    <sub-title lang="en">THE FURY</sub-title>
-    <desc lang="pt">Uma figura misteriosa do passado de Nicole aparece e a desafia para uma briga. Mas as crianças ficam surpresas quando ela recusa.</desc>
-    <date>2014</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.95.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/bgpOSWFIikOrAmswwU2jqZxsvJb.jpg" />
-  </programme>
-  <programme start="20261126014900 -0500" stop="20261126020121 -0500" air_time_start="20261126014900 -0500" air_time_end="20261126020121 -0500" start_utc="20261126064900 +0000" stop_utc="20261126070121 +0000" air_time_start_utc="20261126064900 +0000" air_time_end_utc="20261126070121 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">LA DAMA</sub-title>
-    <sub-title lang="en">THE LADY</sub-title>
-    <desc lang="es">Los niños descubren que Papá se ha vestido como una mujer para conocer amigos.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.138.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/bN1jvkT5d40vvKYpyFGMt3p13Gi.jpg" />
-  </programme>
-  <programme start="20261126015800 -0300" stop="20261126020121 -0300" air_time_start="20261126015800 -0300" air_time_end="20261126020121 -0300" start_utc="20261126045800 +0000" stop_utc="20261126050121 +0000" air_time_start_utc="20261126045800 +0000" air_time_end_utc="20261126050121 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">EL TIO</sub-title>
-    <sub-title lang="en">THE UNCLE</sub-title>
-    <desc lang="pt">Gumball e Darwin estão ansiosos para conhecer o famoso tio de Ocho.</desc>
-    <date>2016</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">4.127.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/piNxecTAx8AIkVEU5kvv0mJTI1p.jpg" />
-  </programme>
-  <programme start="20261126020121 -0300" stop="20261126020320 -0300" air_time_start="20261126020121 -0300" air_time_end="20261126020320 -0300" start_utc="20261126050121 +0000" stop_utc="20261126050320 +0000" air_time_start_utc="20261126050121 +0000" air_time_end_utc="20261126050320 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
-  </programme>
-  <programme start="20261126020121 -0300" stop="20261126020320 -0300" air_time_start="20261126020121 -0300" air_time_end="20261126020320 -0300" start_utc="20261126050121 +0000" stop_utc="20261126050320 +0000" air_time_start_utc="20261126050121 +0000" air_time_end_utc="20261126050320 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
-  </programme>
-  <programme start="20261126020121 -0500" stop="20261126020320 -0500" air_time_start="20261126020121 -0500" air_time_end="20261126020320 -0500" start_utc="20261126070121 +0000" stop_utc="20261126070320 +0000" air_time_start_utc="20261126070121 +0000" air_time_end_utc="20261126070320 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261126020121 -0500" stop="20261126020320 -0500" air_time_start="20261126020121 -0500" air_time_end="20261126020320 -0500" start_utc="20261126070121 +0000" stop_utc="20261126070320 +0000" air_time_start_utc="20261126070121 +0000" air_time_end_utc="20261126070320 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Pausa Comercial</title>
-    <desc lang="es">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="es">Comercial</category>
-  </programme>
-  <programme start="20261126020300 -0500" stop="20261126021400 -0500" air_time_start="20261126020300 -0500" air_time_end="20261126021400 -0500" start_utc="20261126070300 +0000" stop_utc="20261126071400 +0000" air_time_start_utc="20261126070300 +0000" air_time_end_utc="20261126071400 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">LA FURIA</sub-title>
-    <sub-title lang="en">THE FURY</sub-title>
-    <desc lang="es">Una figura misteriosa del pasado de Nicole aparece y la desafía a pelear, pero los niños se sorprenden cuando ella se rehúsa.</desc>
-    <date>2014</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.95.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/bgpOSWFIikOrAmswwU2jqZxsvJb.jpg" />
-  </programme>
-  <programme start="20261126020900 -0300" stop="20261126022100 -0300" air_time_start="20261126020900 -0300" air_time_end="20261126022100 -0300" start_utc="20261126050900 +0000" stop_utc="20261126052100 +0000" air_time_start_utc="20261126050900 +0000" air_time_end_utc="20261126052100 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">EL GENIO</sub-title>
-    <sub-title lang="en">THE GENIUS</sub-title>
-    <desc lang="pt">Darwin é enviado a um instituto governamental para gênios. Sério.</desc>
-    <date>2011</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.9.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yNxVV7ncJGfn6KkflF6RgJQPY57.jpg" />
-  </programme>
-  <programme start="20261126021400 -0500" stop="20261126022600 -0500" air_time_start="20261126021400 -0500" air_time_end="20261126022600 -0500" start_utc="20261126071400 +0000" stop_utc="20261126072600 +0000" air_time_start_utc="20261126071400 +0000" air_time_end_utc="20261126072600 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">EL TIO</sub-title>
-    <sub-title lang="en">THE UNCLE</sub-title>
-    <desc lang="es">Gumball y Darwin están desesperados por conocer al famoso tío de Ocho.</desc>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">4.127.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/piNxecTAx8AIkVEU5kvv0mJTI1p.jpg" />
-  </programme>
-  <programme start="20261126022100 -0300" stop="20261126023300 -0300" air_time_start="20261126022100 -0300" air_time_end="20261126023300 -0300" start_utc="20261126052100 +0000" stop_utc="20261126053300 +0000" air_time_start_utc="20261126052100 +0000" air_time_end_utc="20261126053300 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">LA PRUEBA</sub-title>
-    <sub-title lang="en">THE TEST</sub-title>
-    <desc lang="pt">Steven descobre que sua missão ao Pináculo do Mar Lunar era um teste e exige uma nova.</desc>
-    <date>2016</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">0.37.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/d4HiBTKWkcZTwbl9U1i6XDKPWlw.jpg" />
-  </programme>
-  <programme start="20261126022600 -0500" stop="20261126023700 -0500" air_time_start="20261126022600 -0500" air_time_end="20261126023700 -0500" start_utc="20261126072600 +0000" stop_utc="20261126073700 +0000" air_time_start_utc="20261126072600 +0000" air_time_end_utc="20261126073700 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">STEVEN UNIVERSE</title>
-    <sub-title lang="es">LA PRUEBA</sub-title>
-    <sub-title lang="en">THE TEST</sub-title>
-    <desc lang="es">Steven descubre que su misión a la Torre del Mar Lunar fue una prueba y exige una misión nueva.</desc>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Musical</category>
-    <episode-num system="xmltv_ns">0.37.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/d4HiBTKWkcZTwbl9U1i6XDKPWlw.jpg" />
-  </programme>
-  <programme start="20261126023300 -0300" stop="20261126024400 -0300" air_time_start="20261126023300 -0300" air_time_end="20261126024400 -0300" start_utc="20261126053300 +0000" stop_utc="20261126054400 +0000" air_time_start_utc="20261126053300 +0000" air_time_end_utc="20261126054400 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">EL ÚLTIMO EN SALIR DE CIUDAD PLAYA</sub-title>
-    <sub-title lang="en">LAST ONE OUT OF BEACH CITY</sub-title>
-    <desc lang="pt">Pérola, Steven e Ametista vão a um show de rock.</desc>
-    <date>2016</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">3.109.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/vJDeUBmru1otcFaY2qOBrN3oQJi.jpg" />
-  </programme>
   <programme start="20261126023700 -0500" stop="20261126024900 -0500" air_time_start="20261126023700 -0500" air_time_end="20261126024900 -0500" start_utc="20261126073700 +0000" stop_utc="20261126074900 +0000" air_time_start_utc="20261126073700 +0000" air_time_end_utc="20261126074900 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE</title>
     <sub-title lang="es">EL ÚLTIMO EN SALIR DE CIUDAD PLAYA</sub-title>
@@ -413,19 +19,6 @@
     <episode-num system="xmltv_ns">3.109.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/vJDeUBmru1otcFaY2qOBrN3oQJi.jpg" />
   </programme>
-  <programme start="20261126024400 -0300" stop="20261126025600 -0300" air_time_start="20261126024400 -0300" air_time_end="20261126025600 -0300" start_utc="20261126054400 +0000" stop_utc="20261126055600 +0000" air_time_start_utc="20261126054400 +0000" air_time_end_utc="20261126055600 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">UN INVITADO EN LA CASA</sub-title>
-    <sub-title lang="en">HOUSE GUEST</sub-title>
-    <desc lang="pt">Após ter machucado a perna, Greg vai morar com Steven e, sem querer, interfere em seus poderes.</desc>
-    <date>2014</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">0.26.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ykYh6wXspc00aHas8x6HRAFURJ.jpg" />
-  </programme>
   <programme start="20261126024900 -0500" stop="20261126030126 -0500" air_time_start="20261126024900 -0500" air_time_end="20261126030126 -0500" start_utc="20261126074900 +0000" stop_utc="20261126080126 +0000" air_time_start_utc="20261126074900 +0000" air_time_end_utc="20261126080126 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE</title>
     <sub-title lang="es">UN INVITADO EN LA CASA</sub-title>
@@ -438,29 +31,6 @@
     <category lang="es">Musical</category>
     <episode-num system="xmltv_ns">0.26.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/ykYh6wXspc00aHas8x6HRAFURJ.jpg" />
-  </programme>
-  <programme start="20261126025600 -0300" stop="20261126030126 -0300" air_time_start="20261126025600 -0300" air_time_end="20261126030126 -0300" start_utc="20261126055600 +0000" stop_utc="20261126060126 +0000" air_time_start_utc="20261126055600 +0000" air_time_end_utc="20261126060126 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">ESCAPE DE LA PRISIÓN</sub-title>
-    <sub-title lang="en">JAIL BREAK</sub-title>
-    <desc lang="pt">Steven se une a um novo aliado para resgatar as Gems.</desc>
-    <date>2014</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">0.51.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/xIj4bKQOoYreqJsWfxPe832E4y3.jpg" />
-  </programme>
-  <programme start="20261126030126 -0300" stop="20261126030225 -0300" air_time_start="20261126030126 -0300" air_time_end="20261126030225 -0300" start_utc="20261126060126 +0000" stop_utc="20261126060225 +0000" air_time_start_utc="20261126060126 +0000" air_time_end_utc="20261126060225 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
-  </programme>
-  <programme start="20261126030126 -0300" stop="20261126030225 -0300" air_time_start="20261126030126 -0300" air_time_end="20261126030225 -0300" start_utc="20261126060126 +0000" stop_utc="20261126060225 +0000" air_time_start_utc="20261126060126 +0000" air_time_end_utc="20261126060225 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
   </programme>
   <programme start="20261126030126 -0500" stop="20261126030225 -0500" air_time_start="20261126030126 -0500" air_time_end="20261126030225 -0500" start_utc="20261126080126 +0000" stop_utc="20261126080225 +0000" air_time_start_utc="20261126080126 +0000" air_time_end_utc="20261126080225 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Pausa Comercial</title>
@@ -485,19 +55,6 @@
     <episode-num system="xmltv_ns">0.51.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/xIj4bKQOoYreqJsWfxPe832E4y3.jpg" />
   </programme>
-  <programme start="20261126030800 -0300" stop="20261126031900 -0300" air_time_start="20261126030800 -0300" air_time_end="20261126031900 -0300" start_utc="20261126060800 +0000" stop_utc="20261126061900 +0000" air_time_start_utc="20261126060800 +0000" air_time_end_utc="20261126061900 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">AMIGOS DE BURBUJA</sub-title>
-    <sub-title lang="en">BUBBLE BUDIES</sub-title>
-    <desc lang="pt">Steven fica parecendo um herói quando forma uma BOLHA MÁGICA DE CRISTAL em volta de si mesmo para proteger uma garota que ele gosta do perigo. Mas ele entra em pânico quando não consegue descobrir como desligar a bolha!</desc>
-    <date>2013</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/bER1TaLwSNGXrVTLr6YynqtWHO6.jpg" />
-  </programme>
   <programme start="20261126031300 -0500" stop="20261126032500 -0500" air_time_start="20261126031300 -0500" air_time_end="20261126032500 -0500" start_utc="20261126081300 +0000" stop_utc="20261126082500 +0000" air_time_start_utc="20261126081300 +0000" air_time_end_utc="20261126082500 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE</title>
     <sub-title lang="es">LA ISLA SANDÍA</sub-title>
@@ -508,19 +65,6 @@
     <category lang="es">Aventuras</category>
     <category lang="es">Fantasía</category>
     <category lang="es">Musical</category>
-    <episode-num system="xmltv_ns">2.79.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/1ud237JVg7v7Y6fk469BURFlNwW.jpg" />
-  </programme>
-  <programme start="20261126031900 -0300" stop="20261126033200 -0300" air_time_start="20261126031900 -0300" air_time_end="20261126033200 -0300" start_utc="20261126061900 +0000" stop_utc="20261126063200 +0000" air_time_start_utc="20261126061900 +0000" air_time_end_utc="20261126063200 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">LA ISLA SANDÍA</sub-title>
-    <sub-title lang="en">SUPER WATERMELON ISLAND</sub-title>
-    <desc lang="pt">Steven descobre o que aconteceu com todas as melancias racionais que criou.</desc>
-    <date>2015</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
     <episode-num system="xmltv_ns">2.79.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/1ud237JVg7v7Y6fk469BURFlNwW.jpg" />
   </programme>
@@ -536,29 +80,6 @@
     <category lang="es">Musical</category>
     <episode-num system="xmltv_ns">0.49.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/p6kDlY6EVxudcLUVMSbMiLCAuwR.jpg" />
-  </programme>
-  <programme start="20261126033200 -0300" stop="20261126033742 -0300" air_time_start="20261126033200 -0300" air_time_end="20261126033742 -0300" start_utc="20261126063200 +0000" stop_utc="20261126063742 +0000" air_time_start_utc="20261126063200 +0000" air_time_end_utc="20261126063742 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">PODER POLÍTICO</sub-title>
-    <sub-title lang="en">POLITICAL POWER</sub-title>
-    <desc lang="pt">As Gems acabam com a energia elétrica em Beach City e Steven ajuda o prefeito a resolver a situação.</desc>
-    <date>2014</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">0.49.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/p6kDlY6EVxudcLUVMSbMiLCAuwR.jpg" />
-  </programme>
-  <programme start="20261126033742 -0300" stop="20261126033841 -0300" air_time_start="20261126033742 -0300" air_time_end="20261126033841 -0300" start_utc="20261126063742 +0000" stop_utc="20261126063841 +0000" air_time_start_utc="20261126063742 +0000" air_time_end_utc="20261126063841 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
-  </programme>
-  <programme start="20261126033742 -0300" stop="20261126033841 -0300" air_time_start="20261126033742 -0300" air_time_end="20261126033841 -0300" start_utc="20261126063742 +0000" stop_utc="20261126063841 +0000" air_time_start_utc="20261126063742 +0000" air_time_end_utc="20261126063841 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
   </programme>
   <programme start="20261126033742 -0500" stop="20261126033841 -0500" air_time_start="20261126033742 -0500" air_time_end="20261126033841 -0500" start_utc="20261126083742 +0000" stop_utc="20261126083841 +0000" air_time_start_utc="20261126083742 +0000" air_time_end_utc="20261126083841 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Pausa Comercial</title>
@@ -583,19 +104,6 @@
     <episode-num system="xmltv_ns">2.76.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/yG2l47kaYl7IgLZbGNC85UCiEQX.jpg" />
   </programme>
-  <programme start="20261126034300 -0300" stop="20261126035500 -0300" air_time_start="20261126034300 -0300" air_time_end="20261126035500 -0300" start_utc="20261126064300 +0000" stop_utc="20261126065500 +0000" air_time_start_utc="20261126064300 +0000" air_time_end_utc="20261126065500 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">MENSAJE RECIBIDO</sub-title>
-    <sub-title lang="en">MESSAGE RECEIVED</sub-title>
-    <desc lang="pt">Steven não sabe se pode acreditar em todo mundo.</desc>
-    <date>2015</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">2.76.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yG2l47kaYl7IgLZbGNC85UCiEQX.jpg" />
-  </programme>
   <programme start="20261126035000 -0500" stop="20261126040100 -0500" air_time_start="20261126035000 -0500" air_time_end="20261126040100 -0500" start_utc="20261126085000 +0000" stop_utc="20261126090100 +0000" air_time_start_utc="20261126085000 +0000" air_time_end_utc="20261126090100 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE</title>
     <sub-title lang="es">PEDIDO DE AYUDA</sub-title>
@@ -606,19 +114,6 @@
     <category lang="es">Aventuras</category>
     <category lang="es">Fantasía</category>
     <category lang="es">Musical</category>
-    <episode-num system="xmltv_ns">1.63.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/UDwcgrZ3DSuKsREQAM5xNTJAHY.jpg" />
-  </programme>
-  <programme start="20261126035500 -0300" stop="20261126040600 -0300" air_time_start="20261126035500 -0300" air_time_end="20261126040600 -0300" start_utc="20261126065500 +0000" stop_utc="20261126070600 +0000" air_time_start_utc="20261126065500 +0000" air_time_end_utc="20261126070600 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">PEDIDO DE AYUDA</sub-title>
-    <sub-title lang="en">CRY FOR HELP</sub-title>
-    <desc lang="pt">O programa favorito de Steven na TV é interrompido por razões mágicas.</desc>
-    <date>2015</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
     <episode-num system="xmltv_ns">1.63.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/UDwcgrZ3DSuKsREQAM5xNTJAHY.jpg" />
   </programme>
@@ -634,18 +129,6 @@
     <episode-num system="xmltv_ns">3.122.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/xaS2sLJlwyzQ2Ep1O4fsmxNWiTt.jpg" />
   </programme>
-  <programme start="20261126040600 -0300" stop="20261126041700 -0300" air_time_start="20261126040600 -0300" air_time_end="20261126041700 -0300" start_utc="20261126070600 +0000" stop_utc="20261126071700 +0000" air_time_start_utc="20261126070600 +0000" air_time_end_utc="20261126071700 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O MUNDO DE GREG</title>
-    <sub-title lang="pt">Episódio 4</sub-title>
-    <sub-title lang="en">SINK OR SWIM TEAM</sub-title>
-    <desc lang="pt">Greg e seus dois melhores amigos, Kelsey e JP, estão sempre se aventurando no selvagem e indômito riacho - uma utopia infantil em que tribos de crianças dominam três fortes e rampas de bike, formando uma grande sociedade infantil. Em cada episódio, vemos as crianças se aventurando em áreas inexploradas do riacho, encontrando novos amigos, ou simplesmente criando confusão em seu local favorito.</desc>
-    <date>2021</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.122.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/xaS2sLJlwyzQ2Ep1O4fsmxNWiTt.jpg" />
-  </programme>
   <programme start="20261126041200 -0500" stop="20261126042509 -0500" air_time_start="20261126041200 -0500" air_time_end="20261126042509 -0500" start_utc="20261126091200 +0000" stop_utc="20261126092509 +0000" air_time_start_utc="20261126091200 +0000" air_time_end_utc="20261126092509 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El mundo de craig</title>
     <sub-title lang="es">EL BAILE DE LOS INFUSIONISTAS</sub-title>
@@ -657,28 +140,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">1.61.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/uRjfka2lUBdbWjaya7OEeuwqMPm.jpg" />
-  </programme>
-  <programme start="20261126041700 -0300" stop="20261126042509 -0300" air_time_start="20261126041700 -0300" air_time_end="20261126042509 -0300" start_utc="20261126071700 +0000" stop_utc="20261126072509 +0000" air_time_start_utc="20261126071700 +0000" air_time_end_utc="20261126072509 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O MUNDO DE GREG</title>
-    <sub-title lang="pt">PUÑOS FUERTES</sub-title>
-    <sub-title lang="en">POWER PUNCHERS</sub-title>
-    <desc lang="pt">Cansado de perder para o seu pai no videogame, Greg procura treinamento no riacho.</desc>
-    <date>2018</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.26.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hjo9yOc5Bm2BxVyoCZ8KolTY3xo.jpg" />
-  </programme>
-  <programme start="20261126042509 -0300" stop="20261126042608 -0300" air_time_start="20261126042509 -0300" air_time_end="20261126042608 -0300" start_utc="20261126072509 +0000" stop_utc="20261126072608 +0000" air_time_start_utc="20261126072509 +0000" air_time_end_utc="20261126072608 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
-  </programme>
-  <programme start="20261126042509 -0300" stop="20261126042608 -0300" air_time_start="20261126042509 -0300" air_time_end="20261126042608 -0300" start_utc="20261126072509 +0000" stop_utc="20261126072608 +0000" air_time_start_utc="20261126072509 +0000" air_time_end_utc="20261126072608 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Pausa Comercial</title>
-    <desc lang="pt">Espacio publicitario de Cartoon Network.</desc>
-    <category lang="pt">Comercial</category>
   </programme>
   <programme start="20261126042509 -0500" stop="20261126042608 -0500" air_time_start="20261126042509 -0500" air_time_end="20261126042608 -0500" start_utc="20261126092509 +0000" stop_utc="20261126092608 +0000" air_time_start_utc="20261126092509 +0000" air_time_end_utc="20261126092608 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Pausa Comercial</title>
@@ -701,18 +162,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">1.56.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/q0cmNyBngmjsPvfVv3ocLjme5fE.jpg" />
-  </programme>
-  <programme start="20261126043000 -0300" stop="20261126044200 -0300" air_time_start="20261126043000 -0300" air_time_end="20261126044200 -0300" start_utc="20261126073000 +0000" stop_utc="20261126074200 +0000" air_time_start_utc="20261126073000 +0000" air_time_end_utc="20261126074200 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O MUNDO DE GREG</title>
-    <sub-title lang="pt">Episódio 1</sub-title>
-    <sub-title lang="en">RISE AND SHINE</sub-title>
-    <desc lang="pt">Greg e seus dois melhores amigos, Kelsey e JP, estão sempre se aventurando no selvagem e indômito riacho - uma utopia infantil em que tribos de crianças dominam três fortes e rampas de bike, formando uma grande sociedade infantil. Em cada episódio, vemos as crianças se aventurando em áreas inexploradas do riacho, encontrando novos amigos, ou simplesmente criando confusão em seu local favorito.</desc>
-    <date>2023</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">5.173.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/memCDDPV34LjH7Pj5eYdKa05gAy.jpg" />
   </programme>
   <programme start="20261126043700 -0500" stop="20261126044945 -0500" air_time_start="20261126043700 -0500" air_time_end="20261126044945 -0500" start_utc="20261126093700 +0000" stop_utc="20261126094945 +0000" air_time_start_utc="20261126093700 +0000" air_time_end_utc="20261126094945 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El mundo de craig</title>

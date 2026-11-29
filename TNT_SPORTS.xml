@@ -12,33 +12,9 @@
   <channel id="CDFP_CL.cl">
     <display-name>TNT Sports 2 (Chile)</display-name>
   </channel>
-  <programme start="20261126000000 -0300" stop="20261126015500 -0300" air_time_start="20261126000000 -0300" air_time_end="20261126015500 -0300" start_utc="20261126030000 +0000" stop_utc="20261126045500 +0000" air_time_start_utc="20261126030000 +0000" air_time_end_utc="20261126045500 +0000" is_live="false" channel="TNTSPO_AR.ar">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">15.7.</episode-num>
-  </programme>
-  <programme start="20261126015500 -0300" stop="20261126034500 -0300" air_time_start="20261126015500 -0300" air_time_end="20261126034500 -0300" start_utc="20261126045500 +0000" stop_utc="20261126064500 +0000" air_time_start_utc="20261126045500 +0000" air_time_end_utc="20261126064500 +0000" is_live="false" channel="TNTSPO_AR.ar">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">15.1.</episode-num>
-  </programme>
-  <programme start="20261126033000 +00:00" stop="20261126043000 +00:00" air_time_start="20261126033000 +00:00" air_time_end="20261126043000 +00:00" start_utc="20261126033000 +0000" stop_utc="20261126043000 +0000" air_time_start_utc="20261126033000 +0000" air_time_end_utc="20261126043000 +0000" is_live="false" channel="CDFB_CL.cl">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.686.</episode-num>
-  </programme>
-  <programme start="20261126033500 +00:00" stop="20261126050500 +00:00" air_time_start="20261126033500 +00:00" air_time_end="20261126050500 +00:00" start_utc="20261126033500 +0000" stop_utc="20261126050500 +0000" air_time_start_utc="20261126033500 +0000" air_time_end_utc="20261126050500 +0000" is_live="false" channel="CDFH_CL.cl">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.417.</episode-num>
-  </programme>
   <programme start="20261126034500 -0300" stop="20261126053100 -0300" air_time_start="20261126034500 -0300" air_time_end="20261126053100 -0300" start_utc="20261126064500 +0000" stop_utc="20261126083100 +0000" air_time_start_utc="20261126064500 +0000" air_time_end_utc="20261126083100 +0000" is_live="false" channel="TNTSPO_AR.ar">
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">15.2.</episode-num>
-  </programme>
-  <programme start="20261126043000 +00:00" stop="20261126060000 +00:00" air_time_start="20261126043000 +00:00" air_time_end="20261126060000 +00:00" start_utc="20261126043000 +0000" stop_utc="20261126060000 +0000" air_time_start_utc="20261126043000 +0000" air_time_end_utc="20261126060000 +0000" is_live="false" channel="CDFB_CL.cl">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.1846.</episode-num>
-  </programme>
-  <programme start="20261126050500 +00:00" stop="20261126060000 +00:00" air_time_start="20261126050500 +00:00" air_time_end="20261126060000 +00:00" start_utc="20261126050500 +0000" stop_utc="20261126060000 +0000" air_time_start_utc="20261126050500 +0000" air_time_end_utc="20261126060000 +0000" is_live="false" channel="CDFH_CL.cl">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.686.</episode-num>
   </programme>
   <programme start="20261126053100 -0300" stop="20261126054600 -0300" air_time_start="20261126053100 -0300" air_time_end="20261126054600 -0300" start_utc="20261126083100 +0000" stop_utc="20261126084600 +0000" air_time_start_utc="20261126083100 +0000" air_time_end_utc="20261126084600 +0000" is_live="false" channel="TNTSPO_AR.ar">
     <title lang="es">WORLD CUP UNSEEN</title>
@@ -50,18 +26,10 @@
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">.4.</episode-num>
   </programme>
-  <programme start="20261126060000 +00:00" stop="20261126073100 +00:00" air_time_start="20261126060000 +00:00" air_time_end="20261126073100 +00:00" start_utc="20261126060000 +0000" stop_utc="20261126073100 +0000" air_time_start_utc="20261126060000 +0000" air_time_end_utc="20261126073100 +0000" is_live="false" channel="CDFB_CL.cl">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.417.</episode-num>
-  </programme>
   <programme start="20261126060000 -0300" stop="20261126062900 -0300" air_time_start="20261126060000 -0300" air_time_end="20261126062900 -0300" start_utc="20261126090000 +0000" stop_utc="20261126092900 +0000" air_time_start_utc="20261126090000 +0000" air_time_end_utc="20261126092900 +0000" is_live="false" channel="TNTSPO_AR.ar">
     <title lang="es">TNT GOL FEM</title>
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">7.10.</episode-num>
-  </programme>
-  <programme start="20261126060100 +00:00" stop="20261126072600 +00:00" air_time_start="20261126060100 +00:00" air_time_end="20261126072600 +00:00" start_utc="20261126060100 +0000" stop_utc="20261126072600 +0000" air_time_start_utc="20261126060100 +0000" air_time_end_utc="20261126072600 +0000" is_live="false" channel="CDFH_CL.cl">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.1846.</episode-num>
   </programme>
   <programme start="20261126062900 -0300" stop="20261126065700 -0300" air_time_start="20261126062900 -0300" air_time_end="20261126065700 -0300" start_utc="20261126092900 +0000" stop_utc="20261126095700 +0000" air_time_start_utc="20261126092900 +0000" air_time_end_utc="20261126095700 +0000" is_live="false" channel="TNTSPO_AR.ar">
     <category lang="es">Animación</category>
@@ -70,14 +38,6 @@
   <programme start="20261126065700 -0300" stop="20261126093400 -0300" air_time_start="20261126065700 -0300" air_time_end="20261126093400 -0300" start_utc="20261126095700 +0000" stop_utc="20261126123400 +0000" air_time_start_utc="20261126095700 +0000" air_time_end_utc="20261126123400 +0000" is_live="false" channel="TNTSPO_AR.ar">
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">15.0.</episode-num>
-  </programme>
-  <programme start="20261126072600 +00:00" stop="20261126073800 +00:00" air_time_start="20261126072600 +00:00" air_time_end="20261126073800 +00:00" start_utc="20261126072600 +0000" stop_utc="20261126073800 +0000" air_time_start_utc="20261126072600 +0000" air_time_end_utc="20261126073800 +0000" is_live="false" channel="CDFH_CL.cl">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.4.</episode-num>
-  </programme>
-  <programme start="20261126073100 +00:00" stop="20261126074700 +00:00" air_time_start="20261126073100 +00:00" air_time_end="20261126074700 +00:00" start_utc="20261126073100 +0000" stop_utc="20261126074700 +0000" air_time_start_utc="20261126073100 +0000" air_time_end_utc="20261126074700 +0000" is_live="false" channel="CDFB_CL.cl">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.5.</episode-num>
   </programme>
   <programme start="20261126073800 +00:00" stop="20261126075100 +00:00" air_time_start="20261126073800 +00:00" air_time_end="20261126075100 +00:00" start_utc="20261126073800 +0000" stop_utc="20261126075100 +0000" air_time_start_utc="20261126073800 +0000" air_time_end_utc="20261126075100 +0000" is_live="false" channel="CDFH_CL.cl">
     <category lang="es">Animación</category>

@@ -15,104 +15,12 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261125200900 -0600" stop="20261125220000 -0600" air_time_start="20261125200900 -0600" air_time_end="20261125220000 -0600" start_utc="20261126020900 +0000" stop_utc="20261126040000 +0000" air_time_start_utc="20261126020900 +0000" air_time_end_utc="20261126040000 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Al Más Mínimo Toque</title>
-    <sub-title lang="es">The Slightest Touch</sub-title>
-    <category lang="es">Documental</category>
-  </programme>
-  <programme start="20261125220000 -0600" stop="20261125234600 -0600" air_time_start="20261125220000 -0600" air_time_end="20261125234600 -0600" start_utc="20261126040000 +0000" stop_utc="20261126054600 +0000" air_time_start_utc="20261126040000 +0000" air_time_end_utc="20261126054600 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">El Final de la Calle Oak</title>
-    <sub-title lang="es">The End of Oak Street</sub-title>
-    <desc lang="es">Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-  </programme>
-  <programme start="20261125234500 -0300" stop="20261126012900 -0300" air_time_start="20261125234500 -0300" air_time_end="20261126012900 -0300" start_utc="20261126024500 +0000" stop_utc="20261126042900 +0000" air_time_start_utc="20261126024500 +0000" air_time_end_utc="20261126042900 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Nas Terras Perdidas</title>
-    <sub-title lang="pt">In the Lost Lands</sub-title>
-    <desc lang="pt">Uma rainha, desesperada para ganhar o dom da mudança de forma, toma uma atitude ousada: contrata a feiticeira Gray Alys, uma mulher tão temida quanto poderosa. Enviada para a selva fantasmagórica das Terras Perdidas, Alys e seu guia, o andarilho Boyce, devem enganar e lutar contra o homem e o diabo em uma fábula que explora a natureza do bem e do mal, da dívida e da satisfação, do amor e da perda.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-  </programme>
-  <programme start="20261125234600 -0600" stop="20261126013300 -0600" air_time_start="20261125234600 -0600" air_time_end="20261126013300 -0600" start_utc="20261126054600 +0000" stop_utc="20261126073300 +0000" air_time_start_utc="20261126054600 +0000" air_time_end_utc="20261126073300 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">No Te Sueltes</title>
-    <sub-title lang="es">Never Let Go</sub-title>
-    <desc lang="es">Una familia atormentada por años por un espíritu maligno que se apoderó del mundo, cuya veracidad es cuestionada por el hijo de ellos. Generando dudas sobre su seguridad y entorno.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261125234800 -0400" stop="20261126013800 -0400" air_time_start="20261125234800 -0400" air_time_end="20261126013800 -0400" start_utc="20261126034800 +0000" stop_utc="20261126053800 +0000" air_time_start_utc="20261126034800 +0000" air_time_end_utc="20261126053800 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Never Let Go</title>
-    <desc lang="es">Adaptación de una novela de Kazuo Ishiguro, el autor de "Lo que queda del día", que también fue llevada al cine (James Ivory, 1993). Kathy, Tommy y Ruth pasan su infancia en Hailsham, un internado inglés aparentemente idílico, donde descubren un tenebroso e inquietante secreto sobre su futuro. Cuando abandonan el colegio y se acercan al destino que les aguarda, el amor, los celos y la traición amenazan con separarlos.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261125235800 -0300" stop="20261126014500 -0300" air_time_start="20261125235800 -0300" air_time_end="20261126014500 -0300" start_utc="20261126025800 +0000" stop_utc="20261126044500 +0000" air_time_start_utc="20261126025800 +0000" air_time_end_utc="20261126044500 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Al Más Mínimo Toque</title>
-    <sub-title lang="es">The Slightest Touch</sub-title>
-    <category lang="es">Documental</category>
-  </programme>
-  <programme start="20261126000400 -0300" stop="20261126015200 -0300" air_time_start="20261126000400 -0300" air_time_end="20261126015200 -0300" start_utc="20261126030400 +0000" stop_utc="20261126045200 +0000" air_time_start_utc="20261126030400 +0000" air_time_end_utc="20261126045200 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Al Más Mínimo Toque</title>
-    <sub-title lang="es">The Slightest Touch</sub-title>
-    <category lang="es">Documental</category>
-  </programme>
-  <programme start="20261126012900 -0300" stop="20261126015000 -0300" air_time_start="20261126012900 -0300" air_time_end="20261126015000 -0300" start_utc="20261126042900 +0000" stop_utc="20261126045000 +0000" air_time_start_utc="20261126042900 +0000" air_time_end_utc="20261126045000 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Narrativas Negras Não Contadas: Temporada 3</title>
-    <sub-title lang="pt">Desfile de Rainhas</sub-title>
-    <sub-title lang="en">Black Brazil Unspoken 03 eps 02</sub-title>
-    <desc lang="pt">Ex-modelos negras com mais de 70 anos se preparam para voltar às passarelas. No curta de Gabriele Roza, memórias de concursos das décadas de 1950 a 1980 revelam como a comunidade negra construiu novas referências de beleza.</desc>
-    <category lang="pt">Documentário</category>
-    <episode-num system="xmltv_ns">2.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/5Ty9qh0APQccyURY2cWHYM7moVO.jpg" />
-  </programme>
   <programme start="20261126013300 -0600" stop="20261126031100 -0600" air_time_start="20261126013300 -0600" air_time_end="20261126031100 -0600" start_utc="20261126073300 +0000" stop_utc="20261126091100 +0000" air_time_start_utc="20261126073300 +0000" air_time_end_utc="20261126091100 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Atrapados en lo Profundo</title>
     <sub-title lang="es">No Way Up</sub-title>
     <desc lang="es">Un grupo de vacacionistas se ve unido por el destino cuando el avión en el que viajan se desploma en el mar a causa de la explosión de una turbina al impactar en el aire contra una parvada. La tragedia se torna aún más aterradora cuando, el avion queda suspendido en un peligroso risco submarino. Con el oxígeno disminuyendo rápidamente, los sobrevivientes se ven atrapados en una carrera contrarreloj por la vida, enfrentándose a peligros mortales mientras luchan por mantenerse a flote dentro de una reducida burbuja de aire. La amenaza más aterradora aún está por llegar: hambrientos tiburones rodean el avión, convirtiendo la lucha por sobrevivir en una pesadilla en lo profundo del mar. Cada decisión que tomen determinará quién vive y quién muere.</desc>
     <category lang="es">Acción</category>
     <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261126013800 -0400" stop="20261126031600 -0400" air_time_start="20261126013800 -0400" air_time_end="20261126031600 -0400" start_utc="20261126053800 +0000" stop_utc="20261126071600 +0000" air_time_start_utc="20261126053800 +0000" air_time_end_utc="20261126071600 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">No Way Up</title>
-    <desc lang="es">La amistad de la infancia entre Himari y Yu se tambalea cuando Yu se reencuentra en preparatoria con su primer amor. Himari, que nunca experimentó la emoción del amor, ahora debe enfrentar sus propios sentimientos. Sus sueños compartidos y los tranquilos días en su club de jardinería se ponen a prueba en esta historia con amor, flores y los altibajos que supone madurar.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261126014500 -0300" stop="20261126023600 -0300" air_time_start="20261126014500 -0300" air_time_end="20261126023600 -0300" start_utc="20261126044500 +0000" stop_utc="20261126053600 +0000" air_time_start_utc="20261126044500 +0000" air_time_end_utc="20261126053600 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Ciudad de Dios: La Lucha No Para: Temporada 2</title>
-    <desc lang="es">Mientras Jerusa lucha por cumplir sus planes, Berenice denuncia la corrupción en Gardênia Azul con un duro discurso en el Concejo Municipal.</desc>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Policial</category>
-    <episode-num system="xmltv_ns">1.2.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/bILBdh1wXwClIh1nCtkV60amGrc.jpg" />
-  </programme>
-  <programme start="20261126015000 -0300" stop="20261126041900 -0300" air_time_start="20261126015000 -0300" air_time_end="20261126041900 -0300" start_utc="20261126045000 +0000" stop_utc="20261126071900 +0000" air_time_start_utc="20261126045000 +0000" air_time_end_utc="20261126071900 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Diamante de Sangue</title>
-    <sub-title lang="pt">Blood Diamond</sub-title>
-    <desc lang="pt">No papel que lhe rendeu sua terceira indicação ao Oscar, Leonardo DiCaprio estrela Diamante de Sangue como um mercenário que deseja transformar sua vida encontrando um raro diamante cor-de-rosa. Em sua jornada, ele será acompanhado por Solomon Vandy, um homem que foi arrancado de sua família e forçado a trabalhar nas minas de diamante. Dividindo histórias de vida completamente diferentes, mas unidos pelo mesmo propósito, eles embarcarão em uma viagem por território inimigo, em uma trajetória que poderá salvar a família de Solomon e dar a Archer uma segunda chance. Jennifer Connelly interpreta uma jornalista americana cujo idealismo é temperado por uma profunda conexão com Archer.</desc>
-    <category lang="pt">Drama</category>
-    <category lang="pt">Suspense</category>
-  </programme>
-  <programme start="20261126015200 -0300" stop="20261126035000 -0300" air_time_start="20261126015200 -0300" air_time_end="20261126035000 -0300" start_utc="20261126045200 +0000" stop_utc="20261126065000 +0000" air_time_start_utc="20261126045200 +0000" air_time_end_utc="20261126065000 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Godzilla y Kong: El Nuevo Imperio</title>
-    <sub-title lang="es">Godzilla x Kong: The New Empire</sub-title>
-    <desc lang="es">Una aventura cinematográfica completamente nueva, que enfrentará al todopoderoso Kong y al temible Godzilla contra una colosal amenaza desconocida escondida dentro de nuestro mundo. La nueva y épica película profundizará en las historias de estos titanes, sus orígenes y los misterios de Isla Calavera y más allá, mientras descubre la batalla mítica que ayudó a forjar a estos seres extraordinarios y los unió a la humanidad para siempre.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-  </programme>
-  <programme start="20261126023600 -0300" stop="20261126042100 -0300" air_time_start="20261126023600 -0300" air_time_end="20261126042100 -0300" start_utc="20261126053600 +0000" stop_utc="20261126072100 +0000" air_time_start_utc="20261126053600 +0000" air_time_end_utc="20261126072100 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">El Mal con el que Vivo</title>
-    <sub-title lang="es">The Beast Within</sub-title>
-    <desc lang="es">Tras una serie de extraños sucesos que la llevan a cuestionarse la vida aislada de su familia en un recinto fortificado en lo profundo de la selva inglesa, Willow, de 10 años, sigue a sus padres en una de sus excursiones secretas nocturnas al corazón del antiguo bosque. Pero al ver a su padre sufrir una terrible transformación, ella también se ve atrapada por el oscuro secreto ancestral que han intentado ocultar tan desesperadamente.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
   </programme>
   <programme start="20261126031100 -0600" stop="20261126034500 -0600" air_time_start="20261126031100 -0600" air_time_end="20261126034500 -0600" start_utc="20261126091100 +0000" stop_utc="20261126094500 +0000" air_time_start_utc="20261126091100 +0000" air_time_end_utc="20261126094500 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Oobah Butler: Engaños por un Futuro Mejor</title>
@@ -140,15 +48,6 @@
     <category lang="es">Drama</category>
     <category lang="es">Policial</category>
     <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261126035000 -0300" stop="20261126042400 -0300" air_time_start="20261126035000 -0300" air_time_end="20261126042400 -0300" start_utc="20261126065000 +0000" stop_utc="20261126072400 +0000" air_time_start_utc="20261126065000 +0000" air_time_end_utc="20261126072400 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Oobah Butler: Engaños por un Futuro Mejor</title>
-    <sub-title lang="es">Wellness</sub-title>
-    <desc lang="es">To hack the wellness industry, Oobah concocts a beauty serum made of children's tears and a supplement containing lab-grown human meat.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Documental</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/h3cjKe6zGuowjXPXmZ4BFnPbAOQ.jpg" />
   </programme>
   <programme start="20261126035100 -0400" stop="20261126060000 -0400" air_time_start="20261126035100 -0400" air_time_end="20261126060000 -0400" start_utc="20261126075100 +0000" stop_utc="20261126100000 +0000" air_time_start_utc="20261126075100 +0000" air_time_end_utc="20261126100000 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Training Day</title>
@@ -2231,7 +2130,7 @@
   </programme>
   <programme start="20261130003400 -0400" stop="20261130022600 -0400" air_time_start="20261130003400 -0400" air_time_end="20261130022600 -0400" start_utc="20261130043400 +0000" stop_utc="20261130062600 +0000" air_time_start_utc="20261130043400 +0000" air_time_end_utc="20261130062600 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Insidious: Out of the Further</title>
-    <desc lang="es">Un trío de acosadores se infiltra en un tranquilo suburbio y obliga a una nueva familia a entrar en el plano astral, donde descubren una verdad aterradora: el Más Allá se está filtrando al mundo real.</desc>
+    <desc lang="es">Una familia descubre que los espíritus oscuros han invadido su hogar después de que su hijo inexplicablemente cae en un sueño sin fin. Cuando llegan a un profesional para obtener ayuda, aprenden que las cosas son mucho más personales de lo que pensaban.</desc>
     <category lang="es">Suspenso</category>
     <category lang="es">Terror</category>
     <icon src="https://media.themoviedb.org/t/p/w500/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg" />
