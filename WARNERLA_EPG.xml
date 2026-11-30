@@ -21,427 +21,6 @@
   <channel id="WARNER_MX.mx">
     <display-name>Warner Channel México</display-name>
   </channel>
-  <programme start="20261126190800 -0600" stop="20261126220000 -0600" air_time_start="20261126190800 -0600" air_time_end="20261126220000 -0600" start_utc="20261127010800 +0000" stop_utc="20261127040000 +0000" air_time_start_utc="20261127010800 +0000" air_time_end_utc="20261127040000 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">Flash</title>
-    <sub-title lang="es">Nace el Flash</sub-title>
-    <sub-title lang="en">The Flash</sub-title>
-    <desc lang="es">Barry se enfrenta a quien le hizo la vida imposible de chico, que puede transformarse en hombre de acero. En su blog, Iris finalmente inventa el apodo Flash.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261126220000 -0400" stop="20261127001000 -0400" air_time_start="20261126220000 -0400" air_time_end="20261127001000 -0400" start_utc="20261127020000 +0000" stop_utc="20261127041000 +0000" air_time_start_utc="20261127020000 +0000" air_time_end_utc="20261127041000 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">Barbie</title>
-    <desc lang="es">Las mejores amigas Malibu y Brooklyn convierten su pódcast de viajes en uno de misterio, en el que narran sus aventuras mientras resuelven misterios por todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261126220000 -0400" stop="20261127001100 -0400" air_time_start="20261126220000 -0400" air_time_end="20261127001100 -0400" start_utc="20261127020000 +0000" stop_utc="20261127041100 +0000" air_time_start_utc="20261127020000 +0000" air_time_end_utc="20261127041100 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">Barbie</title>
-    <desc lang="es">Las mejores amigas Malibu y Brooklyn convierten su pódcast de viajes en uno de misterio, en el que narran sus aventuras mientras resuelven misterios por todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261126220000 -0500" stop="20261127002500 -0500" air_time_start="20261126220000 -0500" air_time_end="20261127002500 -0500" start_utc="20261127030000 +0000" stop_utc="20261127052500 +0000" air_time_start_utc="20261127030000 +0000" air_time_end_utc="20261127052500 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">Barbie</title>
-    <desc lang="es">Las mejores amigas Malibu y Brooklyn convierten su pódcast de viajes en uno de misterio, en el que narran sus aventuras mientras resuelven misterios por todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261126220000 -0500" stop="20261127000600 -0500" air_time_start="20261126220000 -0500" air_time_end="20261127000600 -0500" start_utc="20261127030000 +0000" stop_utc="20261127050600 +0000" air_time_start_utc="20261127030000 +0000" air_time_end_utc="20261127050600 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">Barbie</title>
-    <desc lang="es">Las mejores amigas Malibu y Brooklyn convierten su pódcast de viajes en uno de misterio, en el que narran sus aventuras mientras resuelven misterios por todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261126220000 -0600" stop="20261127001000 -0600" air_time_start="20261126220000 -0600" air_time_end="20261127001000 -0600" start_utc="20261127040000 +0000" stop_utc="20261127061000 +0000" air_time_start_utc="20261127040000 +0000" air_time_end_utc="20261127061000 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">Barbie</title>
-    <desc lang="es">Las mejores amigas Malibu y Brooklyn convierten su pódcast de viajes en uno de misterio, en el que narran sus aventuras mientras resuelven misterios por todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127000600 -0500" stop="20261127002700 -0500" air_time_start="20261127000600 -0500" air_time_end="20261127002700 -0500" start_utc="20261127050600 +0000" stop_utc="20261127052700 +0000" air_time_start_utc="20261127050600 +0000" air_time_end_utc="20261127052700 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Valoración de la Conferencia</sub-title>
-    <sub-title lang="en">THE CONFERENCE VALUATION</sub-title>
-    <desc lang="es">Cuando Penny y Bernadette van a San Diego para una convención de ventas farmacéuticas, Wolowitz está a cargo de los niños. Además, Sheldon encuentra un libro sobre la experimentación con niños, y los muchachos, además de Amy, hacen un día de eso.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ibeFZjHPpdLLCsM9Ul4QZGU5Bns.jpg" />
-  </programme>
-  <programme start="20261127001000 -0400" stop="20261127003200 -0400" air_time_start="20261127001000 -0400" air_time_end="20261127003200 -0400" start_utc="20261127041000 +0000" stop_utc="20261127043200 +0000" air_time_start_utc="20261127041000 +0000" air_time_end_utc="20261127043200 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Valoración de la Conferencia</sub-title>
-    <sub-title lang="en">THE CONFERENCE VALUATION</sub-title>
-    <desc lang="es">Cuando Penny y Bernadette van a San Diego para una convención de ventas farmacéuticas, Wolowitz está a cargo de los niños. Además, Sheldon encuentra un libro sobre la experimentación con niños, y los muchachos, además de Amy, hacen un día de eso.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ibeFZjHPpdLLCsM9Ul4QZGU5Bns.jpg" />
-  </programme>
-  <programme start="20261127001000 -0600" stop="20261127003400 -0600" air_time_start="20261127001000 -0600" air_time_end="20261127003400 -0600" start_utc="20261127061000 +0000" stop_utc="20261127063400 +0000" air_time_start_utc="20261127061000 +0000" air_time_end_utc="20261127063400 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Valoración de la Conferencia</sub-title>
-    <sub-title lang="en">THE CONFERENCE VALUATION</sub-title>
-    <desc lang="es">Cuando Penny y Bernadette van a San Diego para una convención de ventas farmacéuticas, Wolowitz está a cargo de los niños. Además, Sheldon encuentra un libro sobre la experimentación con niños, y los muchachos, además de Amy, hacen un día de eso.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ibeFZjHPpdLLCsM9Ul4QZGU5Bns.jpg" />
-  </programme>
-  <programme start="20261127001100 -0400" stop="20261127003300 -0400" air_time_start="20261127001100 -0400" air_time_end="20261127003300 -0400" start_utc="20261127041100 +0000" stop_utc="20261127043300 +0000" air_time_start_utc="20261127041100 +0000" air_time_end_utc="20261127043300 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Valoración de la Conferencia</sub-title>
-    <sub-title lang="en">THE CONFERENCE VALUATION</sub-title>
-    <desc lang="es">Cuando Penny y Bernadette van a San Diego para una convención de ventas farmacéuticas, Wolowitz está a cargo de los niños. Además, Sheldon encuentra un libro sobre la experimentación con niños, y los muchachos, además de Amy, hacen un día de eso.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ibeFZjHPpdLLCsM9Ul4QZGU5Bns.jpg" />
-  </programme>
-  <programme start="20261127002500 -0500" stop="20261127004700 -0500" air_time_start="20261127002500 -0500" air_time_end="20261127004700 -0500" start_utc="20261127052500 +0000" stop_utc="20261127054700 +0000" air_time_start_utc="20261127052500 +0000" air_time_end_utc="20261127054700 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Valoración de la Conferencia</sub-title>
-    <sub-title lang="en">THE CONFERENCE VALUATION</sub-title>
-    <desc lang="es">Cuando Penny y Bernadette van a San Diego para una convención de ventas farmacéuticas, Wolowitz está a cargo de los niños. Además, Sheldon encuentra un libro sobre la experimentación con niños, y los muchachos, además de Amy, hacen un día de eso.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ibeFZjHPpdLLCsM9Ul4QZGU5Bns.jpg" />
-  </programme>
-  <programme start="20261127002700 -0500" stop="20261127005200 -0500" air_time_start="20261127002700 -0500" air_time_end="20261127005200 -0500" start_utc="20261127052700 +0000" stop_utc="20261127055200 +0000" air_time_start_utc="20261127052700 +0000" air_time_end_utc="20261127055200 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Acumulación de Premiados</sub-title>
-    <sub-title lang="en">THE LAUREATE ACCUMULATION</sub-title>
-    <desc lang="es">Los rivales Pemberton y Campbell encantan a Estados Unidos en una gira publicitaria, por lo que Sheldon y Amy intentan ganarse la simpatía de los ganadores de los Premios Nobel: Kip Thorne, George Smoot y Frances Arnold. El miedo de Halley a la oscuridad provoca oportunidades y conflictos en la casa de Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yNLmPBFzi9nGTtBsaQJNnbsDrwx.jpg" />
-  </programme>
-  <programme start="20261127003200 -0400" stop="20261127005700 -0400" air_time_start="20261127003200 -0400" air_time_end="20261127005700 -0400" start_utc="20261127043200 +0000" stop_utc="20261127045700 +0000" air_time_start_utc="20261127043200 +0000" air_time_end_utc="20261127045700 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Acumulación de Premiados</sub-title>
-    <sub-title lang="en">THE LAUREATE ACCUMULATION</sub-title>
-    <desc lang="es">Los rivales Pemberton y Campbell encantan a Estados Unidos en una gira publicitaria, por lo que Sheldon y Amy intentan ganarse la simpatía de los ganadores de los Premios Nobel: Kip Thorne, George Smoot y Frances Arnold. El miedo de Halley a la oscuridad provoca oportunidades y conflictos en la casa de Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yNLmPBFzi9nGTtBsaQJNnbsDrwx.jpg" />
-  </programme>
-  <programme start="20261127003300 -0400" stop="20261127005800 -0400" air_time_start="20261127003300 -0400" air_time_end="20261127005800 -0400" start_utc="20261127043300 +0000" stop_utc="20261127045800 +0000" air_time_start_utc="20261127043300 +0000" air_time_end_utc="20261127045800 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Acumulación de Premiados</sub-title>
-    <sub-title lang="en">THE LAUREATE ACCUMULATION</sub-title>
-    <desc lang="es">Los rivales Pemberton y Campbell encantan a Estados Unidos en una gira publicitaria, por lo que Sheldon y Amy intentan ganarse la simpatía de los ganadores de los Premios Nobel: Kip Thorne, George Smoot y Frances Arnold. El miedo de Halley a la oscuridad provoca oportunidades y conflictos en la casa de Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yNLmPBFzi9nGTtBsaQJNnbsDrwx.jpg" />
-  </programme>
-  <programme start="20261127003400 -0600" stop="20261127010000 -0600" air_time_start="20261127003400 -0600" air_time_end="20261127010000 -0600" start_utc="20261127063400 +0000" stop_utc="20261127070000 +0000" air_time_start_utc="20261127063400 +0000" air_time_end_utc="20261127070000 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Acumulación de Premiados</sub-title>
-    <sub-title lang="en">THE LAUREATE ACCUMULATION</sub-title>
-    <desc lang="es">Los rivales Pemberton y Campbell encantan a Estados Unidos en una gira publicitaria, por lo que Sheldon y Amy intentan ganarse la simpatía de los ganadores de los Premios Nobel: Kip Thorne, George Smoot y Frances Arnold. El miedo de Halley a la oscuridad provoca oportunidades y conflictos en la casa de Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yNLmPBFzi9nGTtBsaQJNnbsDrwx.jpg" />
-  </programme>
-  <programme start="20261127003700 -0300" stop="20261127010400 -0300" air_time_start="20261127003700 -0300" air_time_end="20261127010400 -0300" start_utc="20261127033700 +0000" stop_utc="20261127040400 +0000" air_time_start_utc="20261127033700 +0000" air_time_end_utc="20261127040400 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Acumulación de Premiados</sub-title>
-    <sub-title lang="en">THE LAUREATE ACCUMULATION</sub-title>
-    <desc lang="es">Los rivales Pemberton y Campbell encantan a Estados Unidos en una gira publicitaria, por lo que Sheldon y Amy intentan ganarse la simpatía de los ganadores de los Premios Nobel: Kip Thorne, George Smoot y Frances Arnold. El miedo de Halley a la oscuridad provoca oportunidades y conflictos en la casa de Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yNLmPBFzi9nGTtBsaQJNnbsDrwx.jpg" />
-  </programme>
-  <programme start="20261127004700 -0500" stop="20261127011300 -0500" air_time_start="20261127004700 -0500" air_time_end="20261127011300 -0500" start_utc="20261127054700 +0000" stop_utc="20261127061300 +0000" air_time_start_utc="20261127054700 +0000" air_time_end_utc="20261127061300 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Acumulación de Premiados</sub-title>
-    <sub-title lang="en">THE LAUREATE ACCUMULATION</sub-title>
-    <desc lang="es">Los rivales Pemberton y Campbell encantan a Estados Unidos en una gira publicitaria, por lo que Sheldon y Amy intentan ganarse la simpatía de los ganadores de los Premios Nobel: Kip Thorne, George Smoot y Frances Arnold. El miedo de Halley a la oscuridad provoca oportunidades y conflictos en la casa de Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yNLmPBFzi9nGTtBsaQJNnbsDrwx.jpg" />
-  </programme>
-  <programme start="20261127005200 -0500" stop="20261127011400 -0500" air_time_start="20261127005200 -0500" air_time_end="20261127011400 -0500" start_utc="20261127055200 +0000" stop_utc="20261127061400 +0000" air_time_start_utc="20261127055200 +0000" air_time_end_utc="20261127061400 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Privación de la Inspiración</sub-title>
-    <sub-title lang="en">THE INSPIRATION DEPRIVATION</sub-title>
-    <desc lang="es">Koothrappali y Wolowitz intentan revivir los viejos tiempos después de que Wolowitz compra un scooter que se parece al que tenía hace años.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hX1cQjB1uoCEBveWwx7ArPX2GKB.jpg" />
-  </programme>
-  <programme start="20261127005600 -0300" stop="20261127012000 -0300" air_time_start="20261127005600 -0300" air_time_end="20261127012000 -0300" start_utc="20261127035600 +0000" stop_utc="20261127042000 +0000" air_time_start_utc="20261127035600 +0000" air_time_end_utc="20261127042000 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">TWO AND A HALF MEN</title>
-    <sub-title lang="pt">Ombro Amigo</sub-title>
-    <sub-title lang="en">A SYMPATHETIC CROTCH TO CRY ON</sub-title>
-    <desc lang="pt">Enquanto revisa os obituários procurando por possíveis propriedades à venda, Evelyn descobre que seu segundo marido, Harry, morreu. Ainda que lhe agrade o fato de Alan ter aceitado acompanhá-la ao funeral, Evelyn fica furiosa ao descobrir que ele se manteve em contato com Harry ao longo dos anos e confessa aos seus filhos um fator que teve muita importância em sua separação. Charlie e Jake também vão ao enterro. E Evelyn descobre outro detalhe surpreendente sobre seu ex-esposo.</desc>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/pCP0CVdmccdfNXnuUBtMdz0B9Vj.jpg" />
-  </programme>
-  <programme start="20261127005700 -0400" stop="20261127012000 -0400" air_time_start="20261127005700 -0400" air_time_end="20261127012000 -0400" start_utc="20261127045700 +0000" stop_utc="20261127052000 +0000" air_time_start_utc="20261127045700 +0000" air_time_end_utc="20261127052000 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Privación de la Inspiración</sub-title>
-    <sub-title lang="en">THE INSPIRATION DEPRIVATION</sub-title>
-    <desc lang="es">Koothrappali y Wolowitz intentan revivir los viejos tiempos después de que Wolowitz compra un scooter que se parece al que tenía hace años.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hX1cQjB1uoCEBveWwx7ArPX2GKB.jpg" />
-  </programme>
-  <programme start="20261127005800 -0400" stop="20261127012200 -0400" air_time_start="20261127005800 -0400" air_time_end="20261127012200 -0400" start_utc="20261127045800 +0000" stop_utc="20261127052200 +0000" air_time_start_utc="20261127045800 +0000" air_time_end_utc="20261127052200 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Privación de la Inspiración</sub-title>
-    <sub-title lang="en">THE INSPIRATION DEPRIVATION</sub-title>
-    <desc lang="es">Koothrappali y Wolowitz intentan revivir los viejos tiempos después de que Wolowitz compra un scooter que se parece al que tenía hace años.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hX1cQjB1uoCEBveWwx7ArPX2GKB.jpg" />
-  </programme>
-  <programme start="20261127010000 -0600" stop="20261127012400 -0600" air_time_start="20261127010000 -0600" air_time_end="20261127012400 -0600" start_utc="20261127070000 +0000" stop_utc="20261127072400 +0000" air_time_start_utc="20261127070000 +0000" air_time_end_utc="20261127072400 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Privación de la Inspiración</sub-title>
-    <sub-title lang="en">THE INSPIRATION DEPRIVATION</sub-title>
-    <desc lang="es">Koothrappali y Wolowitz intentan revivir los viejos tiempos después de que Wolowitz compra un scooter que se parece al que tenía hace años.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hX1cQjB1uoCEBveWwx7ArPX2GKB.jpg" />
-  </programme>
-  <programme start="20261127010400 -0300" stop="20261127012900 -0300" air_time_start="20261127010400 -0300" air_time_end="20261127012900 -0300" start_utc="20261127040400 +0000" stop_utc="20261127042900 +0000" air_time_start_utc="20261127040400 +0000" air_time_end_utc="20261127042900 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Privación de la Inspiración</sub-title>
-    <sub-title lang="en">THE INSPIRATION DEPRIVATION</sub-title>
-    <desc lang="es">Koothrappali y Wolowitz intentan revivir los viejos tiempos después de que Wolowitz compra un scooter que se parece al que tenía hace años.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hX1cQjB1uoCEBveWwx7ArPX2GKB.jpg" />
-  </programme>
-  <programme start="20261127011300 -0500" stop="20261127013600 -0500" air_time_start="20261127011300 -0500" air_time_end="20261127013600 -0500" start_utc="20261127061300 +0000" stop_utc="20261127063600 +0000" air_time_start_utc="20261127061300 +0000" air_time_end_utc="20261127063600 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Privación de la Inspiración</sub-title>
-    <sub-title lang="en">THE INSPIRATION DEPRIVATION</sub-title>
-    <desc lang="es">Koothrappali y Wolowitz intentan revivir los viejos tiempos después de que Wolowitz compra un scooter que se parece al que tenía hace años.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hX1cQjB1uoCEBveWwx7ArPX2GKB.jpg" />
-  </programme>
-  <programme start="20261127011400 -0500" stop="20261127013600 -0500" air_time_start="20261127011400 -0500" air_time_end="20261127013600 -0500" start_utc="20261127061400 +0000" stop_utc="20261127063600 +0000" air_time_start_utc="20261127061400 +0000" air_time_end_utc="20261127063600 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Reverberación de la Decisión</sub-title>
-    <sub-title lang="en">THE DECISION REVERBERATION</sub-title>
-    <desc lang="es">Leonard quiere ser el investigador principal en un estudio de física de plasma.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/6EwGVgvBRPX6huHhj80whNK3aXD.jpg" />
-  </programme>
-  <programme start="20261127012000 -0300" stop="20261127014400 -0300" air_time_start="20261127012000 -0300" air_time_end="20261127014400 -0300" start_utc="20261127042000 +0000" stop_utc="20261127044400 +0000" air_time_start_utc="20261127042000 +0000" air_time_end_utc="20261127044400 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">TWO AND A HALF MEN</title>
-    <sub-title lang="pt">Meu Carro Novo</sub-title>
-    <sub-title lang="en">THAT OLD HOSEBAG IS MY MOTHER</sub-title>
-    <desc lang="pt">Quando Evelyn faz um empréstimo para Alan para que ele possa comprar um Porsche novo, Charlie diz ao seu irmão que ele vendeu sua alma para o Diabo. Evelyn demonstra que Charlie está coberto de razão quando obriga Alan a sair com ela em um encontro duplo com seu namorado e Trudy (CHLOE WEBB), a filha do namorado. Porém, Evelyn e o pai de Trudy nunca aparecem, deixando Alan a sós com Trudy. E Alan acaba descobrindo algumas coisas que preferiria não descobrir.</desc>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/c7okXpat4NToUy1JxfU9DP11Igm.jpg" />
-  </programme>
-  <programme start="20261127012000 -0400" stop="20261127014200 -0400" air_time_start="20261127012000 -0400" air_time_end="20261127014200 -0400" start_utc="20261127052000 +0000" stop_utc="20261127054200 +0000" air_time_start_utc="20261127052000 +0000" air_time_end_utc="20261127054200 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Reverberación de la Decisión</sub-title>
-    <sub-title lang="en">THE DECISION REVERBERATION</sub-title>
-    <desc lang="es">Leonard quiere ser el investigador principal en un estudio de física de plasma.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/6EwGVgvBRPX6huHhj80whNK3aXD.jpg" />
-  </programme>
-  <programme start="20261127012200 -0400" stop="20261127014300 -0400" air_time_start="20261127012200 -0400" air_time_end="20261127014300 -0400" start_utc="20261127052200 +0000" stop_utc="20261127054300 +0000" air_time_start_utc="20261127052200 +0000" air_time_end_utc="20261127054300 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Reverberación de la Decisión</sub-title>
-    <sub-title lang="en">THE DECISION REVERBERATION</sub-title>
-    <desc lang="es">Leonard quiere ser el investigador principal en un estudio de física de plasma.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/6EwGVgvBRPX6huHhj80whNK3aXD.jpg" />
-  </programme>
-  <programme start="20261127012400 -0600" stop="20261127014600 -0600" air_time_start="20261127012400 -0600" air_time_end="20261127014600 -0600" start_utc="20261127072400 +0000" stop_utc="20261127074600 +0000" air_time_start_utc="20261127072400 +0000" air_time_end_utc="20261127074600 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Reverberación de la Decisión</sub-title>
-    <sub-title lang="en">THE DECISION REVERBERATION</sub-title>
-    <desc lang="es">Leonard quiere ser el investigador principal en un estudio de física de plasma.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/6EwGVgvBRPX6huHhj80whNK3aXD.jpg" />
-  </programme>
-  <programme start="20261127012900 -0300" stop="20261127015200 -0300" air_time_start="20261127012900 -0300" air_time_end="20261127015200 -0300" start_utc="20261127042900 +0000" stop_utc="20261127045200 +0000" air_time_start_utc="20261127042900 +0000" air_time_end_utc="20261127045200 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Reverberación de la Decisión</sub-title>
-    <sub-title lang="en">THE DECISION REVERBERATION</sub-title>
-    <desc lang="es">Leonard quiere ser el investigador principal en un estudio de física de plasma.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/6EwGVgvBRPX6huHhj80whNK3aXD.jpg" />
-  </programme>
-  <programme start="20261127013600 -0500" stop="20261127015800 -0500" air_time_start="20261127013600 -0500" air_time_end="20261127015800 -0500" start_utc="20261127063600 +0000" stop_utc="20261127065800 +0000" air_time_start_utc="20261127063600 +0000" air_time_end_utc="20261127065800 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Reverberación de la Decisión</sub-title>
-    <sub-title lang="en">THE DECISION REVERBERATION</sub-title>
-    <desc lang="es">Leonard quiere ser el investigador principal en un estudio de física de plasma.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/6EwGVgvBRPX6huHhj80whNK3aXD.jpg" />
-  </programme>
-  <programme start="20261127013600 -0500" stop="20261127015800 -0500" air_time_start="20261127013600 -0500" air_time_end="20261127015800 -0500" start_utc="20261127063600 +0000" stop_utc="20261127065800 +0000" air_time_start_utc="20261127063600 +0000" air_time_end_utc="20261127065800 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">El Cisma del Plagio</sub-title>
-    <sub-title lang="en">THE PLAGIARISM SCHISM</sub-title>
-    <desc lang="es">Kripke tiene pruebas de que el Dr. Pemberton plagió su tesis en la universidad, y Sheldon y Amy no están seguros de sí deberían delatarlo. Wolowitz se entera de que Bernadette no era la única camarera de Cheesecake Factory que estaba enamorada de él.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/Adw0tiCkOOBfQv0DGcxgopuWpYJ.jpg" />
-  </programme>
-  <programme start="20261127014200 -0400" stop="20261127020500 -0400" air_time_start="20261127014200 -0400" air_time_end="20261127020500 -0400" start_utc="20261127054200 +0000" stop_utc="20261127060500 +0000" air_time_start_utc="20261127054200 +0000" air_time_end_utc="20261127060500 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">El Cisma del Plagio</sub-title>
-    <sub-title lang="en">THE PLAGIARISM SCHISM</sub-title>
-    <desc lang="es">Kripke tiene pruebas de que el Dr. Pemberton plagió su tesis en la universidad, y Sheldon y Amy no están seguros de sí deberían delatarlo. Wolowitz se entera de que Bernadette no era la única camarera de Cheesecake Factory que estaba enamorada de él.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/Adw0tiCkOOBfQv0DGcxgopuWpYJ.jpg" />
-  </programme>
-  <programme start="20261127014300 -0400" stop="20261127020500 -0400" air_time_start="20261127014300 -0400" air_time_end="20261127020500 -0400" start_utc="20261127054300 +0000" stop_utc="20261127060500 +0000" air_time_start_utc="20261127054300 +0000" air_time_end_utc="20261127060500 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">El Cisma del Plagio</sub-title>
-    <sub-title lang="en">THE PLAGIARISM SCHISM</sub-title>
-    <desc lang="es">Kripke tiene pruebas de que el Dr. Pemberton plagió su tesis en la universidad, y Sheldon y Amy no están seguros de sí deberían delatarlo. Wolowitz se entera de que Bernadette no era la única camarera de Cheesecake Factory que estaba enamorada de él.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/Adw0tiCkOOBfQv0DGcxgopuWpYJ.jpg" />
-  </programme>
-  <programme start="20261127014400 -0300" stop="20261127020400 -0300" air_time_start="20261127014400 -0300" air_time_end="20261127020400 -0300" start_utc="20261127044400 +0000" stop_utc="20261127050400 +0000" air_time_start_utc="20261127044400 +0000" air_time_end_utc="20261127050400 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">TWO AND A HALF MEN</title>
-    <sub-title lang="pt">Pombo, Pombo</sub-title>
-    <sub-title lang="en">SQUAB, SQUAB, SQUAB, SQUAB, SQUAB</sub-title>
-    <desc lang="pt">Quando Evelyn descobre que Jake passou todas as suas férias de verão com seus outros avós, pressiona Alan para que ele deixe Jake ficar com ela por uma noite. Preocupados com a possibilidade de Evelyn destruir a vida de Jake como destruiu a deles, Alan e Charlie levam, contra sua vontade, o ressentido Jake para a casa de Evelyn e fogem rapidamente para o bar favorito de Charlie. Ali, em meio a um grupo de atraentes jogadoras de voleibol, Alan esquece rapidinho das miseráveis circunstâncias em que seu filho se encontra.</desc>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/qOqZdAEJWugOYlyO8OZCU6V4c55.jpg" />
-  </programme>
-  <programme start="20261127014600 -0600" stop="20261127020900 -0600" air_time_start="20261127014600 -0600" air_time_end="20261127020900 -0600" start_utc="20261127074600 +0000" stop_utc="20261127080900 +0000" air_time_start_utc="20261127074600 +0000" air_time_end_utc="20261127080900 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">El Cisma del Plagio</sub-title>
-    <sub-title lang="en">THE PLAGIARISM SCHISM</sub-title>
-    <desc lang="es">Kripke tiene pruebas de que el Dr. Pemberton plagió su tesis en la universidad, y Sheldon y Amy no están seguros de sí deberían delatarlo. Wolowitz se entera de que Bernadette no era la única camarera de Cheesecake Factory que estaba enamorada de él.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/Adw0tiCkOOBfQv0DGcxgopuWpYJ.jpg" />
-  </programme>
-  <programme start="20261127015200 -0300" stop="20261127021200 -0300" air_time_start="20261127015200 -0300" air_time_end="20261127021200 -0300" start_utc="20261127045200 +0000" stop_utc="20261127051200 +0000" air_time_start_utc="20261127045200 +0000" air_time_end_utc="20261127051200 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">El Cisma del Plagio</sub-title>
-    <sub-title lang="en">THE PLAGIARISM SCHISM</sub-title>
-    <desc lang="es">Kripke tiene pruebas de que el Dr. Pemberton plagió su tesis en la universidad, y Sheldon y Amy no están seguros de sí deberían delatarlo. Wolowitz se entera de que Bernadette no era la única camarera de Cheesecake Factory que estaba enamorada de él.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/Adw0tiCkOOBfQv0DGcxgopuWpYJ.jpg" />
-  </programme>
-  <programme start="20261127015800 -0500" stop="20261127022000 -0500" air_time_start="20261127015800 -0500" air_time_end="20261127022000 -0500" start_utc="20261127065800 +0000" stop_utc="20261127072000 +0000" air_time_start_utc="20261127065800 +0000" air_time_end_utc="20261127072000 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">El Cisma del Plagio</sub-title>
-    <sub-title lang="en">THE PLAGIARISM SCHISM</sub-title>
-    <desc lang="es">Kripke tiene pruebas de que el Dr. Pemberton plagió su tesis en la universidad, y Sheldon y Amy no están seguros de sí deberían delatarlo. Wolowitz se entera de que Bernadette no era la única camarera de Cheesecake Factory que estaba enamorada de él.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/Adw0tiCkOOBfQv0DGcxgopuWpYJ.jpg" />
-  </programme>
-  <programme start="20261127015800 -0500" stop="20261127022000 -0500" air_time_start="20261127015800 -0500" air_time_end="20261127022000 -0500" start_utc="20261127065800 +0000" stop_utc="20261127072000 +0000" air_time_start_utc="20261127065800 +0000" air_time_end_utc="20261127072000 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Conclusión Maternal</sub-title>
-    <sub-title lang="en">THE MATERNAL CONCLUSION</sub-title>
-    <desc lang="es">Leonard se sorprende gratamente cuando Beverly viene de visita y ella es realmente amable con él, hasta que descubre la verdadera razón por la que está allí. Además, Denise y Stuart se convierten en los huéspedes favoritos de los Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.21.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/swB9SAr1YhSPq6MuJTrtLEfhUVf.jpg" />
-  </programme>
-  <programme start="20261127020400 -0300" stop="20261127022600 -0300" air_time_start="20261127020400 -0300" air_time_end="20261127022600 -0300" start_utc="20261127050400 +0000" stop_utc="20261127052600 +0000" air_time_start_utc="20261127050400 +0000" air_time_end_utc="20261127052600 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">TWO AND A HALF MEN</title>
-    <sub-title lang="pt">Qual é a Graça?</sub-title>
-    <sub-title lang="en">DOES THIS SMELL FUNNY TO YOU?</sub-title>
-    <desc lang="pt">Charlie tem relações com uma linda jovem sem saber que ela está casada com um homem mais velho. Em uma redação para a escola sobre seu final de semana, Jake relata que estava tomando seu café da manhã quando um velho chegou a sua casa, procurando pela esposa dele, dando sua própria versão sobre os acontecimentos recentes.</desc>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/foG6EiH4wiMoAEyuVGlAfSIxpiw.jpg" />
-  </programme>
-  <programme start="20261127020500 -0400" stop="20261127022800 -0400" air_time_start="20261127020500 -0400" air_time_end="20261127022800 -0400" start_utc="20261127060500 +0000" stop_utc="20261127062800 +0000" air_time_start_utc="20261127060500 +0000" air_time_end_utc="20261127062800 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Conclusión Maternal</sub-title>
-    <sub-title lang="en">THE MATERNAL CONCLUSION</sub-title>
-    <desc lang="es">Leonard se sorprende gratamente cuando Beverly viene de visita y ella es realmente amable con él, hasta que descubre la verdadera razón por la que está allí. Además, Denise y Stuart se convierten en los huéspedes favoritos de los Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.21.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/swB9SAr1YhSPq6MuJTrtLEfhUVf.jpg" />
-  </programme>
-  <programme start="20261127020500 -0400" stop="20261127022500 -0400" air_time_start="20261127020500 -0400" air_time_end="20261127022500 -0400" start_utc="20261127060500 +0000" stop_utc="20261127062500 +0000" air_time_start_utc="20261127060500 +0000" air_time_end_utc="20261127062500 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Conclusión Maternal</sub-title>
-    <sub-title lang="en">THE MATERNAL CONCLUSION</sub-title>
-    <desc lang="es">Leonard se sorprende gratamente cuando Beverly viene de visita y ella es realmente amable con él, hasta que descubre la verdadera razón por la que está allí. Además, Denise y Stuart se convierten en los huéspedes favoritos de los Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.21.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/swB9SAr1YhSPq6MuJTrtLEfhUVf.jpg" />
-  </programme>
-  <programme start="20261127020900 -0600" stop="20261127023200 -0600" air_time_start="20261127020900 -0600" air_time_end="20261127023200 -0600" start_utc="20261127080900 +0000" stop_utc="20261127083200 +0000" air_time_start_utc="20261127080900 +0000" air_time_end_utc="20261127083200 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Conclusión Maternal</sub-title>
-    <sub-title lang="en">THE MATERNAL CONCLUSION</sub-title>
-    <desc lang="es">Leonard se sorprende gratamente cuando Beverly viene de visita y ella es realmente amable con él, hasta que descubre la verdadera razón por la que está allí. Además, Denise y Stuart se convierten en los huéspedes favoritos de los Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.21.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/swB9SAr1YhSPq6MuJTrtLEfhUVf.jpg" />
-  </programme>
-  <programme start="20261127021200 -0300" stop="20261127023300 -0300" air_time_start="20261127021200 -0300" air_time_end="20261127023300 -0300" start_utc="20261127051200 +0000" stop_utc="20261127053300 +0000" air_time_start_utc="20261127051200 +0000" air_time_end_utc="20261127053300 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Conclusión Maternal</sub-title>
-    <sub-title lang="en">THE MATERNAL CONCLUSION</sub-title>
-    <desc lang="es">Leonard se sorprende gratamente cuando Beverly viene de visita y ella es realmente amable con él, hasta que descubre la verdadera razón por la que está allí. Además, Denise y Stuart se convierten en los huéspedes favoritos de los Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.21.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/swB9SAr1YhSPq6MuJTrtLEfhUVf.jpg" />
-  </programme>
-  <programme start="20261127022000 -0500" stop="20261127024300 -0500" air_time_start="20261127022000 -0500" air_time_end="20261127024300 -0500" start_utc="20261127072000 +0000" stop_utc="20261127074300 +0000" air_time_start_utc="20261127072000 +0000" air_time_end_utc="20261127074300 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Conclusión Maternal</sub-title>
-    <sub-title lang="en">THE MATERNAL CONCLUSION</sub-title>
-    <desc lang="es">Leonard se sorprende gratamente cuando Beverly viene de visita y ella es realmente amable con él, hasta que descubre la verdadera razón por la que está allí. Además, Denise y Stuart se convierten en los huéspedes favoritos de los Wolowitz.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.21.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/swB9SAr1YhSPq6MuJTrtLEfhUVf.jpg" />
-  </programme>
-  <programme start="20261127022000 -0500" stop="20261127024300 -0500" air_time_start="20261127022000 -0500" air_time_end="20261127024300 -0500" start_utc="20261127072000 +0000" stop_utc="20261127074300 +0000" air_time_start_utc="20261127072000 +0000" air_time_end_utc="20261127074300 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Siempre quise un mono afeitado</sub-title>
-    <sub-title lang="en">I ALWAYS WANTED A SHAVED MONKEY</sub-title>
-    <desc lang="es">Evelyn llama al teléfono de la casa y Charlie contesta. Evelyn lo frustra en cuestión de minutos. Mientras tanto, Alan abre la puerta a Judith, quien termina frustrándolo. Alan y Charlie se desquitan con sus problemas el uno con el otro. Al día siguiente, se reconcilian, hasta que Charlie descubre que Berta tiró su ropa cara. Rose interviene para resolver el problema, y se pasan la tarde discutiendo los problemas de Charlie y Alan entre ellos.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/sSvJDibRAs6OErl6nApGvtm5CKK.jpg" />
-  </programme>
-  <programme start="20261127022500 -0400" stop="20261127024800 -0400" air_time_start="20261127022500 -0400" air_time_end="20261127024800 -0400" start_utc="20261127062500 +0000" stop_utc="20261127064800 +0000" air_time_start_utc="20261127062500 +0000" air_time_end_utc="20261127064800 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Siempre quise un mono afeitado</sub-title>
-    <sub-title lang="en">I ALWAYS WANTED A SHAVED MONKEY</sub-title>
-    <desc lang="es">Evelyn llama al teléfono de la casa y Charlie contesta. Evelyn lo frustra en cuestión de minutos. Mientras tanto, Alan abre la puerta a Judith, quien termina frustrándolo. Alan y Charlie se desquitan con sus problemas el uno con el otro. Al día siguiente, se reconcilian, hasta que Charlie descubre que Berta tiró su ropa cara. Rose interviene para resolver el problema, y se pasan la tarde discutiendo los problemas de Charlie y Alan entre ellos.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/sSvJDibRAs6OErl6nApGvtm5CKK.jpg" />
-  </programme>
-  <programme start="20261127022600 -0300" stop="20261127024900 -0300" air_time_start="20261127022600 -0300" air_time_end="20261127024900 -0300" start_utc="20261127052600 +0000" stop_utc="20261127054900 +0000" air_time_start_utc="20261127052600 +0000" air_time_end_utc="20261127054900 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">TWO AND A HALF MEN</title>
-    <sub-title lang="pt">WEEKEND IN BANGLOK WITH TWO OLYMPIC</sub-title>
-    <desc lang="pt">Depois de Alan cair do teto enquanto tentava arrumar a antena do satélite, Charlie se oferece para cuidar de Jake durante o final de semana. E mesmo no princípio em que Charlie está emocionando por cuidar do seu sobrinho, ele logo percebe que a idéia de diversão de Jake, ir comprar fast food e alugar videogames, não coincide muito a sua idéia de diversão. Alan finalmente convence Charlie de que a situação seria muito mais agradável se ele simplesmente concordasse com os pedidos de Jake. Surge então um confronto que inicialmente é vencido por Jake, até o momento em que Jake sabota um potencial encontro de Charlie. Enquanto isso, Evelyn insiste em arrumar um encontro às escuras para Alan.</desc>
-    <category lang="pt">Comédia</category>
-  </programme>
-  <programme start="20261127022800 -0400" stop="20261127025100 -0400" air_time_start="20261127022800 -0400" air_time_end="20261127025100 -0400" start_utc="20261127062800 +0000" stop_utc="20261127065100 +0000" air_time_start_utc="20261127062800 +0000" air_time_end_utc="20261127065100 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Siempre quise un mono afeitado</sub-title>
-    <sub-title lang="en">I ALWAYS WANTED A SHAVED MONKEY</sub-title>
-    <desc lang="es">Evelyn llama al teléfono de la casa y Charlie contesta. Evelyn lo frustra en cuestión de minutos. Mientras tanto, Alan abre la puerta a Judith, quien termina frustrándolo. Alan y Charlie se desquitan con sus problemas el uno con el otro. Al día siguiente, se reconcilian, hasta que Charlie descubre que Berta tiró su ropa cara. Rose interviene para resolver el problema, y se pasan la tarde discutiendo los problemas de Charlie y Alan entre ellos.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/sSvJDibRAs6OErl6nApGvtm5CKK.jpg" />
-  </programme>
   <programme start="20261127023200 -0600" stop="20261127025500 -0600" air_time_start="20261127023200 -0600" air_time_end="20261127025500 -0600" start_utc="20261127083200 +0000" stop_utc="20261127085500 +0000" air_time_start_utc="20261127083200 +0000" air_time_end_utc="20261127085500 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Siempre quise un mono afeitado</sub-title>
@@ -450,55 +29,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/sSvJDibRAs6OErl6nApGvtm5CKK.jpg" />
   </programme>
-  <programme start="20261127023300 -0300" stop="20261127025600 -0300" air_time_start="20261127023300 -0300" air_time_end="20261127025600 -0300" start_utc="20261127053300 +0000" stop_utc="20261127055600 +0000" air_time_start_utc="20261127053300 +0000" air_time_end_utc="20261127055600 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Siempre quise un mono afeitado</sub-title>
-    <sub-title lang="en">I ALWAYS WANTED A SHAVED MONKEY</sub-title>
-    <desc lang="es">Evelyn llama al teléfono de la casa y Charlie contesta. Evelyn lo frustra en cuestión de minutos. Mientras tanto, Alan abre la puerta a Judith, quien termina frustrándolo. Alan y Charlie se desquitan con sus problemas el uno con el otro. Al día siguiente, se reconcilian, hasta que Charlie descubre que Berta tiró su ropa cara. Rose interviene para resolver el problema, y se pasan la tarde discutiendo los problemas de Charlie y Alan entre ellos.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/sSvJDibRAs6OErl6nApGvtm5CKK.jpg" />
-  </programme>
-  <programme start="20261127024300 -0500" stop="20261127030600 -0500" air_time_start="20261127024300 -0500" air_time_end="20261127030600 -0500" start_utc="20261127074300 +0000" stop_utc="20261127080600 +0000" air_time_start_utc="20261127074300 +0000" air_time_end_utc="20261127080600 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Siempre quise un mono afeitado</sub-title>
-    <sub-title lang="en">I ALWAYS WANTED A SHAVED MONKEY</sub-title>
-    <desc lang="es">Evelyn llama al teléfono de la casa y Charlie contesta. Evelyn lo frustra en cuestión de minutos. Mientras tanto, Alan abre la puerta a Judith, quien termina frustrándolo. Alan y Charlie se desquitan con sus problemas el uno con el otro. Al día siguiente, se reconcilian, hasta que Charlie descubre que Berta tiró su ropa cara. Rose interviene para resolver el problema, y se pasan la tarde discutiendo los problemas de Charlie y Alan entre ellos.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/sSvJDibRAs6OErl6nApGvtm5CKK.jpg" />
-  </programme>
-  <programme start="20261127024300 -0500" stop="20261127030600 -0500" air_time_start="20261127024300 -0500" air_time_end="20261127030600 -0500" start_utc="20261127074300 +0000" stop_utc="20261127080600 +0000" air_time_start_utc="20261127074300 +0000" air_time_end_utc="20261127080600 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Un hombro en quien llorar</sub-title>
-    <sub-title lang="en">A SYMPATHETIC CROTCH TO CRY ON</sub-title>
-    <desc lang="es">Evelyn lee en los obituarios que su segundo marido, Harry, ha muerto. Todos asisten al funeral, incluyendo a Jake que está emocionado por la oportunidad de ver a un "tipo muerto". Charlie está emocionado por la oportunidad de una nueva viuda soltera, y Alan está feliz de presentar sus respetos a Harry. Evelyn le cuenta a sus hijos un secreto: su marido la había engañado, y ella aún lo amaba; resulta que su marido engañó a la chica con la que él engañó a Evelyn.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/pCP0CVdmccdfNXnuUBtMdz0B9Vj.jpg" />
-  </programme>
-  <programme start="20261127024800 -0400" stop="20261127031100 -0400" air_time_start="20261127024800 -0400" air_time_end="20261127031100 -0400" start_utc="20261127064800 +0000" stop_utc="20261127071100 +0000" air_time_start_utc="20261127064800 +0000" air_time_end_utc="20261127071100 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Un hombro en quien llorar</sub-title>
-    <sub-title lang="en">A SYMPATHETIC CROTCH TO CRY ON</sub-title>
-    <desc lang="es">Evelyn lee en los obituarios que su segundo marido, Harry, ha muerto. Todos asisten al funeral, incluyendo a Jake que está emocionado por la oportunidad de ver a un "tipo muerto". Charlie está emocionado por la oportunidad de una nueva viuda soltera, y Alan está feliz de presentar sus respetos a Harry. Evelyn le cuenta a sus hijos un secreto: su marido la había engañado, y ella aún lo amaba; resulta que su marido engañó a la chica con la que él engañó a Evelyn.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/pCP0CVdmccdfNXnuUBtMdz0B9Vj.jpg" />
-  </programme>
-  <programme start="20261127024900 -0300" stop="20261127031000 -0300" air_time_start="20261127024900 -0300" air_time_end="20261127031000 -0300" start_utc="20261127054900 +0000" stop_utc="20261127061000 +0000" air_time_start_utc="20261127054900 +0000" air_time_end_utc="20261127061000 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">A Avaliação da Conferência</sub-title>
-    <sub-title lang="en">THE CONFERENCE VALUATION</sub-title>
-    <desc lang="pt">Enquanto Penny e Bernadette estão numa convenção farmacêutica em San Diego, Sheldon, Leonard, Howard, Raj e Amy fazem experimentos com os filhos dos Wolowitz.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">11.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ibeFZjHPpdLLCsM9Ul4QZGU5Bns.jpg" />
-  </programme>
-  <programme start="20261127025100 -0400" stop="20261127031400 -0400" air_time_start="20261127025100 -0400" air_time_end="20261127031400 -0400" start_utc="20261127065100 +0000" stop_utc="20261127071400 +0000" air_time_start_utc="20261127065100 +0000" air_time_end_utc="20261127071400 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Un hombro en quien llorar</sub-title>
-    <sub-title lang="en">A SYMPATHETIC CROTCH TO CRY ON</sub-title>
-    <desc lang="es">Evelyn lee en los obituarios que su segundo marido, Harry, ha muerto. Todos asisten al funeral, incluyendo a Jake que está emocionado por la oportunidad de ver a un "tipo muerto". Charlie está emocionado por la oportunidad de una nueva viuda soltera, y Alan está feliz de presentar sus respetos a Harry. Evelyn le cuenta a sus hijos un secreto: su marido la había engañado, y ella aún lo amaba; resulta que su marido engañó a la chica con la que él engañó a Evelyn.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/pCP0CVdmccdfNXnuUBtMdz0B9Vj.jpg" />
-  </programme>
   <programme start="20261127025500 -0600" stop="20261127031800 -0600" air_time_start="20261127025500 -0600" air_time_end="20261127031800 -0600" start_utc="20261127085500 +0000" stop_utc="20261127091800 +0000" air_time_start_utc="20261127085500 +0000" air_time_end_utc="20261127091800 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Un hombro en quien llorar</sub-title>
@@ -506,63 +36,6 @@
     <desc lang="es">Evelyn lee en los obituarios que su segundo marido, Harry, ha muerto. Todos asisten al funeral, incluyendo a Jake que está emocionado por la oportunidad de ver a un "tipo muerto". Charlie está emocionado por la oportunidad de una nueva viuda soltera, y Alan está feliz de presentar sus respetos a Harry. Evelyn le cuenta a sus hijos un secreto: su marido la había engañado, y ella aún lo amaba; resulta que su marido engañó a la chica con la que él engañó a Evelyn.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/pCP0CVdmccdfNXnuUBtMdz0B9Vj.jpg" />
-  </programme>
-  <programme start="20261127025600 -0300" stop="20261127031800 -0300" air_time_start="20261127025600 -0300" air_time_end="20261127031800 -0300" start_utc="20261127055600 +0000" stop_utc="20261127061800 +0000" air_time_start_utc="20261127055600 +0000" air_time_end_utc="20261127061800 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Un hombro en quien llorar</sub-title>
-    <sub-title lang="en">A SYMPATHETIC CROTCH TO CRY ON</sub-title>
-    <desc lang="es">Evelyn lee en los obituarios que su segundo marido, Harry, ha muerto. Todos asisten al funeral, incluyendo a Jake que está emocionado por la oportunidad de ver a un "tipo muerto". Charlie está emocionado por la oportunidad de una nueva viuda soltera, y Alan está feliz de presentar sus respetos a Harry. Evelyn le cuenta a sus hijos un secreto: su marido la había engañado, y ella aún lo amaba; resulta que su marido engañó a la chica con la que él engañó a Evelyn.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/pCP0CVdmccdfNXnuUBtMdz0B9Vj.jpg" />
-  </programme>
-  <programme start="20261127030600 -0500" stop="20261127032900 -0500" air_time_start="20261127030600 -0500" air_time_end="20261127032900 -0500" start_utc="20261127080600 +0000" stop_utc="20261127082900 +0000" air_time_start_utc="20261127080600 +0000" air_time_end_utc="20261127082900 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Un hombro en quien llorar</sub-title>
-    <sub-title lang="en">A SYMPATHETIC CROTCH TO CRY ON</sub-title>
-    <desc lang="es">Evelyn lee en los obituarios que su segundo marido, Harry, ha muerto. Todos asisten al funeral, incluyendo a Jake que está emocionado por la oportunidad de ver a un "tipo muerto". Charlie está emocionado por la oportunidad de una nueva viuda soltera, y Alan está feliz de presentar sus respetos a Harry. Evelyn le cuenta a sus hijos un secreto: su marido la había engañado, y ella aún lo amaba; resulta que su marido engañó a la chica con la que él engañó a Evelyn.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/pCP0CVdmccdfNXnuUBtMdz0B9Vj.jpg" />
-  </programme>
-  <programme start="20261127030600 -0500" stop="20261127032900 -0500" air_time_start="20261127030600 -0500" air_time_end="20261127032900 -0500" start_utc="20261127080600 +0000" stop_utc="20261127082900 +0000" air_time_start_utc="20261127080600 +0000" air_time_end_utc="20261127082900 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">La vieja foca es mi madre</sub-title>
-    <sub-title lang="en">THAT OLD HOSEBAG IS MY MOTHER</sub-title>
-    <desc lang="es">Alan consigue un nuevo coche deportivo que todo el mundo dice que es un coche de mujer. Cuando se le pregunta de dónde sacó el dinero, Alan dice que lo "encontró", hasta que finalmente le dijo a Charlie que su madre le prestó el dinero. Charlie advierte que querrá que se lo devuelvan, y seguro que le pide a Alan que tenga una cita doble con ella. Ella entonces no aparece, dejando a Alan con su cita alcohólica en recuperación, Trudy (Chloe Webb). Después de que ella se desmaya, él la lleva a su casa y la deja en su auto, pero accidentalmente deja las llaves del auto y la puerta del garaje abierta. Trudy es visto en las noticias conduciendo su coche por una autopista a alta velocidad.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/c7okXpat4NToUy1JxfU9DP11Igm.jpg" />
-  </programme>
-  <programme start="20261127031000 -0300" stop="20261127033300 -0300" air_time_start="20261127031000 -0300" air_time_end="20261127033300 -0300" start_utc="20261127061000 +0000" stop_utc="20261127063300 +0000" air_time_start_utc="20261127061000 +0000" air_time_end_utc="20261127063300 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">A Acumulação Laureate</sub-title>
-    <sub-title lang="en">THE LAUREATE ACCUMULATION</sub-title>
-    <desc lang="pt">Quando os competidores Pemberton e Campbell (SEAN ASTIN e KAL PENN) encantam o país numa viagem de divulgação, Sheldon e Amy tentam conquistar os vencedores do prêmio Nobel.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">11.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yNLmPBFzi9nGTtBsaQJNnbsDrwx.jpg" />
-  </programme>
-  <programme start="20261127031100 -0400" stop="20261127033400 -0400" air_time_start="20261127031100 -0400" air_time_end="20261127033400 -0400" start_utc="20261127071100 +0000" stop_utc="20261127073400 +0000" air_time_start_utc="20261127071100 +0000" air_time_end_utc="20261127073400 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">La vieja foca es mi madre</sub-title>
-    <sub-title lang="en">THAT OLD HOSEBAG IS MY MOTHER</sub-title>
-    <desc lang="es">Alan consigue un nuevo coche deportivo que todo el mundo dice que es un coche de mujer. Cuando se le pregunta de dónde sacó el dinero, Alan dice que lo "encontró", hasta que finalmente le dijo a Charlie que su madre le prestó el dinero. Charlie advierte que querrá que se lo devuelvan, y seguro que le pide a Alan que tenga una cita doble con ella. Ella entonces no aparece, dejando a Alan con su cita alcohólica en recuperación, Trudy (Chloe Webb). Después de que ella se desmaya, él la lleva a su casa y la deja en su auto, pero accidentalmente deja las llaves del auto y la puerta del garaje abierta. Trudy es visto en las noticias conduciendo su coche por una autopista a alta velocidad.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/c7okXpat4NToUy1JxfU9DP11Igm.jpg" />
-  </programme>
-  <programme start="20261127031400 -0400" stop="20261127033700 -0400" air_time_start="20261127031400 -0400" air_time_end="20261127033700 -0400" start_utc="20261127071400 +0000" stop_utc="20261127073700 +0000" air_time_start_utc="20261127071400 +0000" air_time_end_utc="20261127073700 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">La vieja foca es mi madre</sub-title>
-    <sub-title lang="en">THAT OLD HOSEBAG IS MY MOTHER</sub-title>
-    <desc lang="es">Alan consigue un nuevo coche deportivo que todo el mundo dice que es un coche de mujer. Cuando se le pregunta de dónde sacó el dinero, Alan dice que lo "encontró", hasta que finalmente le dijo a Charlie que su madre le prestó el dinero. Charlie advierte que querrá que se lo devuelvan, y seguro que le pide a Alan que tenga una cita doble con ella. Ella entonces no aparece, dejando a Alan con su cita alcohólica en recuperación, Trudy (Chloe Webb). Después de que ella se desmaya, él la lleva a su casa y la deja en su auto, pero accidentalmente deja las llaves del auto y la puerta del garaje abierta. Trudy es visto en las noticias conduciendo su coche por una autopista a alta velocidad.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/c7okXpat4NToUy1JxfU9DP11Igm.jpg" />
-  </programme>
-  <programme start="20261127031800 -0300" stop="20261127034100 -0300" air_time_start="20261127031800 -0300" air_time_end="20261127034100 -0300" start_utc="20261127061800 +0000" stop_utc="20261127064100 +0000" air_time_start_utc="20261127061800 +0000" air_time_end_utc="20261127064100 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">La vieja foca es mi madre</sub-title>
-    <sub-title lang="en">THAT OLD HOSEBAG IS MY MOTHER</sub-title>
-    <desc lang="es">Alan consigue un nuevo coche deportivo que todo el mundo dice que es un coche de mujer. Cuando se le pregunta de dónde sacó el dinero, Alan dice que lo "encontró", hasta que finalmente le dijo a Charlie que su madre le prestó el dinero. Charlie advierte que querrá que se lo devuelvan, y seguro que le pide a Alan que tenga una cita doble con ella. Ella entonces no aparece, dejando a Alan con su cita alcohólica en recuperación, Trudy (Chloe Webb). Después de que ella se desmaya, él la lleva a su casa y la deja en su auto, pero accidentalmente deja las llaves del auto y la puerta del garaje abierta. Trudy es visto en las noticias conduciendo su coche por una autopista a alta velocidad.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/c7okXpat4NToUy1JxfU9DP11Igm.jpg" />
   </programme>
   <programme start="20261127031800 -0600" stop="20261127034100 -0600" air_time_start="20261127031800 -0600" air_time_end="20261127034100 -0600" start_utc="20261127091800 +0000" stop_utc="20261127094100 +0000" air_time_start_utc="20261127091800 +0000" air_time_end_utc="20261127094100 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">TWO AND A HALF MEN</title>
@@ -581,39 +54,6 @@
     <icon src="https://media.themoviedb.org/t/p/w500/c7okXpat4NToUy1JxfU9DP11Igm.jpg" />
   </programme>
   <programme start="20261127032900 -0500" stop="20261127035200 -0500" air_time_start="20261127032900 -0500" air_time_end="20261127035200 -0500" start_utc="20261127082900 +0000" stop_utc="20261127085200 +0000" air_time_start_utc="20261127082900 +0000" air_time_end_utc="20261127085200 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Pichón, pichón, pichón, pichón, pichón</sub-title>
-    <sub-title lang="en">SQUAB, SQUAB, SQUAB, SQUAB, SQUAB</sub-title>
-    <desc lang="es">Evelyn le exige a Jake pasar la noche en su casa cuando ella descubre que él pasó las vacaciones de primavera con los padres de Judith. Ni Alan ni Charlie están muy emocionados con la idea, pero luego de ir a un bar después de dejar a Jake se borran sus preocupaciones. Evelyn trata de hacer que Jake coma Sushi y pichón pero la forma de ser de Jake consigue cansarla.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/qOqZdAEJWugOYlyO8OZCU6V4c55.jpg" />
-  </programme>
-  <programme start="20261127033300 -0300" stop="20261127035300 -0300" air_time_start="20261127033300 -0300" air_time_end="20261127035300 -0300" start_utc="20261127063300 +0000" stop_utc="20261127065300 +0000" air_time_start_utc="20261127063300 +0000" air_time_end_utc="20261127065300 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">A Privação de Inspiração</sub-title>
-    <sub-title lang="en">THE INSPIRATION DEPRIVATION</sub-title>
-    <desc lang="pt">Quando Howard compra um scooter igual ao que tinha no passado, ele e Raj revivem seus dias de glória. Enquanto isso, Amy tem uma crise diante da possibilidade de vencer um Prêmio Nobel.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">11.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hX1cQjB1uoCEBveWwx7ArPX2GKB.jpg" />
-  </programme>
-  <programme start="20261127033400 -0400" stop="20261127035600 -0400" air_time_start="20261127033400 -0400" air_time_end="20261127035600 -0400" start_utc="20261127073400 +0000" stop_utc="20261127075600 +0000" air_time_start_utc="20261127073400 +0000" air_time_end_utc="20261127075600 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Pichón, pichón, pichón, pichón, pichón</sub-title>
-    <sub-title lang="en">SQUAB, SQUAB, SQUAB, SQUAB, SQUAB</sub-title>
-    <desc lang="es">Evelyn le exige a Jake pasar la noche en su casa cuando ella descubre que él pasó las vacaciones de primavera con los padres de Judith. Ni Alan ni Charlie están muy emocionados con la idea, pero luego de ir a un bar después de dejar a Jake se borran sus preocupaciones. Evelyn trata de hacer que Jake coma Sushi y pichón pero la forma de ser de Jake consigue cansarla.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/qOqZdAEJWugOYlyO8OZCU6V4c55.jpg" />
-  </programme>
-  <programme start="20261127033700 -0400" stop="20261127035900 -0400" air_time_start="20261127033700 -0400" air_time_end="20261127035900 -0400" start_utc="20261127073700 +0000" stop_utc="20261127075900 +0000" air_time_start_utc="20261127073700 +0000" air_time_end_utc="20261127075900 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Pichón, pichón, pichón, pichón, pichón</sub-title>
-    <sub-title lang="en">SQUAB, SQUAB, SQUAB, SQUAB, SQUAB</sub-title>
-    <desc lang="es">Evelyn le exige a Jake pasar la noche en su casa cuando ella descubre que él pasó las vacaciones de primavera con los padres de Judith. Ni Alan ni Charlie están muy emocionados con la idea, pero luego de ir a un bar después de dejar a Jake se borran sus preocupaciones. Evelyn trata de hacer que Jake coma Sushi y pichón pero la forma de ser de Jake consigue cansarla.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/qOqZdAEJWugOYlyO8OZCU6V4c55.jpg" />
-  </programme>
-  <programme start="20261127034100 -0300" stop="20261127040100 -0300" air_time_start="20261127034100 -0300" air_time_end="20261127040100 -0300" start_utc="20261127064100 +0000" stop_utc="20261127070100 +0000" air_time_start_utc="20261127064100 +0000" air_time_end_utc="20261127070100 +0000" is_live="false" channel="WARNER_AR.ar">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Pichón, pichón, pichón, pichón, pichón</sub-title>
     <sub-title lang="en">SQUAB, SQUAB, SQUAB, SQUAB, SQUAB</sub-title>
@@ -645,39 +85,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/foG6EiH4wiMoAEyuVGlAfSIxpiw.jpg" />
   </programme>
-  <programme start="20261127035300 -0300" stop="20261127041400 -0300" air_time_start="20261127035300 -0300" air_time_end="20261127041400 -0300" start_utc="20261127065300 +0000" stop_utc="20261127071400 +0000" air_time_start_utc="20261127065300 +0000" air_time_end_utc="20261127071400 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">A Reverberação da Decisão</sub-title>
-    <sub-title lang="en">THE DECISION REVERBERATION</sub-title>
-    <desc lang="pt">Enquanto Penny incentiva Leonard a se posicionar num estudo de física, Raj se preocupa após ter publicado uma matéria sugerindo que ele pode ter descoberto vida alienígena.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">11.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/6EwGVgvBRPX6huHhj80whNK3aXD.jpg" />
-  </programme>
-  <programme start="20261127035600 -0400" stop="20261127041800 -0400" air_time_start="20261127035600 -0400" air_time_end="20261127041800 -0400" start_utc="20261127075600 +0000" stop_utc="20261127081800 +0000" air_time_start_utc="20261127075600 +0000" air_time_end_utc="20261127081800 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">¿Te huele raro eso?</sub-title>
-    <sub-title lang="en">DOES THIS SMELL FUNNY TO YOU?</sub-title>
-    <desc lang="es">Charlie sin saberlo, duerme con la esposa de un hombre mayor. Mientras tanto, Jake lee un artículo sobre estos acontecimientos desde su punto de vista...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/foG6EiH4wiMoAEyuVGlAfSIxpiw.jpg" />
-  </programme>
-  <programme start="20261127035900 -0400" stop="20261127042100 -0400" air_time_start="20261127035900 -0400" air_time_end="20261127042100 -0400" start_utc="20261127075900 +0000" stop_utc="20261127082100 +0000" air_time_start_utc="20261127075900 +0000" air_time_end_utc="20261127082100 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">¿Te huele raro eso?</sub-title>
-    <sub-title lang="en">DOES THIS SMELL FUNNY TO YOU?</sub-title>
-    <desc lang="es">Charlie sin saberlo, duerme con la esposa de un hombre mayor. Mientras tanto, Jake lee un artículo sobre estos acontecimientos desde su punto de vista...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/foG6EiH4wiMoAEyuVGlAfSIxpiw.jpg" />
-  </programme>
-  <programme start="20261127040100 -0300" stop="20261127042400 -0300" air_time_start="20261127040100 -0300" air_time_end="20261127042400 -0300" start_utc="20261127070100 +0000" stop_utc="20261127072400 +0000" air_time_start_utc="20261127070100 +0000" air_time_end_utc="20261127072400 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">¿Te huele raro eso?</sub-title>
-    <sub-title lang="en">DOES THIS SMELL FUNNY TO YOU?</sub-title>
-    <desc lang="es">Charlie sin saberlo, duerme con la esposa de un hombre mayor. Mientras tanto, Jake lee un artículo sobre estos acontecimientos desde su punto de vista...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/foG6EiH4wiMoAEyuVGlAfSIxpiw.jpg" />
-  </programme>
   <programme start="20261127040300 -0600" stop="20261127042600 -0600" air_time_start="20261127040300 -0600" air_time_end="20261127042600 -0600" start_utc="20261127100300 +0000" stop_utc="20261127102600 +0000" air_time_start_utc="20261127100300 +0000" air_time_end_utc="20261127102600 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">¿Te huele raro eso?</sub-title>
@@ -685,15 +92,6 @@
     <desc lang="es">Charlie sin saberlo, duerme con la esposa de un hombre mayor. Mientras tanto, Jake lee un artículo sobre estos acontecimientos desde su punto de vista...</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/foG6EiH4wiMoAEyuVGlAfSIxpiw.jpg" />
-  </programme>
-  <programme start="20261127041400 -0300" stop="20261127043500 -0300" air_time_start="20261127041400 -0300" air_time_end="20261127043500 -0300" start_utc="20261127071400 +0000" stop_utc="20261127073500 +0000" air_time_start_utc="20261127071400 +0000" air_time_end_utc="20261127073500 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">A Cisma de Plágio</sub-title>
-    <sub-title lang="en">THE PLAGIARISM SCHISM</sub-title>
-    <desc lang="pt">Enquanto Barry Kripke encontra provas de que o Dr. Pemberton plagiou sua tese na universidade, Sheldon e Amy se empenham em sua jornada para vencer o Prêmio Nobel.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">11.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/Adw0tiCkOOBfQv0DGcxgopuWpYJ.jpg" />
   </programme>
   <programme start="20261127041400 -0500" stop="20261127043600 -0500" air_time_start="20261127041400 -0500" air_time_end="20261127043600 -0500" start_utc="20261127091400 +0000" stop_utc="20261127093600 +0000" air_time_start_utc="20261127091400 +0000" air_time_end_utc="20261127093600 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
@@ -709,38 +107,11 @@
     <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
     <category lang="es">Comedia</category>
   </programme>
-  <programme start="20261127041800 -0400" stop="20261127044200 -0400" air_time_start="20261127041800 -0400" air_time_end="20261127044200 -0400" start_utc="20261127081800 +0000" stop_utc="20261127084200 +0000" air_time_start_utc="20261127081800 +0000" air_time_end_utc="20261127084200 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">WEEKEND IN BANGLOK WITH TWO OLYMPIC</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127042100 -0400" stop="20261127044400 -0400" air_time_start="20261127042100 -0400" air_time_end="20261127044400 -0400" start_utc="20261127082100 +0000" stop_utc="20261127084400 +0000" air_time_start_utc="20261127082100 +0000" air_time_end_utc="20261127084400 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">WEEKEND IN BANGLOK WITH TWO OLYMPIC</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127042400 -0300" stop="20261127044700 -0300" air_time_start="20261127042400 -0300" air_time_end="20261127044700 -0300" start_utc="20261127072400 +0000" stop_utc="20261127074700 +0000" air_time_start_utc="20261127072400 +0000" air_time_end_utc="20261127074700 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">WEEKEND IN BANGLOK WITH TWO OLYMPIC</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
   <programme start="20261127042600 -0600" stop="20261127044900 -0600" air_time_start="20261127042600 -0600" air_time_end="20261127044900 -0600" start_utc="20261127102600 +0000" stop_utc="20261127104900 +0000" air_time_start_utc="20261127102600 +0000" air_time_end_utc="20261127104900 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">WEEKEND IN BANGLOK WITH TWO OLYMPIC</sub-title>
     <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
     <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127043500 -0300" stop="20261127045500 -0300" air_time_start="20261127043500 -0300" air_time_end="20261127045500 -0300" start_utc="20261127073500 +0000" stop_utc="20261127075500 +0000" air_time_start_utc="20261127073500 +0000" air_time_end_utc="20261127075500 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">Conclusão Materna</sub-title>
-    <sub-title lang="en">THE MATERNAL CONCLUSION</sub-title>
-    <desc lang="pt">Leonard se surpreende quando sua mãe (CHRISTINE BARANSKI) lhe faz uma visita e lhe trata com carinho - até que ele descobre o motivo pelo qual ela veio.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">11.21.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/swB9SAr1YhSPq6MuJTrtLEfhUVf.jpg" />
   </programme>
   <programme start="20261127043600 -0500" stop="20261127050000 -0500" air_time_start="20261127043600 -0500" air_time_end="20261127050000 -0500" start_utc="20261127093600 +0000" stop_utc="20261127100000 +0000" air_time_start_utc="20261127093600 +0000" air_time_end_utc="20261127100000 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
@@ -775,15 +146,6 @@
     <episode-num system="xmltv_ns">0.13.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/rtqwpIO26nLKR2QHKJqzs5l2PVz.jpg" />
   </programme>
-  <programme start="20261127044700 -0300" stop="20261127053300 -0300" air_time_start="20261127044700 -0300" air_time_end="20261127053300 -0300" start_utc="20261127074700 +0000" stop_utc="20261127083300 +0000" air_time_start_utc="20261127074700 +0000" air_time_end_utc="20261127083300 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">The Pitt: Temporada 1</title>
-    <sub-title lang="es">Hora catorce: 8:00 PM - 9:00 PM</sub-title>
-    <sub-title lang="en">8:00 P.M.</sub-title>
-    <desc lang="es">Las cosas en la sala de urgencia se calman y Robby trata de superar la pérdida, mientras que Abbot y Samira deben lidiar con el rápido deterioro de un paciente.</desc>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/rtqwpIO26nLKR2QHKJqzs5l2PVz.jpg" />
-  </programme>
   <programme start="20261127044900 -0600" stop="20261127053500 -0600" air_time_start="20261127044900 -0600" air_time_end="20261127053500 -0600" start_utc="20261127104900 +0000" stop_utc="20261127113500 +0000" air_time_start_utc="20261127104900 +0000" air_time_end_utc="20261127113500 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">The Pitt: Temporada 1</title>
     <sub-title lang="es">Hora catorce: 8:00 PM - 9:00 PM</sub-title>
@@ -793,14 +155,6 @@
     <episode-num system="xmltv_ns">0.13.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/rtqwpIO26nLKR2QHKJqzs5l2PVz.jpg" />
   </programme>
-  <programme start="20261127045500 -0300" stop="20261127051800 -0300" air_time_start="20261127045500 -0300" air_time_end="20261127051800 -0300" start_utc="20261127075500 +0000" stop_utc="20261127081800 +0000" air_time_start_utc="20261127075500 +0000" air_time_end_utc="20261127081800 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">2 BROKE GIRLS</title>
-    <sub-title lang="pt">E as Expectativas Raladas</sub-title>
-    <sub-title lang="en">AND THE GRATE EXPECTATIONS</sub-title>
-    <desc lang="pt">Max e Caroline ajudam a lançar a nova agência da The High no aeroporto JFK e Sophie descobre que Oleg talvez tenha um motivo maior para querer se casar com ela.</desc>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/9W4c4rNd6aZcuk9RPYYy7HJ9Qbd.jpg" />
-  </programme>
   <programme start="20261127050000 -0500" stop="20261127054600 -0500" air_time_start="20261127050000 -0500" air_time_end="20261127054600 -0500" start_utc="20261127100000 +0000" stop_utc="20261127104600 +0000" air_time_start_utc="20261127100000 +0000" air_time_end_utc="20261127104600 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">The Pitt: Temporada 1</title>
     <sub-title lang="es">Hora catorce: 8:00 PM - 9:00 PM</sub-title>
@@ -809,14 +163,6 @@
     <category lang="es">Drama</category>
     <episode-num system="xmltv_ns">0.13.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/rtqwpIO26nLKR2QHKJqzs5l2PVz.jpg" />
-  </programme>
-  <programme start="20261127051800 -0300" stop="20261127054100 -0300" air_time_start="20261127051800 -0300" air_time_end="20261127054100 -0300" start_utc="20261127081800 +0000" stop_utc="20261127084100 +0000" air_time_start_utc="20261127081800 +0000" air_time_end_utc="20261127084100 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">2 BROKE GIRLS</title>
-    <sub-title lang="pt">E a Unidade Decepcionante</sub-title>
-    <sub-title lang="en">AND THE DISAPPOINTING UNIT</sub-title>
-    <desc lang="pt">No episódio final da quarta temporada, Max e Caroline deverão recuperar o vestido de noiva de Sophie na alfândega e levá-lo até a igreja a tempo para a cerimônia.</desc>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/cfiGCbpFGuPC9lHUHxqoTsCbVgN.jpg" />
   </programme>
   <programme start="20261127052300 -0500" stop="20261127055300 -0500" air_time_start="20261127052300 -0500" air_time_end="20261127055300 -0500" start_utc="20261127102300 +0000" stop_utc="20261127105300 +0000" air_time_start_utc="20261127102300 +0000" air_time_end_utc="20261127105300 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">COBRA KAI: SEASON 2</title>
@@ -857,13 +203,6 @@
     <category lang="es">Entrevistas</category>
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.50.</episode-num>
-  </programme>
-  <programme start="20261127054100 -0300" stop="20261127055000 -0300" air_time_start="20261127054100 -0300" air_time_end="20261127055000 -0300" start_utc="20261127084100 +0000" stop_utc="20261127085000 +0000" air_time_start_utc="20261127084100 +0000" air_time_end_utc="20261127085000 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="pt">Talk Show</category>
-    <category lang="pt">Notícias De Entretenimento</category>
-    <episode-num system="xmltv_ns">.52.</episode-num>
   </programme>
   <programme start="20261127054600 -0500" stop="20261127060000 -0500" air_time_start="20261127054600 -0500" air_time_end="20261127060000 -0500" start_utc="20261127104600 +0000" stop_utc="20261127110000 +0000" air_time_start_utc="20261127104600 +0000" air_time_end_utc="20261127110000 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>

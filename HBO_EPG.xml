@@ -15,95 +15,10 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261126202500 -0600" stop="20261126215900 -0600" air_time_start="20261126202500 -0600" air_time_end="20261126215900 -0600" start_utc="20261127022500 +0000" stop_utc="20261127035900 +0000" air_time_start_utc="20261127022500 +0000" air_time_end_utc="20261127035900 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">¡Súper Agente Hitpig!</title>
-    <sub-title lang="es">Hitpig!</sub-title>
-    <desc lang="es">Un cerdo cazarrecompensas se encuentra recorriendo el mundo con un elefante de espíritu libre al que pretendía capturar.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Infantil</category>
-  </programme>
-  <programme start="20261126215900 -0600" stop="20261126235100 -0600" air_time_start="20261126215900 -0600" air_time_end="20261126235100 -0600" start_utc="20261127035900 +0000" stop_utc="20261127055100 +0000" air_time_start_utc="20261127035900 +0000" air_time_end_utc="20261127055100 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">La Noche del Demonio: Están Entre Nosotros</title>
-    <sub-title lang="es">Insidious: Out of the Further</sub-title>
-    <desc lang="es">Un trío de acosadores se infiltra en un tranquilo suburbio y obliga a una nueva familia a entrar en el plano astral, donde descubren una verdad aterradora: el Más Allá se está filtrando al mundo real.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261126235100 -0600" stop="20261127014800 -0600" air_time_start="20261126235100 -0600" air_time_end="20261127014800 -0600" start_utc="20261127055100 +0000" stop_utc="20261127074800 +0000" air_time_start_utc="20261127055100 +0000" air_time_end_utc="20261127074800 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Sé Lo Que Hicieron el Verano Pasado</title>
-    <sub-title lang="es">I Know What You Did Last Summer</sub-title>
-    <desc lang="es">En una ciudad hawaiana bañada por el sol con un pasado misterioso, un grupo de amigos se queda con un oscuro secreto después de un trágico accidente. Un año después, un miembro del grupo recibe un mensaje amenazante y los amigos ahora saben que alguien tiene la intención de hacerles pagar el verano pasado.</desc>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261126235200 -0400" stop="20261127014800 -0400" air_time_start="20261126235200 -0400" air_time_end="20261127014800 -0400" start_utc="20261127035200 +0000" stop_utc="20261127054800 +0000" air_time_start_utc="20261127035200 +0000" air_time_end_utc="20261127054800 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">I Know What You Did Last Summer</title>
-    <desc lang="es">En una ciudad hawaiana bañada por el sol con un pasado misterioso, un grupo de amigos se queda con un oscuro secreto después de un trágico accidente. Un año después, un miembro del grupo recibe un mensaje amenazante y los amigos ahora saben que alguien tiene la intención de hacerles pagar el verano pasado.</desc>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261127000100 -0300" stop="20261127013400 -0300" air_time_start="20261127000100 -0300" air_time_end="20261127013400 -0300" start_utc="20261127030100 +0000" stop_utc="20261127043400 +0000" air_time_start_utc="20261127030100 +0000" air_time_end_utc="20261127043400 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">O Peixe Pout-Pout</title>
-    <sub-title lang="pt">The Pout-Pout Fish</sub-title>
-    <desc lang="pt">Vivendo em um naufrágio decadente, o Sr. Peixe um dia descobre um jovem dragão marinho hiperativo, Pip, que confundiu sua casa com um ferro-velho e roubou seus pertences. A discussão acalorada que se segue deixa as duas casas em ruínas. Mas há esperança! Embarcando em uma jornada aparentemente impossível em busca do mítico 'Brilho' para realizar um desejo, há apenas um problema: alguém mais está à caça...</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Infantil</category>
-  </programme>
-  <programme start="20261127001200 -0300" stop="20261127020000 -0300" air_time_start="20261127001200 -0300" air_time_end="20261127020000 -0300" start_utc="20261127031200 +0000" stop_utc="20261127050000 +0000" air_time_start_utc="20261127031200 +0000" air_time_end_utc="20261127050000 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">La Noche del Demonio: Están Entre Nosotros</title>
-    <sub-title lang="es">Insidious: Out of the Further</sub-title>
-    <desc lang="es">Un trío de acosadores se infiltra en un tranquilo suburbio y obliga a una nueva familia a entrar en el plano astral, donde descubren una verdad aterradora: el Más Allá se está filtrando al mundo real.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261127001600 -0300" stop="20261127021600 -0300" air_time_start="20261127001600 -0300" air_time_end="20261127021600 -0300" start_utc="20261127031600 +0000" stop_utc="20261127051600 +0000" air_time_start_utc="20261127031600 +0000" air_time_end_utc="20261127051600 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Evil Dead: En Llamas</title>
-    <sub-title lang="es">Evil Dead Burn</sub-title>
-    <desc lang="es">Secuela de la saga de películas "Evil Dead". Ash ha pasado los últimos treinta años evitando madurar y luchando contra los horrores surgidos del Necronomicón. Sigue siendo el mismo malhablado sabelotodo de siempre pero de repente se encuentra con que debe volver a coger su motosierra para luchar contra una plaga de Deadites que amenaza con destruir toda la humanidad mientras intenta reconciliarse con su pasado.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261127013400 -0300" stop="20261127032800 -0300" air_time_start="20261127013400 -0300" air_time_end="20261127032800 -0300" start_utc="20261127043400 +0000" stop_utc="20261127062800 +0000" air_time_start_utc="20261127043400 +0000" air_time_end_utc="20261127062800 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">A Lenda de Tarzan</title>
-    <sub-title lang="pt">The Legend of Tarzan</sub-title>
-    <desc lang="pt">É uma série de TV criada pela Walt Disney Company e baseada em Tarzan de Edgar Rice Burroughs, que funcionou originalmente de 2001 à 2003. A série estrelou Michael T. Weiss como Tarzan, substituindo Tony Goldwyn , e Olivia d'Abo como Jane, substituindo Minnie Driver . A série se passa após o filme de 1999 Tarzan, com o personagem-título ajustando ao seu novo papel como líder dos macacos após a morte de Kerchak, e Jane (agora casada com Tarzan) se adaptando à vida na selva, e a série está situada no mesmo período de tempo como de "Tarzan e Jane", de 2002. Completando o elenco estão: o pai de Jane, Professor Archimedes; Tantor, o elefante germofobico; e Terk, um gorila fêmea, e velho companheiro de luta de Tarzan.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Romance</category>
-  </programme>
-  <programme start="20261127014800 -0400" stop="20261127033800 -0400" air_time_start="20261127014800 -0400" air_time_end="20261127033800 -0400" start_utc="20261127054800 +0000" stop_utc="20261127073800 +0000" air_time_start_utc="20261127054800 +0000" air_time_end_utc="20261127073800 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Bring Her Back</title>
-    <desc lang="es">Tras el fallecimiento de su padre, dos hermanos son adoptados por una mujer que vive en el bosque y cuyas actitudes les generan sospechas.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-  </programme>
   <programme start="20261127014800 -0600" stop="20261127033800 -0600" air_time_start="20261127014800 -0600" air_time_end="20261127033800 -0600" start_utc="20261127074800 +0000" stop_utc="20261127093800 +0000" air_time_start_utc="20261127074800 +0000" air_time_end_utc="20261127093800 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Haz Que Regrese</title>
     <sub-title lang="es">Bring Her Back</sub-title>
     <desc lang="es">Tras el fallecimiento de su padre, dos hermanos son adoptados por una mujer que vive en el bosque y cuyas actitudes les generan sospechas.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261127020000 -0300" stop="20261127023200 -0300" air_time_start="20261127020000 -0300" air_time_end="20261127023200 -0300" start_utc="20261127050000 +0000" stop_utc="20261127053200 +0000" air_time_start_utc="20261127050000 +0000" air_time_end_utc="20261127053200 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Una Historia de Derry</title>
-    <sub-title lang="es">A Story of Derry</sub-title>
-    <desc lang="es">Siglos antes de la aparición del payaso Pennywise en Derry, tres chicos nativos americanos encuentran un aterrador espíritu ancestral en el bosque.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261127021600 -0300" stop="20261127040000 -0300" air_time_start="20261127021600 -0300" air_time_end="20261127040000 -0300" start_utc="20261127051600 +0000" stop_utc="20261127070000 +0000" air_time_start_utc="20261127051600 +0000" air_time_end_utc="20261127070000 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Aquellos Que Desean Mi Muerte</title>
-    <sub-title lang="es">Those Who Wish Me Dead</sub-title>
-    <desc lang="es">La ganadora del Oscar® Angelina Jolie interpreta a Hannah, una bombera que continúa afectada por el fracaso de su última misión. Cuando su camino se cruza con el de Connor, un niño escapando de los asesinos de su padre en el desierto de Montana, Hanna deberá utilizar todas sus dotes de supervivencia para protegerlo mientras un incendio forestal amenaza con consumirlos a todos.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127023200 -0300" stop="20261127042500 -0300" air_time_start="20261127023200 -0300" air_time_end="20261127042500 -0300" start_utc="20261127053200 +0000" stop_utc="20261127072500 +0000" air_time_start_utc="20261127053200 +0000" air_time_end_utc="20261127072500 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Exterminio: El Templo de Huesos</title>
-    <sub-title lang="es">28 Years Later: The Bone Temple</sub-title>
-    <desc lang="es">Cuatro semanas después de que un misterioso e incurable virus se extendiera por todo el Reino Unido, un puñado de supervivientes intentan encontrar refugio.</desc>
     <category lang="es">Suspenso</category>
     <category lang="es">Terror</category>
   </programme>
