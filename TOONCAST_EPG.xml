@@ -6,83 +6,6 @@
   <channel id="TOONLA_BR.br">
     <display-name>Tooncast Brasil</display-name>
   </channel>
-  <programme start="20261126235900 -0300" stop="20261127000900 -0300" air_time_start="20261126235900 -0300" air_time_end="20261127000900 -0300" start_utc="20261127025900 +0000" stop_utc="20261127030900 +0000" air_time_start_utc="20261127025900 +0000" air_time_end_utc="20261127030900 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS PEQUEÑOS LOONEY TUNES</title>
-    <sub-title lang="es">MELISSA THE HERO</sub-title>
-    <desc lang="es">¡Aquí vienen! Son los Looney Tunes en versión pequeños preescolares, y están listos para aprender y hacerlos reír. En esta serie, verán algunas caras muy conocidas, como a Bugs Bunny, Lola Bunny, Pato Lucas, Taz y Silvestre, y muchos más. Los Pequeños Looney Tunes son muy curiosos y quieren aprender todo lo que les enseña su anciana abuelita. ¡Prepárense para las carcajadas!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.33.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/gDQyQbJvjrEdVcIHUquO0uifAi8.jpg" />
-  </programme>
-  <programme start="20261126235900 -0300" stop="20261127000900 -0300" air_time_start="20261126235900 -0300" air_time_end="20261127000900 -0300" start_utc="20261127025900 +0000" stop_utc="20261127030900 +0000" air_time_start_utc="20261127025900 +0000" air_time_end_utc="20261127030900 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">BABY LOONEY TUNES</title>
-    <sub-title lang="pt">Episódio 67</sub-title>
-    <sub-title lang="en">MELISSA THE HERO</sub-title>
-    <desc lang="pt">Aí vêm eles, os pequeninos Looney Tunes. Eles estão prontos para aprender e ainda farão você rir muito. Nesta série, você verá personagens famosos como Pernalonga, Lola, Patolino, Taz, Frajola e muitos outros. Os Baby Looney Tunes são muito curiosos e têm muito a aprender com a Vovó. Prepare-se para dar altas gargalhadas!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.33.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/gDQyQbJvjrEdVcIHUquO0uifAi8.jpg" />
-  </programme>
-  <programme start="20261127000900 -0300" stop="20261127001900 -0300" air_time_start="20261127000900 -0300" air_time_end="20261127001900 -0300" start_utc="20261127030900 +0000" stop_utc="20261127031900 +0000" air_time_start_utc="20261127030900 +0000" air_time_end_utc="20261127031900 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS PEQUEÑOS LOONEY TUNES</title>
-    <sub-title lang="es">NEVER SAY TRY</sub-title>
-    <desc lang="es">¡Aquí vienen! Son los Looney Tunes en versión pequeños preescolares, y están listos para aprender y hacerlos reír. En esta serie, verán algunas caras muy conocidas, como a Bugs Bunny, Lola Bunny, Pato Lucas, Taz y Silvestre, y muchos más. Los Pequeños Looney Tunes son muy curiosos y quieren aprender todo lo que les enseña su anciana abuelita. ¡Prepárense para las carcajadas!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.32.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/n8cn50NYi0WK19QAgtIURWkNVbs.jpg" />
-  </programme>
-  <programme start="20261127000900 -0300" stop="20261127001900 -0300" air_time_start="20261127000900 -0300" air_time_end="20261127001900 -0300" start_utc="20261127030900 +0000" stop_utc="20261127031900 +0000" air_time_start_utc="20261127030900 +0000" air_time_end_utc="20261127031900 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">BABY LOONEY TUNES</title>
-    <sub-title lang="pt">Episódio 65</sub-title>
-    <sub-title lang="en">NEVER SAY TRY</sub-title>
-    <desc lang="pt">Aí vêm eles, os pequeninos Looney Tunes. Eles estão prontos para aprender e ainda farão você rir muito. Nesta série, você verá personagens famosos como Pernalonga, Lola, Patolino, Taz, Frajola e muitos outros. Os Baby Looney Tunes são muito curiosos e têm muito a aprender com a Vovó. Prepare-se para dar altas gargalhadas!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.32.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/n8cn50NYi0WK19QAgtIURWkNVbs.jpg" />
-  </programme>
-  <programme start="20261127001900 -0300" stop="20261127003200 -0300" air_time_start="20261127001900 -0300" air_time_end="20261127003200 -0300" start_utc="20261127031900 +0000" stop_utc="20261127033200 +0000" air_time_start_utc="20261127031900 +0000" air_time_end_utc="20261127033200 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS PEQUEÑOS LOONEY TUNES</title>
-    <sub-title lang="es">POUTING MATCH</sub-title>
-    <desc lang="es">¡Aquí vienen! Son los Looney Tunes en versión pequeños preescolares, y están listos para aprender y hacerlos reír. En esta serie, verán algunas caras muy conocidas, como a Bugs Bunny, Lola Bunny, Pato Lucas, Taz y Silvestre, y muchos más. Los Pequeños Looney Tunes son muy curiosos y quieren aprender todo lo que les enseña su anciana abuelita. ¡Prepárense para las carcajadas!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.27.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/omhF2F40U6X5kRyUpxueKeC9DHw.jpg" />
-  </programme>
-  <programme start="20261127001900 -0300" stop="20261127003200 -0300" air_time_start="20261127001900 -0300" air_time_end="20261127003200 -0300" start_utc="20261127031900 +0000" stop_utc="20261127033200 +0000" air_time_start_utc="20261127031900 +0000" air_time_end_utc="20261127033200 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">BABY LOONEY TUNES</title>
-    <sub-title lang="pt">Episódio 56</sub-title>
-    <sub-title lang="en">POUTING MATCH</sub-title>
-    <desc lang="pt">Aí vêm eles, os pequeninos Looney Tunes. Eles estão prontos para aprender e ainda farão você rir muito. Nesta série, você verá personagens famosos como Pernalonga, Lola, Patolino, Taz, Frajola e muitos outros. Os Baby Looney Tunes são muito curiosos e têm muito a aprender com a Vovó. Prepare-se para dar altas gargalhadas!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.27.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/omhF2F40U6X5kRyUpxueKeC9DHw.jpg" />
-  </programme>
-  <programme start="20261127003200 -0300" stop="20261127005600 -0300" air_time_start="20261127003200 -0300" air_time_end="20261127005600 -0300" start_utc="20261127033200 +0000" stop_utc="20261127035600 +0000" air_time_start_utc="20261127033200 +0000" air_time_end_utc="20261127035600 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">SCOOBY-DOO ¿DÓNDE ESTÁS?</title>
-    <sub-title lang="es">El espectro de Hyde</sub-title>
-    <sub-title lang="en">Nowhere To Hyde</sub-title>
-    <desc lang="es">Al volver a casa de la tienda de malteadas, los chicos ven al "fantasma de Mr. Hyde", un conocido ladrón de joyas, entrando en una casa tenebrosa. La casa resulta ser del  Dr. Jekyll, que teme estar convirtiéndose en el fantasma de Mr. Hyde. El grupo comienza a buscar pistas en la casa, pero el fantasma los acecha a cada paso.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.7000.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/5i9ICf81kzbUqobX9VziVpZrAs5.jpg" />
-  </programme>
-  <programme start="20261127003200 -0300" stop="20261127005600 -0300" air_time_start="20261127003200 -0300" air_time_end="20261127005600 -0300" start_utc="20261127033200 +0000" stop_utc="20261127035600 +0000" air_time_start_utc="20261127033200 +0000" air_time_end_utc="20261127035600 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">SCOOBY-DOO: CADÊ VOCÊ?</title>
-    <sub-title lang="pt">Onde Está o Monstro?</sub-title>
-    <sub-title lang="en">Nowhere To Hyde</sub-title>
-    <desc lang="pt">A caminho de casa, a gangue vê "O Fantasma de Mr. Hyde" - um famoso ladrão de jóias - entrando em uma casa assombrada. Depois descobre que lá vive Dr. Jekyll (bisneto do personagem original), que teme estar se transformando no fantasma de Mr. Hyde. A gangue começa a investigar a casa para encontrar provas e vê na empregada uma suspeita. Mas o fantasma não deixa o grupo em paz.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.7000.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/5i9ICf81kzbUqobX9VziVpZrAs5.jpg" />
-  </programme>
   <programme start="20261127005600 -0300" stop="20261127011800 -0300" air_time_start="20261127005600 -0300" air_time_end="20261127011800 -0300" start_utc="20261127035600 +0000" stop_utc="20261127041800 +0000" air_time_start_utc="20261127035600 +0000" air_time_end_utc="20261127041800 +0000" is_live="false" channel="TOONLA_PAN.co">
     <title lang="es">SCOOBY-DOO ¿DÓNDE ESTÁS?</title>
     <sub-title lang="es">El Fantasma del Castillo</sub-title>
@@ -8648,13 +8571,6 @@
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">0.20.</episode-num>
   </programme>
-  <programme start="20261130220700 -0300" stop="20261130220800 -0300" air_time_start="20261130220700 -0300" air_time_end="20261130220800 -0300" start_utc="20261201010700 +0000" stop_utc="20261201010800 +0000" air_time_start_utc="20261201010700 +0000" air_time_end_utc="20261201010800 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">THERE'S A BOBCAT ON MY HEAD</sub-title>
-    <desc lang="es">Sheep en la gran ciudad cuenta las aventuras de una oveja que escapa de su granja y se va a vivir a la gran ciudad pero es constantemente perseguida por un militar obsesionado con su pelaje, ya que es lo que necesita para hacer funcionar un rayo láser que se alimenta de "energía ovina".</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.22.</episode-num>
-  </programme>
   <programme start="20261130220700 -0300" stop="20261130220800 -0300" air_time_start="20261130220700 -0300" air_time_end="20261130220800 -0300" start_utc="20261201010700 +0000" stop_utc="20261201010800 +0000" air_time_start_utc="20261201010700 +0000" air_time_end_utc="20261201010800 +0000" is_live="false" channel="TOONLA_BR.br">
     <title lang="pt">SHEEP NA CIDADE GRANDE</title>
     <sub-title lang="pt">RANTING IN THE BEGINNING</sub-title>
@@ -8662,12 +8578,19 @@
     <category lang="pt">Animação</category>
     <episode-num system="xmltv_ns">0.20.</episode-num>
   </programme>
+  <programme start="20261130220700 -0300" stop="20261130220800 -0300" air_time_start="20261130220700 -0300" air_time_end="20261130220800 -0300" start_utc="20261201010700 +0000" stop_utc="20261201010800 +0000" air_time_start_utc="20261201010700 +0000" air_time_end_utc="20261201010800 +0000" is_live="false" channel="TOONLA_PAN.co">
+    <title lang="es">Sheep en la gran ciudad</title>
+    <sub-title lang="es">RANTING IN THE BEGINNING</sub-title>
+    <desc lang="es">Sheep en la gran ciudad cuenta las aventuras de una oveja que escapa de su granja y se va a vivir a la gran ciudad pero es constantemente perseguida por un militar obsesionado con su pelaje, ya que es lo que necesita para hacer funcionar un rayo láser que se alimenta de "energía ovina".</desc>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">0.20.</episode-num>
+  </programme>
   <programme start="20261130220700 -0300" stop="20261130220800 -0300" air_time_start="20261130220700 -0300" air_time_end="20261130220800 -0300" start_utc="20261201010700 +0000" stop_utc="20261201010800 +0000" air_time_start_utc="20261201010700 +0000" air_time_end_utc="20261201010800 +0000" is_live="false" channel="TOONLA_BR.br">
     <title lang="pt">SHEEP NA CIDADE GRANDE</title>
-    <sub-title lang="pt">THERE'S A BOBCAT ON MY HEAD</sub-title>
+    <sub-title lang="pt">RANTING IN THE BEGINNING</sub-title>
     <desc lang="pt">A série foca a vida de um carneiro fugitivo, Sheep (Sheep, aliás, é carneiro em inglês), na Cidade Grande.</desc>
     <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">0.22.</episode-num>
+    <episode-num system="xmltv_ns">0.20.</episode-num>
   </programme>
   <programme start="20261130220800 -0300" stop="20261130220900 -0300" air_time_start="20261130220800 -0300" air_time_end="20261130220900 -0300" start_utc="20261201010800 +0000" stop_utc="20261201010900 +0000" air_time_start_utc="20261201010800 +0000" air_time_end_utc="20261201010900 +0000" is_live="false" channel="TOONLA_PAN.co">
     <title lang="es">Sheep en la gran ciudad</title>

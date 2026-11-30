@@ -21,15 +21,6 @@
   <channel id="WARNER_MX.mx">
     <display-name>Warner Channel México</display-name>
   </channel>
-  <programme start="20261126184400 -0500" stop="20261126220000 -0500" air_time_start="20261126184400 -0500" air_time_end="20261126220000 -0500" start_utc="20261126234400 +0000" stop_utc="20261127030000 +0000" air_time_start_utc="20261126234400 +0000" air_time_end_utc="20261127030000 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">Flash</title>
-    <sub-title lang="es">Nace el Flash</sub-title>
-    <sub-title lang="en">The Flash</sub-title>
-    <desc lang="es">Barry se enfrenta a quien le hizo la vida imposible de chico, que puede transformarse en hombre de acero. En su blog, Iris finalmente inventa el apodo Flash.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-  </programme>
   <programme start="20261126190800 -0600" stop="20261126220000 -0600" air_time_start="20261126190800 -0600" air_time_end="20261126220000 -0600" start_utc="20261127010800 +0000" stop_utc="20261127040000 +0000" air_time_start_utc="20261127010800 +0000" air_time_end_utc="20261127040000 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">Flash</title>
     <sub-title lang="es">Nace el Flash</sub-title>
@@ -37,22 +28,6 @@
     <desc lang="es">Barry se enfrenta a quien le hizo la vida imposible de chico, que puede transformarse en hombre de acero. En su blog, Iris finalmente inventa el apodo Flash.</desc>
     <category lang="es">Acción</category>
     <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261126190900 -0500" stop="20261126220000 -0500" air_time_start="20261126190900 -0500" air_time_end="20261126220000 -0500" start_utc="20261127000900 +0000" stop_utc="20261127030000 +0000" air_time_start_utc="20261127000900 +0000" air_time_end_utc="20261127030000 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">Flash</title>
-    <sub-title lang="es">Nace el Flash</sub-title>
-    <sub-title lang="en">The Flash</sub-title>
-    <desc lang="es">Barry se enfrenta a quien le hizo la vida imposible de chico, que puede transformarse en hombre de acero. En su blog, Iris finalmente inventa el apodo Flash.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261126220000 -0300" stop="20261127001400 -0300" air_time_start="20261126220000 -0300" air_time_end="20261127001400 -0300" start_utc="20261127010000 +0000" stop_utc="20261127031400 +0000" air_time_start_utc="20261127010000 +0000" air_time_end_utc="20261127031400 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">Barbie</title>
-    <desc lang="es">Las mejores amigas Malibu y Brooklyn convierten su pódcast de viajes en uno de misterio, en el que narran sus aventuras mientras resuelven misterios por todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
     <category lang="es">Fantasía</category>
   </programme>
   <programme start="20261126220000 -0400" stop="20261127001000 -0400" air_time_start="20261126220000 -0400" air_time_end="20261127001000 -0400" start_utc="20261127020000 +0000" stop_utc="20261127041000 +0000" air_time_start_utc="20261127020000 +0000" air_time_end_utc="20261127041000 +0000" is_live="false" channel="WARNER_CL.cl">
@@ -90,13 +65,6 @@
     <category lang="es">Comedia</category>
     <category lang="es">Fantasía</category>
   </programme>
-  <programme start="20261126223000 -0300" stop="20261127003200 -0300" air_time_start="20261126223000 -0300" air_time_end="20261127003200 -0300" start_utc="20261127013000 +0000" stop_utc="20261127033200 +0000" air_time_start_utc="20261127013000 +0000" air_time_end_utc="20261127033200 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">Barbie</title>
-    <desc lang="pt">Em uma exploração magistral da feminilidade e do existencialismo, Greta Gerwig traz para a tela grande a boneca mais icônica da história.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Fantasia</category>
-  </programme>
   <programme start="20261127000600 -0500" stop="20261127002700 -0500" air_time_start="20261127000600 -0500" air_time_end="20261127002700 -0500" start_utc="20261127050600 +0000" stop_utc="20261127052700 +0000" air_time_start_utc="20261127050600 +0000" air_time_end_utc="20261127052700 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">La Valoración de la Conferencia</sub-title>
@@ -133,15 +101,6 @@
     <episode-num system="xmltv_ns">11.16.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/ibeFZjHPpdLLCsM9Ul4QZGU5Bns.jpg" />
   </programme>
-  <programme start="20261127001400 -0300" stop="20261127003700 -0300" air_time_start="20261127001400 -0300" air_time_end="20261127003700 -0300" start_utc="20261127031400 +0000" stop_utc="20261127033700 +0000" air_time_start_utc="20261127031400 +0000" air_time_end_utc="20261127033700 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">La Valoración de la Conferencia</sub-title>
-    <sub-title lang="en">THE CONFERENCE VALUATION</sub-title>
-    <desc lang="es">Cuando Penny y Bernadette van a San Diego para una convención de ventas farmacéuticas, Wolowitz está a cargo de los niños. Además, Sheldon encuentra un libro sobre la experimentación con niños, y los muchachos, además de Amy, hacen un día de eso.</desc>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">11.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ibeFZjHPpdLLCsM9Ul4QZGU5Bns.jpg" />
-  </programme>
   <programme start="20261127002500 -0500" stop="20261127004700 -0500" air_time_start="20261127002500 -0500" air_time_end="20261127004700 -0500" start_utc="20261127052500 +0000" stop_utc="20261127054700 +0000" air_time_start_utc="20261127052500 +0000" air_time_end_utc="20261127054700 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">La Valoración de la Conferencia</sub-title>
@@ -159,14 +118,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">11.17.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/yNLmPBFzi9nGTtBsaQJNnbsDrwx.jpg" />
-  </programme>
-  <programme start="20261127003200 -0300" stop="20261127005600 -0300" air_time_start="20261127003200 -0300" air_time_end="20261127005600 -0300" start_utc="20261127033200 +0000" stop_utc="20261127035600 +0000" air_time_start_utc="20261127033200 +0000" air_time_end_utc="20261127035600 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">TWO AND A HALF MEN</title>
-    <sub-title lang="pt">Sempre Quis um Macaquinho</sub-title>
-    <sub-title lang="en">I ALWAYS WANTED A SHAVED MONKEY</sub-title>
-    <desc lang="pt">Evelyn repreende Charlie por ele não ligar para ela, e Judith cobra de Alan um caríssimo par de tênis que comprou para Jake. Sem conseguir expressar a raiva que têm das mulheres de sua vida, Charlie e Alan descontam um no outro. Rose - que está longe de ser a melhor psicóloga do mundo - tenta ajudar os dois irmãos a lidar com seus sentimentos.</desc>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/sSvJDibRAs6OErl6nApGvtm5CKK.jpg" />
   </programme>
   <programme start="20261127003200 -0400" stop="20261127005700 -0400" air_time_start="20261127003200 -0400" air_time_end="20261127005700 -0400" start_utc="20261127043200 +0000" stop_utc="20261127045700 +0000" air_time_start_utc="20261127043200 +0000" air_time_end_utc="20261127045700 +0000" is_live="false" channel="WARNER_CL.cl">
     <title lang="es">THE BIG BANG THEORY</title>

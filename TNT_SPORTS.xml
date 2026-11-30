@@ -16,11 +16,6 @@
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">.409.</episode-num>
   </programme>
-  <programme start="20261126230000 -0300" stop="20261127000000 -0300" air_time_start="20261126230000 -0300" air_time_end="20261127000000 -0300" start_utc="20261127020000 +0000" stop_utc="20261127030000 +0000" air_time_start_utc="20261127020000 +0000" air_time_end_utc="20261127030000 +0000" is_live="false" channel="TNTSPO_AR.ar">
-    <title lang="es">TNT DATA SPORTS - EDICIÓN NOCHE</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.0.</episode-num>
-  </programme>
   <programme start="20261127000000 -0300" stop="20261127015200 -0300" air_time_start="20261127000000 -0300" air_time_end="20261127015200 -0300" start_utc="20261127030000 +0000" stop_utc="20261127045200 +0000" air_time_start_utc="20261127030000 +0000" air_time_end_utc="20261127045200 +0000" is_live="false" channel="TNTSPO_AR.ar">
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">15.3.</episode-num>
@@ -28,10 +23,6 @@
   <programme start="20261127015200 -0300" stop="20261127034300 -0300" air_time_start="20261127015200 -0300" air_time_end="20261127034300 -0300" start_utc="20261127045200 +0000" stop_utc="20261127064300 +0000" air_time_start_utc="20261127045200 +0000" air_time_end_utc="20261127064300 +0000" is_live="false" channel="TNTSPO_AR.ar">
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">15.1.</episode-num>
-  </programme>
-  <programme start="20261127015500 +00:00" stop="20261127032500 +00:00" air_time_start="20261127015500 +00:00" air_time_end="20261127032500 +00:00" start_utc="20261127015500 +0000" stop_utc="20261127032500 +0000" air_time_start_utc="20261127015500 +0000" air_time_end_utc="20261127032500 +0000" is_live="false" channel="CDFB_CL.cl">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.417.</episode-num>
   </programme>
   <programme start="20261127023400 +00:00" stop="20261127043500 +00:00" air_time_start="20261127023400 +00:00" air_time_end="20261127043500 +00:00" start_utc="20261127023400 +0000" stop_utc="20261127043500 +0000" air_time_start_utc="20261127023400 +0000" air_time_end_utc="20261127043500 +0000" is_live="false" channel="CDFH_CL.cl">
     <category lang="es">Animación</category>

@@ -18,33 +18,12 @@
   <channel id="TNT_CL.cl">
     <display-name>TNT Chile</display-name>
   </channel>
-  <programme start="20261126185900 -0500" stop="20261126220000 -0500" air_time_start="20261126185900 -0500" air_time_end="20261126220000 -0500" start_utc="20261126235900 +0000" stop_utc="20261127030000 +0000" air_time_start_utc="20261126235900 +0000" air_time_end_utc="20261127030000 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">DIAMANTE DE SANGRE</title>
-    <sub-title lang="es">BLOOD DIAMOND</sub-title>
-    <desc lang="es">En el papel que le valió su tercera nominación al Oscar, Leonardo DiCaprio protagoniza  Diamante de Sangre como un mercenario que desea transformar su vida encontrando un raro diamante rosado. En el camino, estará acompañado por Solomon Vandy, un hombre que fue arrancado de su familia y forzado a trabajar en las minas de diamante. Con historias de vida completamente distintas, pero unidos por el mismo propósito, se embarcarán en un viaje por territorio enemigo, en una trayectoria que podrá salvar a la familia de Solomon y darle a Archer una segunda oportunidad. Jennifer Connelly interpreta a una periodista norteamericana cuyo idealismo es condimentado por una profunda conexión con Archer.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261126191000 -0500" stop="20261126220000 -0500" air_time_start="20261126191000 -0500" air_time_end="20261126220000 -0500" start_utc="20261127001000 +0000" stop_utc="20261127030000 +0000" air_time_start_utc="20261127001000 +0000" air_time_end_utc="20261127030000 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">DIAMANTE DE SANGRE</title>
-    <sub-title lang="es">BLOOD DIAMOND</sub-title>
-    <desc lang="es">En el papel que le valió su tercera nominación al Oscar, Leonardo DiCaprio protagoniza  Diamante de Sangre como un mercenario que desea transformar su vida encontrando un raro diamante rosado. En el camino, estará acompañado por Solomon Vandy, un hombre que fue arrancado de su familia y forzado a trabajar en las minas de diamante. Con historias de vida completamente distintas, pero unidos por el mismo propósito, se embarcarán en un viaje por territorio enemigo, en una trayectoria que podrá salvar a la familia de Solomon y darle a Archer una segunda oportunidad. Jennifer Connelly interpreta a una periodista norteamericana cuyo idealismo es condimentado por una profunda conexión con Archer.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-  </programme>
   <programme start="20261126191900 -0600" stop="20261126220000 -0600" air_time_start="20261126191900 -0600" air_time_end="20261126220000 -0600" start_utc="20261127011900 +0000" stop_utc="20261127040000 +0000" air_time_start_utc="20261127011900 +0000" air_time_end_utc="20261127040000 +0000" is_live="false" channel="TNT_MX.mx">
     <title lang="es">DIAMANTE DE SANGRE</title>
     <sub-title lang="es">BLOOD DIAMOND</sub-title>
     <desc lang="es">En el papel que le valió su tercera nominación al Oscar, Leonardo DiCaprio protagoniza  Diamante de Sangre como un mercenario que desea transformar su vida encontrando un raro diamante rosado. En el camino, estará acompañado por Solomon Vandy, un hombre que fue arrancado de su familia y forzado a trabajar en las minas de diamante. Con historias de vida completamente distintas, pero unidos por el mismo propósito, se embarcarán en un viaje por territorio enemigo, en una trayectoria que podrá salvar a la familia de Solomon y darle a Archer una segunda oportunidad. Jennifer Connelly interpreta a una periodista norteamericana cuyo idealismo es condimentado por una profunda conexión con Archer.</desc>
     <category lang="es">Drama</category>
     <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261126220000 -0300" stop="20261127001900 -0300" air_time_start="20261126220000 -0300" air_time_end="20261127001900 -0300" start_utc="20261127010000 +0000" stop_utc="20261127031900 +0000" air_time_start_utc="20261127010000 +0000" air_time_end_utc="20261127031900 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">BLACK ADAM</title>
-    <desc lang="es">Dwayne Johnson encarna al antihéroe de DC, Black Adam, quien hace 5000 años recibió poderes de los dioses y luego fue encarcelado por abusar de estos. Ahora, libre, Adam pretende desatar su forma única de justicia en el mundo moderno.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
   </programme>
   <programme start="20261126220000 -0400" stop="20261127003500 -0400" air_time_start="20261126220000 -0400" air_time_end="20261127003500 -0400" start_utc="20261127020000 +0000" stop_utc="20261127043500 +0000" air_time_start_utc="20261127020000 +0000" air_time_end_utc="20261127043500 +0000" is_live="false" channel="TNT_CL.cl">
     <title lang="es">BLACK ADAM</title>
@@ -73,24 +52,6 @@
     <category lang="es">Acción</category>
     <category lang="es">Aventuras</category>
     <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261126235200 -0300" stop="20261127001600 -0300" air_time_start="20261126235200 -0300" air_time_end="20261127001600 -0300" start_utc="20261127025200 +0000" stop_utc="20261127031600 +0000" air_time_start_utc="20261127025200 +0000" air_time_end_utc="20261127031600 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
-    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
-    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
-    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.11.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/wqyNM9BHLSxjS4pqr2qcDD0T3Or.jpg" />
-  </programme>
-  <programme start="20261127001600 -0300" stop="20261127003800 -0300" air_time_start="20261127001600 -0300" air_time_end="20261127003800 -0300" start_utc="20261127031600 +0000" stop_utc="20261127033800 +0000" air_time_start_utc="20261127031600 +0000" air_time_end_utc="20261127033800 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
-    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
-    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
-    <desc lang="pt">Chris e Greg percebem que precisarão arranjar identidades falsas para conseguir entrar no show dos Fat Boys. Rochelle planeja uma festa surpresa para Julius. Drew compra um par de óculos com visão de raio-x pelo correio.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.12.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/pXNEyGQAUEBsdeDcL7THth81Ac9.jpg" />
   </programme>
   <programme start="20261127001900 -0300" stop="20261127020300 -0300" air_time_start="20261127001900 -0300" air_time_end="20261127020300 -0300" start_utc="20261127031900 +0000" stop_utc="20261127050300 +0000" air_time_start_utc="20261127031900 +0000" air_time_end_utc="20261127050300 +0000" is_live="false" channel="TNT_AR.ar">
     <title lang="es">VENOM: CARNAGE LIBERADO</title>
