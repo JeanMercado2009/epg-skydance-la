@@ -15,7 +15,6 @@ RETENTION_DAYS_FUTURE = 15
 AUTH_URL = "https://epg.tapkit.warnermedia.com/api/security/oauth/token"
 BASE_DAILY_URL = "https://epg.tapkit.warnermedia.com/api/daily/shows?feedId={feed_id}&format=xls"
 DOWNLOAD_FILE_URL = "https://epg.tapkit.warnermedia.com/api/domain/users/register/downloaded/file"
-LOCAL_BREAKS_URL = "https://epg.tapkit.warnermedia.com/api/epg/tapkitLocalBreaks/downloadfile"
 
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
 TMDB_TOKEN = os.environ.get("TMDB_TOKEN", "").strip()
@@ -440,52 +439,6 @@ def is_tmdb_movie(title, alt_title="", lang="es"):
 
     tmdb_cache[cache_key] = False
     return False
-
-
-def download_and_parse_local_breaks(token, date_str, tz_info, feed_code="CTNPRH"):
-    headers = {
-        "Content-Type": "application/json",
-        "Authorization": f"Bearer {token}",
-        "Origin": "https://epg.tapkit.warnermedia.com",
-        "Referer": "https://epg.tapkit.warnermedia.com/epg/networks/2",
-    }
-    breaks_events = []
-    for break_num in range(1, 10):
-        filename = f"{date_str}_{feed_code}_CNLH Break {break_num}_1.csv"
-        path = f"fromCueToneReport/done{filename}"
-        payload = {"name": filename, "path": path}
-        try:
-            res = http_session.post(LOCAL_BREAKS_URL, json=payload, headers=headers, timeout=10)
-            if res.status_code == 200 and len(res.content) > 0:
-                df_break = pd.read_csv(io.BytesIO(res.content), sep=";")
-                in_time = None
-                for _, row in df_break.iterrows():
-                    type_val = clean_unicode(row.get("Type") or "").upper()
-                    date_offset = clean_unicode(row.get("Log Date + Offset") or "")
-
-                    if "IN" in type_val:
-                        m = re.search(r"(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2}):(\d{2})", date_offset)
-                        if m:
-                            y, mo, d, h, mi, s = map(int, m.groups())
-                            in_time = datetime(y, mo, d, h, mi, s, tzinfo=tz_info)
-                    elif "OUT" in type_val and in_time:
-                        m = re.search(r"(\d{4})-(\d{2})-(\d{2})\s+(\d{2}):(\d{2}):(\d{2})", date_offset)
-                        if m:
-                            y, mo, d, h, mi, s = map(int, m.groups())
-                            out_time = datetime(y, mo, d, h, mi, s, tzinfo=tz_info)
-                            if out_time > in_time:
-                                breaks_events.append({
-                                    "start": in_time,
-                                    "stop": out_time,
-                                    "title": "Pausa Comercial",
-                                    "desc": "Espacio publicitario de Cartoon Network.",
-                                    "category": "Comercial",
-                                    "type": "break",
-                                })
-                            in_time = None
-        except Exception:
-            pass
-    return breaks_events
 
 
 NETWORKS_CONFIG = {
@@ -1065,19 +1018,6 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
             "type": "show",
         })
 
-    if token and "CNLA" in feed_cfg.get("feed_id", ""):
-        date_str_fmt = f"{y0}{m0:02d}{d0:02d}"
-        local_breaks = download_and_parse_local_breaks(token, date_str_fmt, tz)
-        for lb in local_breaks:
-            raw_events.append({
-                "start": lb["start"],
-                "stop": lb["stop"],
-                "title": clean_unicode(lb["title"]),
-                "desc": clean_unicode(lb["desc"]),
-                "category": clean_unicode(lb["category"]),
-                "type": "break",
-            })
-
     raw_events = sorted(raw_events, key=lambda x: x["start"])
     new_programmes = []
     total_events = len(raw_events)
@@ -1156,7 +1096,7 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
             root.remove(existing_progs_map[start_key])
         root.append(np)
 
-    print(f"[{channel_id}] Eventos y pausas procesadas hoy: {len(new_programmes)}")
+    print(f"[{channel_id}] Eventos procesados hoy: {len(new_programmes)}")
 
 
 def main():
@@ -1191,6 +1131,10 @@ def main():
         for p in list(root.findall("programme")):
             ch_id = p.attrib.get("channel")
             if ch_id not in active_channel_ids:
+                root.remove(p)
+                continue
+            title_el = p.find("title")
+            if title_el is not None and title_el.text and title_el.text.strip().lower() == "pausa comercial":
                 root.remove(p)
                 continue
             cfg = next((c for c in net_config["feeds"] if c["channel_id"] == ch_id), net_config["feeds"][0])
