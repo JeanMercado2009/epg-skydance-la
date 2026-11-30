@@ -15,65 +15,12 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261127014800 -0600" stop="20261127033800 -0600" air_time_start="20261127014800 -0600" air_time_end="20261127033800 -0600" start_utc="20261127074800 +0000" stop_utc="20261127093800 +0000" air_time_start_utc="20261127074800 +0000" air_time_end_utc="20261127093800 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Haz Que Regrese</title>
-    <sub-title lang="es">Bring Her Back</sub-title>
-    <desc lang="es">Tras el fallecimiento de su padre, dos hermanos son adoptados por una mujer que vive en el bosque y cuyas actitudes les generan sospechas.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-  </programme>
-  <programme start="20261127032800 -0300" stop="20261127060000 -0300" air_time_start="20261127032800 -0300" air_time_end="20261127060000 -0300" start_utc="20261127062800 +0000" stop_utc="20261127090000 +0000" air_time_start_utc="20261127062800 +0000" air_time_end_utc="20261127090000 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Mulher-Maravilha 1984</title>
-    <sub-title lang="pt">Wonder Woman 1984</sub-title>
-    <desc lang="pt">Na noite de mais um prêmio em sua brilhante carreira, a estilista Andréa Vargas descobre, através de sua irmã, Júlia Moreno, que não é filha legítima de Atílio e Mercedes. Andréa e Júlia vivem às turras desde a adolescência, quando Júlia foi a responsável por separar sua irmã de seu primeiro amor, Diogo. Agora, Andréa é uma profissional famosa no mundo da moda, casada com Bruno, que administra seus negócios. Apesar do grande baque por ter passado a vida toda sem conhecer sua verdadeira mãe, Andréa mal espera que o pior ainda está por vir: Bruno tem um caso com Selma, seu braço-direito no ateliê, e os dois planejam se apossar de todos os seus bens e da marca "Andréa Vargas". Enquanto os dramas de Andréa se acumulam, Júlia vive uma reviravolta em sua pacata vida. O seu marido, Renato, é preso injustamente. Na luta para inocentá-lo, além de toda a sua família, está o repórter Chico Maia, metido com Renato nessa confusão, e com quem Júlia acaba se envolvendo.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Fantasia</category>
-  </programme>
-  <programme start="20261127033800 -0400" stop="20261127060000 -0400" air_time_start="20261127033800 -0400" air_time_end="20261127060000 -0400" start_utc="20261127073800 +0000" stop_utc="20261127100000 +0000" air_time_start_utc="20261127073800 +0000" air_time_end_utc="20261127100000 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">The Matrix</title>
-    <desc lang="es">"In the near future, a computer hacker named Neo (Keanu Reeves) discovers that all life on Earth may be nothing more than an elaborate facade created by a malevolent cyber-intelligence, for the purpose of placating us while our life essence is ""farmed"" to fuel the Matrix's campaign of domination in the ""real"" world. He joins like-minded Rebel warriors Morpheus (Laurence Fishburne) and Trinity (Carrie Ann Moss) in their struggle to overthrow the Matrix."</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Ciencia Ficción</category>
-  </programme>
   <programme start="20261127033800 -0600" stop="20261127060000 -0600" air_time_start="20261127033800 -0600" air_time_end="20261127060000 -0600" start_utc="20261127093800 +0000" stop_utc="20261127120000 +0000" air_time_start_utc="20261127093800 +0000" air_time_end_utc="20261127120000 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Matrix</title>
     <sub-title lang="es">The Matrix</sub-title>
     <desc lang="es">Olvida todo lo que has escuchado sobre el futuro y prepárate para descubrir el universo de Matrix. Keanu Reeves como Neo, Laurence Fishburne como Morpheus y Carrie-Anne Moss como Trinity son las estrellas de esta fantástica aventura cibernética en donde la Tierra está totalmente dominada por máquinas dotadas de inteligencia artificial. En un futuro próximo, hacker Neo sueña constantemente con que es el blanco de los siniestros agentes de una entidad gubernamental paralela. Hasta que un día se da cuenta de que todo está sucediendo realmente. Pronto es convocado por un grupo de rebeldes para desafiar a tal entidad y liberar a la raza humana. Famosa por sus coreografías de lucha, la película ganó todos los Oscars para los que fue nominada: mejor edición, efectos sonoros, efectos visuales y sonido.</desc>
     <category lang="es">Acción</category>
     <category lang="es">Ciencia Ficción</category>
-  </programme>
-  <programme start="20261127040000 -0300" stop="20261127060000 -0300" air_time_start="20261127040000 -0300" air_time_end="20261127060000 -0300" start_utc="20261127070000 +0000" stop_utc="20261127090000 +0000" air_time_start_utc="20261127070000 +0000" air_time_end_utc="20261127090000 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Atómica</title>
-    <sub-title lang="es">Atomic Blonde</sub-title>
-    <desc lang="es">La aparentemente normal Betty Barrett vive una doble vida mientras lucha contra el crimen con la ayuda de un alienígena ruidoso y un robot sabelotodo, protegiendo la galaxia de las malvadas garras de Maximus IQ.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127042500 -0300" stop="20261127060000 -0300" air_time_start="20261127042500 -0300" air_time_end="20261127060000 -0300" start_utc="20261127072500 +0000" stop_utc="20261127090000 +0000" air_time_start_utc="20261127072500 +0000" air_time_end_utc="20261127090000 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Inframundo: La Rebelión de los Lycans</title>
-    <sub-title lang="es">Underworld: Rise of the Lycans</sub-title>
-    <desc lang="es">Motín en la oscuridad. Los hombres lobo han sido esclavos de los vampiros hasta que un joven lincántropo (Michael Sheen, Tron: el legado) declara la guerra a sus opresores, comandados por un malvado rey (Bill Nighy, Piratas del Caribe: el cofre de la muerte). Precuela ¿y  tercera película¿ de la saga Inframundo.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127060000 -0300" stop="20261127073600 -0300" air_time_start="20261127060000 -0300" air_time_end="20261127073600 -0300" start_utc="20261127090000 +0000" stop_utc="20261127103600 +0000" air_time_start_utc="20261127090000 +0000" air_time_end_utc="20261127103600 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Minions</title>
-    <desc lang="es">Desde que el mundo es mundo, los Minions han vivido para servir a los más despreciables de los amos. Desde el tiranosaurio hasta Napoleón, la tribu siempre ha ayudado al máximo y más malvado de los villanos. Acompaña a Kevin, el líder protector, a Stuart, el adolescente rebelde, y a Bob, pequeño y adorable, en un viaje por todo el mundo. Conseguirán la oportunidad de trabajar para un nuevo jefe, la primera supervillana del mundo, e intentarán impedir que su especie sea aniquilada.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Infantil</category>
-  </programme>
-  <programme start="20261127060000 -0300" stop="20261127080900 -0300" air_time_start="20261127060000 -0300" air_time_end="20261127080900 -0300" start_utc="20261127090000 +0000" stop_utc="20261127110900 +0000" air_time_start_utc="20261127090000 +0000" air_time_end_utc="20261127110900 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Día de Entrenamiento</title>
-    <sub-title lang="es">Training Day</sub-title>
-    <desc lang="es">Alonzo Harris (Denzel Washington) es un experimentado agente de narcóticos cuyos métodos son poco ortodoxos y de una legalidad discutible. Jake (Ethan Hawke) es un policía novato en su primer día de aprendizaje en la brigada de narcóticos. Su mentor será el curtido agente Alonzo, gran conocedor del mundo de las pandillas y los barrios bajos, que le enseñará las leyes no escritas de supervivencia</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Policial</category>
-    <category lang="es">Suspenso</category>
   </programme>
   <programme start="20261127060000 -0300" stop="20261127085000 -0300" air_time_start="20261127060000 -0300" air_time_end="20261127085000 -0300" start_utc="20261127090000 +0000" stop_utc="20261127115000 +0000" air_time_start_utc="20261127090000 +0000" air_time_end_utc="20261127115000 +0000" is_live="false" channel="HBO_BBO.br">
     <title lang="pt">Duna: Parte Dois</title>

@@ -18,43 +18,9 @@
   <channel id="TNT_CL.cl">
     <display-name>TNT Chile</display-name>
   </channel>
-  <programme start="20261127020200 -0600" stop="20261127034900 -0600" air_time_start="20261127020200 -0600" air_time_end="20261127034900 -0600" start_utc="20261127080200 +0000" stop_utc="20261127094900 +0000" air_time_start_utc="20261127080200 +0000" air_time_end_utc="20261127094900 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">EL GRAN MAESTRO 4</title>
-    <sub-title lang="es">IP MAN 4</sub-title>
-    <desc lang="es">Para buscar un futuro mejor para su hijo, Ip Man decide viajar a los EE. UU. Solo para descubrir que la vida estable y pacífica en el extranjero es superficial. Debajo hay una discriminación racial muy arraigada que es mucho peor de lo que él esperaba.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261127020800 -0500" stop="20261127035700 -0500" air_time_start="20261127020800 -0500" air_time_end="20261127035700 -0500" start_utc="20261127070800 +0000" stop_utc="20261127085700 +0000" air_time_start_utc="20261127070800 +0000" air_time_end_utc="20261127085700 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">EL GRAN MAESTRO 4</title>
-    <sub-title lang="es">IP MAN 4</sub-title>
-    <desc lang="es">Para buscar un futuro mejor para su hijo, Ip Man decide viajar a los EE. UU. Solo para descubrir que la vida estable y pacífica en el extranjero es superficial. Debajo hay una discriminación racial muy arraigada que es mucho peor de lo que él esperaba.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-  </programme>
   <programme start="20261127034900 -0600" stop="20261127052500 -0600" air_time_start="20261127034900 -0600" air_time_end="20261127052500 -0600" start_utc="20261127094900 +0000" stop_utc="20261127112500 +0000" air_time_start_utc="20261127094900 +0000" air_time_end_utc="20261127112500 +0000" is_live="false" channel="TNT_MX.mx">
     <category lang="es">Ciencia Ficción</category>
     <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127035000 -0500" stop="20261127052300 -0500" air_time_start="20261127035000 -0500" air_time_end="20261127052300 -0500" start_utc="20261127085000 +0000" stop_utc="20261127102300 +0000" air_time_start_utc="20261127085000 +0000" air_time_end_utc="20261127102300 +0000" is_live="false" channel="TNT_CO.co">
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127035700 -0500" stop="20261127053500 -0500" air_time_start="20261127035700 -0500" air_time_end="20261127053500 -0500" start_utc="20261127085700 +0000" stop_utc="20261127103500 +0000" air_time_start_utc="20261127085700 +0000" air_time_end_utc="20261127103500 +0000" is_live="false" channel="TNT_PAN.co">
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127040400 -0400" stop="20261127053900 -0400" air_time_start="20261127040400 -0400" air_time_end="20261127053900 -0400" start_utc="20261127080400 +0000" stop_utc="20261127093900 +0000" air_time_start_utc="20261127080400 +0000" air_time_end_utc="20261127093900 +0000" is_live="false" channel="TNT_CL.cl">
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127052300 -0500" stop="20261127060000 -0500" air_time_start="20261127052300 -0500" air_time_end="20261127060000 -0500" start_utc="20261127102300 +0000" stop_utc="20261127110000 +0000" air_time_start_utc="20261127102300 +0000" air_time_end_utc="20261127110000 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="es">Entretenimiento</category>
-    <episode-num system="xmltv_ns">.20.</episode-num>
   </programme>
   <programme start="20261127052500 -0600" stop="20261127054000 -0600" air_time_start="20261127052500 -0600" air_time_end="20261127054000 -0600" start_utc="20261127112500 +0000" stop_utc="20261127114000 +0000" air_time_start_utc="20261127112500 +0000" air_time_end_utc="20261127114000 +0000" is_live="false" channel="TNT_MX.mx">
     <title lang="es">HOLLYWOOD ONE ON ONE</title>
@@ -62,46 +28,11 @@
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.60.</episode-num>
   </programme>
-  <programme start="20261127053500 -0500" stop="20261127054900 -0500" air_time_start="20261127053500 -0500" air_time_end="20261127054900 -0500" start_utc="20261127103500 +0000" stop_utc="20261127104900 +0000" air_time_start_utc="20261127103500 +0000" air_time_end_utc="20261127104900 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.43.</episode-num>
-  </programme>
-  <programme start="20261127053900 -0400" stop="20261127054900 -0400" air_time_start="20261127053900 -0400" air_time_end="20261127054900 -0400" start_utc="20261127093900 +0000" stop_utc="20261127094900 +0000" air_time_start_utc="20261127093900 +0000" air_time_end_utc="20261127094900 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.53.</episode-num>
-  </programme>
   <programme start="20261127054000 -0600" stop="20261127055100 -0600" air_time_start="20261127054000 -0600" air_time_end="20261127055100 -0600" start_utc="20261127114000 +0000" stop_utc="20261127115100 +0000" air_time_start_utc="20261127114000 +0000" air_time_end_utc="20261127115100 +0000" is_live="false" channel="TNT_MX.mx">
     <title lang="es">HOLLYWOOD ONE ON ONE</title>
     <category lang="es">Entrevistas</category>
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.61.</episode-num>
-  </programme>
-  <programme start="20261127054900 -0400" stop="20261127060000 -0400" air_time_start="20261127054900 -0400" air_time_end="20261127060000 -0400" start_utc="20261127094900 +0000" stop_utc="20261127100000 +0000" air_time_start_utc="20261127094900 +0000" air_time_end_utc="20261127100000 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.49.</episode-num>
-  </programme>
-  <programme start="20261127054900 -0500" stop="20261127060000 -0500" air_time_start="20261127054900 -0500" air_time_end="20261127060000 -0500" start_utc="20261127104900 +0000" stop_utc="20261127110000 +0000" air_time_start_utc="20261127104900 +0000" air_time_end_utc="20261127110000 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.44.</episode-num>
-  </programme>
-  <programme start="20261127055000 -0300" stop="20261127060000 -0300" air_time_start="20261127055000 -0300" air_time_end="20261127060000 -0300" start_utc="20261127085000 +0000" stop_utc="20261127090000 +0000" air_time_start_utc="20261127085000 +0000" air_time_end_utc="20261127090000 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
-    <category lang="pt">Talk Show</category>
-    <category lang="pt">Notícias De Entretenimento</category>
-    <episode-num system="xmltv_ns">.47.</episode-num>
-  </programme>
-  <programme start="20261127055000 -0300" stop="20261127055300 -0300" air_time_start="20261127055000 -0300" air_time_end="20261127055300 -0300" start_utc="20261127085000 +0000" stop_utc="20261127085300 +0000" air_time_start_utc="20261127085000 +0000" air_time_end_utc="20261127085300 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.118.</episode-num>
   </programme>
   <programme start="20261127055100 -0600" stop="20261127060000 -0600" air_time_start="20261127055100 -0600" air_time_end="20261127060000 -0600" start_utc="20261127115100 +0000" stop_utc="20261127120000 +0000" air_time_start_utc="20261127115100 +0000" air_time_end_utc="20261127120000 +0000" is_live="false" channel="TNT_MX.mx">
     <title lang="es">HOLLYWOOD ONE ON ONE</title>
@@ -109,55 +40,17 @@
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.47.</episode-num>
   </programme>
-  <programme start="20261127055300 -0300" stop="20261127055400 -0300" air_time_start="20261127055300 -0300" air_time_end="20261127055400 -0300" start_utc="20261127085300 +0000" stop_utc="20261127085400 +0000" air_time_start_utc="20261127085300 +0000" air_time_end_utc="20261127085400 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.119.</episode-num>
-  </programme>
-  <programme start="20261127055400 -0300" stop="20261127060000 -0300" air_time_start="20261127055400 -0300" air_time_end="20261127060000 -0300" start_utc="20261127085400 +0000" stop_utc="20261127090000 +0000" air_time_start_utc="20261127085400 +0000" air_time_end_utc="20261127090000 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.120.</episode-num>
-  </programme>
-  <programme start="20261127060000 -0300" stop="20261127063400 -0300" air_time_start="20261127060000 -0300" air_time_end="20261127063400 -0300" start_utc="20261127090000 +0000" stop_utc="20261127093400 +0000" air_time_start_utc="20261127090000 +0000" air_time_end_utc="20261127093400 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="pt">Variedades</category>
-    <episode-num system="xmltv_ns">.18.</episode-num>
-  </programme>
-  <programme start="20261127060000 -0300" stop="20261127060900 -0300" air_time_start="20261127060000 -0300" air_time_end="20261127060900 -0300" start_utc="20261127090000 +0000" stop_utc="20261127090900 +0000" air_time_start_utc="20261127090000 +0000" air_time_end_utc="20261127090900 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.59.</episode-num>
-  </programme>
-  <programme start="20261127060000 -0400" stop="20261127060900 -0400" air_time_start="20261127060000 -0400" air_time_end="20261127060900 -0400" start_utc="20261127100000 +0000" stop_utc="20261127100900 +0000" air_time_start_utc="20261127100000 +0000" air_time_end_utc="20261127100900 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.59.</episode-num>
-  </programme>
   <programme start="20261127060000 -0500" stop="20261127063800 -0500" air_time_start="20261127060000 -0500" air_time_end="20261127063800 -0500" start_utc="20261127110000 +0000" stop_utc="20261127113800 +0000" air_time_start_utc="20261127110000 +0000" air_time_end_utc="20261127113800 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
     <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
     <category lang="es">Entretenimiento</category>
     <episode-num system="xmltv_ns">.20.</episode-num>
   </programme>
-  <programme start="20261127060000 -0500" stop="20261127060700 -0500" air_time_start="20261127060000 -0500" air_time_end="20261127060700 -0500" start_utc="20261127110000 +0000" stop_utc="20261127110700 +0000" air_time_start_utc="20261127110000 +0000" air_time_end_utc="20261127110700 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.103.</episode-num>
-  </programme>
   <programme start="20261127060000 -0600" stop="20261127064100 -0600" air_time_start="20261127060000 -0600" air_time_end="20261127064100 -0600" start_utc="20261127120000 +0000" stop_utc="20261127124100 +0000" air_time_start_utc="20261127120000 +0000" air_time_end_utc="20261127124100 +0000" is_live="false" channel="TNT_MX.mx">
     <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
     <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
     <category lang="es">Entretenimiento</category>
     <episode-num system="xmltv_ns">.20.</episode-num>
-  </programme>
-  <programme start="20261127060700 -0500" stop="20261127061400 -0500" air_time_start="20261127060700 -0500" air_time_end="20261127061400 -0500" start_utc="20261127110700 +0000" stop_utc="20261127111400 +0000" air_time_start_utc="20261127110700 +0000" air_time_end_utc="20261127111400 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.105.</episode-num>
   </programme>
   <programme start="20261127060900 -0300" stop="20261127082100 -0300" air_time_start="20261127060900 -0300" air_time_end="20261127082100 -0300" start_utc="20261127090900 +0000" stop_utc="20261127112100 +0000" air_time_start_utc="20261127090900 +0000" air_time_end_utc="20261127112100 +0000" is_live="false" channel="TNT_AR.ar">
     <title lang="es">EL HIJO DE LA NOVIA</title>
@@ -166,21 +59,10 @@
     <category lang="es">Comedia</category>
     <category lang="es">Drama</category>
   </programme>
-  <programme start="20261127060900 -0400" stop="20261127062000 -0400" air_time_start="20261127060900 -0400" air_time_end="20261127062000 -0400" start_utc="20261127100900 +0000" stop_utc="20261127102000 +0000" air_time_start_utc="20261127100900 +0000" air_time_end_utc="20261127102000 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.61.</episode-num>
-  </programme>
   <programme start="20261127061400 -0500" stop="20261127062100 -0500" air_time_start="20261127061400 -0500" air_time_end="20261127062100 -0500" start_utc="20261127111400 +0000" stop_utc="20261127112100 +0000" air_time_start_utc="20261127111400 +0000" air_time_end_utc="20261127112100 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">TNT BUZZ</title>
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">14.107.</episode-num>
-  </programme>
-  <programme start="20261127062000 -0400" stop="20261127062200 -0400" air_time_start="20261127062000 -0400" air_time_end="20261127062200 -0400" start_utc="20261127102000 +0000" stop_utc="20261127102200 +0000" air_time_start_utc="20261127102000 +0000" air_time_end_utc="20261127102200 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.115.</episode-num>
   </programme>
   <programme start="20261127062100 -0500" stop="20261127062300 -0500" air_time_start="20261127062100 -0500" air_time_end="20261127062300 -0500" start_utc="20261127112100 +0000" stop_utc="20261127112300 +0000" air_time_start_utc="20261127112100 +0000" air_time_end_utc="20261127112300 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">TNT BUZZ</title>
@@ -201,12 +83,6 @@
     <category lang="es">Drama</category>
     <category lang="es">Suspenso</category>
   </programme>
-  <programme start="20261127063400 -0300" stop="20261127064700 -0300" air_time_start="20261127063400 -0300" air_time_end="20261127064700 -0300" start_utc="20261127093400 +0000" stop_utc="20261127094700 +0000" air_time_start_utc="20261127093400 +0000" air_time_end_utc="20261127094700 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
-    <category lang="pt">Talk Show</category>
-    <category lang="pt">Notícias De Entretenimento</category>
-    <episode-num system="xmltv_ns">.60.</episode-num>
-  </programme>
   <programme start="20261127063800 -0500" stop="20261127065100 -0500" air_time_start="20261127063800 -0500" air_time_end="20261127065100 -0500" start_utc="20261127113800 +0000" stop_utc="20261127115100 +0000" air_time_start_utc="20261127113800 +0000" air_time_end_utc="20261127115100 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">HOLLYWOOD ONE ON ONE</title>
     <category lang="es">Entrevistas</category>
@@ -218,11 +94,6 @@
     <category lang="es">Entrevistas</category>
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.51.</episode-num>
-  </programme>
-  <programme start="20261127064700 -0300" stop="20261127065000 -0300" air_time_start="20261127064700 -0300" air_time_end="20261127065000 -0300" start_utc="20261127094700 +0000" stop_utc="20261127095000 +0000" air_time_start_utc="20261127094700 +0000" air_time_end_utc="20261127095000 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">TNT BUZZ</title>
-    <category lang="pt">Animación</category>
-    <episode-num system="xmltv_ns">14.100.</episode-num>
   </programme>
   <programme start="20261127065000 -0300" stop="20261127083500 -0300" air_time_start="20261127065000 -0300" air_time_end="20261127083500 -0300" start_utc="20261127095000 +0000" stop_utc="20261127113500 +0000" air_time_start_utc="20261127095000 +0000" air_time_end_utc="20261127113500 +0000" is_live="false" channel="TNT_BR.br">
     <title lang="pt">SEM LIMITES</title>

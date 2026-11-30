@@ -6,178 +6,6 @@
   <channel id="CNLA_BR.br">
     <display-name>Cartoon Network Brasil</display-name>
   </channel>
-  <programme start="20261127034000 -0500" stop="20261127035200 -0500" air_time_start="20261127034000 -0500" air_time_end="20261127035200 -0500" start_utc="20261127084000 +0000" stop_utc="20261127085200 +0000" air_time_start_utc="20261127084000 +0000" air_time_end_utc="20261127085200 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">STEVEN UNIVERSE</title>
-    <sub-title lang="es">SOLOS EN EL MAR</sub-title>
-    <sub-title lang="en">ALONE AT SEA</sub-title>
-    <desc lang="es">Steven y Greg salen de viaje en bote al mar y terminan en aguas peligrosas.</desc>
-    <date>2015</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Musical</category>
-    <episode-num system="xmltv_ns">2.93.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/c0RJxD2wWmiXPvPGgRWxgmfBVTw.jpg" />
-  </programme>
-  <programme start="20261127035200 -0500" stop="20261127040300 -0500" air_time_start="20261127035200 -0500" air_time_end="20261127040300 -0500" start_utc="20261127085200 +0000" stop_utc="20261127090300 +0000" air_time_start_utc="20261127085200 +0000" air_time_end_utc="20261127090300 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">STEVEN UNIVERSE</title>
-    <sub-title lang="es">FAMILIAR</sub-title>
-    <desc lang="es">Con tantos cambios en su vida, Steven intenta encontrar su lugar en el mundo.</desc>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Musical</category>
-    <episode-num system="xmltv_ns">4.154.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9E94E0HOgDVQVvKfr91SKWftCsr.jpg" />
-  </programme>
-  <programme start="20261127040300 -0500" stop="20261127042700 -0500" air_time_start="20261127040300 -0500" air_time_end="20261127042700 -0500" start_utc="20261127090300 +0000" stop_utc="20261127092700 +0000" air_time_start_utc="20261127090300 +0000" air_time_end_utc="20261127092700 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El mundo de craig</title>
-    <sub-title lang="es">CRAIG Y LA MESA DE NIÑOS</sub-title>
-    <sub-title lang="en">CRAIG AND THE KID'S TABLE</sub-title>
-    <desc lang="es">Llegó el Día de Acción de Gracias de la familia Williams, ¡así que es hora de reunir a la Mesa de los chicos! Pero cuando, por accidente, Bernard destruye el postre, Craig usa el poder de la Mesa de los chicos como ayuda para salvar a su hermano de un castigo asegurado.</desc>
-    <date>2019</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.69.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/1gNBnES4bejmm06TFAzfMr5Fh20.jpg" />
-  </programme>
-  <programme start="20261127042700 -0500" stop="20261127042708 -0500" air_time_start="20261127042700 -0500" air_time_end="20261127042708 -0500" start_utc="20261127092700 +0000" stop_utc="20261127092708 +0000" air_time_start_utc="20261127092700 +0000" air_time_end_utc="20261127092708 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El mundo de craig</title>
-    <sub-title lang="es">ANCIANOS DE ARROYO</sub-title>
-    <sub-title lang="en">ANCIENTS OF THE CREEK</sub-title>
-    <desc lang="es">Craig, Kelsey y JP descubren una fortaleza antigua que les perteneció a los primeros niños del bosque.</desc>
-    <date>2019</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.63.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/y736oSknEKX533aqAfnX5l3nk27.jpg" />
-  </programme>
-  <programme start="20261127043900 -0500" stop="20261127045141 -0500" air_time_start="20261127043900 -0500" air_time_end="20261127045141 -0500" start_utc="20261127093900 +0000" stop_utc="20261127095141 +0000" air_time_start_utc="20261127093900 +0000" air_time_end_utc="20261127095141 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El mundo de craig</title>
-    <sub-title lang="es">Despedidas galácticas</sub-title>
-    <sub-title lang="en">GALACTIC GOODBYES</sub-title>
-    <desc lang="es">Craig y sus dos mejores amigos, Kelsey y JP, viven una aventura tras otra en los agrestes suburbios del bosque, un paraíso de fortines en árboles y rampas para bicicletas gobernados por tribus de niños que conforman una verdadera sociedad infantil. En cada episodio, los niños se lanzan a zonas inexploradas del bosque, conocen a nuevos vecinos o se meten en problemas en su lugar favorito.</desc>
-    <date>2022</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.156.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/7Q75ynGjlEnp28sy0Q6uthmhwAS.jpg" />
-  </programme>
-  <programme start="20261127045200 -0500" stop="20261127050300 -0500" air_time_start="20261127045200 -0500" air_time_end="20261127050300 -0500" start_utc="20261127095200 +0000" stop_utc="20261127100300 +0000" air_time_start_utc="20261127095200 +0000" air_time_end_utc="20261127100300 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El mundo de craig</title>
-    <sub-title lang="es">DÍA DE TRUEQUE</sub-title>
-    <sub-title lang="en">TRADING DAY</sub-title>
-    <desc lang="es">Cuando, por accidente, Craig destruye un cargamento de chocolates poco comunes en el árbol del trueque, Kit lo hace trabajar para pagar su deuda: ¡debe ocuparse de los intercambios de Kit por todo el bosque!</desc>
-    <date>2019</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.68.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/tpLA7zt0S9l4UVJFVzofLJMmydZ.jpg" />
-  </programme>
-  <programme start="20261127050300 -0500" stop="20261127051636 -0500" air_time_start="20261127050300 -0500" air_time_end="20261127051636 -0500" start_utc="20261127100300 +0000" stop_utc="20261127101636 +0000" air_time_start_utc="20261127100300 +0000" air_time_end_utc="20261127101636 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Los Jóvenes Titanes En Acción</title>
-    <sub-title lang="es">La T es por Titanes</sub-title>
-    <sub-title lang="en">T IS FOR TITANS</sub-title>
-    <desc lang="es">Conoce a Robin, Cyborg, Starfire, Raven y Chico Bestia. Sin duda siguen siendo superhéroes que salvan el mundo, ¿pero qué sucede cuando ya terminaron de luchar contra el crimen?</desc>
-    <date>2021</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">6.323.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/eH054QyGPq8z7kw4sXGWxXgNave.jpg" />
-  </programme>
-  <programme start="20261127051700 -0500" stop="20261127052900 -0500" air_time_start="20261127051700 -0500" air_time_end="20261127052900 -0500" start_utc="20261127101700 +0000" stop_utc="20261127102900 +0000" air_time_start_utc="20261127101700 +0000" air_time_end_utc="20261127102900 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Los Jóvenes Titanes En Acción</title>
-    <sub-title lang="es">NO SEAS UN ÍCARO</sub-title>
-    <sub-title lang="en">DON'T BE AN ICARUS</sub-title>
-    <desc lang="es">Robin intenta narrar algunos mitos griegos, pero los otros Titanes cuentan sus propias versiones paródicas.</desc>
-    <date>2018</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">4.240.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/48mO6gfZ4mgZ3CspieHn62UqCnk.jpg" />
-  </programme>
-  <programme start="20261127052900 -0500" stop="20261127054000 -0500" air_time_start="20261127052900 -0500" air_time_end="20261127054000 -0500" start_utc="20261127102900 +0000" stop_utc="20261127104000 +0000" air_time_start_utc="20261127102900 +0000" air_time_end_utc="20261127104000 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Los Jóvenes Titanes En Acción</title>
-    <sub-title lang="es">PIONEROS DE OREGÓN</sub-title>
-    <sub-title lang="en">OREGON TRAIL</sub-title>
-    <desc lang="es">Los Titanes sienten el espíritu de los pioneros cuando viajan al oeste por la Senda de Oregón.</desc>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">2.145.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/cjXuXiUwCgVnZ4OikmW4fJt8i0B.jpg" />
-  </programme>
-  <programme start="20261127054000 -0500" stop="20261127054700 -0500" air_time_start="20261127054000 -0500" air_time_end="20261127054700 -0500" start_utc="20261127104000 +0000" stop_utc="20261127104700 +0000" air_time_start_utc="20261127104000 +0000" air_time_end_utc="20261127104700 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Krypto Salva el Día</title>
-    <sub-title lang="es">Coastal Catastrophe</sub-title>
-    <date>2025</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-  </programme>
-  <programme start="20261127054700 -0500" stop="20261127054701 -0500" air_time_start="20261127054700 -0500" air_time_end="20261127054701 -0500" start_utc="20261127104700 +0000" stop_utc="20261127104701 +0000" air_time_start_utc="20261127104700 +0000" air_time_end_utc="20261127104701 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Los Jóvenes Titanes En Acción</title>
-    <sub-title lang="es">HAMBURGUESA VERSUS BURRITO</sub-title>
-    <sub-title lang="en">BURGER VS. BURRITO</sub-title>
-    <desc lang="es">Cyborg y Chico Bestia discuten acerca de qué es mejor: las hamburguesas o los burritos</desc>
-    <date>2015</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.11.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hup3hRN2P6KvjDt3dLJDC2bX0TA.jpg" />
-  </programme>
-  <programme start="20261127054800 -0300" stop="20261127060000 -0300" air_time_start="20261127054800 -0300" air_time_end="20261127060000 -0300" start_utc="20261127084800 +0000" stop_utc="20261127090000 +0000" air_time_start_utc="20261127084800 +0000" air_time_end_utc="20261127090000 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <sub-title lang="pt">HAMBURGUESA VERSUS BURRITO</sub-title>
-    <sub-title lang="en">BURGER VS. BURRITO</sub-title>
-    <desc lang="pt">Ciborgue e Mutano armam uma disputa para saber o que é melhor: hambúrguer ou burrito.</desc>
-    <date>2015</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.11.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hup3hRN2P6KvjDt3dLJDC2bX0TA.jpg" />
-  </programme>
-  <programme start="20261127060000 -0300" stop="20261127061100 -0300" air_time_start="20261127060000 -0300" air_time_end="20261127061100 -0300" start_utc="20261127090000 +0000" stop_utc="20261127091100 +0000" air_time_start_utc="20261127090000 +0000" air_time_end_utc="20261127091100 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">HIBERNACIÓN</sub-title>
-    <sub-title lang="en">HIBERNATION</sub-title>
-    <desc lang="pt">Por serem totalmente urbanos, os ursos nunca haviam ouvido falar de hibernação, até Chloe explicar para eles. Pardo, que adorou a ideia de se entupir de comida e depois cair num sono profundo, resolve mergulhar de cabeça na história. Mas ele está tão ansioso para hibernar que... não consegue pregar os olhos</desc>
-    <date>2015</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.23.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dcKYXTmZL3zTwNbLWuhE44h6qLy.jpg" />
-  </programme>
-  <programme start="20261127060000 -0500" stop="20261127061200 -0500" air_time_start="20261127060000 -0500" air_time_end="20261127061200 -0500" start_utc="20261127110000 +0000" stop_utc="20261127111200 +0000" air_time_start_utc="20261127110000 +0000" air_time_end_utc="20261127111200 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">LA ENTROMETIDA</sub-title>
-    <sub-title lang="en">THE MEDDLER</sub-title>
-    <desc lang="es">Gumball se avergüenza cuando su Mamá va a la escuela para pasar "tiempo de calidad" con él.</desc>
-    <date>2011</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.15.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/25DpGrcYb1y6ANZ2PQoWTHWGCkU.jpg" />
-  </programme>
-  <programme start="20261127061100 -0300" stop="20261127062300 -0300" air_time_start="20261127061100 -0300" air_time_end="20261127062300 -0300" start_utc="20261127091100 +0000" stop_utc="20261127092300 +0000" air_time_start_utc="20261127091100 +0000" air_time_end_utc="20261127092300 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">LAGO PRIVADO</sub-title>
-    <sub-title lang="en">PRIVATE LAKE</sub-title>
-    <desc lang="pt">Quando o lago local fica repleto de turistas, os ursos vão se divertir no lago particular de Charlie.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.73.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ypM8rmxZ5QC8yDr5sKRjC9bTH5O.jpg" />
-  </programme>
   <programme start="20261127061200 -0500" stop="20261127062455 -0500" air_time_start="20261127061200 -0500" air_time_end="20261127062455 -0500" start_utc="20261127111200 +0000" stop_utc="20261127112455 +0000" air_time_start_utc="20261127111200 +0000" air_time_end_utc="20261127112455 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El increíble mundo de gumball</title>
     <sub-title lang="es">LA CONSOLA</sub-title>
@@ -189,17 +17,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">4.114.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/5oCmkYuxXT85vLaScNtkxcEHXRL.jpg" />
-  </programme>
-  <programme start="20261127062300 -0300" stop="20261127062455 -0300" air_time_start="20261127062300 -0300" air_time_end="20261127062455 -0300" start_utc="20261127092300 +0000" stop_utc="20261127092455 +0000" air_time_start_utc="20261127092300 +0000" air_time_end_utc="20261127092455 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">RALPH</sub-title>
-    <desc lang="pt">Charlie conhece uma criatura igual a ele chamada Ralph. Charlie adora seu novo amigo, já os ursos acham que Ralph não tem as melhores intenções.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.53.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/hvI25mbtD9yHpQDo0yzoig4b2Nm.jpg" />
   </programme>
   <programme start="20261127062600 -0500" stop="20261127063800 -0500" air_time_start="20261127062600 -0500" air_time_end="20261127063800 -0500" start_utc="20261127112600 +0000" stop_utc="20261127113800 +0000" air_time_start_utc="20261127112600 +0000" air_time_end_utc="20261127113800 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El increíble mundo de gumball</title>
@@ -213,18 +30,6 @@
     <episode-num system="xmltv_ns">0.16.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/cULTT2sQrYfM5vWu5cA0EAg9qmZ.jpg" />
   </programme>
-  <programme start="20261127063500 -0300" stop="20261127064700 -0300" air_time_start="20261127063500 -0300" air_time_end="20261127064700 -0300" start_utc="20261127093500 +0000" stop_utc="20261127094700 +0000" air_time_start_utc="20261127093500 +0000" air_time_end_utc="20261127094700 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">VIAJE CON OSOS</sub-title>
-    <sub-title lang="en">BEAR LIFT</sub-title>
-    <desc lang="pt">Para ajudar a arrecadar dinheiro e salvar a loja de Darrell, os ursos usam seu empilhamento como táxi num aplicativo para celular.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.91.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ua5WooXzxkc3Xe1noiQrnThE7Kd.jpg" />
-  </programme>
   <programme start="20261127063800 -0500" stop="20261127065115 -0500" air_time_start="20261127063800 -0500" air_time_end="20261127065115 -0500" start_utc="20261127113800 +0000" stop_utc="20261127115115 +0000" air_time_start_utc="20261127113800 +0000" air_time_end_utc="20261127115115 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El increíble mundo de gumball</title>
     <sub-title lang="es">EL JUEGO</sub-title>
@@ -236,18 +41,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">1.32.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/7FiITQlfa9ZMEIGl03fR1HQYDUK.jpg" />
-  </programme>
-  <programme start="20261127064700 -0300" stop="20261127065115 -0300" air_time_start="20261127064700 -0300" air_time_end="20261127065115 -0300" start_utc="20261127094700 +0000" stop_utc="20261127095115 +0000" air_time_start_utc="20261127094700 +0000" air_time_end_utc="20261127095115 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">LECCIONES DE BAILE</sub-title>
-    <sub-title lang="en">DANCE LESSONS</sub-title>
-    <desc lang="pt">Panda se oferece para ser o parceiro de Lucy numa competição de dança. Mas ele não tem coragem de dizer a ela que ela é uma péssima dançarina.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.81.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dI8Dq8ADQJS8ZJq5jIylbWefHNI.jpg" />
   </programme>
   <programme start="20261127065200 -0500" stop="20261127070400 -0500" air_time_start="20261127065200 -0500" air_time_end="20261127070400 -0500" start_utc="20261127115200 +0000" stop_utc="20261127120400 +0000" air_time_start_utc="20261127115200 +0000" air_time_end_utc="20261127120400 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El increíble mundo de gumball</title>
@@ -261,16 +54,6 @@
     <episode-num system="xmltv_ns">5.155.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/ijonDJTBvUH1Z31o0CBFnu4ghKQ.jpg" />
   </programme>
-  <programme start="20261127065800 -0300" stop="20261127070900 -0300" air_time_start="20261127065800 -0300" air_time_end="20261127070900 -0300" start_utc="20261127095800 +0000" stop_utc="20261127100900 +0000" air_time_start_utc="20261127095800 +0000" air_time_end_utc="20261127100900 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">IRMÃO DO JOREL</title>
-    <sub-title lang="pt">FÚRIA E PODER SOBRE RODAS</sub-title>
-    <desc lang="pt">O Irmão do Jorel mergulha com tudo na pré-adolescência! Depois de enfrentar os primeiros obstáculos da vida, nosso querido Irmão do Jorel agora é um peixinho fora d'água sedento por novas amizades e aventuras.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Fantasia</category>
-    <episode-num system="xmltv_ns">0.119.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/r2MSVx5Yo30er55phiSBMw9LznJ.jpg" />
-  </programme>
   <programme start="20261127070400 -0500" stop="20261127071755 -0500" air_time_start="20261127070400 -0500" air_time_end="20261127071755 -0500" start_utc="20261127120400 +0000" stop_utc="20261127121755 +0000" air_time_start_utc="20261127120400 +0000" air_time_end_utc="20261127121755 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Los Jóvenes Titanes En Acción</title>
     <sub-title lang="es">Megalodon Jackson</sub-title>
@@ -280,16 +63,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">8.499.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/pzg95josUXGsMMdHIJCEO3W0uuB.jpg" />
-  </programme>
-  <programme start="20261127070900 -0300" stop="20261127071755 -0300" air_time_start="20261127070900 -0300" air_time_end="20261127071755 -0300" start_utc="20261127100900 +0000" stop_utc="20261127101755 +0000" air_time_start_utc="20261127100900 +0000" air_time_end_utc="20261127101755 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">IRMÃO DO JOREL</title>
-    <sub-title lang="pt">OS INCRÍVEIS LATEENAGERS</sub-title>
-    <desc lang="pt">O Irmão do Jorel mergulha com tudo na pré-adolescência! Depois de enfrentar os primeiros obstáculos da vida, nosso querido Irmão do Jorel agora é um peixinho fora d'água sedento por novas amizades e aventuras.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Fantasia</category>
-    <episode-num system="xmltv_ns">0.120.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/3WcRkR0ZWstaf4HC0YOHEIsKskT.jpg" />
   </programme>
   <programme start="20261127071900 -0500" stop="20261127072900 -0500" air_time_start="20261127071900 -0500" air_time_end="20261127072900 -0500" start_utc="20261127121900 +0000" stop_utc="20261127122900 +0000" air_time_start_utc="20261127121900 +0000" air_time_end_utc="20261127122900 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Los Jóvenes Titanes En Acción</title>
@@ -301,16 +74,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">8.521.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/uB5Aq0HSjKHAUUkEFZl0sXkTDdR.jpg" />
-  </programme>
-  <programme start="20261127072100 -0300" stop="20261127073200 -0300" air_time_start="20261127072100 -0300" air_time_end="20261127073200 -0300" start_utc="20261127102100 +0000" stop_utc="20261127103200 +0000" air_time_start_utc="20261127102100 +0000" air_time_end_utc="20261127103200 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">IRMÃO DO JOREL</title>
-    <sub-title lang="pt">OS CAÇADORES DA FIGURINHA PERDIDA</sub-title>
-    <desc lang="pt">O Irmão do Jorel mergulha com tudo na pré-adolescência! Depois de enfrentar os primeiros obstáculos da vida, nosso querido Irmão do Jorel agora é um peixinho fora d'água sedento por novas amizades e aventuras.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Fantasia</category>
-    <episode-num system="xmltv_ns">0.121.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/rmz0dXbD0rztyUMt1MSoCe1Vv72.jpg" />
   </programme>
   <programme start="20261127072900 -0500" stop="20261127075400 -0500" air_time_start="20261127072900 -0500" air_time_end="20261127075400 -0500" start_utc="20261127122900 +0000" stop_utc="20261127125400 +0000" air_time_start_utc="20261127122900 +0000" air_time_end_utc="20261127125400 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Escandalositos</title>
@@ -324,35 +87,6 @@
     <category lang="es">Familiar</category>
     <icon src="https://media.themoviedb.org/t/p/w500/zGc6cEVaoCJAZVUPU7SMRnNiVmn.jpg" />
   </programme>
-  <programme start="20261127073200 -0300" stop="20261127074300 -0300" air_time_start="20261127073200 -0300" air_time_end="20261127074300 -0300" start_utc="20261127103200 +0000" stop_utc="20261127104300 +0000" air_time_start_utc="20261127103200 +0000" air_time_end_utc="20261127104300 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">IRMÃO DO JOREL</title>
-    <sub-title lang="pt">O PEQUENE MESTRE DO GIGITSU</sub-title>
-    <desc lang="pt">O Irmão do Jorel mergulha com tudo na pré-adolescência! Depois de enfrentar os primeiros obstáculos da vida, nosso querido Irmão do Jorel agora é um peixinho fora d'água sedento por novas amizades e aventuras.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Fantasia</category>
-    <episode-num system="xmltv_ns">0.122.</episode-num>
-  </programme>
-  <programme start="20261127074300 -0300" stop="20261127075400 -0300" air_time_start="20261127074300 -0300" air_time_end="20261127075400 -0300" start_utc="20261127104300 +0000" stop_utc="20261127105400 +0000" air_time_start_utc="20261127104300 +0000" air_time_end_utc="20261127105400 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">IRMÃO DO JOREL</title>
-    <sub-title lang="pt">A LENDA DA MULHER DE ALGODÃO</sub-title>
-    <desc lang="pt">O Irmão do Jorel mergulha com tudo na pré-adolescência! Depois de enfrentar os primeiros obstáculos da vida, nosso querido Irmão do Jorel agora é um peixinho fora d'água sedento por novas amizades e aventuras.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Fantasia</category>
-    <episode-num system="xmltv_ns">0.123.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/vgDTaZkP1wgW2BntOUmr8DDHaK6.jpg" />
-  </programme>
-  <programme start="20261127075500 -0300" stop="20261127080500 -0300" air_time_start="20261127075500 -0300" air_time_end="20261127080500 -0300" start_utc="20261127105500 +0000" stop_utc="20261127110500 +0000" air_time_start_utc="20261127105500 +0000" air_time_end_utc="20261127110500 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">IRMÃO DO JOREL</title>
-    <sub-title lang="pt">FAMÍLIA À DERIVA</sub-title>
-    <desc lang="pt">O Irmão do Jorel mergulha com tudo na pré-adolescência! Depois de enfrentar os primeiros obstáculos da vida, nosso querido Irmão do Jorel agora é um peixinho fora d'água sedento por novas amizades e aventuras.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Fantasia</category>
-    <episode-num system="xmltv_ns">0.124.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/wXcbxLEEtqtOByGynMmOAfnIT9O.jpg" />
-  </programme>
   <programme start="20261127075500 -0500" stop="20261127080600 -0500" air_time_start="20261127075500 -0500" air_time_end="20261127080600 -0500" start_utc="20261127125500 +0000" stop_utc="20261127130600 +0000" air_time_start_utc="20261127125500 +0000" air_time_end_utc="20261127130600 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Escandalositos</title>
     <sub-title lang="es">Regreso al Mar</sub-title>
@@ -365,13 +99,6 @@
     <category lang="es">Familiar</category>
     <episode-num system="xmltv_ns">1.55.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/mhoV00tb1yow8xVlOY97pDUuHgF.jpg" />
-  </programme>
-  <programme start="20261127080500 -0300" stop="20261127081000 -0300" air_time_start="20261127080500 -0300" air_time_end="20261127081000 -0300" start_utc="20261127110500 +0000" stop_utc="20261127111000 +0000" air_time_start_utc="20261127110500 +0000" air_time_end_utc="20261127111000 +0000" is_live="false" channel="CNLA_BR.br">
-    <sub-title lang="pt">Tails of Puppy Past</sub-title>
-    <date>2026</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.2.</episode-num>
   </programme>
   <programme start="20261127080600 -0500" stop="20261127081100 -0500" air_time_start="20261127080600 -0500" air_time_end="20261127081100 -0500" start_utc="20261127130600 +0000" stop_utc="20261127131100 +0000" air_time_start_utc="20261127130600 +0000" air_time_end_utc="20261127131100 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Krypto Salva el Día</title>
