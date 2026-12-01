@@ -18,390 +18,6 @@
   <channel id="TNT_CL.cl">
     <display-name>TNT Chile</display-name>
   </channel>
-  <programme start="20261127034900 -0600" stop="20261127052500 -0600" air_time_start="20261127034900 -0600" air_time_end="20261127052500 -0600" start_utc="20261127094900 +0000" stop_utc="20261127112500 +0000" air_time_start_utc="20261127094900 +0000" air_time_end_utc="20261127112500 +0000" is_live="false" channel="TNT_MX.mx">
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127052500 -0600" stop="20261127054000 -0600" air_time_start="20261127052500 -0600" air_time_end="20261127054000 -0600" start_utc="20261127112500 +0000" stop_utc="20261127114000 +0000" air_time_start_utc="20261127112500 +0000" air_time_end_utc="20261127114000 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.60.</episode-num>
-  </programme>
-  <programme start="20261127054000 -0600" stop="20261127055100 -0600" air_time_start="20261127054000 -0600" air_time_end="20261127055100 -0600" start_utc="20261127114000 +0000" stop_utc="20261127115100 +0000" air_time_start_utc="20261127114000 +0000" air_time_end_utc="20261127115100 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.61.</episode-num>
-  </programme>
-  <programme start="20261127055100 -0600" stop="20261127060000 -0600" air_time_start="20261127055100 -0600" air_time_end="20261127060000 -0600" start_utc="20261127115100 +0000" stop_utc="20261127120000 +0000" air_time_start_utc="20261127115100 +0000" air_time_end_utc="20261127120000 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.47.</episode-num>
-  </programme>
-  <programme start="20261127060000 -0500" stop="20261127063800 -0500" air_time_start="20261127060000 -0500" air_time_end="20261127063800 -0500" start_utc="20261127110000 +0000" stop_utc="20261127113800 +0000" air_time_start_utc="20261127110000 +0000" air_time_end_utc="20261127113800 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="es">Entretenimiento</category>
-    <episode-num system="xmltv_ns">.20.</episode-num>
-  </programme>
-  <programme start="20261127060000 -0600" stop="20261127064100 -0600" air_time_start="20261127060000 -0600" air_time_end="20261127064100 -0600" start_utc="20261127120000 +0000" stop_utc="20261127124100 +0000" air_time_start_utc="20261127120000 +0000" air_time_end_utc="20261127124100 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="es">Entretenimiento</category>
-    <episode-num system="xmltv_ns">.20.</episode-num>
-  </programme>
-  <programme start="20261127060900 -0300" stop="20261127082100 -0300" air_time_start="20261127060900 -0300" air_time_end="20261127082100 -0300" start_utc="20261127090900 +0000" stop_utc="20261127112100 +0000" air_time_start_utc="20261127090900 +0000" air_time_end_utc="20261127112100 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">EL HIJO DE LA NOVIA</title>
-    <sub-title lang="es">SON OF THE BRIDE</sub-title>
-    <desc lang="es">A sus 42 años, Rafael Belvedere atraviesa una crisis. Vive a la sombra de su padre, se siente culpable por visitar raramente a su anciana madre, su ex esposa dice que no pasa suficiente tiempo con su hija y aún no se ha comprometido con su novia. En su punto más bajo, un pequeño infarto lo reúne con Juan Carlos, un amigo de la infancia, que ayuda a Rafael a reconstruir su pasado.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Drama</category>
-  </programme>
-  <programme start="20261127061400 -0500" stop="20261127062100 -0500" air_time_start="20261127061400 -0500" air_time_end="20261127062100 -0500" start_utc="20261127111400 +0000" stop_utc="20261127112100 +0000" air_time_start_utc="20261127111400 +0000" air_time_end_utc="20261127112100 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.107.</episode-num>
-  </programme>
-  <programme start="20261127062100 -0500" stop="20261127062300 -0500" air_time_start="20261127062100 -0500" air_time_end="20261127062300 -0500" start_utc="20261127112100 +0000" stop_utc="20261127112300 +0000" air_time_start_utc="20261127112100 +0000" air_time_end_utc="20261127112300 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.109.</episode-num>
-  </programme>
-  <programme start="20261127062200 -0400" stop="20261127083200 -0400" air_time_start="20261127062200 -0400" air_time_end="20261127083200 -0400" start_utc="20261127102200 +0000" stop_utc="20261127123200 +0000" air_time_start_utc="20261127102200 +0000" air_time_end_utc="20261127123200 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">S.W.A.T.: UNIDAD ESPECIAL</title>
-    <desc lang="es">Durante un robo a un banco que intentan detener, Jim Street y Brian Gamble, oficiales del equipo S.W.A.T. del Departamento de Policía de Los Ángeles, toman la decisión de dispararle a un rehén. Si bien la operación es exitosa, ambos son suspendidos del equipo, y Gamble renuncia a la policía. Varios meses después, el sargento Dan 'Hondo' Harrelson debe armar otro equipo S.W.A.T. y lo incluye a Street, quien hasta ese momento estaba dedicándose a cuidar las armas y el equipamiento. La primera misión del nuevo equipo será escoltar a Alex Montel, un criminal francés, a una prisión federal.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Policial</category>
-  </programme>
-  <programme start="20261127062300 -0500" stop="20261127082200 -0500" air_time_start="20261127062300 -0500" air_time_end="20261127082200 -0500" start_utc="20261127112300 +0000" stop_utc="20261127132200 +0000" air_time_start_utc="20261127112300 +0000" air_time_end_utc="20261127132200 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">LEGADO DE MENTIRAS (2020)</title>
-    <sub-title lang="es">LEGACY OF LIES (2020)</sub-title>
-    <desc lang="es">Martin Baxter, un ex-agente del MI6, regresa al mundo del espionaje dentro de las altas esferas. Allí descubre una impactante verdad sobre ciertas operaciones realizadas por servicios secretos desconocidos.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127063800 -0500" stop="20261127065100 -0500" air_time_start="20261127063800 -0500" air_time_end="20261127065100 -0500" start_utc="20261127113800 +0000" stop_utc="20261127115100 +0000" air_time_start_utc="20261127113800 +0000" air_time_end_utc="20261127115100 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.57.</episode-num>
-  </programme>
-  <programme start="20261127064100 -0600" stop="20261127065500 -0600" air_time_start="20261127064100 -0600" air_time_end="20261127065500 -0600" start_utc="20261127124100 +0000" stop_utc="20261127125500 +0000" air_time_start_utc="20261127124100 +0000" air_time_end_utc="20261127125500 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.51.</episode-num>
-  </programme>
-  <programme start="20261127065000 -0300" stop="20261127083500 -0300" air_time_start="20261127065000 -0300" air_time_end="20261127083500 -0300" start_utc="20261127095000 +0000" stop_utc="20261127113500 +0000" air_time_start_utc="20261127095000 +0000" air_time_end_utc="20261127113500 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">SEM LIMITES</title>
-    <sub-title lang="pt">Limitless</sub-title>
-    <desc lang="pt">O escritor Eddie Morra vive em Nova Iorque e, recentemente, termina o seu relacionamento com Lindy, além de não conseguir cumprir o prazo para entregar o seu novo livro. Um dia ele reencontra o ex-cunhado Vernon Gant, que lhe oferece uma nova droga capaz de melhorar a capacidade cerebral. O efeito do remédio revolucionário é imediato, tanto que Eddie começa a se lembrar de tudo o que leu, ouviu e viu na vida. Desde então, ele consegue aprender novos idiomas, realizar cálculos complicados e escrever muito rápido, só que para isso precisa tomar o medicamento todos os dias. Seu alto desempenho chama atenção do empresário Carl Van Loon, que decide contar com a sua ajuda para fechar um dos maiores negócios de toda a história.</desc>
-    <category lang="pt">Ficção Científica</category>
-    <category lang="pt">Suspense</category>
-  </programme>
-  <programme start="20261127065100 -0500" stop="20261127065300 -0500" air_time_start="20261127065100 -0500" air_time_end="20261127065300 -0500" start_utc="20261127115100 +0000" stop_utc="20261127115300 +0000" air_time_start_utc="20261127115100 +0000" air_time_end_utc="20261127115300 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.101.</episode-num>
-  </programme>
-  <programme start="20261127065300 -0500" stop="20261127071700 -0500" air_time_start="20261127065300 -0500" air_time_end="20261127071700 -0500" start_utc="20261127115300 +0000" stop_utc="20261127121700 +0000" air_time_start_utc="20261127115300 +0000" air_time_end_utc="20261127121700 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">YO SOY BETTY LA FEA</title>
-    <desc lang="es">Beatriz Pinzón, una brillante economista, tiene el defecto de ser muy fea y está resignada a envejecer al lado de sus padres porque ha perdido toda esperanza con los hombres. Pero la fealdad no le impide a Betty soñar y, desde que empezó a trabajar en Eco Moda, imagina lo que sería vivir una historia de amor con Armando, el presidente de la compañía. Pero para él no existe como mujer, Betty es su consejera y cómplice ya que lo encubre ante su novia. No obstante, la vida le dará a Betty la oportunidad que estaba esperando y gracias a su inteligencia demostrará a todos que es una mujer digna de ser amada por cualquier hombre.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Romance</category>
-    <episode-num system="xmltv_ns">.19.</episode-num>
-  </programme>
-  <programme start="20261127065500 -0600" stop="20261127070700 -0600" air_time_start="20261127065500 -0600" air_time_end="20261127070700 -0600" start_utc="20261127125500 +0000" stop_utc="20261127130700 +0000" air_time_start_utc="20261127125500 +0000" air_time_end_utc="20261127130700 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.59.</episode-num>
-  </programme>
-  <programme start="20261127070700 -0600" stop="20261127070900 -0600" air_time_start="20261127070700 -0600" air_time_end="20261127070900 -0600" start_utc="20261127130700 +0000" stop_utc="20261127130900 +0000" air_time_start_utc="20261127130700 +0000" air_time_end_utc="20261127130900 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.127.</episode-num>
-  </programme>
-  <programme start="20261127070900 -0600" stop="20261127091200 -0600" air_time_start="20261127070900 -0600" air_time_end="20261127091200 -0600" start_utc="20261127130900 +0000" stop_utc="20261127151200 +0000" air_time_start_utc="20261127130900 +0000" air_time_end_utc="20261127151200 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">S.W.A.T.: UNIDAD ESPECIAL</title>
-    <desc lang="es">Durante un robo a un banco que intentan detener, Jim Street y Brian Gamble, oficiales del equipo S.W.A.T. del Departamento de Policía de Los Ángeles, toman la decisión de dispararle a un rehén. Si bien la operación es exitosa, ambos son suspendidos del equipo, y Gamble renuncia a la policía. Varios meses después, el sargento Dan 'Hondo' Harrelson debe armar otro equipo S.W.A.T. y lo incluye a Street, quien hasta ese momento estaba dedicándose a cuidar las armas y el equipamiento. La primera misión del nuevo equipo será escoltar a Alex Montel, un criminal francés, a una prisión federal.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Policial</category>
-  </programme>
-  <programme start="20261127071700 -0500" stop="20261127085100 -0500" air_time_start="20261127071700 -0500" air_time_end="20261127085100 -0500" start_utc="20261127121700 +0000" stop_utc="20261127135100 +0000" air_time_start_utc="20261127121700 +0000" air_time_end_utc="20261127135100 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">EL PASEO</title>
-    <sub-title lang="es">THE TRIP</sub-title>
-    <desc lang="es">Después de 11 años de trabajo continuo, Alex Peinado decide pasar unas vacaciones inolvidables junto a su familia. Así que emprende un viaje en carro rumbo a Cartagena, junto a su esposa, sus dos hijos adolescentes, su perro Káiser y hasta su insufrible suegra. Pero el viaje no es su única motivación,  Alex oculta un plan que le exige llegar a su destino puntualmente. Sin embargo el recorrido se convertirá en la más increíble aventura que, aunque pondrá en riesgo su llegada a la Costa, le dará a su familia la más extraordinaria lección de vida.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127082100 -0300" stop="20261127104800 -0300" air_time_start="20261127082100 -0300" air_time_end="20261127104800 -0300" start_utc="20261127112100 +0000" stop_utc="20261127134800 +0000" air_time_start_utc="20261127112100 +0000" air_time_end_utc="20261127134800 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">EL SORPRENDENTE HOMBRE ARAÑA</title>
-    <desc lang="es">Abandonado por sus padres cuando era un niño y criado por sus tíos, Peter Parker es un adolescente marginado que quiere conquistar a su compañera de colegio, Gwen Stacy. Mientras trata de resolver el misterio de su propio pasado, Peter encuentra un maletín de su padre que lo lleva a conocer al Dr. Connors, un ex compañero de trabajo de su padre. Su búsqueda por entender la desaparición de sus padres marcará el camino que lo conduce a convertirse en el Hombre Araña y lo llevará a enfrentarse al alter ego malvado de Connors, el Lagarto.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127082200 -0500" stop="20261127110100 -0500" air_time_start="20261127082200 -0500" air_time_end="20261127110100 -0500" start_utc="20261127132200 +0000" stop_utc="20261127160100 +0000" air_time_start_utc="20261127132200 +0000" air_time_end_utc="20261127160100 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">EL SORPRENDENTE HOMBRE ARAÑA</title>
-    <desc lang="es">Abandonado por sus padres cuando era un niño y criado por sus tíos, Peter Parker es un adolescente marginado que quiere conquistar a su compañera de colegio, Gwen Stacy. Mientras trata de resolver el misterio de su propio pasado, Peter encuentra un maletín de su padre que lo lleva a conocer al Dr. Connors, un ex compañero de trabajo de su padre. Su búsqueda por entender la desaparición de sus padres marcará el camino que lo conduce a convertirse en el Hombre Araña y lo llevará a enfrentarse al alter ego malvado de Connors, el Lagarto.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127083200 -0400" stop="20261127111100 -0400" air_time_start="20261127083200 -0400" air_time_end="20261127111100 -0400" start_utc="20261127123200 +0000" stop_utc="20261127151100 +0000" air_time_start_utc="20261127123200 +0000" air_time_end_utc="20261127151100 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">EL SORPRENDENTE HOMBRE ARAÑA</title>
-    <desc lang="es">Abandonado por sus padres cuando era un niño y criado por sus tíos, Peter Parker es un adolescente marginado que quiere conquistar a su compañera de colegio, Gwen Stacy. Mientras trata de resolver el misterio de su propio pasado, Peter encuentra un maletín de su padre que lo lleva a conocer al Dr. Connors, un ex compañero de trabajo de su padre. Su búsqueda por entender la desaparición de sus padres marcará el camino que lo conduce a convertirse en el Hombre Araña y lo llevará a enfrentarse al alter ego malvado de Connors, el Lagarto.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127083500 -0300" stop="20261127105300 -0300" air_time_start="20261127083500 -0300" air_time_end="20261127105300 -0300" start_utc="20261127113500 +0000" stop_utc="20261127135300 +0000" air_time_start_utc="20261127113500 +0000" air_time_end_utc="20261127135300 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">O ESPETACULAR HOMEM-ARANHA</title>
-    <sub-title lang="pt">The Amazing Spider-Man</sub-title>
-    <desc lang="pt">Peter Parker é um rapaz tímido e estudioso, que há pouco tempo namora com a bela Gwen Stacy, sua colega de colégio. Ele vive com os tios, May e Ben, desde que foi deixado pelos pais. Certo dia, o jovem encontra uma misteriosa maleta que pertenceu a seu pai. O artefato faz com que visite o laboratório do dr. Curt Connors na Oscorp. Parker está em busca de respostas sobre o que aconteceu com os pais, só que acaba entrando em rota de colisão com o perigoso alter-ego de Connors, o vilão Lagarto.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Ficção Científica</category>
-    <category lang="pt">Fantasia</category>
-  </programme>
-  <programme start="20261127085100 -0500" stop="20261127113300 -0500" air_time_start="20261127085100 -0500" air_time_end="20261127113300 -0500" start_utc="20261127135100 +0000" stop_utc="20261127163300 +0000" air_time_start_utc="20261127135100 +0000" air_time_end_utc="20261127163300 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">EL SORPRENDENTE HOMBRE ARAÑA</title>
-    <desc lang="es">Abandonado por sus padres cuando era un niño y criado por sus tíos, Peter Parker es un adolescente marginado que quiere conquistar a su compañera de colegio, Gwen Stacy. Mientras trata de resolver el misterio de su propio pasado, Peter encuentra un maletín de su padre que lo lleva a conocer al Dr. Connors, un ex compañero de trabajo de su padre. Su búsqueda por entender la desaparición de sus padres marcará el camino que lo conduce a convertirse en el Hombre Araña y lo llevará a enfrentarse al alter ego malvado de Connors, el Lagarto.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127091200 -0600" stop="20261127113500 -0600" air_time_start="20261127091200 -0600" air_time_end="20261127113500 -0600" start_utc="20261127151200 +0000" stop_utc="20261127173500 +0000" air_time_start_utc="20261127151200 +0000" air_time_end_utc="20261127173500 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">EL SORPRENDENTE HOMBRE ARAÑA</title>
-    <desc lang="es">Abandonado por sus padres cuando era un niño y criado por sus tíos, Peter Parker es un adolescente marginado que quiere conquistar a su compañera de colegio, Gwen Stacy. Mientras trata de resolver el misterio de su propio pasado, Peter encuentra un maletín de su padre que lo lleva a conocer al Dr. Connors, un ex compañero de trabajo de su padre. Su búsqueda por entender la desaparición de sus padres marcará el camino que lo conduce a convertirse en el Hombre Araña y lo llevará a enfrentarse al alter ego malvado de Connors, el Lagarto.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127104800 -0300" stop="20261127130700 -0300" air_time_start="20261127104800 -0300" air_time_end="20261127130700 -0300" start_utc="20261127134800 +0000" stop_utc="20261127160700 +0000" air_time_start_utc="20261127134800 +0000" air_time_end_utc="20261127160700 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">BLACK ADAM</title>
-    <desc lang="es">Dwayne Johnson encarna al antihéroe de DC, Black Adam, quien hace 5000 años recibió poderes de los dioses y luego fue encarcelado por abusar de estos. Ahora, libre, Adam pretende desatar su forma única de justicia en el mundo moderno.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127105300 -0300" stop="20261127111800 -0300" air_time_start="20261127105300 -0300" air_time_end="20261127111800 -0300" start_utc="20261127135300 +0000" stop_utc="20261127141800 +0000" air_time_start_utc="20261127135300 +0000" air_time_end_utc="20261127141800 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">UM MALUCO NO PEDAÇO</title>
-    <sub-title lang="pt">O Pai do Ano</sub-title>
-    <sub-title lang="en">FATHER OF THE YEAR</sub-title>
-    <desc lang="pt">Para impressionar uma garota na faculdade, Will finge ser pai de seu priminho recém-nascido. E agora vai ter que aceitar o título de ¿pai do ano¿ na universidade.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.3.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/pi9JfWoNzwBtDVR3NGvyxceftBK.jpg" />
-  </programme>
-  <programme start="20261127110100 -0500" stop="20261127132300 -0500" air_time_start="20261127110100 -0500" air_time_end="20261127132300 -0500" start_utc="20261127160100 +0000" stop_utc="20261127182300 +0000" air_time_start_utc="20261127160100 +0000" air_time_end_utc="20261127182300 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">BLACK ADAM</title>
-    <desc lang="es">Dwayne Johnson encarna al antihéroe de DC, Black Adam, quien hace 5000 años recibió poderes de los dioses y luego fue encarcelado por abusar de estos. Ahora, libre, Adam pretende desatar su forma única de justicia en el mundo moderno.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127111100 -0400" stop="20261127133300 -0400" air_time_start="20261127111100 -0400" air_time_end="20261127133300 -0400" start_utc="20261127151100 +0000" stop_utc="20261127173300 +0000" air_time_start_utc="20261127151100 +0000" air_time_end_utc="20261127173300 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">BLACK ADAM</title>
-    <desc lang="es">Dwayne Johnson encarna al antihéroe de DC, Black Adam, quien hace 5000 años recibió poderes de los dioses y luego fue encarcelado por abusar de estos. Ahora, libre, Adam pretende desatar su forma única de justicia en el mundo moderno.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127111800 -0300" stop="20261127114200 -0300" air_time_start="20261127111800 -0300" air_time_end="20261127114200 -0300" start_utc="20261127141800 +0000" stop_utc="20261127144200 +0000" air_time_start_utc="20261127141800 +0000" air_time_end_utc="20261127144200 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">UM MALUCO NO PEDAÇO</title>
-    <sub-title lang="pt">É Melhor Ter Amado e Perdido...</sub-title>
-    <sub-title lang="en">IT'S BETTER TO HAVE LOVED AND LOST IT...</sub-title>
-    <desc lang="pt">Carlton conhece a bela JoAnn no campus da universidade e finalmente perde a virgindade.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.4.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/wOt8UTU9pJcXAA9jhCtRPySdqO8.jpg" />
-  </programme>
-  <programme start="20261127113300 -0500" stop="20261127134600 -0500" air_time_start="20261127113300 -0500" air_time_end="20261127134600 -0500" start_utc="20261127163300 +0000" stop_utc="20261127184600 +0000" air_time_start_utc="20261127163300 +0000" air_time_end_utc="20261127184600 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">BLACK ADAM</title>
-    <desc lang="es">Dwayne Johnson encarna al antihéroe de DC, Black Adam, quien hace 5000 años recibió poderes de los dioses y luego fue encarcelado por abusar de estos. Ahora, libre, Adam pretende desatar su forma única de justicia en el mundo moderno.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127113500 -0600" stop="20261127135000 -0600" air_time_start="20261127113500 -0600" air_time_end="20261127135000 -0600" start_utc="20261127173500 +0000" stop_utc="20261127195000 +0000" air_time_start_utc="20261127173500 +0000" air_time_end_utc="20261127195000 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">BLACK ADAM</title>
-    <desc lang="es">Dwayne Johnson encarna al antihéroe de DC, Black Adam, quien hace 5000 años recibió poderes de los dioses y luego fue encarcelado por abusar de estos. Ahora, libre, Adam pretende desatar su forma única de justicia en el mundo moderno.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-  </programme>
-  <programme start="20261127114200 -0300" stop="20261127120600 -0300" air_time_start="20261127114200 -0300" air_time_end="20261127120600 -0300" start_utc="20261127144200 +0000" stop_utc="20261127150600 +0000" air_time_start_utc="20261127144200 +0000" air_time_end_utc="20261127150600 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">UM MALUCO NO PEDAÇO</title>
-    <sub-title lang="pt">Will no Banco dos Réus</sub-title>
-    <sub-title lang="en">WILL GOES A COURTIN'</sub-title>
-    <desc lang="pt">Will se recusa a pagar o aluguel a Philip se ele não consertar o ar condicionado e o caso vai parar na justiça.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/5N4rpRufYI9qztYfRarGiKQMDfS.jpg" />
-  </programme>
-  <programme start="20261127120600 -0300" stop="20261127123000 -0300" air_time_start="20261127120600 -0300" air_time_end="20261127123000 -0300" start_utc="20261127150600 +0000" stop_utc="20261127153000 +0000" air_time_start_utc="20261127150600 +0000" air_time_end_utc="20261127153000 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">UM MALUCO NO PEDAÇO</title>
-    <sub-title lang="pt">Que Praga</sub-title>
-    <sub-title lang="en">HEX AND THE SINGLE GUY</sub-title>
-    <desc lang="pt">A família Banks participa de uma sessão espírita para que Hilary se comunique com seu ex-noivo falecido. O ceticismo de Will irrita o médium, que joga uma praga na família para que todos tenham muito azar.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/gH54DD9rkgYR3AhaESmj0wNguup.jpg" />
-  </programme>
-  <programme start="20261127123000 -0300" stop="20261127125300 -0300" air_time_start="20261127123000 -0300" air_time_end="20261127125300 -0300" start_utc="20261127153000 +0000" stop_utc="20261127155300 +0000" air_time_start_utc="20261127153000 +0000" air_time_end_utc="20261127155300 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
-    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
-    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
-    <desc lang="pt">Chris concorda em guardar um pouco de maconha para um criminoso em fuga, mas tem dificuldade de encontrar um esconderijo apropriado que não traga problemas. Vanessa insiste para que Rochelle aprenda a mexer no novo sistema de computadores do salão de beleza.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.15.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/2sg5BO1eZMPMQ3B2N9IDI3r1zYk.jpg" />
-  </programme>
-  <programme start="20261127125300 -0300" stop="20261127131500 -0300" air_time_start="20261127125300 -0300" air_time_end="20261127131500 -0300" start_utc="20261127155300 +0000" stop_utc="20261127161500 +0000" air_time_start_utc="20261127155300 +0000" air_time_end_utc="20261127161500 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
-    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
-    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
-    <desc lang="pt">Chris e seus colegas terão que memorizar um famoso discurso da Segunda Guerra Mundial e recitá-lo diante da turma. Sem tempo para memorizar o discurso, Chris decide ligar para a escola fazendo uma ameaça de bomba. Uma cliente roga uma praga para Rochelle depois que ela se recusa a devolver o dinheiro da mulher pelos serviços prestados no salão.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/vDoPXSIBBK3N2J79sJGtBHwyqj3.jpg" />
-  </programme>
-  <programme start="20261127130700 -0300" stop="20261127150900 -0300" air_time_start="20261127130700 -0300" air_time_end="20261127150900 -0300" start_utc="20261127160700 +0000" stop_utc="20261127180900 +0000" air_time_start_utc="20261127160700 +0000" air_time_end_utc="20261127180900 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">IGUALITA A MÍ</title>
-    <sub-title lang="es">JUST LIKE ME</sub-title>
-    <desc lang="es">Adrián Suar interpreta a Fredy, un cuarentón que lleva la arquetípica vida de un playboy: es soltero, no tiene trabajo fijo, ama la vida nocturna y siempre liga con veinteañeras en la discoteca. Pero su estilo de vida de casanova da un vuelco cuando conoce a Aylín (Florencia Bertotti), quien lo lleva a enfrentar la dura realidad no una, sino dos veces, cuando se entera de que, primero, ella es su hija, y segundo, de que está a punto de ser abuelo.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Romance</category>
-  </programme>
-  <programme start="20261127131500 -0300" stop="20261127133900 -0300" air_time_start="20261127131500 -0300" air_time_end="20261127133900 -0300" start_utc="20261127161500 +0000" stop_utc="20261127163900 +0000" air_time_start_utc="20261127161500 +0000" air_time_end_utc="20261127163900 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
-    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
-    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
-    <desc lang="pt">Chris consegue sua carteira de motorista e Rochelle e Julius permitem que ele compre um carro. Procurando seu maço de cigarros secreto, Rochelle descobre escondido um bilhete de aposta em corridas de Julius.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/d8V5Mon1jtIyc6QYgIUdckMvKgm.jpg" />
-  </programme>
-  <programme start="20261127132300 -0500" stop="20261127160900 -0500" air_time_start="20261127132300 -0500" air_time_end="20261127160900 -0500" start_utc="20261127182300 +0000" stop_utc="20261127210900 +0000" air_time_start_utc="20261127182300 +0000" air_time_end_utc="20261127210900 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">DIAMANTE DE SANGRE</title>
-    <sub-title lang="es">BLOOD DIAMOND</sub-title>
-    <desc lang="es">En el papel que le valió su tercera nominación al Oscar, Leonardo DiCaprio protagoniza  Diamante de Sangre como un mercenario que desea transformar su vida encontrando un raro diamante rosado. En el camino, estará acompañado por Solomon Vandy, un hombre que fue arrancado de su familia y forzado a trabajar en las minas de diamante. Con historias de vida completamente distintas, pero unidos por el mismo propósito, se embarcarán en un viaje por territorio enemigo, en una trayectoria que podrá salvar a la familia de Solomon y darle a Archer una segunda oportunidad. Jennifer Connelly interpreta a una periodista norteamericana cuyo idealismo es condimentado por una profunda conexión con Archer.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127133300 -0400" stop="20261127162300 -0400" air_time_start="20261127133300 -0400" air_time_end="20261127162300 -0400" start_utc="20261127173300 +0000" stop_utc="20261127202300 +0000" air_time_start_utc="20261127173300 +0000" air_time_end_utc="20261127202300 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">DIAMANTE DE SANGRE</title>
-    <sub-title lang="es">BLOOD DIAMOND</sub-title>
-    <desc lang="es">En el papel que le valió su tercera nominación al Oscar, Leonardo DiCaprio protagoniza  Diamante de Sangre como un mercenario que desea transformar su vida encontrando un raro diamante rosado. En el camino, estará acompañado por Solomon Vandy, un hombre que fue arrancado de su familia y forzado a trabajar en las minas de diamante. Con historias de vida completamente distintas, pero unidos por el mismo propósito, se embarcarán en un viaje por territorio enemigo, en una trayectoria que podrá salvar a la familia de Solomon y darle a Archer una segunda oportunidad. Jennifer Connelly interpreta a una periodista norteamericana cuyo idealismo es condimentado por una profunda conexión con Archer.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127133900 -0300" stop="20261127140200 -0300" air_time_start="20261127133900 -0300" air_time_end="20261127140200 -0300" start_utc="20261127163900 +0000" stop_utc="20261127170200 +0000" air_time_start_utc="20261127163900 +0000" air_time_end_utc="20261127170200 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
-    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
-    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
-    <desc lang="pt">Chris decide ficar contra sua mãe, Rochelle, e se recusa a fazer as tarefas domésticas. Rochelle reclama com Julius que seu filho a está desrespeitando. O sr. Omar acha que está morrendo e passa a dizer tudo o que lhe vem à cabeça.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/iJ2T9g4bzxmgV09u2ssK3YAzLG5.jpg" />
-  </programme>
-  <programme start="20261127134600 -0500" stop="20261127163000 -0500" air_time_start="20261127134600 -0500" air_time_end="20261127163000 -0500" start_utc="20261127184600 +0000" stop_utc="20261127213000 +0000" air_time_start_utc="20261127184600 +0000" air_time_end_utc="20261127213000 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">DIAMANTE DE SANGRE</title>
-    <sub-title lang="es">BLOOD DIAMOND</sub-title>
-    <desc lang="es">En el papel que le valió su tercera nominación al Oscar, Leonardo DiCaprio protagoniza  Diamante de Sangre como un mercenario que desea transformar su vida encontrando un raro diamante rosado. En el camino, estará acompañado por Solomon Vandy, un hombre que fue arrancado de su familia y forzado a trabajar en las minas de diamante. Con historias de vida completamente distintas, pero unidos por el mismo propósito, se embarcarán en un viaje por territorio enemigo, en una trayectoria que podrá salvar a la familia de Solomon y darle a Archer una segunda oportunidad. Jennifer Connelly interpreta a una periodista norteamericana cuyo idealismo es condimentado por una profunda conexión con Archer.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-  </programme>
-  <programme start="20261127135000 -0600" stop="20261127140000 -0600" air_time_start="20261127135000 -0600" air_time_end="20261127140000 -0600" start_utc="20261127195000 +0000" stop_utc="20261127200000 +0000" air_time_start_utc="20261127195000 +0000" air_time_end_utc="20261127200000 +0000" is_live="false" channel="TNT_MX.mx">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261127140000 -0600" stop="20261127160000 -0600" air_time_start="20261127140000 -0600" air_time_end="20261127160000 -0600" start_utc="20261127200000 +0000" stop_utc="20261127220000 +0000" air_time_start_utc="20261127200000 +0000" air_time_end_utc="20261127220000 +0000" is_live="false" channel="TNT_MX.mx">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.55.</episode-num>
-  </programme>
-  <programme start="20261127140200 -0300" stop="20261127142500 -0300" air_time_start="20261127140200 -0300" air_time_end="20261127142500 -0300" start_utc="20261127170200 +0000" stop_utc="20261127172500 +0000" air_time_start_utc="20261127170200 +0000" air_time_end_utc="20261127172500 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
-    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
-    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
-    <desc lang="pt">Chris junta coragem para perguntar a Tasha se ela quer ser sua namorada e fica surpreso quando ela aceita. Só que Chris não tem a mínima ideia de que ser namorado exige abrir mão de todo o seu tempo livre e só fazer o que Tasha quer. Rochelle descobre que Julius foi casado e que não está legalmente divorciado.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/BHcvoLaTwPCIVsCygpAsdzHvZx.jpg" />
-  </programme>
-  <programme start="20261127142500 -0300" stop="20261127163100 -0300" air_time_start="20261127142500 -0300" air_time_end="20261127163100 -0300" start_utc="20261127172500 +0000" stop_utc="20261127193100 +0000" air_time_start_utc="20261127172500 +0000" air_time_end_utc="20261127193100 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">Adão Negro</title>
-    <sub-title lang="pt">Black Adam</sub-title>
-    <desc lang="pt">Dwayne Johnson interpreta o anti-herói de DC, Adão Negro, que há 5000 anos recebeu poderes dos deuses e depois foi preso por abusar deles. Agora livre, Adam pretende liberar sua forma única de justiça no mundo moderno.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-  </programme>
-  <programme start="20261127150900 -0300" stop="20261127164600 -0300" air_time_start="20261127150900 -0300" air_time_end="20261127164600 -0300" start_utc="20261127180900 +0000" stop_utc="20261127194600 +0000" air_time_start_utc="20261127180900 +0000" air_time_end_utc="20261127194600 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">SHREK</title>
-    <desc lang="es">En el pantano alejado donde vive, el ogro verde y solitario Shrek recibe la visita de una horda de personajes de cuentos de hadas que dicen que sus casas son amenazadas por el diabólico Lord Farquaad. Para empeorar las cosas, Shrek está en la misma situación y, acompañado por un burro fiel, pero que no para de hablar, decide hacerle una propuesta al villano: rescatará a la bella princesa Fiona, que fue prometida a Farquaad. Pero, cuando Shrek y el burro logran rescatarla, queda claro que no solo él está enamorado de ella, sino que Fiona también guarda un gran secreto.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127160000 -0600" stop="20261127160500 -0600" air_time_start="20261127160000 -0600" air_time_end="20261127160500 -0600" start_utc="20261127220000 +0000" stop_utc="20261127220500 +0000" air_time_start_utc="20261127220000 +0000" air_time_end_utc="20261127220500 +0000" is_live="false" channel="TNT_MX.mx">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261127160500 -0600" stop="20261127174900 -0600" air_time_start="20261127160500 -0600" air_time_end="20261127174900 -0600" start_utc="20261127220500 +0000" stop_utc="20261127234900 +0000" air_time_start_utc="20261127220500 +0000" air_time_end_utc="20261127234900 +0000" is_live="false" channel="TNT_MX.mx">
-    <category lang="es">Animación</category>
-  </programme>
-  <programme start="20261127160900 -0500" stop="20261127180000 -0500" air_time_start="20261127160900 -0500" air_time_end="20261127180000 -0500" start_utc="20261127210900 +0000" stop_utc="20261127230000 +0000" air_time_start_utc="20261127210900 +0000" air_time_end_utc="20261127230000 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">SHREK</title>
-    <desc lang="es">En el pantano alejado donde vive, el ogro verde y solitario Shrek recibe la visita de una horda de personajes de cuentos de hadas que dicen que sus casas son amenazadas por el diabólico Lord Farquaad. Para empeorar las cosas, Shrek está en la misma situación y, acompañado por un burro fiel, pero que no para de hablar, decide hacerle una propuesta al villano: rescatará a la bella princesa Fiona, que fue prometida a Farquaad. Pero, cuando Shrek y el burro logran rescatarla, queda claro que no solo él está enamorado de ella, sino que Fiona también guarda un gran secreto.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127162300 -0400" stop="20261127181200 -0400" air_time_start="20261127162300 -0400" air_time_end="20261127181200 -0400" start_utc="20261127202300 +0000" stop_utc="20261127221200 +0000" air_time_start_utc="20261127202300 +0000" air_time_end_utc="20261127221200 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">SHREK</title>
-    <desc lang="es">En el pantano alejado donde vive, el ogro verde y solitario Shrek recibe la visita de una horda de personajes de cuentos de hadas que dicen que sus casas son amenazadas por el diabólico Lord Farquaad. Para empeorar las cosas, Shrek está en la misma situación y, acompañado por un burro fiel, pero que no para de hablar, decide hacerle una propuesta al villano: rescatará a la bella princesa Fiona, que fue prometida a Farquaad. Pero, cuando Shrek y el burro logran rescatarla, queda claro que no solo él está enamorado de ella, sino que Fiona también guarda un gran secreto.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127163000 -0500" stop="20261127181300 -0500" air_time_start="20261127163000 -0500" air_time_end="20261127181300 -0500" start_utc="20261127213000 +0000" stop_utc="20261127231300 +0000" air_time_start_utc="20261127213000 +0000" air_time_end_utc="20261127231300 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">SHREK</title>
-    <desc lang="es">En el pantano alejado donde vive, el ogro verde y solitario Shrek recibe la visita de una horda de personajes de cuentos de hadas que dicen que sus casas son amenazadas por el diabólico Lord Farquaad. Para empeorar las cosas, Shrek está en la misma situación y, acompañado por un burro fiel, pero que no para de hablar, decide hacerle una propuesta al villano: rescatará a la bella princesa Fiona, que fue prometida a Farquaad. Pero, cuando Shrek y el burro logran rescatarla, queda claro que no solo él está enamorado de ella, sino que Fiona también guarda un gran secreto.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127163100 -0300" stop="20261127180000 -0300" air_time_start="20261127163100 -0300" air_time_end="20261127180000 -0300" start_utc="20261127193100 +0000" stop_utc="20261127210000 +0000" air_time_start_utc="20261127193100 +0000" air_time_end_utc="20261127210000 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">SHREK</title>
-    <sub-title lang="pt">Episódio 1</sub-title>
-    <sub-title lang="en">Shrek</sub-title>
-    <desc lang="pt">Vivendo em um pântano distante, o ogro verde e solitário Shrek recebe a visita de uma horda de personagens dos contos de fadas que afirmam que suas casas estão sendo ameaçadas pelo diabólico Lorde Farquaad. Para piorar, Shrek está na mesma situação e, acompanhado por um burro fiel, mas tagarela, ele decide fazer uma proposta ao vilão: resgatará a bela princesa Fiona, que está prometida para Farquaad. Mas, quando Shrek e o burro conseguem resgatá-la, fica claro que não somente ele está apaixonado por ela como também que Fiona guarda um grande segredo.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-  </programme>
-  <programme start="20261127164600 -0300" stop="20261127170200 -0300" air_time_start="20261127164600 -0300" air_time_end="20261127170200 -0300" start_utc="20261127194600 +0000" stop_utc="20261127200200 +0000" air_time_start_utc="20261127194600 +0000" air_time_end_utc="20261127200200 +0000" is_live="false" channel="TNT_AR.ar">
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.28.</episode-num>
-  </programme>
-  <programme start="20261127170200 -0300" stop="20261127184900 -0300" air_time_start="20261127170200 -0300" air_time_end="20261127184900 -0300" start_utc="20261127200200 +0000" stop_utc="20261127214900 +0000" air_time_start_utc="20261127200200 +0000" air_time_end_utc="20261127214900 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">SHREK 2</title>
-    <desc lang="es">Poco después de su luna de miel, Shrek y la princesa Fiona reciben una invitación para visitar a sus padres, el rey y la reina del Reino Muy, Muy Lejano. Junto con el burro, que no se despega de ellos, los recién casados siguen viaje. Pero, cuando llegan, Shrek y el rey no logran entenderse y el matrimonio se pone tenso. Para empeorar las cosas, el Hada Madrina descubre que Fiona y Shrek se casaron y le recuerda al rey un acuerdo que ellos hicieron años atrás, de que Fiona estaba prometida al hijo del hada, el Príncipe Encantador. Ahora, el monarca deberá pedir ayuda al célebre matador de ogros 'Gato con Botas' para que la historia tenga el fin que desea.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-  </programme>
   <programme start="20261127174900 -0600" stop="20261127192700 -0600" air_time_start="20261127174900 -0600" air_time_end="20261127192700 -0600" start_utc="20261127234900 +0000" stop_utc="20261128012700 +0000" air_time_start_utc="20261127234900 +0000" air_time_end_utc="20261128012700 +0000" is_live="false" channel="TNT_MX.mx">
     <title lang="es">SHREK</title>
     <desc lang="es">En el pantano alejado donde vive, el ogro verde y solitario Shrek recibe la visita de una horda de personajes de cuentos de hadas que dicen que sus casas son amenazadas por el diabólico Lord Farquaad. Para empeorar las cosas, Shrek está en la misma situación y, acompañado por un burro fiel, pero que no para de hablar, decide hacerle una propuesta al villano: rescatará a la bella princesa Fiona, que fue prometida a Farquaad. Pero, cuando Shrek y el burro logran rescatarla, queda claro que no solo él está enamorado de ella, sino que Fiona también guarda un gran secreto.</desc>
@@ -409,21 +25,7 @@
     <category lang="es">Aventuras</category>
     <category lang="es">Comedia</category>
   </programme>
-  <programme start="20261127180000 -0300" stop="20261127183100 -0300" air_time_start="20261127180000 -0300" air_time_end="20261127183100 -0300" start_utc="20261127210000 +0000" stop_utc="20261127213100 +0000" air_time_start_utc="20261127210000 +0000" air_time_end_utc="20261127213100 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">GALERA FC: SEASON 2</title>
-    <sub-title lang="pt">Episódio 7</sub-title>
-    <desc lang="pt">Elton e Wendel são presos injustamente. Impedido de jogar pela seleção, o craque tem a certeza de que chegou ao fundo do poço. Carolina procura Idalice para revelar os podres que descobriu sobre Agustín. Idalice é reativa com Carolina e diz que não quer aproximação com a repórter. Verinha aproveita o conflito das duas, coloca mais lenha na fogueira, e vaza informações exclusivas sobre o fiasco da festa montada por Idalice. Entusiasmado com o furo, Periquito não perde tempo e expõe a bomba da família no Fofoqueando. Elton tenta pagar a sua fiança, mas está completamente falido. Sara Jane se sensibiliza com a situação humilhante do ex. Com a ajuda de Pança, ela grava uma música para tentar mobilizar as redes sociais e levantar o dinheiro para libertar Elton da prisão</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.6.</episode-num>
-  </programme>
   <programme start="20261127180000 -0500" stop="20261127195900 -0500" air_time_start="20261127180000 -0500" air_time_end="20261127195900 -0500" start_utc="20261127230000 +0000" stop_utc="20261128005900 +0000" air_time_start_utc="20261127230000 +0000" air_time_end_utc="20261128005900 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">SHREK 2</title>
-    <desc lang="es">Poco después de su luna de miel, Shrek y la princesa Fiona reciben una invitación para visitar a sus padres, el rey y la reina del Reino Muy, Muy Lejano. Junto con el burro, que no se despega de ellos, los recién casados siguen viaje. Pero, cuando llegan, Shrek y el rey no logran entenderse y el matrimonio se pone tenso. Para empeorar las cosas, el Hada Madrina descubre que Fiona y Shrek se casaron y le recuerda al rey un acuerdo que ellos hicieron años atrás, de que Fiona estaba prometida al hijo del hada, el Príncipe Encantador. Ahora, el monarca deberá pedir ayuda al célebre matador de ogros 'Gato con Botas' para que la historia tenga el fin que desea.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127181200 -0400" stop="20261127200700 -0400" air_time_start="20261127181200 -0400" air_time_end="20261127200700 -0400" start_utc="20261127221200 +0000" stop_utc="20261128000700 +0000" air_time_start_utc="20261127221200 +0000" air_time_end_utc="20261128000700 +0000" is_live="false" channel="TNT_CL.cl">
     <title lang="es">SHREK 2</title>
     <desc lang="es">Poco después de su luna de miel, Shrek y la princesa Fiona reciben una invitación para visitar a sus padres, el rey y la reina del Reino Muy, Muy Lejano. Junto con el burro, que no se despega de ellos, los recién casados siguen viaje. Pero, cuando llegan, Shrek y el rey no logran entenderse y el matrimonio se pone tenso. Para empeorar las cosas, el Hada Madrina descubre que Fiona y Shrek se casaron y le recuerda al rey un acuerdo que ellos hicieron años atrás, de que Fiona estaba prometida al hijo del hada, el Príncipe Encantador. Ahora, el monarca deberá pedir ayuda al célebre matador de ogros 'Gato con Botas' para que la historia tenga el fin que desea.</desc>
     <category lang="es">Animación</category>
@@ -436,33 +38,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Aventuras</category>
     <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261127183100 -0300" stop="20261127190200 -0300" air_time_start="20261127183100 -0300" air_time_end="20261127190200 -0300" start_utc="20261127213100 +0000" stop_utc="20261127220200 +0000" air_time_start_utc="20261127213100 +0000" air_time_end_utc="20261127220200 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">GALERA FC: SEASON 2</title>
-    <sub-title lang="pt">Episódio 8</sub-title>
-    <desc lang="pt">A música de Sara Jane viraliza e a campanha de arrecadação para custear a fiança de Elton é um sucesso. Sara começa a deslanchar no mundo da música junto com Pança, que descobre um novo talento artístico. Elton e Wendell finalmente são soltos e as coisas começam a melhorar. Idalice pede Lobo em casamento, que volta a ser empresário de Elton. Agustín está foragido e com a Interpol na sua cola. Periquito vê sua carreira desmoronar ao ser denunciado por assédio. Verinha é desmascarada e procura uma nova vítima. O foco de Elton para entrar em campo pela seleção canarinho anima a confiança dos torcedores e faz com que o craque receba a proposta de jogar no exterior. Mas o Brasil ainda corre o risco de ficar fora da Copa pela primeira vez na história</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.7.</episode-num>
-  </programme>
-  <programme start="20261127184900 -0300" stop="20261127203400 -0300" air_time_start="20261127184900 -0300" air_time_end="20261127203400 -0300" start_utc="20261127214900 +0000" stop_utc="20261127233400 +0000" air_time_start_utc="20261127214900 +0000" air_time_end_utc="20261127233400 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">SHREK TERCERO</title>
-    <desc lang="es">Cuando Shrek y Fiona están a punto de disfrutar su momento "felices para siempre", la muerte repentina del Rey Harold hace que el reacio ogro sea elegido para asumir el trono. Pero, como Fiona está embarazada, Shrek decide salir a buscar al verdadero heredero, Artie, para poder concentrarse en la paternidad sin tener que preocuparse con las obligaciones que involucran dirigir el reino. Cuando parte junto al burro y al Gato con Botas para buscar a Artie, el bello Príncipe Encantador se une a los villanos de los cuentos de hadas con la intención de quedarse con el trono. Ahora, Fiona deberá pedir ayuda a las princesas guerreras Blanca Nieves, Bella Durmiente, Rapunzel y Cenicienta, para impedir el acceso al castillo hasta la llegada de su amado marido.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-  </programme>
-  <programme start="20261127190200 -0300" stop="20261127191100 -0300" air_time_start="20261127190200 -0300" air_time_end="20261127191100 -0300" start_utc="20261127220200 +0000" stop_utc="20261127221100 +0000" air_time_start_utc="20261127220200 +0000" air_time_end_utc="20261127221100 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">BUZUM</title>
-    <sub-title lang="pt">AMORES PASSAGEIROS</sub-title>
-    <desc lang="pt">Ivo é um jovem despojado que viaja no Buzum ouvindo funk nas alturas. Alguns passageiros se incomodam com a atitude invasiva, mas Mariana parece se identificar com o gosto musical do rapaz. Os dois começam a conversar e vivem um momento de grande sintonia.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
-  <programme start="20261127191100 -0300" stop="20261127204400 -0300" air_time_start="20261127191100 -0300" air_time_end="20261127204400 -0300" start_utc="20261127221100 +0000" stop_utc="20261127234400 +0000" air_time_start_utc="20261127221100 +0000" air_time_end_utc="20261127234400 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">SHREK 2</title>
-    <desc lang="pt">Logo após sua lua de mel, Shrek e a princesa Fiona recebem um convite para visitar os pais dela, o rei e a rainha do Reino Muito, Muito Distante. Com o burro a tiracolo, os recém-casados seguem viagem. Mas, quando chegam, Shrek e o rei não conseguem se entender e o casamento começa a ficar tenso. Para piorar as coisas, a Fada Madrinha descobre que Fiona e Shrek se casaram e lembra o rei de um acordo que eles fizeram anos atrás, de que Fiona estava prometida para o filho dela, o Príncipe Encantado. Agora, o monarca deverá pedir a ajuda do célebre matador de ogros 'Gato de Botas' para que a história tenha o fim que ele deseja.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
   </programme>
   <programme start="20261127192700 -0600" stop="20261127210300 -0600" air_time_start="20261127192700 -0600" air_time_end="20261127210300 -0600" start_utc="20261128012700 +0000" stop_utc="20261128030300 +0000" air_time_start_utc="20261128012700 +0000" air_time_end_utc="20261128030300 +0000" is_live="false" channel="TNT_MX.mx">
     <title lang="es">SHREK 2</title>
@@ -3464,5 +3039,910 @@
     <title lang="es">TNT BUZZ</title>
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">14.126.</episode-num>
+  </programme>
+  <programme start="20261201060000 -0300" stop="20261201063400 -0300" air_time_start="20261201060000 -0300" air_time_end="20261201063400 -0300" start_utc="20261201090000 +0000" stop_utc="20261201093400 +0000" air_time_start_utc="20261201090000 +0000" air_time_end_utc="20261201093400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="pt">Variedades</category>
+    <episode-num system="xmltv_ns">.16.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201060000 -0300" stop="20261201060500 -0300" air_time_start="20261201060000 -0300" air_time_end="20261201060500 -0300" start_utc="20261201090000 +0000" stop_utc="20261201090500 +0000" air_time_start_utc="20261201090000 +0000" air_time_end_utc="20261201090500 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.109.</episode-num>
+  </programme>
+  <programme start="20261201060000 -0400" stop="20261201063600 -0400" air_time_start="20261201060000 -0400" air_time_end="20261201063600 -0400" start_utc="20261201100000 +0000" stop_utc="20261201103600 +0000" air_time_start_utc="20261201100000 +0000" air_time_end_utc="20261201103600 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.14.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201060000 -0500" stop="20261201060400 -0500" air_time_start="20261201060000 -0500" air_time_end="20261201060400 -0500" start_utc="20261201110000 +0000" stop_utc="20261201110400 +0000" air_time_start_utc="20261201110000 +0000" air_time_end_utc="20261201110400 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.114.</episode-num>
+  </programme>
+  <programme start="20261201060000 -0500" stop="20261201060900 -0500" air_time_start="20261201060000 -0500" air_time_end="20261201060900 -0500" start_utc="20261201110000 +0000" stop_utc="20261201110900 +0000" air_time_start_utc="20261201110000 +0000" air_time_end_utc="20261201110900 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.49.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201060000 -0600" stop="20261201060700 -0600" air_time_start="20261201060000 -0600" air_time_end="20261201060700 -0600" start_utc="20261201120000 +0000" stop_utc="20261201120700 +0000" air_time_start_utc="20261201120000 +0000" air_time_end_utc="20261201120700 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.122.</episode-num>
+  </programme>
+  <programme start="20261201060400 -0500" stop="20261201060600 -0500" air_time_start="20261201060400 -0500" air_time_end="20261201060600 -0500" start_utc="20261201110400 +0000" stop_utc="20261201110600 +0000" air_time_start_utc="20261201110400 +0000" air_time_end_utc="20261201110600 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.116.</episode-num>
+  </programme>
+  <programme start="20261201060500 -0300" stop="20261201060600 -0300" air_time_start="20261201060500 -0300" air_time_end="20261201060600 -0300" start_utc="20261201090500 +0000" stop_utc="20261201090600 +0000" air_time_start_utc="20261201090500 +0000" air_time_end_utc="20261201090600 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.111.</episode-num>
+  </programme>
+  <programme start="20261201060600 -0300" stop="20261201061000 -0300" air_time_start="20261201060600 -0300" air_time_end="20261201061000 -0300" start_utc="20261201090600 +0000" stop_utc="20261201091000 +0000" air_time_start_utc="20261201090600 +0000" air_time_end_utc="20261201091000 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.113.</episode-num>
+  </programme>
+  <programme start="20261201060600 -0500" stop="20261201062900 -0500" air_time_start="20261201060600 -0500" air_time_end="20261201062900 -0500" start_utc="20261201110600 +0000" stop_utc="20261201112900 +0000" air_time_start_utc="20261201110600 +0000" air_time_end_utc="20261201112900 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">YO SOY BETTY LA FEA</title>
+    <desc lang="es">Beatriz Pinzón, una brillante economista, tiene el defecto de ser muy fea y está resignada a envejecer al lado de sus padres porque ha perdido toda esperanza con los hombres. Pero la fealdad no le impide a Betty soñar y, desde que empezó a trabajar en Eco Moda, imagina lo que sería vivir una historia de amor con Armando, el presidente de la compañía. Pero para él no existe como mujer, Betty es su consejera y cómplice ya que lo encubre ante su novia. No obstante, la vida le dará a Betty la oportunidad que estaba esperando y gracias a su inteligencia demostrará a todos que es una mujer digna de ser amada por cualquier hombre.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <episode-num system="xmltv_ns">.21.</episode-num>
+  </programme>
+  <programme start="20261201060700 -0600" stop="20261201060900 -0600" air_time_start="20261201060700 -0600" air_time_end="20261201060900 -0600" start_utc="20261201120700 +0000" stop_utc="20261201120900 +0000" air_time_start_utc="20261201120700 +0000" air_time_end_utc="20261201120900 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.120.</episode-num>
+  </programme>
+  <programme start="20261201060900 -0500" stop="20261201061900 -0500" air_time_start="20261201060900 -0500" air_time_end="20261201061900 -0500" start_utc="20261201110900 +0000" stop_utc="20261201111900 +0000" air_time_start_utc="20261201110900 +0000" air_time_end_utc="20261201111900 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.50.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201060900 -0600" stop="20261201061300 -0600" air_time_start="20261201060900 -0600" air_time_end="20261201061300 -0600" start_utc="20261201120900 +0000" stop_utc="20261201121300 +0000" air_time_start_utc="20261201120900 +0000" air_time_end_utc="20261201121300 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.124.</episode-num>
+  </programme>
+  <programme start="20261201061000 -0300" stop="20261201085200 -0300" air_time_start="20261201061000 -0300" air_time_end="20261201085200 -0300" start_utc="20261201091000 +0000" stop_utc="20261201115200 +0000" air_time_start_utc="20261201091000 +0000" air_time_end_utc="20261201115200 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">2012</title>
+    <desc lang="es">Siglos atrás, los mayas predijeron el fin del mundo para el año 2012. En base a sólidas pruebas que confirman la veracidad de la predicción, los líderes de todo el mundo se alían para construir arcas de supervivencia con capacidad para salvar sólo a un selecto grupo de humanos y animales. Cuando  Jackson Curtis, un escritor fracasado que trabaja como chofer de limosinas, se entera de la existencia de estas arcas, intentará hacer todo lo posible para que su familia pueda embarcar en una de ellas mientras el mundo se desmorona a su alrededor.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/4P71rDf6roxVskbvdcbNayVMpXd.jpg" />
+  </programme>
+  <programme start="20261201061300 -0600" stop="20261201062400 -0600" air_time_start="20261201061300 -0600" air_time_end="20261201062400 -0600" start_utc="20261201121300 +0000" stop_utc="20261201122400 +0000" air_time_start_utc="20261201121300 +0000" air_time_end_utc="20261201122400 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.53.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201061900 -0500" stop="20261201081400 -0500" air_time_start="20261201061900 -0500" air_time_end="20261201081400 -0500" start_utc="20261201111900 +0000" stop_utc="20261201131400 +0000" air_time_start_utc="20261201111900 +0000" air_time_end_utc="20261201131400 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">MAD MAX-MÁS ALLÁ DE LA CÚPULA DEL TRUENO</title>
+    <desc lang="es">En un futuro desolador, Mad Max llega a la violenta ciudad de Bartertown, sobrevive un duelo a muerte en una arena estilo romano y es desterrado al desierto, donde es rescatado por una tribu de niños salvajes.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg" />
+  </programme>
+  <programme start="20261201062400 -0600" stop="20261201090800 -0600" air_time_start="20261201062400 -0600" air_time_end="20261201090800 -0600" start_utc="20261201122400 +0000" stop_utc="20261201150800 +0000" air_time_start_utc="20261201122400 +0000" air_time_end_utc="20261201150800 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">2012</title>
+    <desc lang="es">Siglos atrás, los mayas predijeron el fin del mundo para el año 2012. En base a sólidas pruebas que confirman la veracidad de la predicción, los líderes de todo el mundo se alían para construir arcas de supervivencia con capacidad para salvar sólo a un selecto grupo de humanos y animales. Cuando  Jackson Curtis, un escritor fracasado que trabaja como chofer de limosinas, se entera de la existencia de estas arcas, intentará hacer todo lo posible para que su familia pueda embarcar en una de ellas mientras el mundo se desmorona a su alrededor.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/4P71rDf6roxVskbvdcbNayVMpXd.jpg" />
+  </programme>
+  <programme start="20261201062900 -0500" stop="20261201091200 -0500" air_time_start="20261201062900 -0500" air_time_end="20261201091200 -0500" start_utc="20261201112900 +0000" stop_utc="20261201141200 +0000" air_time_start_utc="20261201112900 +0000" air_time_end_utc="20261201141200 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">2012</title>
+    <desc lang="es">Siglos atrás, los mayas predijeron el fin del mundo para el año 2012. En base a sólidas pruebas que confirman la veracidad de la predicción, los líderes de todo el mundo se alían para construir arcas de supervivencia con capacidad para salvar sólo a un selecto grupo de humanos y animales. Cuando  Jackson Curtis, un escritor fracasado que trabaja como chofer de limosinas, se entera de la existencia de estas arcas, intentará hacer todo lo posible para que su familia pueda embarcar en una de ellas mientras el mundo se desmorona a su alrededor.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/4P71rDf6roxVskbvdcbNayVMpXd.jpg" />
+  </programme>
+  <programme start="20261201063400 -0300" stop="20261201070900 -0300" air_time_start="20261201063400 -0300" air_time_end="20261201070900 -0300" start_utc="20261201093400 +0000" stop_utc="20261201100900 +0000" air_time_start_utc="20261201093400 +0000" air_time_end_utc="20261201100900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="pt">Variedades</category>
+    <episode-num system="xmltv_ns">.17.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201063600 -0400" stop="20261201071200 -0400" air_time_start="20261201063600 -0400" air_time_end="20261201071200 -0400" start_utc="20261201103600 +0000" stop_utc="20261201111200 +0000" air_time_start_utc="20261201103600 +0000" air_time_end_utc="20261201111200 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.15.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201070900 -0300" stop="20261201072000 -0300" air_time_start="20261201070900 -0300" air_time_end="20261201072000 -0300" start_utc="20261201100900 +0000" stop_utc="20261201102000 +0000" air_time_start_utc="20261201100900 +0000" air_time_end_utc="20261201102000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.53.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201071200 -0400" stop="20261201095800 -0400" air_time_start="20261201071200 -0400" air_time_end="20261201095800 -0400" start_utc="20261201111200 +0000" stop_utc="20261201135800 +0000" air_time_start_utc="20261201111200 +0000" air_time_end_utc="20261201135800 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">2012</title>
+    <desc lang="es">Siglos atrás, los mayas predijeron el fin del mundo para el año 2012. En base a sólidas pruebas que confirman la veracidad de la predicción, los líderes de todo el mundo se alían para construir arcas de supervivencia con capacidad para salvar sólo a un selecto grupo de humanos y animales. Cuando  Jackson Curtis, un escritor fracasado que trabaja como chofer de limosinas, se entera de la existencia de estas arcas, intentará hacer todo lo posible para que su familia pueda embarcar en una de ellas mientras el mundo se desmorona a su alrededor.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/4P71rDf6roxVskbvdcbNayVMpXd.jpg" />
+  </programme>
+  <programme start="20261201072000 -0300" stop="20261201072800 -0300" air_time_start="20261201072000 -0300" air_time_end="20261201072800 -0300" start_utc="20261201102000 +0000" stop_utc="20261201102800 +0000" air_time_start_utc="20261201102000 +0000" air_time_end_utc="20261201102800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.52.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201072800 -0300" stop="20261201074100 -0300" air_time_start="20261201072800 -0300" air_time_end="20261201074100 -0300" start_utc="20261201102800 +0000" stop_utc="20261201104100 +0000" air_time_start_utc="20261201102800 +0000" air_time_end_utc="20261201104100 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.48.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261201074100 -0300" stop="20261201092400 -0300" air_time_start="20261201074100 -0300" air_time_end="20261201092400 -0300" start_utc="20261201104100 +0000" stop_utc="20261201122400 +0000" air_time_start_utc="20261201104100 +0000" air_time_end_utc="20261201122400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">MAD MAX - ALÉM DA CÚPULA DO TROVÃO</title>
+    <sub-title lang="pt">Mad Max: Beyond Thunderdome</sub-title>
+    <desc lang="pt">Em um futuro devastado, Mad Max encontra a impiedosa cidade de Bartertown onde sobrevive a um duelo ao estilo romano na arena da Cúpula do Trovão. Sendo exilado para o deserto é resgatado por uma tribo de meninos selvagens.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Ficção Científica</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg" />
+  </programme>
+  <programme start="20261201081400 -0500" stop="20261201105600 -0500" air_time_start="20261201081400 -0500" air_time_end="20261201105600 -0500" start_utc="20261201131400 +0000" stop_utc="20261201155600 +0000" air_time_start_utc="20261201131400 +0000" air_time_end_utc="20261201155600 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">2012</title>
+    <desc lang="es">Siglos atrás, los mayas predijeron el fin del mundo para el año 2012. En base a sólidas pruebas que confirman la veracidad de la predicción, los líderes de todo el mundo se alían para construir arcas de supervivencia con capacidad para salvar sólo a un selecto grupo de humanos y animales. Cuando  Jackson Curtis, un escritor fracasado que trabaja como chofer de limosinas, se entera de la existencia de estas arcas, intentará hacer todo lo posible para que su familia pueda embarcar en una de ellas mientras el mundo se desmorona a su alrededor.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/4P71rDf6roxVskbvdcbNayVMpXd.jpg" />
+  </programme>
+  <programme start="20261201085200 -0300" stop="20261201110500 -0300" air_time_start="20261201085200 -0300" air_time_end="20261201110500 -0300" start_utc="20261201115200 +0000" stop_utc="20261201140500 +0000" air_time_start_utc="20261201115200 +0000" air_time_end_utc="20261201140500 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">BATMAN ETERNAMENTE</title>
+    <desc lang="es">La oscuridad de Ciudad Gótica confronta al dúo dinámico con sus asérrimos enemigos: Doble Cara y El Acertijo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/snlu32RmjldF9b068UURJg8sQtn.jpg" />
+  </programme>
+  <programme start="20261201090800 -0600" stop="20261201103800 -0600" air_time_start="20261201090800 -0600" air_time_end="20261201103800 -0600" start_utc="20261201150800 +0000" stop_utc="20261201163800 +0000" air_time_start_utc="20261201150800 +0000" air_time_end_utc="20261201163800 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">MADAGASCAR 2</title>
+    <desc lang="es">Alex, Marty, Melman y Gloria, aún varados en Madagascar, emprenden su regreso a Nueva York, pero poco después de despegar, el avión debe aterrizar en una reserva animal en continente africano. Las cosas parecen mejorar cuando Alex se reencuentra con su familia y se da cuenta de que su padre es el león alfa.  Marty se une a una manada de cebras idénticas a él mientras Gloria se enamora de un seductor hipopótamo y Melman usa sus conocimientos de medicina para tratar a animales enfermos. Pero cuando el lago de donde beben agua se seca, comienzan a pensar que la vida en África no es lo que imaginaban.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg" />
+  </programme>
+  <programme start="20261201091200 -0500" stop="20261201112800 -0500" air_time_start="20261201091200 -0500" air_time_end="20261201112800 -0500" start_utc="20261201141200 +0000" stop_utc="20261201162800 +0000" air_time_start_utc="20261201141200 +0000" air_time_end_utc="20261201162800 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">BATMAN ETERNAMENTE</title>
+    <desc lang="es">La oscuridad de Ciudad Gótica confronta al dúo dinámico con sus asérrimos enemigos: Doble Cara y El Acertijo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/snlu32RmjldF9b068UURJg8sQtn.jpg" />
+  </programme>
+  <programme start="20261201092400 -0300" stop="20261201110900 -0300" air_time_start="20261201092400 -0300" air_time_end="20261201110900 -0300" start_utc="20261201122400 +0000" stop_utc="20261201140900 +0000" air_time_start_utc="20261201122400 +0000" air_time_end_utc="20261201140900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TEMPESTADE: PLANETA EM FÚRIA</title>
+    <sub-title lang="pt">Geostorm</sub-title>
+    <desc lang="pt">A cada dia que passa, eventos climáticos capazes de ameaçar a existência da humanidade se tornam mais comuns. É criada então uma extensa rede de satélites ao redor do planeta, a fim de controlar o clima. Apelidado de "Dutch Boy", o sistema foi construído a partir da cooperação de 17 países e é coordenado pelo engenheiro Jake Lawson. Quando, após anos de dedicação, ele é afastado da função por questões políticas, seu irmão Max assume. Três anos depois, a ONU está prestes a assumir o sistema, mas falhas provocam uma forte nevasca no deserto do Afeganistão e altas temperaturas em Hong Kong, que matam centenas de pessoas. Jake é convocado para descobrir o que está acontecendo. Enviado para a estação espacial internacional, desvenda uma imensa conspiração, enquanto precisa lidar com Max.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Ficção Científica</category>
+    <category lang="pt">Suspense</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/u6QKT8EqpPHoPUng7aE90mWXigX.jpg" />
+  </programme>
+  <programme start="20261201095800 -0400" stop="20261201121100 -0400" air_time_start="20261201095800 -0400" air_time_end="20261201121100 -0400" start_utc="20261201135800 +0000" stop_utc="20261201161100 +0000" air_time_start_utc="20261201135800 +0000" air_time_end_utc="20261201161100 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">BATMAN ETERNAMENTE</title>
+    <desc lang="es">La oscuridad de Ciudad Gótica confronta al dúo dinámico con sus asérrimos enemigos: Doble Cara y El Acertijo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/snlu32RmjldF9b068UURJg8sQtn.jpg" />
+  </programme>
+  <programme start="20261201103800 -0600" stop="20261201121100 -0600" air_time_start="20261201103800 -0600" air_time_end="20261201121100 -0600" start_utc="20261201163800 +0000" stop_utc="20261201181100 +0000" air_time_start_utc="20261201163800 +0000" air_time_end_utc="20261201181100 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">Pingüinos de Madagascar</title>
+    <sub-title lang="es">PENGUINS OF MADAGASCAR</sub-title>
+    <desc lang="es">Son gorditos. Son bonitos. ¡Son superespías! Los creadores de "Madagascar" traen a tus pingüinos favoritos para protagonizar una película espía-tacular, donde deberán detener los planes del temible Dr. Octavius Salitre y salvar al mundo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/msnknPOg9dx86b0YozXOFP8PgBI.jpg" />
+  </programme>
+  <programme start="20261201105600 -0500" stop="20261201130700 -0500" air_time_start="20261201105600 -0500" air_time_end="20261201130700 -0500" start_utc="20261201155600 +0000" stop_utc="20261201180700 +0000" air_time_start_utc="20261201155600 +0000" air_time_end_utc="20261201180700 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">BATMAN ETERNAMENTE</title>
+    <desc lang="es">La oscuridad de Ciudad Gótica confronta al dúo dinámico con sus asérrimos enemigos: Doble Cara y El Acertijo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/snlu32RmjldF9b068UURJg8sQtn.jpg" />
+  </programme>
+  <programme start="20261201110500 -0300" stop="20261201124400 -0300" air_time_start="20261201110500 -0300" air_time_end="20261201124400 -0300" start_utc="20261201140500 +0000" stop_utc="20261201154400 +0000" air_time_start_utc="20261201140500 +0000" air_time_end_utc="20261201154400 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">Pingüinos de Madagascar</title>
+    <sub-title lang="es">PENGUINS OF MADAGASCAR</sub-title>
+    <desc lang="es">Son gorditos. Son bonitos. ¡Son superespías! Los creadores de "Madagascar" traen a tus pingüinos favoritos para protagonizar una película espía-tacular, donde deberán detener los planes del temible Dr. Octavius Salitre y salvar al mundo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/msnknPOg9dx86b0YozXOFP8PgBI.jpg" />
+  </programme>
+  <programme start="20261201110900 -0300" stop="20261201113200 -0300" air_time_start="20261201110900 -0300" air_time_end="20261201113200 -0300" start_utc="20261201140900 +0000" stop_utc="20261201143200 +0000" air_time_start_utc="20261201140900 +0000" air_time_end_utc="20261201143200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Quem é o Chefe?</sub-title>
+    <sub-title lang="en">WHO'S THE BOSS?</sub-title>
+    <desc lang="pt">Carlton é o novo gerente do restaurante do campus, mas Will se recusa a aceitar suas ordens.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">3.14.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/81CDleIjt9ZefXetdzkdNosO9Rz.jpg" />
+  </programme>
+  <programme start="20261201112800 -0500" stop="20261201130400 -0500" air_time_start="20261201112800 -0500" air_time_end="20261201130400 -0500" start_utc="20261201162800 +0000" stop_utc="20261201180400 +0000" air_time_start_utc="20261201162800 +0000" air_time_end_utc="20261201180400 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">Pingüinos de Madagascar</title>
+    <sub-title lang="es">PENGUINS OF MADAGASCAR</sub-title>
+    <desc lang="es">Son gorditos. Son bonitos. ¡Son superespías! Los creadores de "Madagascar" traen a tus pingüinos favoritos para protagonizar una película espía-tacular, donde deberán detener los planes del temible Dr. Octavius Salitre y salvar al mundo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/msnknPOg9dx86b0YozXOFP8PgBI.jpg" />
+  </programme>
+  <programme start="20261201113200 -0300" stop="20261201115600 -0300" air_time_start="20261201113200 -0300" air_time_end="20261201115600 -0300" start_utc="20261201143200 +0000" stop_utc="20261201145600 +0000" air_time_start_utc="20261201143200 +0000" air_time_end_utc="20261201145600 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">A Marcha do Pavão</sub-title>
+    <sub-title lang="en">I KNOW WHY THE CAGED BIRD SCREAMS</sub-title>
+    <desc lang="pt">Quando Carlton, o mascote da equipe de futebol da faculdade, é raptado pelos alunos de uma universidade rival, Will veste a fantasia de pavão dele para inspirar o time durante um jogo do campeonato.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">3.15.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/zhudf25oSUjavgzKGuXWbdfc2ve.jpg" />
+  </programme>
+  <programme start="20261201115600 -0300" stop="20261201121900 -0300" air_time_start="20261201115600 -0300" air_time_end="20261201121900 -0300" start_utc="20261201145600 +0000" stop_utc="20261201151900 +0000" air_time_start_utc="20261201145600 +0000" air_time_end_utc="20261201151900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Vida de Artista</sub-title>
+    <sub-title lang="en">WHEN YOU HIT UPON A STAR</sub-title>
+    <desc lang="pt">Will tem um caso com uma cantora famosa, mas um encontro dela com o ex-namorado abala a relação.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">3.16.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/fdHJZfb8fJu8eEnsmL0Alhzem19.jpg" />
+  </programme>
+  <programme start="20261201121100 -0400" stop="20261201134800 -0400" air_time_start="20261201121100 -0400" air_time_end="20261201134800 -0400" start_utc="20261201161100 +0000" stop_utc="20261201174800 +0000" air_time_start_utc="20261201161100 +0000" air_time_end_utc="20261201174800 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">Pingüinos de Madagascar</title>
+    <sub-title lang="es">PENGUINS OF MADAGASCAR</sub-title>
+    <desc lang="es">Son gorditos. Son bonitos. ¡Son superespías! Los creadores de "Madagascar" traen a tus pingüinos favoritos para protagonizar una película espía-tacular, donde deberán detener los planes del temible Dr. Octavius Salitre y salvar al mundo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/msnknPOg9dx86b0YozXOFP8PgBI.jpg" />
+  </programme>
+  <programme start="20261201121100 -0600" stop="20261201135000 -0600" air_time_start="20261201121100 -0600" air_time_end="20261201135000 -0600" start_utc="20261201181100 +0000" stop_utc="20261201195000 +0000" air_time_start_utc="20261201181100 +0000" air_time_end_utc="20261201195000 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">MADAGASCAR 3: LOS FUGITIVOS</title>
+    <sub-title lang="es">MADAGASCAR 3: EUROPE'S MOST WANTED</sub-title>
+    <desc lang="es">En esta segunda secuela de la aventura original que los llevó hasta Madagascar, Alex, Marty, Melman y Gloria se unen a un circo itinerante en otro intento por volver a su hogar en Nueva York.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/uDR9UjSuykTL8g3N3bh3siZ4n3C.jpg" />
+  </programme>
+  <programme start="20261201121900 -0300" stop="20261201124400 -0300" air_time_start="20261201121900 -0300" air_time_end="20261201124400 -0300" start_utc="20261201151900 +0000" stop_utc="20261201154400 +0000" air_time_start_utc="20261201151900 +0000" air_time_end_utc="20261201154400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Pare o Will! Em Nome do Amor</sub-title>
+    <sub-title lang="en">STOP WILL! IN THE NAME OF LOVE</sub-title>
+    <desc lang="pt">Will acompanha Ashley em um encontro, mas a prima se rebela quando ele se torna superprotetor.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">3.17.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/eBshKRqtqg1Cj2MMPJUDDQPgyoU.jpg" />
+  </programme>
+  <programme start="20261201124400 -0300" stop="20261201130500 -0300" air_time_start="20261201124400 -0300" air_time_end="20261201130500 -0300" start_utc="20261201154400 +0000" stop_utc="20261201160500 +0000" air_time_start_utc="20261201154400 +0000" air_time_end_utc="20261201160500 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/5MF4TK2I3lFxr1UB9pB7LWDcU3y.jpg" />
+  </programme>
+  <programme start="20261201124400 -0300" stop="20261201141800 -0300" air_time_start="20261201124400 -0300" air_time_end="20261201141800 -0300" start_utc="20261201154400 +0000" stop_utc="20261201171800 +0000" air_time_start_utc="20261201154400 +0000" air_time_end_utc="20261201171800 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">MADAGASCAR 2</title>
+    <desc lang="es">Alex, Marty, Melman y Gloria, aún varados en Madagascar, emprenden su regreso a Nueva York, pero poco después de despegar, el avión debe aterrizar en una reserva animal en continente africano. Las cosas parecen mejorar cuando Alex se reencuentra con su familia y se da cuenta de que su padre es el león alfa.  Marty se une a una manada de cebras idénticas a él mientras Gloria se enamora de un seductor hipopótamo y Melman usa sus conocimientos de medicina para tratar a animales enfermos. Pero cuando el lago de donde beben agua se seca, comienzan a pensar que la vida en África no es lo que imaginaban.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg" />
+  </programme>
+  <programme start="20261201130400 -0500" stop="20261201144100 -0500" air_time_start="20261201130400 -0500" air_time_end="20261201144100 -0500" start_utc="20261201180400 +0000" stop_utc="20261201194100 +0000" air_time_start_utc="20261201180400 +0000" air_time_end_utc="20261201194100 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">MADAGASCAR 2</title>
+    <desc lang="es">Alex, Marty, Melman y Gloria, aún varados en Madagascar, emprenden su regreso a Nueva York, pero poco después de despegar, el avión debe aterrizar en una reserva animal en continente africano. Las cosas parecen mejorar cuando Alex se reencuentra con su familia y se da cuenta de que su padre es el león alfa.  Marty se une a una manada de cebras idénticas a él mientras Gloria se enamora de un seductor hipopótamo y Melman usa sus conocimientos de medicina para tratar a animales enfermos. Pero cuando el lago de donde beben agua se seca, comienzan a pensar que la vida en África no es lo que imaginaban.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg" />
+  </programme>
+  <programme start="20261201130500 -0300" stop="20261201132800 -0300" air_time_start="20261201130500 -0300" air_time_end="20261201132800 -0300" start_utc="20261201160500 +0000" stop_utc="20261201162800 +0000" air_time_start_utc="20261201160500 +0000" air_time_end_utc="20261201162800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/wOl39RXOtzHEUHF7ULCWpfTiIBP.jpg" />
+  </programme>
+  <programme start="20261201130700 -0500" stop="20261201144200 -0500" air_time_start="20261201130700 -0500" air_time_end="20261201144200 -0500" start_utc="20261201180700 +0000" stop_utc="20261201194200 +0000" air_time_start_utc="20261201180700 +0000" air_time_end_utc="20261201194200 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">Pingüinos de Madagascar</title>
+    <sub-title lang="es">PENGUINS OF MADAGASCAR</sub-title>
+    <desc lang="es">Son gorditos. Son bonitos. ¡Son superespías! Los creadores de "Madagascar" traen a tus pingüinos favoritos para protagonizar una película espía-tacular, donde deberán detener los planes del temible Dr. Octavius Salitre y salvar al mundo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/msnknPOg9dx86b0YozXOFP8PgBI.jpg" />
+  </programme>
+  <programme start="20261201132800 -0300" stop="20261201134800 -0300" air_time_start="20261201132800 -0300" air_time_end="20261201134800 -0300" start_utc="20261201162800 +0000" stop_utc="20261201164800 +0000" air_time_start_utc="20261201162800 +0000" air_time_end_utc="20261201164800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.13.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/idsmYYom8nbi7d0fA31SFyGpIA.jpg" />
+  </programme>
+  <programme start="20261201134800 -0300" stop="20261201140800 -0300" air_time_start="20261201134800 -0300" air_time_end="20261201140800 -0300" start_utc="20261201164800 +0000" stop_utc="20261201170800 +0000" air_time_start_utc="20261201164800 +0000" air_time_end_utc="20261201170800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.14.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/bBe2akeJq9BWEdJPQWeKYYfo8Dv.jpg" />
+  </programme>
+  <programme start="20261201134800 -0400" stop="20261201152100 -0400" air_time_start="20261201134800 -0400" air_time_end="20261201152100 -0400" start_utc="20261201174800 +0000" stop_utc="20261201192100 +0000" air_time_start_utc="20261201174800 +0000" air_time_end_utc="20261201192100 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">MADAGASCAR 2</title>
+    <desc lang="es">Alex, Marty, Melman y Gloria, aún varados en Madagascar, emprenden su regreso a Nueva York, pero poco después de despegar, el avión debe aterrizar en una reserva animal en continente africano. Las cosas parecen mejorar cuando Alex se reencuentra con su familia y se da cuenta de que su padre es el león alfa.  Marty se une a una manada de cebras idénticas a él mientras Gloria se enamora de un seductor hipopótamo y Melman usa sus conocimientos de medicina para tratar a animales enfermos. Pero cuando el lago de donde beben agua se seca, comienzan a pensar que la vida en África no es lo que imaginaban.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg" />
+  </programme>
+  <programme start="20261201135000 -0600" stop="20261201140000 -0600" air_time_start="20261201135000 -0600" air_time_end="20261201140000 -0600" start_utc="20261201195000 +0000" stop_utc="20261201200000 +0000" air_time_start_utc="20261201195000 +0000" air_time_end_utc="20261201200000 +0000" is_live="false" channel="TNT_MX.mx">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261201140000 -0600" stop="20261201160000 -0600" air_time_start="20261201140000 -0600" air_time_end="20261201160000 -0600" start_utc="20261201200000 +0000" stop_utc="20261201220000 +0000" air_time_start_utc="20261201200000 +0000" air_time_end_utc="20261201220000 +0000" is_live="false" channel="TNT_MX.mx">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">.60.</episode-num>
+  </programme>
+  <programme start="20261201140800 -0300" stop="20261201142800 -0300" air_time_start="20261201140800 -0300" air_time_end="20261201142800 -0300" start_utc="20261201170800 +0000" stop_utc="20261201172800 +0000" air_time_start_utc="20261201170800 +0000" air_time_end_utc="20261201172800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/r4KdHOipfQRICxOMEI5rCwd0YyJ.jpg" />
+  </programme>
+  <programme start="20261201141800 -0300" stop="20261201155700 -0300" air_time_start="20261201141800 -0300" air_time_end="20261201155700 -0300" start_utc="20261201171800 +0000" stop_utc="20261201185700 +0000" air_time_start_utc="20261201171800 +0000" air_time_end_utc="20261201185700 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">MADAGASCAR 3: LOS FUGITIVOS</title>
+    <sub-title lang="es">MADAGASCAR 3: EUROPE'S MOST WANTED</sub-title>
+    <desc lang="es">En esta segunda secuela de la aventura original que los llevó hasta Madagascar, Alex, Marty, Melman y Gloria se unen a un circo itinerante en otro intento por volver a su hogar en Nueva York.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/uDR9UjSuykTL8g3N3bh3siZ4n3C.jpg" />
+  </programme>
+  <programme start="20261201142800 -0300" stop="20261201160100 -0300" air_time_start="20261201142800 -0300" air_time_end="20261201160100 -0300" start_utc="20261201172800 +0000" stop_utc="20261201190100 +0000" air_time_start_utc="20261201172800 +0000" air_time_end_utc="20261201190100 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">Os Pinguins de Madagascar</title>
+    <sub-title lang="pt">Penguins of Madagascar</sub-title>
+    <desc lang="pt">Eles são bonitinhos. São fofinhos. Eles são superespiões! Os criadores de "Madagascar" trazem de volta seus pinguins favoritos para estrelar seu próprio filme e provar que a espionagem global é para os pássaros. Capitão, Kowalski, Rico e Recruta devem unir forças com a equipe de elite Vento do Norte para impedir que o vilão Dr. Octavius Brine domine o mundo.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Animação</category>
+    <category lang="pt">Comédia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/msnknPOg9dx86b0YozXOFP8PgBI.jpg" />
+  </programme>
+  <programme start="20261201144100 -0500" stop="20261201162200 -0500" air_time_start="20261201144100 -0500" air_time_end="20261201162200 -0500" start_utc="20261201194100 +0000" stop_utc="20261201212200 +0000" air_time_start_utc="20261201194100 +0000" air_time_end_utc="20261201212200 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">MADAGASCAR 3: LOS FUGITIVOS</title>
+    <sub-title lang="es">MADAGASCAR 3: EUROPE'S MOST WANTED</sub-title>
+    <desc lang="es">En esta segunda secuela de la aventura original que los llevó hasta Madagascar, Alex, Marty, Melman y Gloria se unen a un circo itinerante en otro intento por volver a su hogar en Nueva York.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/uDR9UjSuykTL8g3N3bh3siZ4n3C.jpg" />
+  </programme>
+  <programme start="20261201144200 -0500" stop="20261201161300 -0500" air_time_start="20261201144200 -0500" air_time_end="20261201161300 -0500" start_utc="20261201194200 +0000" stop_utc="20261201211300 +0000" air_time_start_utc="20261201194200 +0000" air_time_end_utc="20261201211300 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">MADAGASCAR 2</title>
+    <desc lang="es">Alex, Marty, Melman y Gloria, aún varados en Madagascar, emprenden su regreso a Nueva York, pero poco después de despegar, el avión debe aterrizar en una reserva animal en continente africano. Las cosas parecen mejorar cuando Alex se reencuentra con su familia y se da cuenta de que su padre es el león alfa.  Marty se une a una manada de cebras idénticas a él mientras Gloria se enamora de un seductor hipopótamo y Melman usa sus conocimientos de medicina para tratar a animales enfermos. Pero cuando el lago de donde beben agua se seca, comienzan a pensar que la vida en África no es lo que imaginaban.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg" />
+  </programme>
+  <programme start="20261201152100 -0400" stop="20261201165900 -0400" air_time_start="20261201152100 -0400" air_time_end="20261201165900 -0400" start_utc="20261201192100 +0000" stop_utc="20261201205900 +0000" air_time_start_utc="20261201192100 +0000" air_time_end_utc="20261201205900 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">MADAGASCAR 3: LOS FUGITIVOS</title>
+    <sub-title lang="es">MADAGASCAR 3: EUROPE'S MOST WANTED</sub-title>
+    <desc lang="es">En esta segunda secuela de la aventura original que los llevó hasta Madagascar, Alex, Marty, Melman y Gloria se unen a un circo itinerante en otro intento por volver a su hogar en Nueva York.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/uDR9UjSuykTL8g3N3bh3siZ4n3C.jpg" />
+  </programme>
+  <programme start="20261201155700 -0300" stop="20261201175600 -0300" air_time_start="20261201155700 -0300" air_time_end="20261201175600 -0300" start_utc="20261201185700 +0000" stop_utc="20261201205600 +0000" air_time_start_utc="20261201185700 +0000" air_time_end_utc="20261201205600 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">GEO-TORMENTA</title>
+    <sub-title lang="es">GEOSTORM</sub-title>
+    <desc lang="es">Luego de que una serie de desastres naturales sin precedentes atentan contra el planeta, los líderes mundiales se unen para crear una intrincada red de satélites para controlar el clima en el mundo y manetener a todos a salvo. Pero ahora, algo falló: el sistema construido para proteger la Tierra la está atacando, y deberá encontrarse la verdadera amenaza antes de que una geotormenta mundial arrase con todo y con todos.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/u6QKT8EqpPHoPUng7aE90mWXigX.jpg" />
+  </programme>
+  <programme start="20261201160000 -0600" stop="20261201160500 -0600" air_time_start="20261201160000 -0600" air_time_end="20261201160500 -0600" start_utc="20261201220000 +0000" stop_utc="20261201220500 +0000" air_time_start_utc="20261201220000 +0000" air_time_end_utc="20261201220500 +0000" is_live="false" channel="TNT_MX.mx">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261201160100 -0300" stop="20261201172700 -0300" air_time_start="20261201160100 -0300" air_time_end="20261201172700 -0300" start_utc="20261201190100 +0000" stop_utc="20261201202700 +0000" air_time_start_utc="20261201190100 +0000" air_time_end_utc="20261201202700 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">MADAGASCAR 2: A GRANDE ESCAPADA</title>
+    <sub-title lang="pt">Madagascar: Escape 2 Africa</sub-title>
+    <desc lang="pt">O leão Alex, a zebra Marty, a girafa Melman e a hipopótamo Gloria voltam a viver uma grande aventura fora do zoológico de Nova York, dessa vez eles vão parar na África.</desc>
+    <category lang="pt">Animação</category>
+    <category lang="pt">Aventura</category>
+    <category lang="pt">Comédia</category>
+    <category lang="pt">Família</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg" />
+  </programme>
+  <programme start="20261201160500 -0600" stop="20261201180600 -0600" air_time_start="20261201160500 -0600" air_time_end="20261201180600 -0600" start_utc="20261201220500 +0000" stop_utc="20261202000600 +0000" air_time_start_utc="20261201220500 +0000" air_time_end_utc="20261202000600 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">LA BODA DE MI MEJOR AMIGO</title>
+    <sub-title lang="es">MY BEST FRIEND'S WEDDING (MEXICO)</sub-title>
+    <desc lang="es">Julia (Ana Serradilla) es una reconocida crítica gastronómica con miedo al compromiso. Sin embargo, ella y su mejor amigo, Manu (Carlos Ferro), hicieron un pacto: casarse entre ellos si ambos seguían solteros a los 35 años. Una semana antes de su cumpleaños número 35, Manuel le anuncia que en cuatro días se casará con Pamela (Natasha Dupeyrón), una encantadora y hermosa joven de Guadalajara. Convencida de que ella es la única mujer indicada para Manuel, Julia hará todo lo posible por detener la boda.</desc>
+    <category lang="es">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cEBixhdpivXI2Br6PerpL7xUby4.jpg" />
+  </programme>
+  <programme start="20261201161300 -0500" stop="20261201174900 -0500" air_time_start="20261201161300 -0500" air_time_end="20261201174900 -0500" start_utc="20261201211300 +0000" stop_utc="20261201224900 +0000" air_time_start_utc="20261201211300 +0000" air_time_end_utc="20261201224900 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">MADAGASCAR 3: LOS FUGITIVOS</title>
+    <sub-title lang="es">MADAGASCAR 3: EUROPE'S MOST WANTED</sub-title>
+    <desc lang="es">En esta segunda secuela de la aventura original que los llevó hasta Madagascar, Alex, Marty, Melman y Gloria se unen a un circo itinerante en otro intento por volver a su hogar en Nueva York.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/uDR9UjSuykTL8g3N3bh3siZ4n3C.jpg" />
+  </programme>
+  <programme start="20261201162200 -0500" stop="20261201182500 -0500" air_time_start="20261201162200 -0500" air_time_end="20261201182500 -0500" start_utc="20261201212200 +0000" stop_utc="20261201232500 +0000" air_time_start_utc="20261201212200 +0000" air_time_end_utc="20261201232500 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">GEO-TORMENTA</title>
+    <sub-title lang="es">GEOSTORM</sub-title>
+    <desc lang="es">Luego de que una serie de desastres naturales sin precedentes atentan contra el planeta, los líderes mundiales se unen para crear una intrincada red de satélites para controlar el clima en el mundo y manetener a todos a salvo. Pero ahora, algo falló: el sistema construido para proteger la Tierra la está atacando, y deberá encontrarse la verdadera amenaza antes de que una geotormenta mundial arrase con todo y con todos.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/u6QKT8EqpPHoPUng7aE90mWXigX.jpg" />
+  </programme>
+  <programme start="20261201165900 -0400" stop="20261201190600 -0400" air_time_start="20261201165900 -0400" air_time_end="20261201190600 -0400" start_utc="20261201205900 +0000" stop_utc="20261201230600 +0000" air_time_start_utc="20261201205900 +0000" air_time_end_utc="20261201230600 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">GEO-TORMENTA</title>
+    <sub-title lang="es">GEOSTORM</sub-title>
+    <desc lang="es">Luego de que una serie de desastres naturales sin precedentes atentan contra el planeta, los líderes mundiales se unen para crear una intrincada red de satélites para controlar el clima en el mundo y manetener a todos a salvo. Pero ahora, algo falló: el sistema construido para proteger la Tierra la está atacando, y deberá encontrarse la verdadera amenaza antes de que una geotormenta mundial arrase con todo y con todos.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/u6QKT8EqpPHoPUng7aE90mWXigX.jpg" />
+  </programme>
+  <programme start="20261201172700 -0300" stop="20261201185800 -0300" air_time_start="20261201172700 -0300" air_time_end="20261201185800 -0300" start_utc="20261201202700 +0000" stop_utc="20261201215800 +0000" air_time_start_utc="20261201202700 +0000" air_time_end_utc="20261201215800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">MADAGASCAR 3: OS PROCURADOS</title>
+    <sub-title lang="pt">Madagascar 3: Europe's Most Wanted</sub-title>
+    <desc lang="pt">Nesta segunda sequência da aventura original que os levou até a Madagascar, Alex, Marty, Melman e Glória agora se juntam a um circo itinerante em mais uma tentativa de voltar para casa em Nova Iorque.</desc>
+    <category lang="pt">Animação</category>
+    <category lang="pt">Aventura</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/uDR9UjSuykTL8g3N3bh3siZ4n3C.jpg" />
+  </programme>
+  <programme start="20261201174900 -0500" stop="20261201195000 -0500" air_time_start="20261201174900 -0500" air_time_end="20261201195000 -0500" start_utc="20261201224900 +0000" stop_utc="20261202005000 +0000" air_time_start_utc="20261201224900 +0000" air_time_end_utc="20261202005000 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">GEO-TORMENTA</title>
+    <sub-title lang="es">GEOSTORM</sub-title>
+    <desc lang="es">Luego de que una serie de desastres naturales sin precedentes atentan contra el planeta, los líderes mundiales se unen para crear una intrincada red de satélites para controlar el clima en el mundo y manetener a todos a salvo. Pero ahora, algo falló: el sistema construido para proteger la Tierra la está atacando, y deberá encontrarse la verdadera amenaza antes de que una geotormenta mundial arrase con todo y con todos.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/u6QKT8EqpPHoPUng7aE90mWXigX.jpg" />
+  </programme>
+  <programme start="20261201175600 -0300" stop="20261201195300 -0300" air_time_start="20261201175600 -0300" air_time_end="20261201195300 -0300" start_utc="20261201205600 +0000" stop_utc="20261201225300 +0000" air_time_start_utc="20261201205600 +0000" air_time_end_utc="20261201225300 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">UNA NOCHE PARA SOBREVIVIR</title>
+    <sub-title lang="es">RUN ALL NIGHT</sub-title>
+    <desc lang="es">Jimmy Conlon es un ex asesino a sueldo que solía ser conocido como Gravedigger (Sepulturero). Hoy en día está solo, es alcohólico y su hijo Mike, quien supo ser un boxeador y hoy maneja una limousine y está casado con hijos, no quiere saber nada con él. El único amigo que Jimmy conserva es el mafioso Sean Maguire, quien solía ser su jefe. Cuando la mafia comienza a perseguir a Mike, Jimmy deberá ir contra su mejor amigo para proteger a su hijo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/dqTvzfXhUWPoBuIbQInOBmYvEL4.jpg" />
+  </programme>
+  <programme start="20261201180600 -0600" stop="20261201200600 -0600" air_time_start="20261201180600 -0600" air_time_end="20261201200600 -0600" start_utc="20261202000600 +0000" stop_utc="20261202020600 +0000" air_time_start_utc="20261202000600 +0000" air_time_end_utc="20261202020600 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">GEO-TORMENTA</title>
+    <sub-title lang="es">GEOSTORM</sub-title>
+    <desc lang="es">Luego de que una serie de desastres naturales sin precedentes atentan contra el planeta, los líderes mundiales se unen para crear una intrincada red de satélites para controlar el clima en el mundo y manetener a todos a salvo. Pero ahora, algo falló: el sistema construido para proteger la Tierra la está atacando, y deberá encontrarse la verdadera amenaza antes de que una geotormenta mundial arrase con todo y con todos.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/u6QKT8EqpPHoPUng7aE90mWXigX.jpg" />
+  </programme>
+  <programme start="20261201182500 -0500" stop="20261201204100 -0500" air_time_start="20261201182500 -0500" air_time_end="20261201204100 -0500" start_utc="20261201232500 +0000" stop_utc="20261202014100 +0000" air_time_start_utc="20261201232500 +0000" air_time_end_utc="20261202014100 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">UNA NOCHE PARA SOBREVIVIR</title>
+    <sub-title lang="es">RUN ALL NIGHT</sub-title>
+    <desc lang="es">Jimmy Conlon es un ex asesino a sueldo que solía ser conocido como Gravedigger (Sepulturero). Hoy en día está solo, es alcohólico y su hijo Mike, quien supo ser un boxeador y hoy maneja una limousine y está casado con hijos, no quiere saber nada con él. El único amigo que Jimmy conserva es el mafioso Sean Maguire, quien solía ser su jefe. Cuando la mafia comienza a perseguir a Mike, Jimmy deberá ir contra su mejor amigo para proteger a su hijo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/dqTvzfXhUWPoBuIbQInOBmYvEL4.jpg" />
+  </programme>
+  <programme start="20261201185800 -0300" stop="20261201213400 -0300" air_time_start="20261201185800 -0300" air_time_end="20261201213400 -0300" start_utc="20261201215800 +0000" stop_utc="20261202003400 +0000" air_time_start_utc="20261201215800 +0000" air_time_end_utc="20261202003400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">2012</title>
+    <desc lang="pt">Nunca antes na história uma data foi tão significante para tantas culturas, religiões, cientistas e governos. 2012 é uma aventura épica sobre um cataclismo global que traz o fim do mundo e conta a heróica luta dos sobreviventes.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Aventura</category>
+    <category lang="pt">Ficção Científica</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/4P71rDf6roxVskbvdcbNayVMpXd.jpg" />
+  </programme>
+  <programme start="20261201190600 -0400" stop="20261201205100 -0400" air_time_start="20261201190600 -0400" air_time_end="20261201205100 -0400" start_utc="20261201230600 +0000" stop_utc="20261202005100 +0000" air_time_start_utc="20261201230600 +0000" air_time_end_utc="20261202005100 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">MASTERCHEF CHILE</title>
+    <desc lang="es">La cocina más famosa del mundo abre sus puertas en Chile, donde cocineros aficionados compiten para convertirse en el próximo MasterChef.</desc>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">4.40.</episode-num>
+  </programme>
+  <programme start="20261201195000 -0500" stop="20261201220000 -0500" air_time_start="20261201195000 -0500" air_time_end="20261201220000 -0500" start_utc="20261202005000 +0000" stop_utc="20261202030000 +0000" air_time_start_utc="20261202005000 +0000" air_time_end_utc="20261202030000 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">UNA NOCHE PARA SOBREVIVIR</title>
+    <sub-title lang="es">RUN ALL NIGHT</sub-title>
+    <desc lang="es">Jimmy Conlon es un ex asesino a sueldo que solía ser conocido como Gravedigger (Sepulturero). Hoy en día está solo, es alcohólico y su hijo Mike, quien supo ser un boxeador y hoy maneja una limousine y está casado con hijos, no quiere saber nada con él. El único amigo que Jimmy conserva es el mafioso Sean Maguire, quien solía ser su jefe. Cuando la mafia comienza a perseguir a Mike, Jimmy deberá ir contra su mejor amigo para proteger a su hijo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/dqTvzfXhUWPoBuIbQInOBmYvEL4.jpg" />
+  </programme>
+  <programme start="20261201195300 -0300" stop="20261201211900 -0300" air_time_start="20261201195300 -0300" air_time_end="20261201211900 -0300" start_utc="20261201225300 +0000" stop_utc="20261202001900 +0000" air_time_start_utc="20261201225300 +0000" air_time_end_utc="20261202001900 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">MASTERCHEF CELEBRITY ARGENTINA</title>
+    <desc lang="es">¡Se encienden las hornallas! Bajo la conducción de Wanda Nara, llega la nueva temporada de esta intensa competencia de sabores, donde distintas celebridades despliegan su talento culinario ante un exigente jurado de chefs. Damián Betular, Maru Botana y Germán Martitegui serán los encargados de evaluar cada plato y definir quiénes tienen lo necesario para seguir en competencia y quienes deberán que entregar su delantal.</desc>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">.43.</episode-num>
+  </programme>
+  <programme start="20261201200600 -0600" stop="20261201221500 -0600" air_time_start="20261201200600 -0600" air_time_end="20261201221500 -0600" start_utc="20261202020600 +0000" stop_utc="20261202041500 +0000" air_time_start_utc="20261202020600 +0000" air_time_end_utc="20261202041500 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">UNA NOCHE PARA SOBREVIVIR</title>
+    <sub-title lang="es">RUN ALL NIGHT</sub-title>
+    <desc lang="es">Jimmy Conlon es un ex asesino a sueldo que solía ser conocido como Gravedigger (Sepulturero). Hoy en día está solo, es alcohólico y su hijo Mike, quien supo ser un boxeador y hoy maneja una limousine y está casado con hijos, no quiere saber nada con él. El único amigo que Jimmy conserva es el mafioso Sean Maguire, quien solía ser su jefe. Cuando la mafia comienza a perseguir a Mike, Jimmy deberá ir contra su mejor amigo para proteger a su hijo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/dqTvzfXhUWPoBuIbQInOBmYvEL4.jpg" />
+  </programme>
+  <programme start="20261201204100 -0500" stop="20261201230000 -0500" air_time_start="20261201204100 -0500" air_time_end="20261201230000 -0500" start_utc="20261202014100 +0000" stop_utc="20261202040000 +0000" air_time_start_utc="20261202014100 +0000" air_time_end_utc="20261202040000 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">S.W.A.T.: UNIDAD ESPECIAL</title>
+    <desc lang="es">Durante un robo a un banco que intentan detener, Jim Street y Brian Gamble, oficiales del equipo S.W.A.T. del Departamento de Policía de Los Ángeles, toman la decisión de dispararle a un rehén. Si bien la operación es exitosa, ambos son suspendidos del equipo, y Gamble renuncia a la policía. Varios meses después, el sargento Dan 'Hondo' Harrelson debe armar otro equipo S.W.A.T. y lo incluye a Street, quien hasta ese momento estaba dedicándose a cuidar las armas y el equipamiento. La primera misión del nuevo equipo será escoltar a Alex Montel, un criminal francés, a una prisión federal.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/qZCBveX62G2yNJ9YHqEI2lKCdZN.jpg" />
+  </programme>
+  <programme start="20261201205100 -0400" stop="20261201231800 -0400" air_time_start="20261201205100 -0400" air_time_end="20261201231800 -0400" start_utc="20261202005100 +0000" stop_utc="20261202031800 +0000" air_time_start_utc="20261202005100 +0000" air_time_end_utc="20261202031800 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">S.W.A.T.: UNIDAD ESPECIAL</title>
+    <desc lang="es">Durante un robo a un banco que intentan detener, Jim Street y Brian Gamble, oficiales del equipo S.W.A.T. del Departamento de Policía de Los Ángeles, toman la decisión de dispararle a un rehén. Si bien la operación es exitosa, ambos son suspendidos del equipo, y Gamble renuncia a la policía. Varios meses después, el sargento Dan 'Hondo' Harrelson debe armar otro equipo S.W.A.T. y lo incluye a Street, quien hasta ese momento estaba dedicándose a cuidar las armas y el equipamiento. La primera misión del nuevo equipo será escoltar a Alex Montel, un criminal francés, a una prisión federal.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/qZCBveX62G2yNJ9YHqEI2lKCdZN.jpg" />
+  </programme>
+  <programme start="20261201211900 -0300" stop="20261201232500 -0300" air_time_start="20261201211900 -0300" air_time_end="20261201232500 -0300" start_utc="20261202001900 +0000" stop_utc="20261202022500 +0000" air_time_start_utc="20261202001900 +0000" air_time_end_utc="20261202022500 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">S.W.A.T.: UNIDAD ESPECIAL</title>
+    <desc lang="es">Durante un robo a un banco que intentan detener, Jim Street y Brian Gamble, oficiales del equipo S.W.A.T. del Departamento de Policía de Los Ángeles, toman la decisión de dispararle a un rehén. Si bien la operación es exitosa, ambos son suspendidos del equipo, y Gamble renuncia a la policía. Varios meses después, el sargento Dan 'Hondo' Harrelson debe armar otro equipo S.W.A.T. y lo incluye a Street, quien hasta ese momento estaba dedicándose a cuidar las armas y el equipamiento. La primera misión del nuevo equipo será escoltar a Alex Montel, un criminal francés, a una prisión federal.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/qZCBveX62G2yNJ9YHqEI2lKCdZN.jpg" />
+  </programme>
+  <programme start="20261201213400 -0300" stop="20261201232900 -0300" air_time_start="20261201213400 -0300" air_time_end="20261201232900 -0300" start_utc="20261202003400 +0000" stop_utc="20261202022900 +0000" air_time_start_utc="20261202003400 +0000" air_time_end_utc="20261202022900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">NOITE SEM FIM</title>
+    <sub-title lang="pt">Run All Night</sub-title>
+    <desc lang="pt">Jimmy Conlon é um pistoleiro da máfia  do Brooklyn que sempre foi leal a Shawn Maguire, afinal, eles se conhecem há décadas. Seu passado fez com que se afastasse do filho, Michael, que vive ao lado de esposa e filha. Michael tentou ser lutador de boxe profissional, mas não teve sucesso no esporte e hoje trabalha como motorista de limusine. Um dia, ao realizar um trabalho, ele leva dois traficantes à casa de Danny Maguire, filho de Shawn. O filho do chefão da máfia mata ambos e, após perceber que Michael viu uma das mortes, passa a persegui-lo.  Mike se transforma então em alvo e Jimmy deve optar entre a família do crime que escolheu e a família real que abandonou há muito tempo. Durante uma única noite, precisa matar seu patrão, proteger seu filho e fugir da polícia.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Crime</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/dqTvzfXhUWPoBuIbQInOBmYvEL4.jpg" />
+  </programme>
+  <programme start="20261201220000 -0500" stop="20261202001100 -0500" air_time_start="20261201220000 -0500" air_time_end="20261202001100 -0500" start_utc="20261202030000 +0000" stop_utc="20261202051100 +0000" air_time_start_utc="20261202030000 +0000" air_time_end_utc="20261202051100 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">S.W.A.T.: UNIDAD ESPECIAL</title>
+    <desc lang="es">Durante un robo a un banco que intentan detener, Jim Street y Brian Gamble, oficiales del equipo S.W.A.T. del Departamento de Policía de Los Ángeles, toman la decisión de dispararle a un rehén. Si bien la operación es exitosa, ambos son suspendidos del equipo, y Gamble renuncia a la policía. Varios meses después, el sargento Dan 'Hondo' Harrelson debe armar otro equipo S.W.A.T. y lo incluye a Street, quien hasta ese momento estaba dedicándose a cuidar las armas y el equipamiento. La primera misión del nuevo equipo será escoltar a Alex Montel, un criminal francés, a una prisión federal.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/qZCBveX62G2yNJ9YHqEI2lKCdZN.jpg" />
+  </programme>
+  <programme start="20261201221500 -0600" stop="20261202002500 -0600" air_time_start="20261201221500 -0600" air_time_end="20261202002500 -0600" start_utc="20261202041500 +0000" stop_utc="20261202062500 +0000" air_time_start_utc="20261202041500 +0000" air_time_end_utc="20261202062500 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">S.W.A.T.: UNIDAD ESPECIAL</title>
+    <desc lang="es">Durante un robo a un banco que intentan detener, Jim Street y Brian Gamble, oficiales del equipo S.W.A.T. del Departamento de Policía de Los Ángeles, toman la decisión de dispararle a un rehén. Si bien la operación es exitosa, ambos son suspendidos del equipo, y Gamble renuncia a la policía. Varios meses después, el sargento Dan 'Hondo' Harrelson debe armar otro equipo S.W.A.T. y lo incluye a Street, quien hasta ese momento estaba dedicándose a cuidar las armas y el equipamiento. La primera misión del nuevo equipo será escoltar a Alex Montel, un criminal francés, a una prisión federal.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/qZCBveX62G2yNJ9YHqEI2lKCdZN.jpg" />
+  </programme>
+  <programme start="20261201230000 -0500" stop="20261202013000 -0500" air_time_start="20261201230000 -0500" air_time_end="20261202013000 -0500" start_utc="20261202040000 +0000" stop_utc="20261202063000 +0000" air_time_start_utc="20261202040000 +0000" air_time_end_utc="20261202063000 +0000" is_live="false" channel="TNT_CO.co">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">66.18.</episode-num>
+  </programme>
+  <programme start="20261201231800 -0400" stop="20261202010000 -0400" air_time_start="20261201231800 -0400" air_time_end="20261202010000 -0400" start_utc="20261202031800 +0000" stop_utc="20261202050000 +0000" air_time_start_utc="20261202031800 +0000" air_time_end_utc="20261202050000 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">MATAR O MORIR</title>
+    <sub-title lang="es">SHOOT EM UP</sub-title>
+    <desc lang="es">Clive Owen es Smith, un hombre solitario que, en una determinada noche, está sentado en una parada de colectivo cuando una mujer embarazada pasa corriendo, perseguida por un hombre con un arma. Él los sigue a los dos, le tira al hombre y, de repente, se ve en la posición de ayudar a la mujer a dar a luz en medio de un tiroteo. La madre termina siendo asesinada, pero nuestro héroe, decidido a salvar al bebé, logra escapar del líder de la pandilla, Hertz (Paul Giamatti). En un prostíbulo, conoce a Donna (Monica Bellucci), una mujer que acaba de perder a su bebé, a quien le pide que amamante al recién nacido. Pero la situación se complica y esa familia poco común que acaba de formarse al poco tiempo debe escapar. ¿Por qué quieren matar al bebé?</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/g8NHEeSH4utZ3YcYVDB6BBkUuYf.jpg" />
+  </programme>
+  <programme start="20261201232500 -0300" stop="20261202010000 -0300" air_time_start="20261201232500 -0300" air_time_end="20261202010000 -0300" start_utc="20261202022500 +0000" stop_utc="20261202040000 +0000" air_time_start_utc="20261202022500 +0000" air_time_end_utc="20261202040000 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">MATAR O MORIR</title>
+    <sub-title lang="es">SHOOT EM UP</sub-title>
+    <desc lang="es">Clive Owen es Smith, un hombre solitario que, en una determinada noche, está sentado en una parada de colectivo cuando una mujer embarazada pasa corriendo, perseguida por un hombre con un arma. Él los sigue a los dos, le tira al hombre y, de repente, se ve en la posición de ayudar a la mujer a dar a luz en medio de un tiroteo. La madre termina siendo asesinada, pero nuestro héroe, decidido a salvar al bebé, logra escapar del líder de la pandilla, Hertz (Paul Giamatti). En un prostíbulo, conoce a Donna (Monica Bellucci), una mujer que acaba de perder a su bebé, a quien le pide que amamante al recién nacido. Pero la situación se complica y esa familia poco común que acaba de formarse al poco tiempo debe escapar. ¿Por qué quieren matar al bebé?</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/g8NHEeSH4utZ3YcYVDB6BBkUuYf.jpg" />
+  </programme>
+  <programme start="20261201232900 -0300" stop="20261201235000 -0300" air_time_start="20261201232900 -0300" air_time_end="20261201235000 -0300" start_utc="20261202022900 +0000" stop_utc="20261202025000 +0000" air_time_start_utc="20261202022900 +0000" air_time_end_utc="20261202025000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/5MF4TK2I3lFxr1UB9pB7LWDcU3y.jpg" />
+  </programme>
+  <programme start="20261201235000 -0300" stop="20261202001300 -0300" air_time_start="20261201235000 -0300" air_time_end="20261202001300 -0300" start_utc="20261202025000 +0000" stop_utc="20261202031300 +0000" air_time_start_utc="20261202025000 +0000" air_time_end_utc="20261202031300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/wOl39RXOtzHEUHF7ULCWpfTiIBP.jpg" />
+  </programme>
+  <programme start="20261202001100 -0500" stop="20261202014000 -0500" air_time_start="20261202001100 -0500" air_time_end="20261202014000 -0500" start_utc="20261202051100 +0000" stop_utc="20261202064000 +0000" air_time_start_utc="20261202051100 +0000" air_time_end_utc="20261202064000 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">MATAR O MORIR</title>
+    <sub-title lang="es">SHOOT EM UP</sub-title>
+    <desc lang="es">Clive Owen es Smith, un hombre solitario que, en una determinada noche, está sentado en una parada de colectivo cuando una mujer embarazada pasa corriendo, perseguida por un hombre con un arma. Él los sigue a los dos, le tira al hombre y, de repente, se ve en la posición de ayudar a la mujer a dar a luz en medio de un tiroteo. La madre termina siendo asesinada, pero nuestro héroe, decidido a salvar al bebé, logra escapar del líder de la pandilla, Hertz (Paul Giamatti). En un prostíbulo, conoce a Donna (Monica Bellucci), una mujer que acaba de perder a su bebé, a quien le pide que amamante al recién nacido. Pero la situación se complica y esa familia poco común que acaba de formarse al poco tiempo debe escapar. ¿Por qué quieren matar al bebé?</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/g8NHEeSH4utZ3YcYVDB6BBkUuYf.jpg" />
+  </programme>
+  <programme start="20261202001300 -0300" stop="20261202003300 -0300" air_time_start="20261202001300 -0300" air_time_end="20261202003300 -0300" start_utc="20261202031300 +0000" stop_utc="20261202033300 +0000" air_time_start_utc="20261202031300 +0000" air_time_end_utc="20261202033300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.13.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/idsmYYom8nbi7d0fA31SFyGpIA.jpg" />
+  </programme>
+  <programme start="20261202002500 -0600" stop="20261202020100 -0600" air_time_start="20261202002500 -0600" air_time_end="20261202020100 -0600" start_utc="20261202062500 +0000" stop_utc="20261202080100 +0000" air_time_start_utc="20261202062500 +0000" air_time_end_utc="20261202080100 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">MATAR O MORIR</title>
+    <sub-title lang="es">SHOOT EM UP</sub-title>
+    <desc lang="es">Clive Owen es Smith, un hombre solitario que, en una determinada noche, está sentado en una parada de colectivo cuando una mujer embarazada pasa corriendo, perseguida por un hombre con un arma. Él los sigue a los dos, le tira al hombre y, de repente, se ve en la posición de ayudar a la mujer a dar a luz en medio de un tiroteo. La madre termina siendo asesinada, pero nuestro héroe, decidido a salvar al bebé, logra escapar del líder de la pandilla, Hertz (Paul Giamatti). En un prostíbulo, conoce a Donna (Monica Bellucci), una mujer que acaba de perder a su bebé, a quien le pide que amamante al recién nacido. Pero la situación se complica y esa familia poco común que acaba de formarse al poco tiempo debe escapar. ¿Por qué quieren matar al bebé?</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/g8NHEeSH4utZ3YcYVDB6BBkUuYf.jpg" />
+  </programme>
+  <programme start="20261202003300 -0300" stop="20261202005300 -0300" air_time_start="20261202003300 -0300" air_time_end="20261202005300 -0300" start_utc="20261202033300 +0000" stop_utc="20261202035300 +0000" air_time_start_utc="20261202033300 +0000" air_time_end_utc="20261202035300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.14.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/bBe2akeJq9BWEdJPQWeKYYfo8Dv.jpg" />
+  </programme>
+  <programme start="20261202005300 -0300" stop="20261202011200 -0300" air_time_start="20261202005300 -0300" air_time_end="20261202011200 -0300" start_utc="20261202035300 +0000" stop_utc="20261202041200 +0000" air_time_start_utc="20261202035300 +0000" air_time_end_utc="20261202041200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.15.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/r4KdHOipfQRICxOMEI5rCwd0YyJ.jpg" />
+  </programme>
+  <programme start="20261202010000 -0300" stop="20261202033000 -0300" air_time_start="20261202010000 -0300" air_time_end="20261202033000 -0300" start_utc="20261202040000 +0000" stop_utc="20261202063000 +0000" air_time_start_utc="20261202040000 +0000" air_time_end_utc="20261202063000 +0000" is_live="false" channel="TNT_AR.ar">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">66.18.</episode-num>
+  </programme>
+  <programme start="20261202010000 -0400" stop="20261202033000 -0400" air_time_start="20261202010000 -0400" air_time_end="20261202033000 -0400" start_utc="20261202050000 +0000" stop_utc="20261202073000 +0000" air_time_start_utc="20261202050000 +0000" air_time_end_utc="20261202073000 +0000" is_live="false" channel="TNT_CL.cl">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">66.18.</episode-num>
+  </programme>
+  <programme start="20261202011200 -0300" stop="20261202013400 -0300" air_time_start="20261202011200 -0300" air_time_end="20261202013400 -0300" start_utc="20261202041200 +0000" stop_utc="20261202043400 +0000" air_time_start_utc="20261202041200 +0000" air_time_end_utc="20261202043400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Quem é o Chefe?</sub-title>
+    <sub-title lang="en">WHO'S THE BOSS?</sub-title>
+    <desc lang="pt">Carlton é o novo gerente do restaurante do campus, mas Will se recusa a aceitar suas ordens.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">3.14.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/81CDleIjt9ZefXetdzkdNosO9Rz.jpg" />
+  </programme>
+  <programme start="20261202013000 -0500" stop="20261202025600 -0500" air_time_start="20261202013000 -0500" air_time_end="20261202025600 -0500" start_utc="20261202063000 +0000" stop_utc="20261202075600 +0000" air_time_start_utc="20261202063000 +0000" air_time_end_utc="20261202075600 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">MATAR O MORIR</title>
+    <sub-title lang="es">SHOOT EM UP</sub-title>
+    <desc lang="es">Clive Owen es Smith, un hombre solitario que, en una determinada noche, está sentado en una parada de colectivo cuando una mujer embarazada pasa corriendo, perseguida por un hombre con un arma. Él los sigue a los dos, le tira al hombre y, de repente, se ve en la posición de ayudar a la mujer a dar a luz en medio de un tiroteo. La madre termina siendo asesinada, pero nuestro héroe, decidido a salvar al bebé, logra escapar del líder de la pandilla, Hertz (Paul Giamatti). En un prostíbulo, conoce a Donna (Monica Bellucci), una mujer que acaba de perder a su bebé, a quien le pide que amamante al recién nacido. Pero la situación se complica y esa familia poco común que acaba de formarse al poco tiempo debe escapar. ¿Por qué quieren matar al bebé?</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/g8NHEeSH4utZ3YcYVDB6BBkUuYf.jpg" />
+  </programme>
+  <programme start="20261202013400 -0300" stop="20261202015600 -0300" air_time_start="20261202013400 -0300" air_time_end="20261202015600 -0300" start_utc="20261202043400 +0000" stop_utc="20261202045600 +0000" air_time_start_utc="20261202043400 +0000" air_time_end_utc="20261202045600 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">A Marcha do Pavão</sub-title>
+    <sub-title lang="en">I KNOW WHY THE CAGED BIRD SCREAMS</sub-title>
+    <desc lang="pt">Quando Carlton, o mascote da equipe de futebol da faculdade, é raptado pelos alunos de uma universidade rival, Will veste a fantasia de pavão dele para inspirar o time durante um jogo do campeonato.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">3.15.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/zhudf25oSUjavgzKGuXWbdfc2ve.jpg" />
+  </programme>
+  <programme start="20261202014000 -0500" stop="20261202032800 -0500" air_time_start="20261202014000 -0500" air_time_end="20261202032800 -0500" start_utc="20261202064000 +0000" stop_utc="20261202082800 +0000" air_time_start_utc="20261202064000 +0000" air_time_end_utc="20261202082800 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">MAD MAX-MÁS ALLÁ DE LA CÚPULA DEL TRUENO</title>
+    <desc lang="es">En un futuro desolador, Mad Max llega a la violenta ciudad de Bartertown, sobrevive un duelo a muerte en una arena estilo romano y es desterrado al desierto, donde es rescatado por una tribu de niños salvajes.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg" />
+  </programme>
+  <programme start="20261202015600 -0300" stop="20261202021900 -0300" air_time_start="20261202015600 -0300" air_time_end="20261202021900 -0300" start_utc="20261202045600 +0000" stop_utc="20261202051900 +0000" air_time_start_utc="20261202045600 +0000" air_time_end_utc="20261202051900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Vida de Artista</sub-title>
+    <sub-title lang="en">WHEN YOU HIT UPON A STAR</sub-title>
+    <desc lang="pt">Will tem um caso com uma cantora famosa, mas um encontro dela com o ex-namorado abala a relação.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">3.16.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/fdHJZfb8fJu8eEnsmL0Alhzem19.jpg" />
+  </programme>
+  <programme start="20261202020100 -0600" stop="20261202035000 -0600" air_time_start="20261202020100 -0600" air_time_end="20261202035000 -0600" start_utc="20261202080100 +0000" stop_utc="20261202095000 +0000" air_time_start_utc="20261202080100 +0000" air_time_end_utc="20261202095000 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">MAD MAX-MÁS ALLÁ DE LA CÚPULA DEL TRUENO</title>
+    <desc lang="es">En un futuro desolador, Mad Max llega a la violenta ciudad de Bartertown, sobrevive un duelo a muerte en una arena estilo romano y es desterrado al desierto, donde es rescatado por una tribu de niños salvajes.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg" />
+  </programme>
+  <programme start="20261202021900 -0300" stop="20261202024200 -0300" air_time_start="20261202021900 -0300" air_time_end="20261202024200 -0300" start_utc="20261202051900 +0000" stop_utc="20261202054200 +0000" air_time_start_utc="20261202051900 +0000" air_time_end_utc="20261202054200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Pare o Will! Em Nome do Amor</sub-title>
+    <sub-title lang="en">STOP WILL! IN THE NAME OF LOVE</sub-title>
+    <desc lang="pt">Will acompanha Ashley em um encontro, mas a prima se rebela quando ele se torna superprotetor.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">3.17.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/eBshKRqtqg1Cj2MMPJUDDQPgyoU.jpg" />
+  </programme>
+  <programme start="20261202024200 -0300" stop="20261202043300 -0300" air_time_start="20261202024200 -0300" air_time_end="20261202043300 -0300" start_utc="20261202054200 +0000" stop_utc="20261202073300 +0000" air_time_start_utc="20261202054200 +0000" air_time_end_utc="20261202073300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">S.W.A.T.: COMANDO ESPECIAL</title>
+    <sub-title lang="pt">S.W.A.T.</sub-title>
+    <desc lang="pt">Jim Street é um integrante da S.W.A.T. que, ao lado de seu parceiro Brian Gamble é expulso da unidade depois de uma decisão polêmica. Revoltado, Gamble desliga-se da força, mas para Street ser policial é fundamental e, por isso, ele aceita ser rebaixado. O novo comandante é incumbido de recrutar e treinar policiais de alto nível para uma nova equipe, que entra em ação quando um chefão do narcotráfico oferece uma recompensa a quem conseguir libertá-lo. Eles são perseguidos por um bando fortemente armado e Street tem a chance de ser herói e voltar ao seu antigo posto.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/dfSAFTqNLfB3YAs9Ppy13EUaNYI.jpg" />
+  </programme>
+  <programme start="20261202025600 -0500" stop="20261202044300 -0500" air_time_start="20261202025600 -0500" air_time_end="20261202044300 -0500" start_utc="20261202075600 +0000" stop_utc="20261202094300 +0000" air_time_start_utc="20261202075600 +0000" air_time_end_utc="20261202094300 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">MAD MAX-MÁS ALLÁ DE LA CÚPULA DEL TRUENO</title>
+    <desc lang="es">En un futuro desolador, Mad Max llega a la violenta ciudad de Bartertown, sobrevive un duelo a muerte en una arena estilo romano y es desterrado al desierto, donde es rescatado por una tribu de niños salvajes.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg" />
+  </programme>
+  <programme start="20261202032800 -0500" stop="20261202051100 -0500" air_time_start="20261202032800 -0500" air_time_end="20261202051100 -0500" start_utc="20261202082800 +0000" stop_utc="20261202101100 +0000" air_time_start_utc="20261202082800 +0000" air_time_end_utc="20261202101100 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">EN BRAZOS DE UN ASESINO</title>
+    <sub-title lang="es">KILLING SARAI</sub-title>
+    <desc lang="es">Un asesino implacable se convierte en responsable del destino de una mujer desesperada por escapar de las redes de un narcotraficante que la ha tenido atrapada 9 años.</desc>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/6cqogY7SYppI0ZNchaTKszSkxwH.jpg" />
+  </programme>
+  <programme start="20261202033000 -0300" stop="20261202051600 -0300" air_time_start="20261202033000 -0300" air_time_end="20261202051600 -0300" start_utc="20261202063000 +0000" stop_utc="20261202081600 +0000" air_time_start_utc="20261202063000 +0000" air_time_end_utc="20261202081600 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">MAD MAX-MÁS ALLÁ DE LA CÚPULA DEL TRUENO</title>
+    <desc lang="es">En un futuro desolador, Mad Max llega a la violenta ciudad de Bartertown, sobrevive un duelo a muerte en una arena estilo romano y es desterrado al desierto, donde es rescatado por una tribu de niños salvajes.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg" />
+  </programme>
+  <programme start="20261202033000 -0400" stop="20261202051800 -0400" air_time_start="20261202033000 -0400" air_time_end="20261202051800 -0400" start_utc="20261202073000 +0000" stop_utc="20261202091800 +0000" air_time_start_utc="20261202073000 +0000" air_time_end_utc="20261202091800 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">MAD MAX-MÁS ALLÁ DE LA CÚPULA DEL TRUENO</title>
+    <desc lang="es">En un futuro desolador, Mad Max llega a la violenta ciudad de Bartertown, sobrevive un duelo a muerte en una arena estilo romano y es desterrado al desierto, donde es rescatado por una tribu de niños salvajes.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cO8zcdPhLT3UdykkXCvfhIVrgHK.jpg" />
+  </programme>
+  <programme start="20261202035000 -0600" stop="20261202053300 -0600" air_time_start="20261202035000 -0600" air_time_end="20261202053300 -0600" start_utc="20261202095000 +0000" stop_utc="20261202113300 +0000" air_time_start_utc="20261202095000 +0000" air_time_end_utc="20261202113300 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">EN BRAZOS DE UN ASESINO</title>
+    <sub-title lang="es">KILLING SARAI</sub-title>
+    <desc lang="es">Un asesino implacable se convierte en responsable del destino de una mujer desesperada por escapar de las redes de un narcotraficante que la ha tenido atrapada 9 años.</desc>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/6cqogY7SYppI0ZNchaTKszSkxwH.jpg" />
+  </programme>
+  <programme start="20261202043300 -0300" stop="20261202055500 -0300" air_time_start="20261202043300 -0300" air_time_end="20261202055500 -0300" start_utc="20261202073300 +0000" stop_utc="20261202085500 +0000" air_time_start_utc="20261202073300 +0000" air_time_end_utc="20261202085500 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">MANDANDO BALA</title>
+    <sub-title lang="pt">Shoot 'Em Up</sub-title>
+    <desc lang="pt">Clive Owen é Smith, um homem solitário que, certa noite, está sentado em um ponto de ônibus quando uma mulher grávida passa correndo, perseguida por um homem com uma arma. Ele segue os dois, atira no homem e, de repente, se vê na posição de ajudar a mulher a dar à luz no meio de um tiroteio. A mãe acaba sendo morta, mas o nosso herói, determinado a salvar a criança, consegue escapar do líder da gangue, Hertz (Paul Giamatti). Em uma casa de prostituição, ele conhece Donna (Monica Bellucci), uma mulher que acaba de perder um bebê, a quem ele pede para amamentar o recém-nascido. Mas a situação se complica e essa família um tanto incomum que acaba de se formar logo se vê em fuga. Por que querem matar o bebê?</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Comédia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/1bYY2WUsHyCl66gQAGoF40JIryW.jpg" />
+  </programme>
+  <programme start="20261202044300 -0500" stop="20261202051800 -0500" air_time_start="20261202044300 -0500" air_time_end="20261202051800 -0500" start_utc="20261202094300 +0000" stop_utc="20261202101800 +0000" air_time_start_utc="20261202094300 +0000" air_time_end_utc="20261202101800 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.18.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261202051100 -0500" stop="20261202054900 -0500" air_time_start="20261202051100 -0500" air_time_end="20261202054900 -0500" start_utc="20261202101100 +0000" stop_utc="20261202104900 +0000" air_time_start_utc="20261202101100 +0000" air_time_end_utc="20261202104900 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.17.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261202051600 -0300" stop="20261202055300 -0300" air_time_start="20261202051600 -0300" air_time_end="20261202055300 -0300" start_utc="20261202081600 +0000" stop_utc="20261202085300 +0000" air_time_start_utc="20261202081600 +0000" air_time_end_utc="20261202085300 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.16.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261202051800 -0400" stop="20261202055600 -0400" air_time_start="20261202051800 -0400" air_time_end="20261202055600 -0400" start_utc="20261202091800 +0000" stop_utc="20261202095600 +0000" air_time_start_utc="20261202091800 +0000" air_time_end_utc="20261202095600 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.16.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261202051800 -0500" stop="20261202055500 -0500" air_time_start="20261202051800 -0500" air_time_end="20261202055500 -0500" start_utc="20261202101800 +0000" stop_utc="20261202105500 +0000" air_time_start_utc="20261202101800 +0000" air_time_end_utc="20261202105500 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.19.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261202053300 -0600" stop="20261202053600 -0600" air_time_start="20261202053300 -0600" air_time_end="20261202053600 -0600" start_utc="20261202113300 +0000" stop_utc="20261202113600 +0000" air_time_start_utc="20261202113300 +0000" air_time_end_utc="20261202113600 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.112.</episode-num>
+  </programme>
+  <programme start="20261202053600 -0600" stop="20261202053800 -0600" air_time_start="20261202053600 -0600" air_time_end="20261202053800 -0600" start_utc="20261202113600 +0000" stop_utc="20261202113800 +0000" air_time_start_utc="20261202113600 +0000" air_time_end_utc="20261202113800 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.114.</episode-num>
+  </programme>
+  <programme start="20261202053800 -0600" stop="20261202054100 -0600" air_time_start="20261202053800 -0600" air_time_end="20261202054100 -0600" start_utc="20261202113800 +0000" stop_utc="20261202114100 +0000" air_time_start_utc="20261202113800 +0000" air_time_end_utc="20261202114100 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.116.</episode-num>
+  </programme>
+  <programme start="20261202054100 -0600" stop="20261202054900 -0600" air_time_start="20261202054100 -0600" air_time_end="20261202054900 -0600" start_utc="20261202114100 +0000" stop_utc="20261202114900 +0000" air_time_start_utc="20261202114100 +0000" air_time_end_utc="20261202114900 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.52.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261202054900 -0500" stop="20261202060000 -0500" air_time_start="20261202054900 -0500" air_time_end="20261202060000 -0500" start_utc="20261202104900 +0000" stop_utc="20261202110000 +0000" air_time_start_utc="20261202104900 +0000" air_time_end_utc="20261202110000 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.50.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261202054900 -0600" stop="20261202060000 -0600" air_time_start="20261202054900 -0600" air_time_end="20261202060000 -0600" start_utc="20261202114900 +0000" stop_utc="20261202120000 +0000" air_time_start_utc="20261202114900 +0000" air_time_end_utc="20261202120000 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.47.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261202055300 -0300" stop="20261202055600 -0300" air_time_start="20261202055300 -0300" air_time_end="20261202055600 -0300" start_utc="20261202085300 +0000" stop_utc="20261202085600 +0000" air_time_start_utc="20261202085300 +0000" air_time_end_utc="20261202085600 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.108.</episode-num>
+  </programme>
+  <programme start="20261202055500 -0300" stop="20261202060000 -0300" air_time_start="20261202055500 -0300" air_time_end="20261202060000 -0300" start_utc="20261202085500 +0000" stop_utc="20261202090000 +0000" air_time_start_utc="20261202085500 +0000" air_time_end_utc="20261202090000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TNT BUZZ</title>
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">14.102.</episode-num>
+  </programme>
+  <programme start="20261202055500 -0500" stop="20261202060000 -0500" air_time_start="20261202055500 -0500" air_time_end="20261202060000 -0500" start_utc="20261202105500 +0000" stop_utc="20261202110000 +0000" air_time_start_utc="20261202105500 +0000" air_time_end_utc="20261202110000 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.118.</episode-num>
+  </programme>
+  <programme start="20261202055600 -0300" stop="20261202060000 -0300" air_time_start="20261202055600 -0300" air_time_end="20261202060000 -0300" start_utc="20261202085600 +0000" stop_utc="20261202090000 +0000" air_time_start_utc="20261202085600 +0000" air_time_end_utc="20261202090000 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.109.</episode-num>
+  </programme>
+  <programme start="20261202055600 -0400" stop="20261202060000 -0400" air_time_start="20261202055600 -0400" air_time_end="20261202060000 -0400" start_utc="20261202095600 +0000" stop_utc="20261202100000 +0000" air_time_start_utc="20261202095600 +0000" air_time_end_utc="20261202100000 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.96.</episode-num>
   </programme>
 </tv>
