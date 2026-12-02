@@ -534,7 +534,7 @@ def download_feed_xls(token, feed_cfg, net_config, epak_files):
             break
         except Exception as exc:
             last_exc = exc
-            print(f"[WARN] [{feed_id}] Falló '{cand_name}': {exc}")
+            print(f"[INFO] [{feed_id}] Ciclo '{cand_name}' no disponible aún ({exc}).")
 
     if res is None:
         raise last_exc if last_exc is not None else RuntimeError(f"[{feed_id}] No se pudo descargar ningún archivo.")
