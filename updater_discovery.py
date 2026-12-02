@@ -329,7 +329,15 @@ def fetch_epak_files(token, network_id, referer_url):
             if res.status_code == 200:
                 data = res.json()
                 if isinstance(data, list):
-                    print(f"[INFO] Network {network_id} EPAK ({fmt}): {len(data)} archivos encontrados.")
+                    summary = [
+                        {
+                            "name": x.get("name") or x.get("fileName") or x.get("path"),
+                            "path": x.get("path"),
+                            "id": x.get("id")
+                        }
+                        for x in data
+                    ]
+                    print(f"[INFO] Network {network_id} EPAK ({fmt}): {len(data)} archivos -> {summary}")
                     all_files.extend(data)
         except Exception as e:
             print(f"[WARN] No se pudo consultar EPAK ({fmt}) para networkId={network_id}: {e}")
@@ -343,7 +351,7 @@ def _parse_yymmdd(code_str):
         return None
 
 
-def _score_epak_candidates(candidates, ref_date):
+def _rank_epak_candidates(candidates, ref_date):
     scored = []
     for item in candidates:
         name = str(item.get("name", ""))
@@ -354,6 +362,8 @@ def _score_epak_candidates(candidates, ref_date):
         in_range = 0
         if start_d and end_d:
             if start_d <= ref_date <= end_d:
+                in_range = 3
+            elif end_d >= ref_date:
                 in_range = 2
             elif start_d <= ref_date + timedelta(days=45):
                 in_range = 1
@@ -366,10 +376,10 @@ def _score_epak_candidates(candidates, ref_date):
         scored.append((in_range, sort_key, item))
 
     scored.sort(key=lambda x: (x[0], x[1]), reverse=True)
-    return scored[0][2] if scored else None
+    return [x[2] for x in scored]
 
 
-def select_best_epak_file(epak_files, region, ref_date=None):
+def build_ranked_epak_candidates(epak_files, region, ref_date=None):
     if ref_date is None:
         ref_date = datetime.now(timezone.utc).date()
 
@@ -382,39 +392,50 @@ def select_best_epak_file(epak_files, region, ref_date=None):
         region_tokens.append("méxico")
 
     normalized_all = []
+    seen_keys = set()
     for f_item in epak_files:
+        if not isinstance(f_item, dict):
+            continue
         raw_name = str(
             f_item.get("name")
             or f_item.get("fileName")
             or f_item.get("path")
             or ""
-        )
+        ).strip()
         if not raw_name:
             continue
         item_copy = dict(f_item)
         item_copy["name"] = raw_name.split("/")[-1]
         if not item_copy.get("path") and "/" in raw_name:
             item_copy["path"] = raw_name
-        normalized_all.append(item_copy)
+        dedup_key = (item_copy["name"], str(item_copy.get("path") or ""))
+        if dedup_key not in seen_keys:
+            seen_keys.add(dedup_key)
+            normalized_all.append(item_copy)
 
-    candidates = [
+    region_matches = [
         it for it in normalized_all
         if any(tok in it["name"].lower() for tok in region_tokens)
     ]
-    if candidates:
-        return _score_epak_candidates(candidates, ref_date)
-
-    fallback_candidates = [
+    latin_or_all = [
         it for it in normalized_all
-        if "latin" in it["name"].lower() or "all" in it["name"].lower()
+        if it not in region_matches and ("latin" in it["name"].lower() or "all" in it["name"].lower())
     ]
-    if fallback_candidates:
-        return _score_epak_candidates(fallback_candidates, ref_date)
+    others = [
+        it for it in normalized_all
+        if it not in region_matches and it not in latin_or_all
+    ]
 
-    if normalized_all:
-        return _score_epak_candidates(normalized_all, ref_date)
+    ranked = []
+    ranked.extend(_rank_epak_candidates(region_matches, ref_date))
+    ranked.extend(_rank_epak_candidates(latin_or_all, ref_date))
+    ranked.extend(_rank_epak_candidates(others, ref_date))
+    return ranked
 
-    return None
+
+def select_best_epak_file(epak_files, region, ref_date=None):
+    ranked = build_ranked_epak_candidates(epak_files, region, ref_date=ref_date)
+    return ranked[0] if ranked else None
 
 
 def _request_tapkit_download(token, referer_url, target_name, target_path):
@@ -431,97 +452,92 @@ def _request_tapkit_download(token, referer_url, target_name, target_path):
     return res
 
 
+def _build_date_range_candidates(folder, region, start_dt, end_dt, file_id_val, feed_cfg):
+    yy_s = start_dt.strftime("%y")
+    mm_s = start_dt.strftime("%m")
+    dd_s = start_dt.strftime("%d")
+    yy_e = end_dt.strftime("%y")
+    mm_e = end_dt.strftime("%m")
+    dd_e = end_dt.strftime("%d")
+
+    out = []
+    if folder == "HAHD":
+        if region.lower() == "venezuela_chile":
+            xlsx_name = f"FULL_DLA_Homehealth_Venezuela_Chile_{yy_s}{mm_s}{dd_s}_{yy_e}{mm_e}{dd_e}.xlsx"
+            csv_name = f"FULL_DLA_Homehealth_Venezuela_Chile_{yy_s}{mm_s}{dd_s}_{yy_e}{mm_e}{dd_e}.csv"
+            out.append((xlsx_name, f"network-files/{folder}/EPAK/FULL/{xlsx_name}", str(feed_cfg.get("fallback_file_id_xlsx") or "10605711")))
+            out.append((csv_name, f"network-files/{folder}/EPAK/FULL/{csv_name}", str(feed_cfg.get("fallback_file_id_csv") or "10605710")))
+        else:
+            base_name = f"FULL_DLA_Disc_Home_Health_{region}_{yy_s}{mm_s}{dd_s}_{yy_e}{mm_e}{dd_e}"
+            out.append((f"{base_name}.csv", f"network-files/{folder}/EPAK/FULL/{base_name}.csv", file_id_val))
+            out.append((f"{base_name}.xlsx", f"network-files/{folder}/EPAK/FULL/{base_name}.xlsx", file_id_val))
+    else:
+        base_name = f"FULL_DLA_Discovery_Kids_{region}_{yy_s}{mm_s}{dd_s}_{yy_e}{mm_e}{dd_e}"
+        out.append((f"{base_name}.csv", f"network-files/{folder}/EPAK/FULL/{base_name}.csv", file_id_val))
+        out.append((f"{base_name}.xlsx", f"network-files/{folder}/EPAK/FULL/{base_name}.xlsx", file_id_val))
+    return out
+
+
 def download_feed_xls(token, feed_cfg, net_config, epak_files):
     feed_id = feed_cfg["feed_id"]
     referer_url = net_config["referer"]
     folder = net_config["default_folder"]
     region = feed_cfg["region"]
-
-    best_item = select_best_epak_file(epak_files, region)
     file_id_val = str(feed_cfg.get("fallback_file_id") or net_config["default_file_id"])
 
-    if best_item:
-        target_name = str(best_item.get("name", ""))
-        raw_path = str(best_item.get("path") or f"network-files/{folder}/EPAK/FULL/{target_name}")
+    download_queue = []
+
+    ranked_epak = build_ranked_epak_candidates(epak_files, region)
+    for item in ranked_epak:
+        target_name = str(item.get("name", "")).strip()
+        if not target_name:
+            continue
+        raw_path = str(item.get("path") or f"network-files/{folder}/EPAK/FULL/{target_name}").strip()
         target_path = raw_path if target_name in raw_path else f"{raw_path.rstrip('/')}/{target_name}"
-        file_id_val = str(best_item.get("id", file_id_val))
-        print(f"[{feed_id}] Descargando archivo: {target_name}")
-        res = _request_tapkit_download(token, referer_url, target_name, target_path)
-    else:
-        now_dt = datetime.now(timezone.utc)
-        yy_curr = now_dt.strftime("%y")
-        mm_curr = now_dt.strftime("%m")
-        next_month_dt = (now_dt.replace(day=28) + timedelta(days=10)).replace(day=1)
-        yy_next = next_month_dt.strftime("%y")
-        mm_next = next_month_dt.strftime("%m")
-        last_day_next = calendar.monthrange(next_month_dt.year, next_month_dt.month)[1]
+        fid = str(item.get("id") or file_id_val)
+        download_queue.append((target_name, target_path, fid))
 
-        if folder == "HAHD":
-            if region.lower() == "venezuela_chile":
-                xlsx_name = f"FULL_DLA_Homehealth_Venezuela_Chile_{yy_curr}{mm_curr}01_{yy_next}{mm_next}{last_day_next:02d}.xlsx"
-                csv_name = f"FULL_DLA_Homehealth_Venezuela_Chile_{yy_curr}{mm_curr}01_{yy_next}{mm_next}{last_day_next:02d}.csv"
-                candidates_dl = [
-                    (xlsx_name, f"network-files/{folder}/EPAK/FULL/{xlsx_name}", str(feed_cfg.get("fallback_file_id_xlsx") or "10605711")),
-                    (csv_name, f"network-files/{folder}/EPAK/FULL/{csv_name}", str(feed_cfg.get("fallback_file_id_csv") or "10605710")),
-                ]
-            else:
-                base_name = f"FULL_DLA_Disc_Home_Health_{region}_{yy_curr}{mm_curr}01_{yy_next}{mm_next}{last_day_next:02d}"
-                candidates_dl = [
-                    (f"{base_name}.csv", f"network-files/{folder}/EPAK/FULL/{base_name}.csv", file_id_val),
-                    (f"{base_name}.xlsx", f"network-files/{folder}/EPAK/FULL/{base_name}.xlsx", file_id_val),
-                ]
-        else:
-            base_name = f"FULL_DLA_Discovery_Kids_{region}_{yy_curr}{mm_curr}01_{yy_next}{mm_next}{last_day_next:02d}"
-            candidates_dl = [
-                (f"{base_name}.csv", f"network-files/{folder}/EPAK/FULL/{base_name}.csv", file_id_val),
-                (f"{base_name}.xlsx", f"network-files/{folder}/EPAK/FULL/{base_name}.xlsx", file_id_val),
-            ]
+    now_dt = datetime.now(timezone.utc)
+    # 1) Ciclo actual a siguiente mes (ej. 261201_270131)
+    next_month_dt = (now_dt.replace(day=28) + timedelta(days=10)).replace(day=1)
+    last_day_next = calendar.monthrange(next_month_dt.year, next_month_dt.month)[1]
+    curr_start = now_dt.replace(day=1)
+    curr_next_end = next_month_dt.replace(day=last_day_next)
+    download_queue.extend(_build_date_range_candidates(folder, region, curr_start, curr_next_end, file_id_val, feed_cfg))
 
-        prev_month_end = now_dt.replace(day=1) - timedelta(days=1)
-        prev_month_start = prev_month_end.replace(day=1)
-        yy_prev = prev_month_start.strftime("%y")
-        mm_prev = prev_month_start.strftime("%m")
-        yy_prev_end = prev_month_end.strftime("%y")
-        mm_prev_end = prev_month_end.strftime("%m")
-        dd_prev_end = prev_month_end.strftime("%d")
+    # 2) Ciclo mes anterior a fin del mes actual (ej. 261101_261231)
+    prev_month_end_day = now_dt.replace(day=1) - timedelta(days=1)
+    prev_month_start = prev_month_end_day.replace(day=1)
+    last_day_curr = calendar.monthrange(now_dt.year, now_dt.month)[1]
+    curr_month_end = now_dt.replace(day=last_day_curr)
+    download_queue.extend(_build_date_range_candidates(folder, region, prev_month_start, curr_month_end, file_id_val, feed_cfg))
 
-        extra_prev_candidates = []
-        if folder == "HAHD":
-            if region.lower() == "venezuela_chile":
-                p_xlsx = f"FULL_DLA_Homehealth_Venezuela_Chile_{yy_prev}{mm_prev}01_{yy_prev_end}{mm_prev_end}{dd_prev_end}.xlsx"
-                p_csv = f"FULL_DLA_Homehealth_Venezuela_Chile_{yy_prev}{mm_prev}01_{yy_prev_end}{mm_prev_end}{dd_prev_end}.csv"
-                extra_prev_candidates.extend([
-                    (p_xlsx, f"network-files/{folder}/EPAK/FULL/{p_xlsx}", str(feed_cfg.get("fallback_file_id_xlsx") or "10605711")),
-                    (p_csv, f"network-files/{folder}/EPAK/FULL/{p_csv}", str(feed_cfg.get("fallback_file_id_csv") or "10605710")),
-                ])
-            else:
-                p_base = f"FULL_DLA_Disc_Home_Health_{region}_{yy_prev}{mm_prev}01_{yy_prev_end}{mm_prev_end}{dd_prev_end}"
-                extra_prev_candidates.extend([
-                    (f"{p_base}.csv", f"network-files/{folder}/EPAK/FULL/{p_base}.csv", file_id_val),
-                    (f"{p_base}.xlsx", f"network-files/{folder}/EPAK/FULL/{p_base}.xlsx", file_id_val),
-                ])
-        else:
-            p_base = f"FULL_DLA_Discovery_Kids_{region}_{yy_prev}{mm_prev}01_{yy_prev_end}{mm_prev_end}{dd_prev_end}"
-            extra_prev_candidates.extend([
-                (f"{p_base}.csv", f"network-files/{folder}/EPAK/FULL/{p_base}.csv", file_id_val),
-                (f"{p_base}.xlsx", f"network-files/{folder}/EPAK/FULL/{p_base}.xlsx", file_id_val),
-            ])
+    # 3) Ciclo mes anterior completo (ej. 261101_261130)
+    download_queue.extend(_build_date_range_candidates(folder, region, prev_month_start, prev_month_end_day, file_id_val, feed_cfg))
 
-        candidates_dl.extend(extra_prev_candidates)
+    # Deduplicar manteniendo orden
+    deduped_queue = []
+    seen_dl = set()
+    for cand_name, cand_path, cand_fid in download_queue:
+        key = (cand_name, cand_path)
+        if key not in seen_dl:
+            seen_dl.add(key)
+            deduped_queue.append((cand_name, cand_path, cand_fid))
 
-        res = None
-        last_exc = None
-        for cand_name, cand_path, cand_fid in candidates_dl:
-            try:
-                print(f"[{feed_id}] Descargando archivo: {cand_name}")
-                res = _request_tapkit_download(token, referer_url, cand_name, cand_path)
-                file_id_val = cand_fid
-                break
-            except Exception as exc:
-                last_exc = exc
-                print(f"[WARN] [{feed_id}] Falló '{cand_name}': {exc}")
-        if res is None and last_exc is not None:
-            raise last_exc
+    res = None
+    last_exc = None
+    for cand_name, cand_path, cand_fid in deduped_queue:
+        try:
+            print(f"[{feed_id}] Descargando archivo: {cand_name}")
+            res = _request_tapkit_download(token, referer_url, cand_name, cand_path)
+            file_id_val = cand_fid
+            break
+        except Exception as exc:
+            last_exc = exc
+            print(f"[WARN] [{feed_id}] Falló '{cand_name}': {exc}")
+
+    if res is None:
+        raise last_exc if last_exc is not None else RuntimeError(f"[{feed_id}] No se pudo descargar ningún archivo.")
 
     if res.content.startswith(b"PK") or zipfile.is_zipfile(io.BytesIO(res.content)):
         with zipfile.ZipFile(io.BytesIO(res.content)) as z:
@@ -947,3 +963,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+```[cite: 14]
