@@ -9,24 +9,6 @@
   <channel id="CTOO_BR.br">
     <display-name>Cartoonito Brasil</display-name>
   </channel>
-  <programme start="20261130200800 -0500" stop="20261130201900 -0500" air_time_start="20261130200800 -0500" air_time_end="20261130201900 -0500" start_utc="20261201010800 +0000" stop_utc="20261201011900 +0000" air_time_start_utc="20261201010800 +0000" air_time_end_utc="20261201011900 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Redbird's Bogus Beach Day</sub-title>
-    <desc lang="es">Redbird gets excited when he learns that Batman and Robin are taking him and Bam for a drive up the coast! But when the Joker and his van Prank show up unexpectedly and ruin Redbird's beach day plans, Bam helps him realize that even though things didn't go exactly as planned, they still had a great day!</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/39WkxKgixuNaxOQo27BFhzk4Pe7.jpg" />
-  </programme>
-  <programme start="20261130200800 -0500" stop="20261130201900 -0500" air_time_start="20261130200800 -0500" air_time_end="20261130201900 -0500" start_utc="20261201010800 +0000" stop_utc="20261201011900 +0000" air_time_start_utc="20261201010800 +0000" air_time_end_utc="20261201011900 +0000" is_live="false" channel="CTOO_PANTVEGO.co">
-    <title lang="es">Batwheels</title>
-    <sub-title lang="es">Redbird's Bogus Beach Day</sub-title>
-    <desc lang="es">Redbird gets excited when he learns that Batman and Robin are taking him and Bam for a drive up the coast! But when the Joker and his van Prank show up unexpectedly and ruin Redbird's beach day plans, Bam helps him realize that even though things didn't go exactly as planned, they still had a great day!</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/39WkxKgixuNaxOQo27BFhzk4Pe7.jpg" />
-  </programme>
   <programme start="20261130201900 -0500" stop="20261130203100 -0500" air_time_start="20261130201900 -0500" air_time_end="20261130203100 -0500" start_utc="20261201011900 +0000" stop_utc="20261201013100 +0000" air_time_start_utc="20261201011900 +0000" air_time_end_utc="20261201013100 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">Batwheels</title>
     <sub-title lang="es">Zoomsday</sub-title>

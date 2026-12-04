@@ -106,14 +106,6 @@
     <episode-num system="xmltv_ns">2.31.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/7Sh3a5vzPSuGYrWTPenmse4ir4a.jpg" />
   </programme>
-  <programme start="20261130220000 -0300" stop="20261130221200 -0300" air_time_start="20261130220000 -0300" air_time_end="20261130221200 -0300" start_utc="20261201010000 +0000" stop_utc="20261201011200 +0000" air_time_start_utc="20261201010000 +0000" air_time_end_utc="20261201011200 +0000" is_live="false" channel="CNLA_BR.br">
-    <sub-title lang="pt">FELINE FLASH MOB</sub-title>
-    <date>2026</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <episode-num system="xmltv_ns">2.32.</episode-num>
-  </programme>
   <programme start="20261130220500 -0500" stop="20261130221800 -0500" air_time_start="20261130220500 -0500" air_time_end="20261130221800 -0500" start_utc="20261201030500 +0000" stop_utc="20261201031800 +0000" air_time_start_utc="20261201030500 +0000" air_time_end_utc="20261201031800 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Batwheels</title>
     <sub-title lang="es">Flash Mob Felino</sub-title>
