@@ -6,180 +6,6 @@
   <channel id="CNLA_BR.br">
     <display-name>Cartoon Network Brasil</display-name>
   </channel>
-  <programme start="20261202005400 -0500" stop="20261202010500 -0500" air_time_start="20261202005400 -0500" air_time_end="20261202010500 -0500" start_utc="20261202055400 +0000" stop_utc="20261202060500 +0000" air_time_start_utc="20261202055400 +0000" air_time_end_utc="20261202060500 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">OSOS A DIETA</sub-title>
-    <sub-title lang="en">BEAR CLEANSE</sub-title>
-    <desc lang="es">Un doctor les dice a los Osos que se hagan una "limpieza" para mejorar su salud. Pero cuando Pardo se da cuenta de que solo puede comer lo que comen los osos pardos, comienza a volverse loco.</desc>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.28.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/s8n3z5Xn98Gr29LYaDXhxSp2Vdj.jpg" />
-  </programme>
-  <programme start="20261202010500 -0500" stop="20261202011700 -0500" air_time_start="20261202010500 -0500" air_time_end="20261202011700 -0500" start_utc="20261202060500 +0000" stop_utc="20261202061700 +0000" air_time_start_utc="20261202060500 +0000" air_time_end_utc="20261202061700 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">LA DIETA</sub-title>
-    <sub-title lang="en">THE DIET</sub-title>
-    <desc lang="es">Los intentos de los chicos por convencer a Richard de ponerse a dieta tienen resultados demasiado buenos.</desc>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">4.123.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/isvcW4pS516Cv14k4Yox5rGSk2B.jpg" />
-  </programme>
-  <programme start="20261202011700 -0500" stop="20261202013100 -0500" air_time_start="20261202011700 -0500" air_time_end="20261202013100 -0500" start_utc="20261202061700 +0000" stop_utc="20261202063100 +0000" air_time_start_utc="20261202061700 +0000" air_time_end_utc="20261202063100 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">LA POCIÓN</sub-title>
-    <sub-title lang="en">THE POTION</sub-title>
-    <desc lang="es">Gumball y Darwin usan una poción mágica para encoger a Héctor.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.159.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9PXPm0p5qNXg3ZEkuL9USpFMu1o.jpg" />
-  </programme>
-  <programme start="20261202013100 -0500" stop="20261202014300 -0500" air_time_start="20261202013100 -0500" air_time_end="20261202014300 -0500" start_utc="20261202063100 +0000" stop_utc="20261202064300 +0000" air_time_start_utc="20261202063100 +0000" air_time_end_utc="20261202064300 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">EL FANTASMA</sub-title>
-    <sub-title lang="en">THE POLTERGEIST</sub-title>
-    <desc lang="es">Gumball y Darwin le dan al un hogar al señor Robinson y terminan salvando su matrimonio.</desc>
-    <date>2011</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.12.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/xUA5aveG5HncsqLBNCVkIc9F27s.jpg" />
-  </programme>
-  <programme start="20261202014300 -0500" stop="20261202015500 -0500" air_time_start="20261202014300 -0500" air_time_end="20261202015500 -0500" start_utc="20261202064300 +0000" stop_utc="20261202065500 +0000" air_time_start_utc="20261202064300 +0000" air_time_end_utc="20261202065500 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">LA LECCIÓN</sub-title>
-    <sub-title lang="en">THE SCHOOLING</sub-title>
-    <desc lang="es">Gumball y Darwin se hacen cargo de los trabajos de Larry durante 5 minutos y se dan cuenta de lo desagradable que son.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.157.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9odT84sjxa1ZkwQLFrmg2Bc7jI1.jpg" />
-  </programme>
-  <programme start="20261202015500 -0500" stop="20261202020900 -0500" air_time_start="20261202015500 -0500" air_time_end="20261202020900 -0500" start_utc="20261202065500 +0000" stop_utc="20261202070900 +0000" air_time_start_utc="20261202065500 +0000" air_time_end_utc="20261202070900 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">LA INCOMODIDAD</sub-title>
-    <sub-title lang="en">THE AWKWARDNESS</sub-title>
-    <desc lang="es">Gumball está caminando en la misma dirección que Hombre Hot Dog, y con cada paso la extrañeza del asunto va en aumento.</desc>
-    <date>2014</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.85.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/3GZ47nLPkL5KpqPAJcMrA8Urpj1.jpg" />
-  </programme>
-  <programme start="20261202020900 -0500" stop="20261202022000 -0500" air_time_start="20261202020900 -0500" air_time_end="20261202022000 -0500" start_utc="20261202070900 +0000" stop_utc="20261202072000 +0000" air_time_start_utc="20261202070900 +0000" air_time_end_utc="20261202072000 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">EL VACIO</sub-title>
-    <sub-title lang="en">THE VOID</sub-title>
-    <desc lang="es">Gumball y Darwin empiezan a notar algunas cosas extrañas en el colegio Elmore.  Y llegan a la conclusión de que ha desaparecido Molly, aunque nadie más recuerde que existiera. El señor Pequeño confirma sus sospechas y les dice que las cosas no siempre son lo que parecen en Elmore.  Los niños se lanzan al rescate de Molly en otra dimensión ¡y pronto necesitan que los rescaten a ellos!</desc>
-    <date>2013</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">2.43.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/xN07MsYTKBp8zhTmFBYIkX3Qems.jpg" />
-  </programme>
-  <programme start="20261202022000 -0500" stop="20261202023300 -0500" air_time_start="20261202022000 -0500" air_time_end="20261202023300 -0500" start_utc="20261202072000 +0000" stop_utc="20261202073300 +0000" air_time_start_utc="20261202072000 +0000" air_time_end_utc="20261202073300 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">EL FIN</sub-title>
-    <sub-title lang="en">THE END</sub-title>
-    <desc lang="es">Gumball y Darwin están convencidos de que el mundo se acabará en 24 horas.</desc>
-    <date>2011</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/1ZKdzlcbf2FYvII9jURGepcvNP7.jpg" />
-  </programme>
-  <programme start="20261202023300 -0500" stop="20261202024400 -0500" air_time_start="20261202023300 -0500" air_time_end="20261202024400 -0500" start_utc="20261202073300 +0000" stop_utc="20261202074400 +0000" air_time_start_utc="20261202073300 +0000" air_time_end_utc="20261202074400 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">STEVEN UNIVERSE</title>
-    <sub-title lang="es">REENCUENTRO DE MONSTRUOS</sub-title>
-    <sub-title lang="en">MONSTER REUNION</sub-title>
-    <desc lang="es">Steven se reencuentra con un viejo amigo.</desc>
-    <date>2015</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Musical</category>
-    <episode-num system="xmltv_ns">2.92.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/vMcXuFBLxGmi0I9iKUlgfYPuvuH.jpg" />
-  </programme>
-  <programme start="20261202024400 -0500" stop="20261202025800 -0500" air_time_start="20261202024400 -0500" air_time_end="20261202025800 -0500" start_utc="20261202074400 +0000" stop_utc="20261202075800 +0000" air_time_start_utc="20261202074400 +0000" air_time_end_utc="20261202075800 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">STEVEN UNIVERSE</title>
-    <sub-title lang="es">ROCNALDO</sub-title>
-    <sub-title lang="en">ROCKNAIDO</sub-title>
-    <desc lang="es">¡Ronaldo decide encontrar a todas las personas de roca que viven en Beach City!</desc>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Musical</category>
-    <episode-num system="xmltv_ns">3.121.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/z6wyLT3qQkn01BAaBkceakvHNLb.jpg" />
-  </programme>
-  <programme start="20261202024500 -0300" stop="20261202025700 -0300" air_time_start="20261202024500 -0300" air_time_end="20261202025700 -0300" start_utc="20261202054500 +0000" stop_utc="20261202055700 +0000" air_time_start_utc="20261202054500 +0000" air_time_end_utc="20261202055700 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">LA FIESTA EN LA PLAYA</sub-title>
-    <sub-title lang="en">BEACH PARTY</sub-title>
-    <desc lang="pt">Quando uma batalha danifica Fish Stew Pizza, Steven organiza um evento no Templo para remendar a relação da família Pizza e das Crystal Gems.</desc>
-    <date>2014</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/sgAwhIIpcYnMQOcH9whsjxv3LJo.jpg" />
-  </programme>
-  <programme start="20261202025700 -0300" stop="20261202030800 -0300" air_time_start="20261202025700 -0300" air_time_end="20261202030800 -0300" start_utc="20261202055700 +0000" stop_utc="20261202060800 +0000" air_time_start_utc="20261202055700 +0000" air_time_end_utc="20261202060800 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">ROCNALDO</sub-title>
-    <sub-title lang="en">ROCKNAIDO</sub-title>
-    <desc lang="pt">Ronaldo decide procurar todos os roqueiros que vivem em Beach City!</desc>
-    <date>2016</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">3.121.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/re3ZvlKJg04iLpLRf1xTKHS2wLU.jpg" />
-  </programme>
-  <programme start="20261202025800 -0500" stop="20261202030900 -0500" air_time_start="20261202025800 -0500" air_time_end="20261202030900 -0500" start_utc="20261202075800 +0000" stop_utc="20261202080900 +0000" air_time_start_utc="20261202075800 +0000" air_time_end_utc="20261202080900 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">STEVEN UNIVERSE</title>
-    <sub-title lang="es">DERRÍBALO CHILE</sub-title>
-    <sub-title lang="en">CHILLE TID</sub-title>
-    <desc lang="es">Steven y las Crystal Gems tratan de relajarse con una fiesta de piyamas.</desc>
-    <date>2015</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Musical</category>
-    <episode-num system="xmltv_ns">1.62.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/lqoPDREn5eq5woLIgYogCgketIN.jpg" />
-  </programme>
-  <programme start="20261202030800 -0300" stop="20261202032000 -0300" air_time_start="20261202030800 -0300" air_time_end="20261202032000 -0300" start_utc="20261202060800 +0000" stop_utc="20261202062000 +0000" air_time_start_utc="20261202060800 +0000" air_time_end_utc="20261202062000 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">DERRÍBALO CHILE</sub-title>
-    <sub-title lang="en">CHILLE TID</sub-title>
-    <desc lang="pt">Steven e as Crystal Gems tentam se divertir numa festa do pijama.</desc>
-    <date>2015</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">1.62.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/lqoPDREn5eq5woLIgYogCgketIN.jpg" />
-  </programme>
   <programme start="20261202030900 -0500" stop="20261202032000 -0500" air_time_start="20261202030900 -0500" air_time_end="20261202032000 -0500" start_utc="20261202080900 +0000" stop_utc="20261202082000 +0000" air_time_start_utc="20261202080900 +0000" air_time_end_utc="20261202082000 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE: FUTURO</title>
     <sub-title lang="es">RUMBO AL PLANETA MADRE</sub-title>
@@ -187,16 +13,6 @@
     <desc lang="es">Steven acude a las Diamantes para pedirles consejos sobre cómo controlar sus nuevos poderes.</desc>
     <date>2019</date>
     <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/3WOGQEVtyu9kPFOF90Cn60UoRkQ.jpg" />
-  </programme>
-  <programme start="20261202032000 -0300" stop="20261202033200 -0300" air_time_start="20261202032000 -0300" air_time_end="20261202033200 -0300" start_utc="20261202062000 +0000" stop_utc="20261202063200 +0000" air_time_start_utc="20261202062000 +0000" air_time_end_utc="20261202063200 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO: FUTURO</title>
-    <sub-title lang="pt">RUMBO AL PLANETA MADRE</sub-title>
-    <sub-title lang="en">HOMEWORLD BOUND</sub-title>
-    <desc lang="pt">Steven procura as Diamantes para lhes perguntar como controlar seus novos poderes.</desc>
-    <date>2019</date>
-    <category lang="pt">Animação</category>
     <episode-num system="xmltv_ns">0.16.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/3WOGQEVtyu9kPFOF90Cn60UoRkQ.jpg" />
   </programme>
@@ -213,19 +29,6 @@
     <episode-num system="xmltv_ns">2.75.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/hWfKgai3PX9ShzKDzJRUAnyXLpx.jpg" />
   </programme>
-  <programme start="20261202033200 -0300" stop="20261202034300 -0300" air_time_start="20261202033200 -0300" air_time_end="20261202034300 -0300" start_utc="20261202063200 +0000" stop_utc="20261202064300 +0000" air_time_start_utc="20261202063200 +0000" air_time_end_utc="20261202064300 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">PUDO HABER SIDO GENIAL</sub-title>
-    <sub-title lang="en">IT COULD HAVE BEEN GREAT</sub-title>
-    <desc lang="pt">As Gems fazem uma viagem à lua.</desc>
-    <date>2015</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">2.75.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/re3ZvlKJg04iLpLRf1xTKHS2wLU.jpg" />
-  </programme>
   <programme start="20261202033500 -0500" stop="20261202034600 -0500" air_time_start="20261202033500 -0500" air_time_end="20261202034600 -0500" start_utc="20261202083500 +0000" stop_utc="20261202084600 +0000" air_time_start_utc="20261202083500 +0000" air_time_end_utc="20261202084600 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE</title>
     <sub-title lang="es">UNA HISTORIA PARA STEVEN</sub-title>
@@ -236,19 +39,6 @@
     <category lang="es">Aventuras</category>
     <category lang="es">Fantasía</category>
     <category lang="es">Musical</category>
-    <episode-num system="xmltv_ns">1.47.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/P4krC5WWZIxcbK2AWZ3mrzDuLj.jpg" />
-  </programme>
-  <programme start="20261202034300 -0300" stop="20261202035500 -0300" air_time_start="20261202034300 -0300" air_time_end="20261202035500 -0300" start_utc="20261202064300 +0000" stop_utc="20261202065500 +0000" air_time_start_utc="20261202064300 +0000" air_time_end_utc="20261202065500 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">UNA HISTORIA PARA STEVEN</sub-title>
-    <sub-title lang="en">STORY FOR STEVEN</sub-title>
-    <desc lang="pt">Greg conta a Steven como conheceu Rose-Quartz.</desc>
-    <date>2014</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
     <episode-num system="xmltv_ns">1.47.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/P4krC5WWZIxcbK2AWZ3mrzDuLj.jpg" />
   </programme>
@@ -265,19 +55,6 @@
     <episode-num system="xmltv_ns">2.82.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/yA2AYWSbSSZxjE67BmcG7aHWo6v.jpg" />
   </programme>
-  <programme start="20261202035500 -0300" stop="20261202040600 -0300" air_time_start="20261202035500 -0300" air_time_end="20261202040600 -0300" start_utc="20261202065500 +0000" stop_utc="20261202070600 +0000" air_time_start_utc="20261202065500 +0000" air_time_end_utc="20261202070600 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">EL VIEJO MUNDO DE SIEMPRE</sub-title>
-    <sub-title lang="en">SAME OLD WORLD</sub-title>
-    <desc lang="pt">Steven sai voando pelo mundo.</desc>
-    <date>2015</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">2.82.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yA2AYWSbSSZxjE67BmcG7aHWo6v.jpg" />
-  </programme>
   <programme start="20261202035800 -0500" stop="20261202040900 -0500" air_time_start="20261202035800 -0500" air_time_end="20261202040900 -0500" start_utc="20261202085800 +0000" stop_utc="20261202090900 +0000" air_time_start_utc="20261202085800 +0000" air_time_end_utc="20261202090900 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El mundo de craig</title>
     <sub-title lang="es">Lo que se pierde, vuelve</sub-title>
@@ -287,18 +64,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Aventuras</category>
     <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.140.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/eYJMdnfyfaxNehTQdemcMl6hTqv.jpg" />
-  </programme>
-  <programme start="20261202040600 -0300" stop="20261202041800 -0300" air_time_start="20261202040600 -0300" air_time_end="20261202041800 -0300" start_utc="20261202070600 +0000" stop_utc="20261202071800 +0000" air_time_start_utc="20261202070600 +0000" air_time_end_utc="20261202071800 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O MUNDO DE GREG</title>
-    <sub-title lang="pt">Episódio 19</sub-title>
-    <sub-title lang="en">LOST &amp; FOUND</sub-title>
-    <desc lang="pt">Greg e seus dois melhores amigos, Kelsey e JP, estão sempre se aventurando no selvagem e indômito riacho - uma utopia infantil em que tribos de crianças dominam três fortes e rampas de bike, formando uma grande sociedade infantil. Em cada episódio, vemos as crianças se aventurando em áreas inexploradas do riacho, encontrando novos amigos, ou simplesmente criando confusão em seu local favorito.</desc>
-    <date>2021</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
     <episode-num system="xmltv_ns">3.140.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/eYJMdnfyfaxNehTQdemcMl6hTqv.jpg" />
   </programme>
@@ -314,18 +79,6 @@
     <episode-num system="xmltv_ns">1.61.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/uRjfka2lUBdbWjaya7OEeuwqMPm.jpg" />
   </programme>
-  <programme start="20261202041800 -0300" stop="20261202042900 -0300" air_time_start="20261202041800 -0300" air_time_end="20261202042900 -0300" start_utc="20261202071800 +0000" stop_utc="20261202072900 +0000" air_time_start_utc="20261202071800 +0000" air_time_end_utc="20261202072900 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O MUNDO DE GREG</title>
-    <sub-title lang="pt">EL BAILE DE LOS INFUSIONISTAS</sub-title>
-    <sub-title lang="en">TEA TIMER'S BALL</sub-title>
-    <desc lang="pt">O Clube do Chá faz um baile e convida todos do riacho. Greg acredita que seja somente uma pegadinha para ele. Enquanto isso, Kelsey lida com um admirador indesejado.</desc>
-    <date>2019</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.61.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/uRjfka2lUBdbWjaya7OEeuwqMPm.jpg" />
-  </programme>
   <programme start="20261202042200 -0500" stop="20261202043300 -0500" air_time_start="20261202042200 -0500" air_time_end="20261202043300 -0500" start_utc="20261202092200 +0000" stop_utc="20261202093300 +0000" air_time_start_utc="20261202092200 +0000" air_time_end_utc="20261202093300 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El mundo de craig</title>
     <sub-title lang="es">Cazando leyendas</sub-title>
@@ -335,18 +88,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Aventuras</category>
     <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.133.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/fa1q9fEaL7vzTbVjjH72tzLjXMt.jpg" />
-  </programme>
-  <programme start="20261202042900 -0300" stop="20261202044000 -0300" air_time_start="20261202042900 -0300" air_time_end="20261202044000 -0300" start_utc="20261202072900 +0000" stop_utc="20261202074000 +0000" air_time_start_utc="20261202072900 +0000" air_time_end_utc="20261202074000 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O MUNDO DE GREG</title>
-    <sub-title lang="pt">Episódio 12</sub-title>
-    <sub-title lang="en">IN SEARCH OF LORE</sub-title>
-    <desc lang="pt">Greg e seus dois melhores amigos, Kelsey e JP, estão sempre se aventurando no selvagem e indômito riacho - uma utopia infantil em que tribos de crianças dominam três fortes e rampas de bike, formando uma grande sociedade infantil. Em cada episódio, vemos as crianças se aventurando em áreas inexploradas do riacho, encontrando novos amigos, ou simplesmente criando confusão em seu local favorito.</desc>
-    <date>2021</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
     <episode-num system="xmltv_ns">3.133.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/fa1q9fEaL7vzTbVjjH72tzLjXMt.jpg" />
   </programme>
@@ -362,18 +103,6 @@
     <episode-num system="xmltv_ns">5.176.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/qXmAZW6voPe3wimTcDjyFWVXdof.jpg" />
   </programme>
-  <programme start="20261202044000 -0300" stop="20261202045200 -0300" air_time_start="20261202044000 -0300" air_time_end="20261202045200 -0300" start_utc="20261202074000 +0000" stop_utc="20261202075200 +0000" air_time_start_utc="20261202074000 +0000" air_time_end_utc="20261202075200 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O MUNDO DE GREG</title>
-    <sub-title lang="pt">Episódio 3</sub-title>
-    <sub-title lang="en">TOMAN'S HOUSE</sub-title>
-    <desc lang="pt">Greg e seus dois melhores amigos, Kelsey e JP, estão sempre se aventurando no selvagem e indômito riacho - uma utopia infantil em que tribos de crianças dominam três fortes e rampas de bike, formando uma grande sociedade infantil. Em cada episódio, vemos as crianças se aventurando em áreas inexploradas do riacho, encontrando novos amigos, ou simplesmente criando confusão em seu local favorito.</desc>
-    <date>2023</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">5.176.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/qXmAZW6voPe3wimTcDjyFWVXdof.jpg" />
-  </programme>
   <programme start="20261202044700 -0500" stop="20261202045800 -0500" air_time_start="20261202044700 -0500" air_time_end="20261202045800 -0500" start_utc="20261202094700 +0000" stop_utc="20261202095800 +0000" air_time_start_utc="20261202094700 +0000" air_time_end_utc="20261202095800 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El mundo de craig</title>
     <sub-title lang="es">Aventuras en el casino de bebés</sub-title>
@@ -383,18 +112,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Aventuras</category>
     <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.137.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/cG7F4UeezsGpi9pWj7C2ADH8vIs.jpg" />
-  </programme>
-  <programme start="20261202045200 -0300" stop="20261202050300 -0300" air_time_start="20261202045200 -0300" air_time_end="20261202050300 -0300" start_utc="20261202075200 +0000" stop_utc="20261202080300 +0000" air_time_start_utc="20261202075200 +0000" air_time_end_utc="20261202080300 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O MUNDO DE GREG</title>
-    <sub-title lang="pt">Episódio 14</sub-title>
-    <sub-title lang="en">ADVENTURES IN BABY CASINO</sub-title>
-    <desc lang="pt">Greg e seus dois melhores amigos, Kelsey e JP, estão sempre se aventurando no selvagem e indômito riacho - uma utopia infantil em que tribos de crianças dominam três fortes e rampas de bike, formando uma grande sociedade infantil. Em cada episódio, vemos as crianças se aventurando em áreas inexploradas do riacho, encontrando novos amigos, ou simplesmente criando confusão em seu local favorito.</desc>
-    <date>2021</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
     <episode-num system="xmltv_ns">3.137.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/cG7F4UeezsGpi9pWj7C2ADH8vIs.jpg" />
   </programme>

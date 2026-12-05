@@ -6,133 +6,6 @@
   <channel id="TOONLA_BR.br">
     <display-name>Tooncast Brasil</display-name>
   </channel>
-  <programme start="20261202025400 -0300" stop="20261202032100 -0300" air_time_start="20261202025400 -0300" air_time_end="20261202032100 -0300" start_utc="20261202055400 +0000" stop_utc="20261202062100 +0000" air_time_start_utc="20261202055400 +0000" air_time_end_utc="20261202062100 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS PICAPIEDRA</title>
-    <sub-title lang="es">La segunda luna de miel</sub-title>
-    <sub-title lang="en">Fred Flintstone Woos Again</sub-title>
-    <desc lang="es">Pedro y Vilma festejan su segunda luna de miel a la Posada Roca Montañosa.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.32.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/sx8x1bChMDRPfZZZNHyuSuo2DHD.jpg" />
-  </programme>
-  <programme start="20261202025400 -0300" stop="20261202032100 -0300" air_time_start="20261202025400 -0300" air_time_end="20261202032100 -0300" start_utc="20261202055400 +0000" stop_utc="20261202062100 +0000" air_time_start_utc="20261202055400 +0000" air_time_end_utc="20261202062100 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">OS FLINTSTONES</title>
-    <sub-title lang="pt">Romance à Lua de Mel</sub-title>
-    <sub-title lang="en">Fred Flintstone Woos Again</sub-title>
-    <desc lang="pt">Fred e Wilma fazem uma segunda lua-de-mel no Rock Mountain Inn.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.32.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/sx8x1bChMDRPfZZZNHyuSuo2DHD.jpg" />
-  </programme>
-  <programme start="20261202032100 -0300" stop="20261202034900 -0300" air_time_start="20261202032100 -0300" air_time_end="20261202034900 -0300" start_utc="20261202062100 +0000" stop_utc="20261202064900 +0000" air_time_start_utc="20261202062100 +0000" air_time_end_utc="20261202064900 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS PICAPIEDRA</title>
-    <sub-title lang="es">Los cazadores</sub-title>
-    <sub-title lang="en">THE SNORKASAURUS STORY</sub-title>
-    <desc lang="es">Un viaje de campamento en las montañas se convertirán en unas vacaciones inolvidables para los intrépidos cazadores, Pedro y Pablo.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/93jb8hBBSfKHwZuYyWf1l8XaSFs.jpg" />
-  </programme>
-  <programme start="20261202032100 -0300" stop="20261202034900 -0300" air_time_start="20261202032100 -0300" air_time_end="20261202034900 -0300" start_utc="20261202062100 +0000" stop_utc="20261202064900 +0000" air_time_start_utc="20261202062100 +0000" air_time_end_utc="20261202064900 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">OS FLINTSTONES</title>
-    <sub-title lang="pt">Há Caças e Caças</sub-title>
-    <sub-title lang="en">THE SNORKASAURUS STORY</sub-title>
-    <desc lang="pt">Uma viagem a um acampamento nas montanhas se torna uma aventura inesquecível para os caçadores intrépidos Fred e Barney.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.17.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/93jb8hBBSfKHwZuYyWf1l8XaSFs.jpg" />
-  </programme>
-  <programme start="20261202034900 -0300" stop="20261202035800 -0300" air_time_start="20261202034900 -0300" air_time_end="20261202035800 -0300" start_utc="20261202064900 +0000" stop_utc="20261202065800 +0000" air_time_start_utc="20261202064900 +0000" air_time_end_utc="20261202065800 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS AUTOS LOCOS</title>
-    <sub-title lang="es">SKI RESORT ROAD RACE, THE</sub-title>
-    <desc lang="es">Luego de provocar una avalancha, Pier No Doyuna usa un salto con esquí para escapar, pero los demás autos lo siguen.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202034900 -0300" stop="20261202035800 -0300" air_time_start="20261202034900 -0300" air_time_end="20261202035800 -0300" start_utc="20261202064900 +0000" stop_utc="20261202065800 +0000" air_time_start_utc="20261202064900 +0000" air_time_end_utc="20261202065800 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">CORRIDA MALUCA</title>
-    <sub-title lang="pt">SKI RESORT ROAD RACE, THE</sub-title>
-    <desc lang="pt">Após causar uma avalanche, Dick Vigarista usa uma rampa de esqui para fugir, mas os outros carros o seguem.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/scjAlhOtyd0VfNN3YSPmvhMqJji.jpg" />
-  </programme>
-  <programme start="20261202035800 -0300" stop="20261202040800 -0300" air_time_start="20261202035800 -0300" air_time_end="20261202040800 -0300" start_utc="20261202065800 +0000" stop_utc="20261202070800 +0000" air_time_start_utc="20261202065800 +0000" air_time_end_utc="20261202070800 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS AUTOS LOCOS</title>
-    <sub-title lang="es">THE ZIPPY MISSISSIPPI RACE</sub-title>
-    <desc lang="es">Pier No Doyuna desvía al resto de los pilotos hacia una barcaza sobre el río Misisipi.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202035800 -0300" stop="20261202040800 -0300" air_time_start="20261202035800 -0300" air_time_end="20261202040800 -0300" start_utc="20261202065800 +0000" stop_utc="20261202070800 +0000" air_time_start_utc="20261202065800 +0000" air_time_end_utc="20261202070800 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">CORRIDA MALUCA</title>
-    <sub-title lang="pt">THE ZIPPY MISSISSIPPI RACE</sub-title>
-    <desc lang="pt">Dick Vigarista desvia o resto dos competidores a um rio no Mississipi.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/scjAlhOtyd0VfNN3YSPmvhMqJji.jpg" />
-  </programme>
-  <programme start="20261202040800 -0300" stop="20261202041800 -0300" air_time_start="20261202040800 -0300" air_time_end="20261202041800 -0300" start_utc="20261202070800 +0000" stop_utc="20261202071800 +0000" air_time_start_utc="20261202070800 +0000" air_time_end_utc="20261202071800 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS AUTOS LOCOS</title>
-    <sub-title lang="es">WACKY RACE TO RIP SAW</sub-title>
-    <desc lang="es">Para evitar que Penélope llegue en primer lugar, Pier No Doyuna crea un salón de belleza en la ruta para tentarla a detenerse.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202040800 -0300" stop="20261202041800 -0300" air_time_start="20261202040800 -0300" air_time_end="20261202041800 -0300" start_utc="20261202070800 +0000" stop_utc="20261202071800 +0000" air_time_start_utc="20261202070800 +0000" air_time_end_utc="20261202071800 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">CORRIDA MALUCA</title>
-    <sub-title lang="pt">WACKY RACE TO RIP SAW</sub-title>
-    <desc lang="pt">Para impedir que Penélope chegue em primeiro lugar, Dick Vigarista cria um salão de beleza na beira da estrada para fazê-la parar.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/scjAlhOtyd0VfNN3YSPmvhMqJji.jpg" />
-  </programme>
-  <programme start="20261202041800 -0300" stop="20261202042800 -0300" air_time_start="20261202041800 -0300" air_time_end="20261202042800 -0300" start_utc="20261202071800 +0000" stop_utc="20261202072800 +0000" air_time_start_utc="20261202071800 +0000" air_time_end_utc="20261202072800 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS AUTOS LOCOS</title>
-    <sub-title lang="es">SPEEDING FOR SMOGLAND</sub-title>
-    <desc lang="es">En el estudio de una película medieval, Pier No Doyuna intenta atrapar a los pilotos con el portón del castillo y su puente levadizo.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202041800 -0300" stop="20261202042800 -0300" air_time_start="20261202041800 -0300" air_time_end="20261202042800 -0300" start_utc="20261202071800 +0000" stop_utc="20261202072800 +0000" air_time_start_utc="20261202071800 +0000" air_time_end_utc="20261202072800 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">CORRIDA MALUCA</title>
-    <sub-title lang="pt">SPEEDING FOR SMOGLAND</sub-title>
-    <desc lang="pt">No set de um filme medieval, Dick Vigarista tenta prender os corredores com o portão do castelo e a ponte levadiça.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/scjAlhOtyd0VfNN3YSPmvhMqJji.jpg" />
-  </programme>
-  <programme start="20261202042800 -0300" stop="20261202043900 -0300" air_time_start="20261202042800 -0300" air_time_end="20261202043900 -0300" start_utc="20261202072800 +0000" stop_utc="20261202073900 +0000" air_time_start_utc="20261202072800 +0000" air_time_end_utc="20261202073900 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS AUTOS LOCOS</title>
-    <sub-title lang="es">REAL GONE APE</sub-title>
-    <desc lang="es">Pier No Doyuna hipnotiza a un gorila gigante en un intento por ganar la carrera.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202042800 -0300" stop="20261202043900 -0300" air_time_start="20261202042800 -0300" air_time_end="20261202043900 -0300" start_utc="20261202072800 +0000" stop_utc="20261202073900 +0000" air_time_start_utc="20261202072800 +0000" air_time_end_utc="20261202073900 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">CORRIDA MALUCA</title>
-    <sub-title lang="pt">REAL GONE APE</sub-title>
-    <desc lang="pt">Dick Vigarista hipnotiza um gorila gigante em uma tentativa de vencer a corrida.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/scjAlhOtyd0VfNN3YSPmvhMqJji.jpg" />
-  </programme>
-  <programme start="20261202043900 -0300" stop="20261202050000 -0300" air_time_start="20261202043900 -0300" air_time_end="20261202050000 -0300" start_utc="20261202073900 +0000" stop_utc="20261202080000 +0000" air_time_start_utc="20261202073900 +0000" air_time_end_utc="20261202080000 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <sub-title lang="es">SWORD IN A HOLE</sub-title>
-    <desc lang="es">Los Felinos Cósmicos responden al llamado de ayuda de un buque espacial, y los capturan mercenarios contratados por Mumm-Ra. Arrojan la Espada del Augurio a un agujero negro.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.43.</episode-num>
-  </programme>
-  <programme start="20261202043900 -0300" stop="20261202050000 -0300" air_time_start="20261202043900 -0300" air_time_end="20261202050000 -0300" start_utc="20261202073900 +0000" stop_utc="20261202080000 +0000" air_time_start_utc="20261202073900 +0000" air_time_end_utc="20261202080000 +0000" is_live="false" channel="TOONLA_BR.br">
-    <sub-title lang="pt">SWORD IN A HOLE</sub-title>
-    <desc lang="pt">Os ThunderCats respondem a um pedido de socorro e acabam sendo capturados por mercenários contratados por Mumm-Ra. A Espada Justiceira é lançada a um buraco negro.</desc>
-    <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">.43.</episode-num>
-  </programme>
   <programme start="20261202050000 -0300" stop="20261202052200 -0300" air_time_start="20261202050000 -0300" air_time_end="20261202052200 -0300" start_utc="20261202080000 +0000" stop_utc="20261202082200 +0000" air_time_start_utc="20261202080000 +0000" air_time_end_utc="20261202082200 +0000" is_live="false" channel="TOONLA_PAN.co">
     <sub-title lang="es">WOLFRAT</sub-title>
     <desc lang="es">Buitro construye un robot para infiltrarse y Mumm-Ra le introduce un gas de miniaturización que encoge a los Felinos Cósmicos.</desc>
@@ -8633,13 +8506,6 @@
     <episode-num system="xmltv_ns">0.4.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/j8wn637trM6iHSFmLIzwNfqkHaG.jpg" />
   </programme>
-  <programme start="20261205221300 -0300" stop="20261205221400 -0300" air_time_start="20261205221300 -0300" air_time_end="20261205221400 -0300" start_utc="20261206011300 +0000" stop_utc="20261206011400 +0000" air_time_start_utc="20261206011300 +0000" air_time_end_utc="20261206011400 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">CUTE-ICLES</sub-title>
-    <desc lang="es">Sheep en la gran ciudad cuenta las aventuras de una oveja que escapa de su granja y se va a vivir a la gran ciudad pero es constantemente perseguida por un militar obsesionado con su pelaje, ya que es lo que necesita para hacer funcionar un rayo láser que se alimenta de "energía ovina".</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">0.16.</episode-num>
-  </programme>
   <programme start="20261205221300 -0300" stop="20261205221400 -0300" air_time_start="20261205221300 -0300" air_time_end="20261205221400 -0300" start_utc="20261206011300 +0000" stop_utc="20261206011400 +0000" air_time_start_utc="20261206011300 +0000" air_time_end_utc="20261206011400 +0000" is_live="false" channel="TOONLA_BR.br">
     <title lang="pt">SHEEP NA CIDADE GRANDE</title>
     <sub-title lang="pt">Episódio 5</sub-title>
@@ -8649,12 +8515,23 @@
     <episode-num system="xmltv_ns">0.4.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/j8wn637trM6iHSFmLIzwNfqkHaG.jpg" />
   </programme>
+  <programme start="20261205221300 -0300" stop="20261205221400 -0300" air_time_start="20261205221300 -0300" air_time_end="20261205221400 -0300" start_utc="20261206011300 +0000" stop_utc="20261206011400 +0000" air_time_start_utc="20261206011300 +0000" air_time_end_utc="20261206011400 +0000" is_live="false" channel="TOONLA_PAN.co">
+    <title lang="es">Sheep en la gran ciudad</title>
+    <sub-title lang="es">¿Lanuda vez cambiarás?</sub-title>
+    <sub-title lang="en">NAME THAT NAME GAME SHOW</sub-title>
+    <desc lang="es">Sheep en la gran ciudad cuenta las aventuras de una oveja que escapa de su granja y se va a vivir a la gran ciudad pero es constantemente perseguida por un militar obsesionado con su pelaje, ya que es lo que necesita para hacer funcionar un rayo láser que se alimenta de "energía ovina".</desc>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/j8wn637trM6iHSFmLIzwNfqkHaG.jpg" />
+  </programme>
   <programme start="20261205221300 -0300" stop="20261205221400 -0300" air_time_start="20261205221300 -0300" air_time_end="20261205221400 -0300" start_utc="20261206011300 +0000" stop_utc="20261206011400 +0000" air_time_start_utc="20261206011300 +0000" air_time_end_utc="20261206011400 +0000" is_live="false" channel="TOONLA_BR.br">
     <title lang="pt">SHEEP NA CIDADE GRANDE</title>
-    <sub-title lang="pt">CUTE-ICLES</sub-title>
+    <sub-title lang="pt">Episódio 5</sub-title>
+    <sub-title lang="en">NAME THAT NAME GAME SHOW</sub-title>
     <desc lang="pt">A série foca a vida de um carneiro fugitivo, Sheep (Sheep, aliás, é carneiro em inglês), na Cidade Grande.</desc>
     <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">0.16.</episode-num>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/j8wn637trM6iHSFmLIzwNfqkHaG.jpg" />
   </programme>
   <programme start="20261205221400 -0300" stop="20261205221600 -0300" air_time_start="20261205221400 -0300" air_time_end="20261205221600 -0300" start_utc="20261206011400 +0000" stop_utc="20261206011600 +0000" air_time_start_utc="20261206011400 +0000" air_time_end_utc="20261206011600 +0000" is_live="false" channel="TOONLA_PAN.co">
     <title lang="es">Sheep en la gran ciudad</title>

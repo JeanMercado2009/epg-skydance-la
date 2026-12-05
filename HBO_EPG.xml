@@ -15,31 +15,6 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261201213900 -0600" stop="20261202001200 -0600" air_time_start="20261201213900 -0600" air_time_end="20261202001200 -0600" start_utc="20261202033900 +0000" stop_utc="20261202061200 +0000" air_time_start_utc="20261202033900 +0000" air_time_end_utc="20261202061200 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Spider-Man: Un Nuevo Día</title>
-    <sub-title lang="es">Spider-Man: Brand New Day</sub-title>
-    <desc lang="es">Después de ser picado por una araña radioactiva, el joven Peter Parker descubre que ahora tiene superpoderes similares a las arañas. Con la esperanza de utilizar sus nuevas habilidades para la riqueza y la fama, deja que su ego lo ciegue a las necesidades de los demás, e indirectamente causa la muerte de su tío Ben cuando se niega a ayudar a un policía a atrapar a un criminal. Humillado por su fracaso, decide utilizar su talento para luchar contra el crimen, y se convierte en Spider-Man. Al luchar contra varios supervillanos, Peter también debe equilibrar su vida personal, con su novia Mary Jane, su trabajo como fotógrafo en Daily Bugle y un editor convencido de que Spider-man es un criminal que debe ser encarcelado.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg" />
-  </programme>
-  <programme start="20261202001200 -0600" stop="20261202015800 -0600" air_time_start="20261202001200 -0600" air_time_end="20261202015800 -0600" start_utc="20261202061200 +0000" stop_utc="20261202075800 +0000" air_time_start_utc="20261202061200 +0000" air_time_end_utc="20261202075800 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">El Final de la Calle Oak</title>
-    <sub-title lang="es">The End of Oak Street</sub-title>
-    <desc lang="es">Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg" />
-  </programme>
-  <programme start="20261202015800 -0400" stop="20261202035900 -0400" air_time_start="20261202015800 -0400" air_time_end="20261202035900 -0400" start_utc="20261202055800 +0000" stop_utc="20261202075900 +0000" air_time_start_utc="20261202055800 +0000" air_time_end_utc="20261202075900 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Atomic Blonde</title>
-    <desc lang="es">Año 1989, el muro de Berlín está a punto de caer. Un agente del MI6 encubierto aparece muerto y la espía Lorraine Broughton debe encontrar por todos los medios una lista que el agente estaba intentando hacer llegar a Occidente, y en la que figuran los nombres de todos los agentes encubiertos que trabajan en Berlín oriental.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Suspenso</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/g3hni0i9iAQ13jDGOFWavJFlojc.jpg" />
-  </programme>
   <programme start="20261202015800 -0600" stop="20261202040000 -0600" air_time_start="20261202015800 -0600" air_time_end="20261202040000 -0600" start_utc="20261202075800 +0000" stop_utc="20261202100000 +0000" air_time_start_utc="20261202075800 +0000" air_time_end_utc="20261202100000 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Atómica</title>
     <sub-title lang="es">Atomic Blonde</sub-title>
@@ -47,31 +22,6 @@
     <category lang="es">Acción</category>
     <category lang="es">Suspenso</category>
     <icon src="https://media.themoviedb.org/t/p/w500/g3hni0i9iAQ13jDGOFWavJFlojc.jpg" />
-  </programme>
-  <programme start="20261202020900 -0300" stop="20261202040400 -0300" air_time_start="20261202020900 -0300" air_time_end="20261202040400 -0300" start_utc="20261202050900 +0000" stop_utc="20261202070400 +0000" air_time_start_utc="20261202050900 +0000" air_time_end_utc="20261202070400 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Sucker Punch: Mundo Surreal</title>
-    <sub-title lang="pt">Sucker Punch</sub-title>
-    <desc lang="pt">Cinco garotas num hospicio têm de enfrentar muita coisa: o passado, as lobotomias e até a crueldade de parentes, médicos e enfermeiros. Mas a realidade nunca é uma só: num piscar  de olhos, um sanatório pode se transformar numa aventura onde vale tudo: de samurais, mapas, chaves e serpentes, a danças eróticas, orcs, dragões bebês e soldados alemães.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/cnWVCPDrX29kX7AwA9sfNlLx5vn.jpg" />
-  </programme>
-  <programme start="20261202022600 -0300" stop="20261202042600 -0300" air_time_start="20261202022600 -0300" air_time_end="20261202042600 -0300" start_utc="20261202052600 +0000" stop_utc="20261202072600 +0000" air_time_start_utc="20261202052600 +0000" air_time_end_utc="20261202072600 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Sé Lo Que Hicieron el Verano Pasado</title>
-    <sub-title lang="es">I Know What You Did Last Summer</sub-title>
-    <desc lang="es">En una ciudad hawaiana bañada por el sol con un pasado misterioso, un grupo de amigos se queda con un oscuro secreto después de un trágico accidente. Un año después, un miembro del grupo recibe un mensaje amenazante y los amigos ahora saben que alguien tiene la intención de hacerles pagar el verano pasado.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/gVPjIcYo1gTaACF43OMsralrcUS.jpg" />
-  </programme>
-  <programme start="20261202023500 -0300" stop="20261202042700 -0300" air_time_start="20261202023500 -0300" air_time_end="20261202042700 -0300" start_utc="20261202053500 +0000" stop_utc="20261202072700 +0000" air_time_start_utc="20261202053500 +0000" air_time_end_utc="20261202072700 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Elysium</title>
-    <desc lang="es">Es el año 2154, y la población está dividida en dos clases sociales: los más ricos viven en Elysium, una lujosa estación espacial, mientras que el resto vive en la Tierra, que se encuentra superpoblada y llena de pobreza, enfermedades e inseguridad. Max vive en un barrio pobre de Los Ángeles y, luego de haber sido expuesto a radiación, se entera de que su única manera de sobrevivir está en Elysium, y que ese viaje podría incluso traer igualdad a estos dos mundos enfrentados.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/oo9GyiNKvR4CU1etuYl081UJ1LE.jpg" />
   </programme>
   <programme start="20261202035900 -0400" stop="20261202060000 -0400" air_time_start="20261202035900 -0400" air_time_end="20261202060000 -0400" start_utc="20261202075900 +0000" stop_utc="20261202100000 +0000" air_time_start_utc="20261202075900 +0000" air_time_end_utc="20261202100000 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Rocknrolla</title>

@@ -21,138 +21,7 @@
   <channel id="WARNER_MX.mx">
     <display-name>Warner Channel México</display-name>
   </channel>
-  <programme start="20261201220000 -0600" stop="20261202000700 -0600" air_time_start="20261201220000 -0600" air_time_end="20261202000700 -0600" start_utc="20261202040000 +0000" stop_utc="20261202060700 +0000" air_time_start_utc="20261202040000 +0000" air_time_end_utc="20261202060700 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">Terremoto: La Falla de San Andrés</title>
-    <sub-title lang="es">San Andreas</sub-title>
-    <desc lang="es">Raymond Gaines fue piloto de helicópteros en Afganistán y hoy es piloto de rescate para el Departamento de Bomberos de Los Ángeles. Está en pleno divorcio de su mujer Emma y su hija Blake está por empezar la universidad en San Francisco. Un investigador se da cuenta de que la falla de San Andrés se está moviendo, y que esto dará lugar a un enorme terremoto en Los Ángeles y San Francisco. Ray deberá rescatar a las víctimas y a su propia familia.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Suspenso</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zcySy6dnSmyqiichtDgO7AEeZoq.jpg" />
-  </programme>
-  <programme start="20261202000700 -0600" stop="20261202003000 -0600" air_time_start="20261202000700 -0600" air_time_end="20261202003000 -0600" start_utc="20261202060700 +0000" stop_utc="20261202063000 +0000" air_time_start_utc="20261202060700 +0000" air_time_end_utc="20261202063000 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">COOPER-NOWITZKI THEOREM, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202003000 -0600" stop="20261202005300 -0600" air_time_start="20261202003000 -0600" air_time_end="20261202005300 -0600" start_utc="20261202063000 +0000" stop_utc="20261202065300 +0000" air_time_start_utc="20261202063000 +0000" air_time_end_utc="20261202065300 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">PANTY PINATA POLARIZATION, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202004300 -0500" stop="20261202010900 -0500" air_time_start="20261202004300 -0500" air_time_end="20261202010900 -0500" start_utc="20261202054300 +0000" stop_utc="20261202060900 +0000" air_time_start_utc="20261202054300 +0000" air_time_end_utc="20261202060900 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">PANTY PINATA POLARIZATION, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202004600 -0500" stop="20261202010800 -0500" air_time_start="20261202004600 -0500" air_time_end="20261202010800 -0500" start_utc="20261202054600 +0000" stop_utc="20261202060800 +0000" air_time_start_utc="20261202054600 +0000" air_time_end_utc="20261202060800 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">LIZARD-SPOCK EXPANSION, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202005300 -0600" stop="20261202011500 -0600" air_time_start="20261202005300 -0600" air_time_end="20261202011500 -0600" start_utc="20261202065300 +0000" stop_utc="20261202071500 +0000" air_time_start_utc="20261202065300 +0000" air_time_end_utc="20261202071500 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">LIZARD-SPOCK EXPANSION, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202010800 -0500" stop="20261202013100 -0500" air_time_start="20261202010800 -0500" air_time_end="20261202013100 -0500" start_utc="20261202060800 +0000" stop_utc="20261202063100 +0000" air_time_start_utc="20261202060800 +0000" air_time_end_utc="20261202063100 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">WHITE ASPARAGUS TRIANGULATION, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202010900 -0500" stop="20261202013100 -0500" air_time_start="20261202010900 -0500" air_time_end="20261202013100 -0500" start_utc="20261202060900 +0000" stop_utc="20261202063100 +0000" air_time_start_utc="20261202060900 +0000" air_time_end_utc="20261202063100 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">LIZARD-SPOCK EXPANSION, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202011500 -0600" stop="20261202013800 -0600" air_time_start="20261202011500 -0600" air_time_end="20261202013800 -0600" start_utc="20261202071500 +0000" stop_utc="20261202073800 +0000" air_time_start_utc="20261202071500 +0000" air_time_end_utc="20261202073800 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">WHITE ASPARAGUS TRIANGULATION, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202013100 -0500" stop="20261202015500 -0500" air_time_start="20261202013100 -0500" air_time_end="20261202015500 -0500" start_utc="20261202063100 +0000" stop_utc="20261202065500 +0000" air_time_start_utc="20261202063100 +0000" air_time_end_utc="20261202065500 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">WHITE ASPARAGUS TRIANGULATION, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202013100 -0500" stop="20261202015400 -0500" air_time_start="20261202013100 -0500" air_time_end="20261202015400 -0500" start_utc="20261202063100 +0000" stop_utc="20261202065400 +0000" air_time_start_utc="20261202063100 +0000" air_time_end_utc="20261202065400 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">VARTABEDIAN CONUNDRUM, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202013800 -0600" stop="20261202020000 -0600" air_time_start="20261202013800 -0600" air_time_end="20261202020000 -0600" start_utc="20261202073800 +0000" stop_utc="20261202080000 +0000" air_time_start_utc="20261202073800 +0000" air_time_end_utc="20261202080000 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">VARTABEDIAN CONUNDRUM, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202014200 -0400" stop="20261202020500 -0400" air_time_start="20261202014200 -0400" air_time_end="20261202020500 -0400" start_utc="20261202054200 +0000" stop_utc="20261202060500 +0000" air_time_start_utc="20261202054200 +0000" air_time_end_utc="20261202060500 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">VARTABEDIAN CONUNDRUM, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202015400 -0500" stop="20261202021600 -0500" air_time_start="20261202015400 -0500" air_time_end="20261202021600 -0500" start_utc="20261202065400 +0000" stop_utc="20261202071600 +0000" air_time_start_utc="20261202065400 +0000" air_time_end_utc="20261202071600 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">BATH ITEM GIFT HYPOTHESIS, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202015500 -0400" stop="20261202021700 -0400" air_time_start="20261202015500 -0400" air_time_end="20261202021700 -0400" start_utc="20261202055500 +0000" stop_utc="20261202061700 +0000" air_time_start_utc="20261202055500 +0000" air_time_end_utc="20261202061700 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">BATH ITEM GIFT HYPOTHESIS, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202015500 -0500" stop="20261202021800 -0500" air_time_start="20261202015500 -0500" air_time_end="20261202021800 -0500" start_utc="20261202065500 +0000" stop_utc="20261202071800 +0000" air_time_start_utc="20261202065500 +0000" air_time_end_utc="20261202071800 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">VARTABEDIAN CONUNDRUM, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
   <programme start="20261202020000 -0600" stop="20261202022300 -0600" air_time_start="20261202020000 -0600" air_time_end="20261202022300 -0600" start_utc="20261202080000 +0000" stop_utc="20261202082300 +0000" air_time_start_utc="20261202080000 +0000" air_time_end_utc="20261202082300 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">BATH ITEM GIFT HYPOTHESIS, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202020500 -0400" stop="20261202022800 -0400" air_time_start="20261202020500 -0400" air_time_end="20261202022800 -0400" start_utc="20261202060500 +0000" stop_utc="20261202062800 +0000" air_time_start_utc="20261202060500 +0000" air_time_end_utc="20261202062800 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">BATH ITEM GIFT HYPOTHESIS, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202020600 -0400" stop="20261202022800 -0400" air_time_start="20261202020600 -0400" air_time_end="20261202022800 -0400" start_utc="20261202060600 +0000" stop_utc="20261202062800 +0000" air_time_start_utc="20261202060600 +0000" air_time_end_utc="20261202062800 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">THE BIG BANG THEORY</title>
-    <sub-title lang="es">BATH ITEM GIFT HYPOTHESIS, THE</sub-title>
-    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
-    <category lang="es">Comedia</category>
-  </programme>
-  <programme start="20261202021600 -0500" stop="20261202024000 -0500" air_time_start="20261202021600 -0500" air_time_end="20261202024000 -0500" start_utc="20261202071600 +0000" stop_utc="20261202074000 +0000" air_time_start_utc="20261202071600 +0000" air_time_end_utc="20261202074000 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">WHO'S VOD KANOCKERS?</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202021700 -0400" stop="20261202024100 -0400" air_time_start="20261202021700 -0400" air_time_end="20261202024100 -0400" start_utc="20261202061700 +0000" stop_utc="20261202064100 +0000" air_time_start_utc="20261202061700 +0000" air_time_end_utc="20261202064100 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">WHO'S VOD KANOCKERS?</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202021800 -0500" stop="20261202024000 -0500" air_time_start="20261202021800 -0500" air_time_end="20261202024000 -0500" start_utc="20261202071800 +0000" stop_utc="20261202074000 +0000" air_time_start_utc="20261202071800 +0000" air_time_end_utc="20261202074000 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">BATH ITEM GIFT HYPOTHESIS, THE</sub-title>
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
@@ -165,66 +34,12 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
   </programme>
-  <programme start="20261202022800 -0400" stop="20261202025100 -0400" air_time_start="20261202022800 -0400" air_time_end="20261202025100 -0400" start_utc="20261202062800 +0000" stop_utc="20261202065100 +0000" air_time_start_utc="20261202062800 +0000" air_time_end_utc="20261202065100 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">WHO'S VOD KANOCKERS?</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202024000 -0500" stop="20261202030300 -0500" air_time_start="20261202024000 -0500" air_time_end="20261202030300 -0500" start_utc="20261202074000 +0000" stop_utc="20261202080300 +0000" air_time_start_utc="20261202074000 +0000" air_time_end_utc="20261202080300 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">WHO'S VOD KANOCKERS?</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202024000 -0500" stop="20261202030300 -0500" air_time_start="20261202024000 -0500" air_time_end="20261202030300 -0500" start_utc="20261202074000 +0000" stop_utc="20261202080300 +0000" air_time_start_utc="20261202074000 +0000" air_time_end_utc="20261202080300 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">SEA IS A HARSH MISTRESS, THE</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202024100 -0400" stop="20261202030400 -0400" air_time_start="20261202024100 -0400" air_time_end="20261202030400 -0400" start_utc="20261202064100 +0000" stop_utc="20261202070400 +0000" air_time_start_utc="20261202064100 +0000" air_time_end_utc="20261202070400 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">SEA IS A HARSH MISTRESS, THE</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202024200 -0300" stop="20261202030200 -0300" air_time_start="20261202024200 -0300" air_time_end="20261202030200 -0300" start_utc="20261202054200 +0000" stop_utc="20261202060200 +0000" air_time_start_utc="20261202054200 +0000" air_time_end_utc="20261202060200 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">COOPER-NOWITZKI THEOREM, THE</sub-title>
-    <desc lang="pt">Sheldon e seus amigos ficam extremamente surpresos quando uma estudante -já formada¬ se sente atraída pelo nosso neurótico amigo.</desc>
-    <category lang="pt">Comédia</category>
-  </programme>
   <programme start="20261202024600 -0600" stop="20261202030900 -0600" air_time_start="20261202024600 -0600" air_time_end="20261202030900 -0600" start_utc="20261202084600 +0000" stop_utc="20261202090900 +0000" air_time_start_utc="20261202084600 +0000" air_time_end_utc="20261202090900 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">SEA IS A HARSH MISTRESS, THE</sub-title>
     <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202025000 -0300" stop="20261202031200 -0300" air_time_start="20261202025000 -0300" air_time_end="20261202031200 -0300" start_utc="20261202055000 +0000" stop_utc="20261202061200 +0000" air_time_start_utc="20261202055000 +0000" air_time_end_utc="20261202061200 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">SEA IS A HARSH MISTRESS, THE</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202025100 -0400" stop="20261202031400 -0400" air_time_start="20261202025100 -0400" air_time_end="20261202031400 -0400" start_utc="20261202065100 +0000" stop_utc="20261202071400 +0000" air_time_start_utc="20261202065100 +0000" air_time_end_utc="20261202071400 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">SEA IS A HARSH MISTRESS, THE</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202030200 -0300" stop="20261202032500 -0300" air_time_start="20261202030200 -0300" air_time_end="20261202032500 -0300" start_utc="20261202060200 +0000" stop_utc="20261202062500 +0000" air_time_start_utc="20261202060200 +0000" air_time_end_utc="20261202062500 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">PANTY PINATA POLARIZATION, THE</sub-title>
-    <desc lang="pt">Quando Sheldon proíbe a entrada de Penny no apartamento, a loira decide contra-atacar. Enquanto isso, Howard e Raj procuram a residência das meninas do 'America's Next Top Model'.</desc>
-    <category lang="pt">Comédia</category>
   </programme>
   <programme start="20261202030300 -0500" stop="20261202032600 -0500" air_time_start="20261202030300 -0500" air_time_end="20261202032600 -0500" start_utc="20261202080300 +0000" stop_utc="20261202082600 +0000" air_time_start_utc="20261202080300 +0000" air_time_end_utc="20261202082600 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
@@ -240,13 +55,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
   </programme>
-  <programme start="20261202030400 -0400" stop="20261202032600 -0400" air_time_start="20261202030400 -0400" air_time_end="20261202032600 -0400" start_utc="20261202070400 +0000" stop_utc="20261202072600 +0000" air_time_start_utc="20261202070400 +0000" air_time_end_utc="20261202072600 +0000" is_live="false" channel="WARNER_VE.ve">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">A POT-SMOKING MONKEY</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
   <programme start="20261202030900 -0600" stop="20261202033200 -0600" air_time_start="20261202030900 -0600" air_time_end="20261202033200 -0600" start_utc="20261202090900 +0000" stop_utc="20261202093200 +0000" air_time_start_utc="20261202090900 +0000" air_time_end_utc="20261202093200 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">A POT-SMOKING MONKEY</sub-title>
@@ -254,42 +62,7 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
   </programme>
-  <programme start="20261202031200 -0300" stop="20261202033400 -0300" air_time_start="20261202031200 -0300" air_time_end="20261202033400 -0300" start_utc="20261202061200 +0000" stop_utc="20261202063400 +0000" air_time_start_utc="20261202061200 +0000" air_time_end_utc="20261202063400 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">A POT-SMOKING MONKEY</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202031400 -0400" stop="20261202033700 -0400" air_time_start="20261202031400 -0400" air_time_end="20261202033700 -0400" start_utc="20261202071400 +0000" stop_utc="20261202073700 +0000" air_time_start_utc="20261202071400 +0000" air_time_end_utc="20261202073700 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">A POT-SMOKING MONKEY</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202031500 -0400" stop="20261202033700 -0400" air_time_start="20261202031500 -0400" air_time_end="20261202033700 -0400" start_utc="20261202071500 +0000" stop_utc="20261202073700 +0000" air_time_start_utc="20261202071500 +0000" air_time_end_utc="20261202073700 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">A POT-SMOKING MONKEY</sub-title>
-    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
-  </programme>
-  <programme start="20261202032500 -0300" stop="20261202034600 -0300" air_time_start="20261202032500 -0300" air_time_end="20261202034600 -0300" start_utc="20261202062500 +0000" stop_utc="20261202064600 +0000" air_time_start_utc="20261202062500 +0000" air_time_end_utc="20261202064600 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">LIZARD-SPOCK EXPANSION, THE</sub-title>
-    <desc lang="pt">Wolowitz fica completamente encantado e alucinado com uma belíssima garota (Sara Rue) que parece estar interessada em Leonard.</desc>
-    <category lang="pt">Comédia</category>
-  </programme>
   <programme start="20261202032500 -0500" stop="20261202034800 -0500" air_time_start="20261202032500 -0500" air_time_end="20261202034800 -0500" start_utc="20261202082500 +0000" stop_utc="20261202084800 +0000" air_time_start_utc="20261202082500 +0000" air_time_end_utc="20261202084800 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Una Mujer Viva de Fertilidad Probada</sub-title>
-    <sub-title lang="en">A LIVE WOMAN OF PROVEN FERTILITY</sub-title>
-    <desc lang="es">Alan está muy contento por la posibilidad de que Judith contraiga matrimonio de vuelta, ya que no tendrá que pagar más la pensión alimenticia. Alan trata de que Charlie lo ayude cuando parece que el matrimonio se descarriló debido a que Jake no se siente a gusto con el novio de su madre, su doctor, Herb Melnick (Ryan Stiles).</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/iLQEATjR1fWPQrX6XGlrM8znWPe.jpg" />
-  </programme>
-  <programme start="20261202032600 -0400" stop="20261202034900 -0400" air_time_start="20261202032600 -0400" air_time_end="20261202034900 -0400" start_utc="20261202072600 +0000" stop_utc="20261202074900 +0000" air_time_start_utc="20261202072600 +0000" air_time_end_utc="20261202074900 +0000" is_live="false" channel="WARNER_VE.ve">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Una Mujer Viva de Fertilidad Probada</sub-title>
     <sub-title lang="en">A LIVE WOMAN OF PROVEN FERTILITY</sub-title>
@@ -312,37 +85,7 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/iLQEATjR1fWPQrX6XGlrM8znWPe.jpg" />
   </programme>
-  <programme start="20261202033400 -0300" stop="20261202035700 -0300" air_time_start="20261202033400 -0300" air_time_end="20261202035700 -0300" start_utc="20261202063400 +0000" stop_utc="20261202065700 +0000" air_time_start_utc="20261202063400 +0000" air_time_end_utc="20261202065700 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Una Mujer Viva de Fertilidad Probada</sub-title>
-    <sub-title lang="en">A LIVE WOMAN OF PROVEN FERTILITY</sub-title>
-    <desc lang="es">Alan está muy contento por la posibilidad de que Judith contraiga matrimonio de vuelta, ya que no tendrá que pagar más la pensión alimenticia. Alan trata de que Charlie lo ayude cuando parece que el matrimonio se descarriló debido a que Jake no se siente a gusto con el novio de su madre, su doctor, Herb Melnick (Ryan Stiles).</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/iLQEATjR1fWPQrX6XGlrM8znWPe.jpg" />
-  </programme>
-  <programme start="20261202033700 -0400" stop="20261202040000 -0400" air_time_start="20261202033700 -0400" air_time_end="20261202040000 -0400" start_utc="20261202073700 +0000" stop_utc="20261202080000 +0000" air_time_start_utc="20261202073700 +0000" air_time_end_utc="20261202080000 +0000" is_live="false" channel="WARNER_CL.cl">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Una Mujer Viva de Fertilidad Probada</sub-title>
-    <sub-title lang="en">A LIVE WOMAN OF PROVEN FERTILITY</sub-title>
-    <desc lang="es">Alan está muy contento por la posibilidad de que Judith contraiga matrimonio de vuelta, ya que no tendrá que pagar más la pensión alimenticia. Alan trata de que Charlie lo ayude cuando parece que el matrimonio se descarriló debido a que Jake no se siente a gusto con el novio de su madre, su doctor, Herb Melnick (Ryan Stiles).</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/iLQEATjR1fWPQrX6XGlrM8znWPe.jpg" />
-  </programme>
-  <programme start="20261202034600 -0300" stop="20261202040600 -0300" air_time_start="20261202034600 -0300" air_time_end="20261202040600 -0300" start_utc="20261202064600 +0000" stop_utc="20261202070600 +0000" air_time_start_utc="20261202064600 +0000" air_time_end_utc="20261202070600 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">WHITE ASPARAGUS TRIANGULATION, THE</sub-title>
-    <desc lang="pt">Sheldon não consegue esconder sua emoção quando Leonard finalmente decide sair com Stephanie (Sara Rue), uma garota que até agora cumpre com os múltiplos - e impossíveis - requisitos que Leonard exige.</desc>
-    <category lang="pt">Comédia</category>
-  </programme>
   <programme start="20261202034800 -0500" stop="20261202041000 -0500" air_time_start="20261202034800 -0500" air_time_end="20261202041000 -0500" start_utc="20261202084800 +0000" stop_utc="20261202091000 +0000" air_time_start_utc="20261202084800 +0000" air_time_end_utc="20261202091000 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Disculpas por la Frivolidad</sub-title>
-    <sub-title lang="en">APOLOGIES FOR THE FRIVOLITY</sub-title>
-    <desc lang="es">Charlie está saliendo con una nueva mujer, Lydia (Katherine LaNasa); su actitud es exactamente como la de su madre. Después de presentarla con Berta, Alan y Jake, todos lo pueden ver, pero Charlie no; Lydia y Berta no se llevan muy bien.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/jDIyIeBsgTGM9H9DcZNPaZoCHJY.jpg" />
-  </programme>
-  <programme start="20261202034900 -0400" stop="20261202041100 -0400" air_time_start="20261202034900 -0400" air_time_end="20261202041100 -0400" start_utc="20261202074900 +0000" stop_utc="20261202081100 +0000" air_time_start_utc="20261202074900 +0000" air_time_end_utc="20261202081100 +0000" is_live="false" channel="WARNER_VE.ve">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Disculpas por la Frivolidad</sub-title>
     <sub-title lang="en">APOLOGIES FOR THE FRIVOLITY</sub-title>
@@ -366,14 +109,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/jDIyIeBsgTGM9H9DcZNPaZoCHJY.jpg" />
   </programme>
-  <programme start="20261202035700 -0300" stop="20261202041900 -0300" air_time_start="20261202035700 -0300" air_time_end="20261202041900 -0300" start_utc="20261202065700 +0000" stop_utc="20261202071900 +0000" air_time_start_utc="20261202065700 +0000" air_time_end_utc="20261202071900 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Disculpas por la Frivolidad</sub-title>
-    <sub-title lang="en">APOLOGIES FOR THE FRIVOLITY</sub-title>
-    <desc lang="es">Charlie está saliendo con una nueva mujer, Lydia (Katherine LaNasa); su actitud es exactamente como la de su madre. Después de presentarla con Berta, Alan y Jake, todos lo pueden ver, pero Charlie no; Lydia y Berta no se llevan muy bien.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/jDIyIeBsgTGM9H9DcZNPaZoCHJY.jpg" />
-  </programme>
   <programme start="20261202040000 -0400" stop="20261202042200 -0400" air_time_start="20261202040000 -0400" air_time_end="20261202042200 -0400" start_utc="20261202080000 +0000" stop_utc="20261202082200 +0000" air_time_start_utc="20261202080000 +0000" air_time_end_utc="20261202082200 +0000" is_live="false" channel="WARNER_CL.cl">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Disculpas por la Frivolidad</sub-title>
@@ -381,12 +116,6 @@
     <desc lang="es">Charlie está saliendo con una nueva mujer, Lydia (Katherine LaNasa); su actitud es exactamente como la de su madre. Después de presentarla con Berta, Alan y Jake, todos lo pueden ver, pero Charlie no; Lydia y Berta no se llevan muy bien.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/jDIyIeBsgTGM9H9DcZNPaZoCHJY.jpg" />
-  </programme>
-  <programme start="20261202040600 -0300" stop="20261202042800 -0300" air_time_start="20261202040600 -0300" air_time_end="20261202042800 -0300" start_utc="20261202070600 +0000" stop_utc="20261202072800 +0000" air_time_start_utc="20261202070600 +0000" air_time_end_utc="20261202072800 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">VARTABEDIAN CONUNDRUM, THE</sub-title>
-    <desc lang="pt">Leonard busca consolo em Penny quando sua relação com Stephanie (Sara Rue) está caminhando mais rápido do que ele esperava. Enquanto que por outro lado, as tendências hipocondríacas de Sheldon estão tirando o melhor dele.</desc>
-    <category lang="pt">Comédia</category>
   </programme>
   <programme start="20261202041000 -0500" stop="20261202043200 -0500" air_time_start="20261202041000 -0500" air_time_end="20261202043200 -0500" start_utc="20261202091000 +0000" stop_utc="20261202093200 +0000" air_time_start_utc="20261202091000 +0000" air_time_end_utc="20261202093200 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">TWO AND A HALF MEN</title>
@@ -420,14 +149,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/9l08fyCLmTUuICDjoaZSlro4vkd.jpg" />
   </programme>
-  <programme start="20261202041900 -0300" stop="20261202044200 -0300" air_time_start="20261202041900 -0300" air_time_end="20261202044200 -0300" start_utc="20261202071900 +0000" stop_utc="20261202074200 +0000" air_time_start_utc="20261202071900 +0000" air_time_end_utc="20261202074200 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Repetidos Golpes en una Cabeza sin Formar</sub-title>
-    <sub-title lang="en">REPEATED BLOWS TO HIS UNFORMED HEAD</sub-title>
-    <desc lang="es">La hija de Berta, Naomi (Sara Rue), está embarazada y Berta arrastra a Charlie con ella cuando se enfrenta al padre del bebé en un barrio peligroso. Alan revela un secreto fetiche cuando llega a pasar tiempo con Naomi.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/9l08fyCLmTUuICDjoaZSlro4vkd.jpg" />
-  </programme>
   <programme start="20261202042200 -0400" stop="20261202044400 -0400" air_time_start="20261202042200 -0400" air_time_end="20261202044400 -0400" start_utc="20261202082200 +0000" stop_utc="20261202084400 +0000" air_time_start_utc="20261202082200 +0000" air_time_end_utc="20261202084400 +0000" is_live="false" channel="WARNER_CL.cl">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Repetidos Golpes en una Cabeza sin Formar</sub-title>
@@ -435,12 +156,6 @@
     <desc lang="es">La hija de Berta, Naomi (Sara Rue), está embarazada y Berta arrastra a Charlie con ella cuando se enfrenta al padre del bebé en un barrio peligroso. Alan revela un secreto fetiche cuando llega a pasar tiempo con Naomi.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/9l08fyCLmTUuICDjoaZSlro4vkd.jpg" />
-  </programme>
-  <programme start="20261202042800 -0300" stop="20261202045000 -0300" air_time_start="20261202042800 -0300" air_time_end="20261202045000 -0300" start_utc="20261202072800 +0000" stop_utc="20261202075000 +0000" air_time_start_utc="20261202072800 +0000" air_time_end_utc="20261202075000 +0000" is_live="false" channel="WARNER_BR.br">
-    <title lang="pt">THE BIG BANG THEORY</title>
-    <sub-title lang="pt">BATH ITEM GIFT HYPOTHESIS, THE</sub-title>
-    <desc lang="pt">Sheldon aterroriza os amigos com sua obsessão em manter ao pé da letra o protocolo de troca de presentes natalinos. Enquanto isso, Leonard fica devastado quando se inteira de que Penny está saindo com um colega dele.</desc>
-    <category lang="pt">Comédia</category>
   </programme>
   <programme start="20261202043200 -0500" stop="20261202051600 -0500" air_time_start="20261202043200 -0500" air_time_end="20261202051600 -0500" start_utc="20261202093200 +0000" stop_utc="20261202101600 +0000" air_time_start_utc="20261202093200 +0000" air_time_end_utc="20261202101600 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">ALL AMERICAN: SEASON 6</title>
