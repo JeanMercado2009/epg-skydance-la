@@ -465,7 +465,7 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">9.1.</episode-num>
   </programme>
-  <programme start="20261206060000 -0600" stop="20261206062400 -0600" air_time_start="20261206060000 -0600" air_time_end="20261206062400 -0600" start_utc="20261206120000 +0000" stop_utc="20261206122400 +0000" air_time_start_utc="20261206120000 +0000" air_time_end_utc="20261206122400 +0000" is_live="false" channel="DHH_MX.mx">
+  <programme start="20261206060000 -0600" stop="20261206062300 -0600" air_time_start="20261206060000 -0600" air_time_end="20261206062300 -0600" start_utc="20261206120000 +0000" stop_utc="20261206122300 +0000" air_time_start_utc="20261206120000 +0000" air_time_end_utc="20261206122300 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Batallas clandestinas con Duff</title>
     <sub-title lang="es">Ep. 1 - Superhéroes de los pasteles</sub-title>
     <sub-title lang="en">Super Cake Heroes</sub-title>
@@ -482,6 +482,15 @@
     <date>2017</date>
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
+  <programme start="20261206062300 -0600" stop="20261206064700 -0600" air_time_start="20261206062300 -0600" air_time_end="20261206064700 -0600" start_utc="20261206122300 +0000" stop_utc="20261206124700 +0000" air_time_start_utc="20261206122300 +0000" air_time_end_utc="20261206124700 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Batallas clandestinas con Duff</title>
+    <sub-title lang="es">Ep. 2 - Monstruos aterradores</sub-title>
+    <sub-title lang="en">Monster Mayhem</sub-title>
+    <desc lang="es">Duff desafía a los equipos a crear pasteles aterradores de monstruos antes del amanecer.</desc>
+    <date>2015</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
   <programme start="20261206062400 -0600" stop="20261206064800 -0600" air_time_start="20261206062400 -0600" air_time_end="20261206064800 -0600" start_utc="20261206122400 +0000" stop_utc="20261206124800 +0000" air_time_start_utc="20261206122400 +0000" air_time_end_utc="20261206124800 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Batallas clandestinas con Duff</title>
@@ -515,6 +524,15 @@
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
+  <programme start="20261206064700 -0600" stop="20261206073500 -0600" air_time_start="20261206064700 -0600" air_time_end="20261206073500 -0600" start_utc="20261206124700 +0000" stop_utc="20261206133500 +0000" air_time_start_utc="20261206124700 +0000" air_time_end_utc="20261206133500 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Campeonato de reposteros: delicias de primavera</title>
+    <sub-title lang="es">Ep. 11 - La boda</sub-title>
+    <sub-title lang="en">Wedding, The</sub-title>
+    <desc lang="es">¡Jesse Palmer prepara a los tres mejores reposteros de la temporada para su gran día! Los reta a crear elaboradas tartas de boda inspiradas en vitrales para tener la oportunidad de ganar 25 000 dólares y el título de Campeón Repostero de Primavera.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">9.10.</episode-num>
+  </programme>
   <programme start="20261206064800 -0600" stop="20261206073600 -0600" air_time_start="20261206064800 -0600" air_time_end="20261206073600 -0600" start_utc="20261206124800 +0000" stop_utc="20261206133600 +0000" air_time_start_utc="20261206124800 +0000" air_time_end_utc="20261206133600 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Campeonato de reposteros: delicias de primavera</title>
     <sub-title lang="es">Ep. 11 - La boda</sub-title>
@@ -547,6 +565,15 @@
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">3.4.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/abPlZeHdbKA9sZJGO0lSf3dJZ7D.jpg"/>
+  </programme>
+  <programme start="20261206073500 -0600" stop="20261206082300 -0600" air_time_start="20261206073500 -0600" air_time_end="20261206082300 -0600" start_utc="20261206133500 +0000" stop_utc="20261206142300 +0000" air_time_start_utc="20261206133500 +0000" air_time_end_utc="20261206142300 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Guerra de pasteles</title>
+    <sub-title lang="es">Ep.2 - Dr. Seuss</sub-title>
+    <sub-title lang="en">Dr Seuss</sub-title>
+    <desc lang="es">Para la competencia de esta semana, cuatro pasteleros crearán pasteles inspirados en Dr. Seuss. La jueza invitada Susan Brandt, presidenta de Dr. Seuss Enterprises, ayudará a decidir quién gana los 10,000 dólares.</desc>
+    <date>2016</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
   </programme>
   <programme start="20261206073600 -0300" stop="20261206082500 -0300" air_time_start="20261206073600 -0300" air_time_end="20261206082500 -0300" start_utc="20261206103600 +0000" stop_utc="20261206112500 +0000" air_time_start_utc="20261206103600 +0000" air_time_end_utc="20261206112500 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">Kilos mortales: las hermanas Slaton</title>
@@ -590,6 +617,16 @@
     <date>2026</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.101.</episode-num>
+  </programme>
+  <programme start="20261206082300 -0600" stop="20261206091100 -0600" air_time_start="20261206082300 -0600" air_time_end="20261206091100 -0600" start_utc="20261206142300 +0000" stop_utc="20261206151100 +0000" air_time_start_utc="20261206142300 +0000" air_time_end_utc="20261206151100 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Campeonato de Reposteros: Fiestas</title>
+    <sub-title lang="es">Ep. 3 - Día de Acción de Gracias con amigos</sub-title>
+    <sub-title lang="en">Friendsgiving</sub-title>
+    <desc lang="es">Jesse Palmer pide a los reposteros que creen postres con sabores complementarios diseñados para resaltar la temporada. Los reposteros se dividen en dos equipos y se enfrentan los postres de manzana contra los de calabaza ante los jueces.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">10.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/9cPK0Nda9YTACIEuroybmOPDjre.jpg"/>
   </programme>
   <programme start="20261206082400 -0300" stop="20261206091700 -0300" air_time_start="20261206082400 -0300" air_time_end="20261206091700 -0300" start_utc="20261206112400 +0000" stop_utc="20261206121700 +0000" air_time_start_utc="20261206112400 +0000" air_time_end_utc="20261206121700 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Restaurando Casas com Dave e Jenny</title>
@@ -644,6 +681,15 @@
     <title lang="es">Group Name</title>
     <desc lang="es">Group Name</desc>
     <category lang="es">Estilo de vida</category>
+  </programme>
+  <programme start="20261206091100 -0600" stop="20261206095900 -0600" air_time_start="20261206091100 -0600" air_time_end="20261206095900 -0600" start_utc="20261206151100 +0000" stop_utc="20261206155900 +0000" air_time_start_utc="20261206151100 +0000" air_time_end_utc="20261206155900 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Competencia de galletas de navidad</title>
+    <sub-title lang="es">Ep. 1 - Audiciones de renos</sub-title>
+    <sub-title lang="en">Reindeer Auditions</sub-title>
+    <desc lang="es">Santa está reclutando nuevos animales para su equipo, después de que los presentadores Ree Drummond y Eddie Jackson seleccionan qué renos de reemplazo forman parte del equipo, los cocineros crean muñecos de nieve tridimensionales únicos en su tipo.</desc>
+    <date>2021</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.0.</episode-num>
   </programme>
   <programme start="20261206091400 -0600" stop="20261206100200 -0600" air_time_start="20261206091400 -0600" air_time_end="20261206100200 -0600" start_utc="20261206151400 +0000" stop_utc="20261206160200 +0000" air_time_start_utc="20261206151400 +0000" air_time_end_utc="20261206160200 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Competencia de galletas de navidad</title>
@@ -705,6 +751,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">4.10.</episode-num>
   </programme>
+  <programme start="20261206095900 -0600" stop="20261206104800 -0600" air_time_start="20261206095900 -0600" air_time_end="20261206104800 -0600" start_utc="20261206155900 +0000" stop_utc="20261206164800 +0000" air_time_start_utc="20261206155900 +0000" air_time_end_utc="20261206164800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Acumuladores navideños</title>
+    <sub-title lang="es">Ep. 1 - Déjalo volar</sub-title>
+    <sub-title lang="en">Let It Blow Mold</sub-title>
+    <desc lang="es">Los acumuladores navideños persiguen la magia de la temporada: una madre y su hijo buscan un raro oso decorativo, una pareja organiza un intercambio para su fiesta y una mamá amante de Janucá anima a sus hijas a mantener su tradición de menorá.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
   <programme start="20261206100200 -0600" stop="20261206105100 -0600" air_time_start="20261206100200 -0600" air_time_end="20261206105100 -0600" start_utc="20261206160200 +0000" stop_utc="20261206165100 +0000" air_time_start_utc="20261206160200 +0000" air_time_end_utc="20261206165100 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Acumuladores navideños</title>
     <sub-title lang="es">Ep. 1 - Déjalo volar</sub-title>
@@ -724,15 +779,15 @@
     <episode-num system="xmltv_ns">4.1.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/agYpmr0s9nWUUEBupnMZDSaiaE2.jpg"/>
   </programme>
-  <programme start="20261206101000 -0300" stop="20261206120300 -0300" air_time_start="20261206101000 -0300" air_time_end="20261206120300 -0300" start_utc="20261206131000 +0000" stop_utc="20261206150300 +0000" air_time_start_utc="20261206131000 +0000" air_time_end_utc="20261206150300 +0000" is_live="false" channel="DHH_BR.br">
+  <programme start="20261206101000 -0300" stop="20261206120800 -0300" air_time_start="20261206101000 -0300" air_time_end="20261206120800 -0300" start_utc="20261206131000 +0000" stop_utc="20261206150800 +0000" air_time_start_utc="20261206131000 +0000" air_time_end_utc="20261206150800 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Masterchef: Profissionais Brasil</title>
-    <sub-title lang="pt">Episódio 8</sub-title>
-    <sub-title lang="en">Episode 8</sub-title>
-    <desc lang="pt">Sob o olhar exigente do nosso chef francês favorito, os cozinheiros precisam reproduzir dois menus para servir 30 convidados.</desc>
+    <sub-title lang="pt">Episódio 9</sub-title>
+    <sub-title lang="en">Episode 9</sub-title>
+    <desc lang="pt">No top 10, os cozinheiros se enfrentam em duelos. Para escapar da prova de eliminação, cada um precisa superar seu adversário.</desc>
     <date>2026</date>
     <category lang="pt">Estilo de vida</category>
-    <episode-num system="xmltv_ns">5.7.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/qibgiyMqRG66TSdSaV4qaU7pxYW.jpg"/>
+    <episode-num system="xmltv_ns">5.8.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/es45BLYVFPBF9842yd0d02PZzvV.jpg"/>
   </programme>
   <programme start="20261206101200 -0500" stop="20261206110200 -0500" air_time_start="20261206101200 -0500" air_time_end="20261206110200 -0500" start_utc="20261206151200 +0000" stop_utc="20261206160200 +0000" air_time_start_utc="20261206151200 +0000" air_time_end_utc="20261206160200 +0000" is_live="false" channel="DHH_PAN.co">
     <title lang="es">Una gran oportunidad</title>
@@ -761,6 +816,16 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.10.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/zUY0ARA15HxivgmOinwN4eZNj4N.jpg"/>
+  </programme>
+  <programme start="20261206104800 -0600" stop="20261206113800 -0600" air_time_start="20261206104800 -0600" air_time_end="20261206113800 -0600" start_utc="20261206164800 +0000" stop_utc="20261206173800 +0000" air_time_start_utc="20261206164800 +0000" air_time_end_utc="20261206173800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Casas de campo</title>
+    <sub-title lang="es">Ep. 7 - La cabeza en las nubes</sub-title>
+    <sub-title lang="en">Head In The Clouds</sub-title>
+    <desc lang="es">Guardabosques estatales de California recurren a los hermanos en busca de una propiedad que les recuerde la vida en un parque estatal. Un quiropráctico veterinario y un herrador de caballos están listos para abandonar su alquiler de 37 metros cuadrados.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/bFRNzu03m2fFgqPRCxF7rTt1KwW.jpg"/>
   </programme>
   <programme start="20261206105100 -0600" stop="20261206114000 -0600" air_time_start="20261206105100 -0600" air_time_end="20261206114000 -0600" start_utc="20261206165100 +0000" stop_utc="20261206174000 +0000" air_time_start_utc="20261206165100 +0000" air_time_end_utc="20261206174000 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Casas de campo</title>
@@ -809,6 +874,16 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.11.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/hB95En8lhtLYp0iE1h1WBiRzK3h.jpg"/>
+  </programme>
+  <programme start="20261206113800 -0600" stop="20261206122800 -0600" air_time_start="20261206113800 -0600" air_time_end="20261206122800 -0600" start_utc="20261206173800 +0000" stop_utc="20261206182800 +0000" air_time_start_utc="20261206173800 +0000" air_time_end_utc="20261206182800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Casas de campo</title>
+    <sub-title lang="es">Ep. 8 - Muy, muy lejano</sub-title>
+    <sub-title lang="en">Far Far Away</sub-title>
+    <desc lang="es">Un controlador aéreo con exceso de trabajo necesita que los hermanos lo ayuden a encontrar un refugio tranquilo para él y su familia. Una aspirante olímpica y su amiga lo arriesgan todo para comprar una propiedad y emprender un negocio ecuestre juntos.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/lTCUVnMugMBOREhv5xhrCSxnGik.jpg"/>
   </programme>
   <programme start="20261206114000 -0600" stop="20261206122900 -0600" air_time_start="20261206114000 -0600" air_time_end="20261206122900 -0600" start_utc="20261206174000 +0000" stop_utc="20261206182900 +0000" air_time_start_utc="20261206174000 +0000" air_time_end_utc="20261206182900 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Casas de campo</title>
@@ -869,6 +944,25 @@
     <episode-num system="xmltv_ns">1.4.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/qomkqbYvErOoPiNn9WqKdAfZ1ZZ.jpg"/>
   </programme>
+  <programme start="20261206120800 -0300" stop="20261206134100 -0300" air_time_start="20261206120800 -0300" air_time_end="20261206134100 -0300" start_utc="20261206150800 +0000" stop_utc="20261206164100 +0000" air_time_start_utc="20261206150800 +0000" air_time_end_utc="20261206164100 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Pesadelo na Cozinha</title>
+    <sub-title lang="pt">Ep. 5 - El Maktub</sub-title>
+    <sub-title lang="en">El Maktub</sub-title>
+    <desc lang="pt">Neste episódio de Pesadelo na Cozinha, o chef Erick Jacquin visita um tradicional restaurante árabe que quer recuperar o sucesso dos primeiros anos de funcionamento.</desc>
+    <date>2019</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/qomkqbYvErOoPiNn9WqKdAfZ1ZZ.jpg"/>
+  </programme>
+  <programme start="20261206122800 -0600" stop="20261206131700 -0600" air_time_start="20261206122800 -0600" air_time_end="20261206131700 -0600" start_utc="20261206182800 +0000" stop_utc="20261206191700 +0000" air_time_start_utc="20261206182800 +0000" air_time_end_utc="20261206191700 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Remodelaciones con celebridades</title>
+    <sub-title lang="es">Ep. 7 - La renovación sorpresa de Wilmer Valderrama</sub-title>
+    <sub-title lang="en">Wilmer Valderramas Surprise Garage Reno</sub-title>
+    <desc lang="es">Wilmer Valderrama retribuye a su antiguo guardia de seguridad y mejor amigo de más de 20 años. Wilmer se une a Drew y Jonathan Scott para ayudar a convertir el garaje inconcluso de su amigo en un fabuloso espacio flexible y una suite para invitados.</desc>
+    <date>2021</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.6.</episode-num>
+  </programme>
   <programme start="20261206122900 -0600" stop="20261206131800 -0600" air_time_start="20261206122900 -0600" air_time_end="20261206131800 -0600" start_utc="20261206182900 +0000" stop_utc="20261206191800 +0000" air_time_start_utc="20261206182900 +0000" air_time_end_utc="20261206191800 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Remodelaciones con celebridades</title>
     <sub-title lang="es">Ep. 7 - La renovación sorpresa de Wilmer Valderrama</sub-title>
@@ -897,6 +991,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.9.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/t0be75mT0devNQKhc9cGknBb57g.jpg"/>
+  </programme>
+  <programme start="20261206131700 -0600" stop="20261206140600 -0600" air_time_start="20261206131700 -0600" air_time_end="20261206140600 -0600" start_utc="20261206191700 +0000" stop_utc="20261206200600 +0000" air_time_start_utc="20261206191700 +0000" air_time_end_utc="20261206200600 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Remodelaciones con celebridades</title>
+    <sub-title lang="es">Ep. 8 - Renovación de Leslie Jordan que cambiará la vida</sub-title>
+    <sub-title lang="en">Leslie Jordans Lifechanging Renovation</sub-title>
+    <desc lang="es">El ganador del Emmy y comediante, Leslie Jordan, llama a Jonathan y Drew para que les regalen a sus viejos amigos una renovación que les cambiará la vida. Leslie ofrece una actualización moderna a su querido y preciado hogar.</desc>
+    <date>2021</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.7.</episode-num>
   </programme>
   <programme start="20261206131800 -0600" stop="20261206140700 -0600" air_time_start="20261206131800 -0600" air_time_end="20261206140700 -0600" start_utc="20261206191800 +0000" stop_utc="20261206200700 +0000" air_time_start_utc="20261206191800 +0000" air_time_end_utc="20261206200700 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Remodelaciones con celebridades</title>
@@ -954,6 +1057,24 @@
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">9.9.</episode-num>
   </programme>
+  <programme start="20261206134100 -0300" stop="20261206143100 -0300" air_time_start="20261206134100 -0300" air_time_end="20261206143100 -0300" start_utc="20261206164100 +0000" stop_utc="20261206173100 +0000" air_time_start_utc="20261206164100 +0000" air_time_end_utc="20261206173100 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Pesadelo na Cozinha com Gordon Ramsay</title>
+    <sub-title lang="pt">Episódio 10 - Golden Girls</sub-title>
+    <sub-title lang="en">Golden Girls</sub-title>
+    <desc lang="pt">Gordon Ramsay renova o Golden Girls, em Ohio, enfrentando problemas de gestão, decoração e cardápio para recuperar seu sucesso.</desc>
+    <date>2025</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">9.9.</episode-num>
+  </programme>
+  <programme start="20261206140600 -0600" stop="20261206145600 -0600" air_time_start="20261206140600 -0600" air_time_end="20261206145600 -0600" start_utc="20261206200600 +0000" stop_utc="20261206205600 +0000" air_time_start_utc="20261206200600 +0000" air_time_end_utc="20261206205600 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Hermanos Scott: al rescate</title>
+    <sub-title lang="es">Ep. 7 - Un gran evento</sub-title>
+    <sub-title lang="en">One For The Books</sub-title>
+    <desc lang="es">La teoría de que Jonathan y Drew reconocen un caballo ganador cuando lo ven se pone a prueba cuando deciden entre una inversión inmobiliaria histórica y una casa nueva de dos pisos. Ambas son igualmente prometedoras, pero ninguna ofrece el camino fácil.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
   <programme start="20261206140700 -0600" stop="20261206145500 -0600" air_time_start="20261206140700 -0600" air_time_end="20261206145500 -0600" start_utc="20261206200700 +0000" stop_utc="20261206205500 +0000" air_time_start_utc="20261206200700 +0000" air_time_end_utc="20261206205500 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Hermanos Scott: al rescate</title>
     <sub-title lang="es">Ep. 7 - Un gran evento</sub-title>
@@ -993,6 +1114,16 @@
     <episode-num system="xmltv_ns">1.7.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/nEkPLvkFDQquQ5GNja8eU8f0lxA.jpg"/>
   </programme>
+  <programme start="20261206143100 -0300" stop="20261206152500 -0300" air_time_start="20261206143100 -0300" air_time_end="20261206152500 -0300" start_utc="20261206173100 +0000" stop_utc="20261206182500 +0000" air_time_start_utc="20261206173100 +0000" air_time_end_utc="20261206182500 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Reformar Para Vender com Tarek e Heather</title>
+    <sub-title lang="pt">Episódio 8 - Mais Problemas</sub-title>
+    <sub-title lang="en">More Flipping Problems</sub-title>
+    <desc lang="pt">Tarek e Heather planejam transformar uma casa em Long Beach, adicionando unidades, mas desafios com o novo empreiteiro complicam a obra.</desc>
+    <date>2024</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.7.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/nEkPLvkFDQquQ5GNja8eU8f0lxA.jpg"/>
+  </programme>
   <programme start="20261206143700 -0300" stop="20261206150200 -0300" air_time_start="20261206143700 -0300" air_time_end="20261206150200 -0300" start_utc="20261206173700 +0000" stop_utc="20261206180200 +0000" air_time_start_utc="20261206173700 +0000" air_time_end_utc="20261206180200 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">El Ingrediente Secreto</title>
     <sub-title lang="es">Episodio 5</sub-title>
@@ -1004,6 +1135,15 @@
     <icon src="https://media.themoviedb.org/t/p/w500/vexwA4e4aGVS9iPL2o0hJndRqQi.jpg"/>
   </programme>
   <programme start="20261206145500 -0600" stop="20261206154300 -0600" air_time_start="20261206145500 -0600" air_time_end="20261206154300 -0600" start_utc="20261206205500 +0000" stop_utc="20261206214300 +0000" air_time_start_utc="20261206205500 +0000" air_time_end_utc="20261206214300 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Hermanos Scott: al rescate</title>
+    <sub-title lang="es">Ep. 8 - Duplicando</sub-title>
+    <sub-title lang="en">Doubling Down</sub-title>
+    <desc lang="es">Los hermanos consideran dos propuestas muy interesantes. Una involucra a un par de renovadores con un presupuesto bajo y planes de renovación inusuales, y la otra es una familia que descubrió un hallazgo raro en Los Ángeles con potencial de ingresos.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+  </programme>
+  <programme start="20261206145600 -0600" stop="20261206154500 -0600" air_time_start="20261206145600 -0600" air_time_end="20261206154500 -0600" start_utc="20261206205600 +0000" stop_utc="20261206214500 +0000" air_time_start_utc="20261206205600 +0000" air_time_end_utc="20261206214500 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Hermanos Scott: al rescate</title>
     <sub-title lang="es">Ep. 8 - Duplicando</sub-title>
     <sub-title lang="en">Doubling Down</sub-title>
@@ -1058,7 +1198,25 @@
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">4.3.</episode-num>
   </programme>
+  <programme start="20261206152500 -0300" stop="20261206161800 -0300" air_time_start="20261206152500 -0300" air_time_end="20261206161800 -0300" start_utc="20261206182500 +0000" stop_utc="20261206191800 +0000" air_time_start_utc="20261206182500 +0000" air_time_end_utc="20261206191800 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Property Brothers: Buying &amp; Selling (Season 5)</title>
+    <sub-title lang="pt">Ep. 4 - Samantha e Alex</sub-title>
+    <sub-title lang="en">Samantha  Alex</sub-title>
+    <desc lang="pt">Jonathan transforma um apartamento de solteiro no primeiro imóvel de um casal, um projeto que certamente impressionará a vovó.</desc>
+    <date>2013</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.3.</episode-num>
+  </programme>
   <programme start="20261206154300 -0600" stop="20261206163200 -0600" air_time_start="20261206154300 -0600" air_time_end="20261206163200 -0600" start_utc="20261206214300 +0000" stop_utc="20261206223200 +0000" air_time_start_utc="20261206214300 +0000" air_time_end_utc="20261206223200 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Rescata mi Restaurante</title>
+    <sub-title lang="es">Ep. 8 - Emboscada: entrega especial</sub-title>
+    <sub-title lang="en">Ambush Special Delivery</sub-title>
+    <desc lang="es">En su próxima misión, el chef Robert Irvine se dirige a La Casa Bianca en Whitehouse Station, Nueva Jersey, para darle una gran sorpresa a Paul, el dueño.</desc>
+    <date>2015</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">11.7.</episode-num>
+  </programme>
+  <programme start="20261206154500 -0600" stop="20261206163200 -0600" air_time_start="20261206154500 -0600" air_time_end="20261206163200 -0600" start_utc="20261206214500 +0000" stop_utc="20261206223200 +0000" air_time_start_utc="20261206214500 +0000" air_time_end_utc="20261206223200 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Rescata mi Restaurante</title>
     <sub-title lang="es">Ep. 8 - Emboscada: entrega especial</sub-title>
     <sub-title lang="en">Ambush Special Delivery</sub-title>
@@ -1086,6 +1244,15 @@
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">.11.</episode-num>
   </programme>
+  <programme start="20261206161800 -0300" stop="20261206180400 -0300" air_time_start="20261206161800 -0300" air_time_end="20261206180400 -0300" start_utc="20261206191800 +0000" stop_utc="20261206210400 +0000" air_time_start_utc="20261206191800 +0000" air_time_end_utc="20261206210400 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Quilos Mortais: Como Eles Estão Agora?</title>
+    <sub-title lang="pt">Ep. 12 - Os Irmãos Assanti</sub-title>
+    <sub-title lang="en">Assanti Brothers, The</sub-title>
+    <desc lang="pt">Steve Sr. pensava que a cirurgia bariátrica de seus dois filhos os aproximaria, mas no terceiro ano de sua jornada de perda de peso, Justin volta a Rhode Island determinado a nunca mais falar com Steven.</desc>
+    <date>2019</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">.11.</episode-num>
+  </programme>
   <programme start="20261206162800 -0300" stop="20261206175100 -0300" air_time_start="20261206162800 -0300" air_time_end="20261206175100 -0300" start_utc="20261206192800 +0000" stop_utc="20261206205100 +0000" air_time_start_utc="20261206192800 +0000" air_time_end_utc="20261206205100 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Masterchef Junior Argentina</title>
     <sub-title lang="es">Episodio 7</sub-title>
@@ -1095,7 +1262,7 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">2.6.</episode-num>
   </programme>
-  <programme start="20261206163200 -0600" stop="20261206172200 -0600" air_time_start="20261206163200 -0600" air_time_end="20261206172200 -0600" start_utc="20261206223200 +0000" stop_utc="20261206232200 +0000" air_time_start_utc="20261206223200 +0000" air_time_end_utc="20261206232200 +0000" is_live="false" channel="DHH_MX.mx">
+  <programme start="20261206163200 -0600" stop="20261206172000 -0600" air_time_start="20261206163200 -0600" air_time_end="20261206172000 -0600" start_utc="20261206223200 +0000" stop_utc="20261206232000 +0000" air_time_start_utc="20261206223200 +0000" air_time_end_utc="20261206232000 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Rescata mi Restaurante</title>
     <sub-title lang="es">Ep.1 - 350 metros cuadrados de problemas</sub-title>
     <sub-title lang="en">4000 Square Feet Of Trouble</sub-title>
@@ -1132,6 +1299,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">6.1.</episode-num>
   </programme>
+  <programme start="20261206172000 -0600" stop="20261206181200 -0600" air_time_start="20261206172000 -0600" air_time_end="20261206181200 -0600" start_utc="20261206232000 +0000" stop_utc="20261207001200 +0000" air_time_start_utc="20261206232000 +0000" air_time_end_utc="20261207001200 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Pesadilla en la cocina México</title>
+    <sub-title lang="es">Ep. 1 - TAQUERIA LA FURIA - Entre pleitos y tacos</sub-title>
+    <sub-title lang="en">Taqueria La Furia  Tacos And Trouble</sub-title>
+    <desc lang="es">El Chef Benito visita La Furia, una taquería al borde del cierre, donde las peleas entre sus dueños, la falta de liderazgo y los problemas en la cocina amenazan el negocio. ¿Logrará ayudarlos a dejar atrás sus errores y salvar La Furia?</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
   <programme start="20261206172200 -0600" stop="20261206181200 -0600" air_time_start="20261206172200 -0600" air_time_end="20261206181200 -0600" start_utc="20261206232200 +0000" stop_utc="20261207001200 +0000" air_time_start_utc="20261206232200 +0000" air_time_end_utc="20261207001200 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Pesadilla en la cocina México</title>
     <sub-title lang="es">Ep. 1 - TAQUERIA LA FURIA - Entre pleitos y tacos</sub-title>
@@ -1165,6 +1341,16 @@
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/rKdgN64uZNfU8fKrFJtv4L6KYFt.jpg"/>
   </programme>
+  <programme start="20261206180400 -0300" stop="20261206183100 -0300" air_time_start="20261206180400 -0300" air_time_end="20261206183100 -0300" start_utc="20261206210400 +0000" stop_utc="20261206213100 +0000" air_time_start_utc="20261206210400 +0000" air_time_end_utc="20261206213100 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">A Rainha do Bisturi com a Dra. Carol Brandão</title>
+    <sub-title lang="pt">Episódio 1 - A Vida que Segue</sub-title>
+    <sub-title lang="en">Life Goes On</sub-title>
+    <desc lang="pt">Heider busca ajuda para um caroço no braço, mas o olhar atento da Dra. Carol revela algo preocupante. Fabiane quer voltar a ir à praia de biquini, mas dois lipomas atrapalham. E João quer voltar a andar livremente sem ter que esconder a lesão na orelha.</desc>
+    <date>2026</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/rKdgN64uZNfU8fKrFJtv4L6KYFt.jpg"/>
+  </programme>
   <programme start="20261206180800 -0300" stop="20261206185400 -0300" air_time_start="20261206180800 -0300" air_time_end="20261206185400 -0300" start_utc="20261206210800 +0000" stop_utc="20261206215400 +0000" air_time_start_utc="20261206210800 +0000" air_time_end_utc="20261206215400 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Renovaciones sorpresa</title>
     <sub-title lang="es">Ep. 5 - Compartir es cuidar</sub-title>
@@ -1184,6 +1370,16 @@
     <episode-num system="xmltv_ns">4.4.</episode-num>
   </programme>
   <programme start="20261206183000 -0300" stop="20261206185700 -0300" air_time_start="20261206183000 -0300" air_time_end="20261206185700 -0300" start_utc="20261206213000 +0000" stop_utc="20261206215700 +0000" air_time_start_utc="20261206213000 +0000" air_time_end_utc="20261206215700 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">A Rainha do Bisturi com a Dra. Carol Brandão</title>
+    <sub-title lang="pt">Episódio 3 - Alta Costura</sub-title>
+    <sub-title lang="en">Haute Couture</sub-title>
+    <desc lang="pt">Dra. Carol enfrenta um grande desafio com Jorge: uma lesão gigante na nuca. Já Clarí retira lesões suspeitas de câncer de pele. E Elvira procura o consultório para lidar com uma lesão que ela achava ser um cravo mal tratado.</desc>
+    <date>2026</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/cbJGw056QLiEg43JnBF06d8l75x.jpg"/>
+  </programme>
+  <programme start="20261206183100 -0300" stop="20261206185900 -0300" air_time_start="20261206183100 -0300" air_time_end="20261206185900 -0300" start_utc="20261206213100 +0000" stop_utc="20261206215900 +0000" air_time_start_utc="20261206213100 +0000" air_time_end_utc="20261206215900 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">A Rainha do Bisturi com a Dra. Carol Brandão</title>
     <sub-title lang="pt">Episódio 3 - Alta Costura</sub-title>
     <sub-title lang="en">Haute Couture</sub-title>
@@ -1230,6 +1426,16 @@
     <episode-num system="xmltv_ns">1.0.</episode-num>
   </programme>
   <programme start="20261206185700 -0300" stop="20261206203600 -0300" air_time_start="20261206185700 -0300" air_time_end="20261206203600 -0300" start_utc="20261206215700 +0000" stop_utc="20261206233600 +0000" air_time_start_utc="20261206215700 +0000" air_time_end_utc="20261206233600 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">90 Dias para Casar: Antes dos 90 Dias</title>
+    <sub-title lang="pt">Episódio 11 - Cuidado ao Abrir o Compartimento de Bagagem</sub-title>
+    <sub-title lang="en">Use Caution When Opening Overhead Bins</sub-title>
+    <desc lang="pt">O segredo de Emma coloca seu futuro com Ziad em risco, Forrest planeja um dia especial para Sheena e Elise se prepara para conhecer Joshua.</desc>
+    <date>2025</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">7.10.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/c9UChUcxHKZhud187tsZ04ShIxH.jpg"/>
+  </programme>
+  <programme start="20261206185900 -0300" stop="20261206203700 -0300" air_time_start="20261206185900 -0300" air_time_end="20261206203700 -0300" start_utc="20261206215900 +0000" stop_utc="20261206233700 +0000" air_time_start_utc="20261206215900 +0000" air_time_end_utc="20261206233700 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">90 Dias para Casar: Antes dos 90 Dias</title>
     <sub-title lang="pt">Episódio 11 - Cuidado ao Abrir o Compartimento de Bagagem</sub-title>
     <sub-title lang="en">Use Caution When Opening Overhead Bins</sub-title>
@@ -1376,7 +1582,15 @@
     <episode-num system="xmltv_ns">7.10.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/7GKAUyt9Am1zThUHpkpfphOXyxL.jpg"/>
   </programme>
-  <programme start="20261206204000 -0600" stop="20261206213000 -0600" air_time_start="20261206204000 -0600" air_time_end="20261206213000 -0600" start_utc="20261207024000 +0000" stop_utc="20261207033000 +0000" air_time_start_utc="20261207024000 +0000" air_time_end_utc="20261207033000 +0000" is_live="false" channel="DHH_MX.mx">
+  <programme start="20261206203700 -0300" stop="20261206212600 -0300" air_time_start="20261206203700 -0300" air_time_end="20261206212600 -0300" start_utc="20261206233700 +0000" stop_utc="20261207002600 +0000" air_time_start_utc="20261206233700 +0000" air_time_end_utc="20261207002600 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">90 Day Fiance: Before The 90 Days (Season 8r) (Pil</title>
+    <sub-title lang="en">Pillow Talk Use Caution When Opening Overhead Bins</sub-title>
+    <date>2025</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">7.10.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/7GKAUyt9Am1zThUHpkpfphOXyxL.jpg"/>
+  </programme>
+  <programme start="20261206204000 -0600" stop="20261206212800 -0600" air_time_start="20261206204000 -0600" air_time_end="20261206212800 -0600" start_utc="20261207024000 +0000" stop_utc="20261207032800 +0000" air_time_start_utc="20261207024000 +0000" air_time_end_utc="20261207032800 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Campeonato de reposteros: fiestas</title>
     <sub-title lang="es">Ep. 7 - Regalos de grandeza</sub-title>
     <sub-title lang="en">Gifts Of Greatness</sub-title>
@@ -1430,6 +1644,24 @@
     <episode-num system="xmltv_ns">4.10.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/pemBT9qjPQmc7vFw5bAceoatq9k.jpg"/>
   </programme>
+  <programme start="20261206212600 -0300" stop="20261206221500 -0300" air_time_start="20261206212600 -0300" air_time_end="20261206221500 -0300" start_utc="20261207002600 +0000" stop_utc="20261207011500 +0000" air_time_start_utc="20261207002600 +0000" air_time_end_utc="20261207011500 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">90 Day: The Single Life (Season 5)</title>
+    <sub-title lang="en">Art Of Dragging, The</sub-title>
+    <desc lang="pt">Natalie questions her relationship with Gino when her daughter isn't on board. Vanja storms out of t</desc>
+    <date>2025</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.10.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/pemBT9qjPQmc7vFw5bAceoatq9k.jpg"/>
+  </programme>
+  <programme start="20261206212800 -0600" stop="20261206221800 -0600" air_time_start="20261206212800 -0600" air_time_end="20261206221800 -0600" start_utc="20261207032800 +0000" stop_utc="20261207041800 +0000" air_time_start_utc="20261207032800 +0000" air_time_end_utc="20261207041800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Kilos mortales: roomies</title>
+    <sub-title lang="es">Ep. 3 - Ni hablar</sub-title>
+    <sub-title lang="en">Absolutely not</sub-title>
+    <desc lang="es">Jaz descubre que ha subido de peso, pero pospone una difícil charla médica hasta después de su cumpleaños y una cita. Mientras tanto, Nesha asiste a un grupo de apoyo y enfrenta su doloroso pasado.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+  </programme>
   <programme start="20261206213000 -0600" stop="20261206221900 -0600" air_time_start="20261206213000 -0600" air_time_end="20261206221900 -0600" start_utc="20261207033000 +0000" stop_utc="20261207041900 +0000" air_time_start_utc="20261207033000 +0000" air_time_end_utc="20261207041900 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Kilos mortales: roomies</title>
     <sub-title lang="es">Ep. 3 - Ni hablar</sub-title>
@@ -1475,13 +1707,22 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">3.9.</episode-num>
   </programme>
-  <programme start="20261206221500 -0300" stop="20261206230600 -0300" air_time_start="20261206221500 -0300" air_time_end="20261206230600 -0300" start_utc="20261207011500 +0000" stop_utc="20261207020600 +0000" air_time_start_utc="20261207011500 +0000" air_time_end_utc="20261207020600 +0000" is_live="false" channel="DHH_BR.br">
+  <programme start="20261206221500 -0300" stop="20261206230400 -0300" air_time_start="20261206221500 -0300" air_time_end="20261206230400 -0300" start_utc="20261207011500 +0000" stop_utc="20261207020400 +0000" air_time_start_utc="20261207011500 +0000" air_time_end_utc="20261207020400 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">90 Day: The Single Life (Season 5r) (Between The S</title>
     <sub-title lang="en">Between The Sheets The Art Of Dragging</sub-title>
     <date>2025</date>
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">4.10.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/pemBT9qjPQmc7vFw5bAceoatq9k.jpg"/>
+  </programme>
+  <programme start="20261206221800 -0600" stop="20261206230800 -0600" air_time_start="20261206221800 -0600" air_time_end="20261206230800 -0600" start_utc="20261207041800 +0000" stop_utc="20261207050800 +0000" air_time_start_utc="20261207041800 +0000" air_time_end_utc="20261207050800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Kilos mortales: roomies</title>
+    <sub-title lang="es">Ep. 5 - Es hora de dar un paso adelante</sub-title>
+    <sub-title lang="en">Step Yo Game Up</sub-title>
+    <desc lang="es">Ante la posibilidad de mudarse a un hogar de cuidados, Jaz lucha en rehabilitación contra sus miedos y dudas. Mientras tanto, el ambicioso nuevo proyecto de Nesha provoca tensiones con su madre.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
   </programme>
   <programme start="20261206221900 -0600" stop="20261206230700 -0600" air_time_start="20261206221900 -0600" air_time_end="20261206230700 -0600" start_utc="20261207041900 +0000" stop_utc="20261207050700 +0000" air_time_start_utc="20261207041900 +0000" air_time_end_utc="20261207050700 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Kilos mortales: roomies</title>
@@ -1528,6 +1769,16 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">4.2.</episode-num>
   </programme>
+  <programme start="20261206230400 -0300" stop="20261207005900 -0300" air_time_start="20261206230400 -0300" air_time_end="20261207005900 -0300" start_utc="20261207020400 +0000" stop_utc="20261207035900 +0000" air_time_start_utc="20261207020400 +0000" air_time_end_utc="20261207035900 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Masterchef: Profissionais Brasil</title>
+    <sub-title lang="pt">Episódio 9</sub-title>
+    <sub-title lang="en">Episode 9</sub-title>
+    <desc lang="pt">No top 10, os cozinheiros se enfrentam em duelos. Para escapar da prova de eliminação, cada um precisa superar seu adversário.</desc>
+    <date>2026</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">5.8.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/es45BLYVFPBF9842yd0d02PZzvV.jpg"/>
+  </programme>
   <programme start="20261206230600 -0300" stop="20261207005800 -0300" air_time_start="20261206230600 -0300" air_time_end="20261207005800 -0300" start_utc="20261207020600 +0000" stop_utc="20261207035800 +0000" air_time_start_utc="20261207020600 +0000" air_time_end_utc="20261207035800 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Masterchef: Profissionais Brasil</title>
     <sub-title lang="pt">Episódio 8</sub-title>
@@ -1539,6 +1790,15 @@
     <icon src="https://media.themoviedb.org/t/p/w500/qibgiyMqRG66TSdSaV4qaU7pxYW.jpg"/>
   </programme>
   <programme start="20261206230700 -0600" stop="20261206235600 -0600" air_time_start="20261206230700 -0600" air_time_end="20261206235600 -0600" start_utc="20261207050700 +0000" stop_utc="20261207055600 +0000" air_time_start_utc="20261207050700 +0000" air_time_end_utc="20261207055600 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Sala de emergencias: Historias inéditas</title>
+    <sub-title lang="es">Ep. 3 - El peor día</sub-title>
+    <sub-title lang="en">Worst Day Ever</sub-title>
+    <desc lang="es">En este episodio, personas que jamás imaginaron que se convertirían en “shish kebabs humanos”.</desc>
+    <date>2015</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261206230800 -0600" stop="20261206235400 -0600" air_time_start="20261206230800 -0600" air_time_end="20261206235400 -0600" start_utc="20261207050800 +0000" stop_utc="20261207055400 +0000" air_time_start_utc="20261207050800 +0000" air_time_end_utc="20261207055400 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Sala de emergencias: Historias inéditas</title>
     <sub-title lang="es">Ep. 3 - El peor día</sub-title>
     <sub-title lang="en">Worst Day Ever</sub-title>
@@ -1564,6 +1824,16 @@
     <date>2025</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261206235400 -0600" stop="20261207004200 -0600" air_time_start="20261206235400 -0600" air_time_end="20261207004200 -0600" start_utc="20261207055400 +0000" stop_utc="20261207064200 +0000" air_time_start_utc="20261207055400 +0000" air_time_end_utc="20261207064200 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Sala de emergencias: Historias inéditas</title>
+    <sub-title lang="es">Ep. 14 - Parto en la sala de emergencias</sub-title>
+    <sub-title lang="en">Dont Push It</sub-title>
+    <desc lang="es">Dos personas que recibieron disparos descubren que tienen una conexión asombrosa; un corredor sin identificar cae en coma; los miembros del personal deben transformarse en detectives por un rato para hallar a la familia de una mujer.</desc>
+    <date>2014</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">8.13.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/dabtejOOMNx1mE9DM2rggRfw3qk.jpg"/>
   </programme>
   <programme start="20261206235600 -0600" stop="20261207004400 -0600" air_time_start="20261206235600 -0600" air_time_end="20261207004400 -0600" start_utc="20261207055600 +0000" stop_utc="20261207064400 +0000" air_time_start_utc="20261207055600 +0000" air_time_end_utc="20261207064400 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Sala de emergencias: Historias inéditas</title>
@@ -1631,6 +1901,15 @@
     <episode-num system="xmltv_ns">4.9.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/tCbfScyLSq21H3jYtXiC3EEJtic.jpg"/>
   </programme>
+  <programme start="20261207004200 -0600" stop="20261207013100 -0600" air_time_start="20261207004200 -0600" air_time_end="20261207013100 -0600" start_utc="20261207064200 +0000" stop_utc="20261207073100 +0000" air_time_start_utc="20261207064200 +0000" air_time_end_utc="20261207073100 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Especialistas en pies</title>
+    <sub-title lang="es">Ep. 5 - Talones de caballo</sub-title>
+    <sub-title lang="en">Horse Heels</sub-title>
+    <desc lang="es">Los médicos se enfrentan a un hombre con un agujero misterioso, un bailarín con uñas de los pies muy altas y una mujer que está tan desesperada que recurre a envolver sus pies en cinta médica que usan los veterinarios en caballos heridos.</desc>
+    <date>2022</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
+  </programme>
   <programme start="20261207004400 -0600" stop="20261207013200 -0600" air_time_start="20261207004400 -0600" air_time_end="20261207013200 -0600" start_utc="20261207064400 +0000" stop_utc="20261207073200 +0000" air_time_start_utc="20261207064400 +0000" air_time_end_utc="20261207073200 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Especialistas en pies</title>
     <sub-title lang="es">Ep. 5 - Talones de caballo</sub-title>
@@ -1641,6 +1920,16 @@
     <episode-num system="xmltv_ns">1.4.</episode-num>
   </programme>
   <programme start="20261207005800 -0300" stop="20261207014300 -0300" air_time_start="20261207005800 -0300" air_time_end="20261207014300 -0300" start_utc="20261207035800 +0000" stop_utc="20261207044300 +0000" air_time_start_utc="20261207035800 +0000" air_time_end_utc="20261207044300 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Gordon Ramsay: Serviço Secreto</title>
+    <sub-title lang="pt">Episódio 10 - Bruno's</sub-title>
+    <sub-title lang="en">Brunos</sub-title>
+    <desc lang="pt">Fundado há 36 anos, o Bruno's continua sendo um símbolo de familiaridade e alegria para clientes fiéis na comunidade da Filadélfia. No entanto, com um dono teimoso e um filho frustrado, a tarefa de Gordon se mostra desafiadora.</desc>
+    <date>2025</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/bTT5NpUYmRYkBP0iZppize4Fsb2.jpg"/>
+  </programme>
+  <programme start="20261207005900 -0300" stop="20261207014300 -0300" air_time_start="20261207005900 -0300" air_time_end="20261207014300 -0300" start_utc="20261207035900 +0000" stop_utc="20261207044300 +0000" air_time_start_utc="20261207035900 +0000" air_time_end_utc="20261207044300 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Gordon Ramsay: Serviço Secreto</title>
     <sub-title lang="pt">Episódio 10 - Bruno's</sub-title>
     <sub-title lang="en">Brunos</sub-title>
@@ -1686,6 +1975,16 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">9.9.</episode-num>
   </programme>
+  <programme start="20261207013100 -0600" stop="20261207021800 -0600" air_time_start="20261207013100 -0600" air_time_end="20261207021800 -0600" start_utc="20261207073100 +0000" stop_utc="20261207081800 +0000" air_time_start_utc="20261207073100 +0000" air_time_end_utc="20261207081800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Campeonato de reposteros: fiestas</title>
+    <sub-title lang="es">Ep. 6 - Nuevos clásicos familiares</sub-title>
+    <sub-title lang="en">New Family Classics</sub-title>
+    <desc lang="es">Los cuatro reposteros tienen que combinar ingredientes comunes de la despensa en una nueva versión de un postre navideño clásico. Para el plato principal, deben utilizar dos componentes clave del pastel de frutas en un postre nuevo.</desc>
+    <date>2018</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/bX0VMHKTg6pVmBKbwU37DW7Xrf2.jpg"/>
+  </programme>
   <programme start="20261207013200 -0600" stop="20261207022000 -0600" air_time_start="20261207013200 -0600" air_time_end="20261207022000 -0600" start_utc="20261207073200 +0000" stop_utc="20261207082000 +0000" air_time_start_utc="20261207073200 +0000" air_time_end_utc="20261207082000 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Campeonato de reposteros: fiestas</title>
     <sub-title lang="es">Ep. 6 - Nuevos clásicos familiares</sub-title>
@@ -1721,6 +2020,15 @@
     <date>2022</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">1.3.</episode-num>
+  </programme>
+  <programme start="20261207021800 -0600" stop="20261207030400 -0600" air_time_start="20261207021800 -0600" air_time_end="20261207030400 -0600" start_utc="20261207081800 +0000" stop_utc="20261207090400 +0000" air_time_start_utc="20261207081800 +0000" air_time_end_utc="20261207090400 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Campeonato de reposteros: fiestas</title>
+    <sub-title lang="es">Ep. 7 - Regalos de grandeza</sub-title>
+    <sub-title lang="en">Gifts Of Greatness</sub-title>
+    <desc lang="es">Tres reposteros permanecen en la competencia y, en la final, canalizan la compra de regalos navideños creando un pastel decorado como un regalo en el exterior y que revela una sorpresa en el interior cuando se corta.</desc>
+    <date>2018</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.6.</episode-num>
   </programme>
   <programme start="20261207022000 -0600" stop="20261207030800 -0600" air_time_start="20261207022000 -0600" air_time_end="20261207030800 -0600" start_utc="20261207082000 +0000" stop_utc="20261207090800 +0000" air_time_start_utc="20261207082000 +0000" air_time_end_utc="20261207090800 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Campeonato de reposteros: fiestas</title>
@@ -1775,6 +2083,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
+  <programme start="20261207030400 -0600" stop="20261207035200 -0600" air_time_start="20261207030400 -0600" air_time_end="20261207035200 -0600" start_utc="20261207090400 +0000" stop_utc="20261207095200 +0000" air_time_start_utc="20261207090400 +0000" air_time_end_utc="20261207095200 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Kilos mortales: roomies</title>
+    <sub-title lang="es">Ep. 3 - Ni hablar</sub-title>
+    <sub-title lang="en">Absolutely not</sub-title>
+    <desc lang="es">Jaz descubre que ha subido de peso, pero pospone una difícil charla médica hasta después de su cumpleaños y una cita. Mientras tanto, Nesha asiste a un grupo de apoyo y enfrenta su doloroso pasado.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.2.</episode-num>
+  </programme>
   <programme start="20261207030800 -0600" stop="20261207035600 -0600" air_time_start="20261207030800 -0600" air_time_end="20261207035600 -0600" start_utc="20261207090800 +0000" stop_utc="20261207095600 +0000" air_time_start_utc="20261207090800 +0000" air_time_end_utc="20261207095600 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Kilos mortales: roomies</title>
     <sub-title lang="es">Ep. 3 - Ni hablar</sub-title>
@@ -1811,6 +2128,15 @@
     <date>2018</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">5.5.</episode-num>
+  </programme>
+  <programme start="20261207035200 -0600" stop="20261207044000 -0600" air_time_start="20261207035200 -0600" air_time_end="20261207044000 -0600" start_utc="20261207095200 +0000" stop_utc="20261207104000 +0000" air_time_start_utc="20261207095200 +0000" air_time_end_utc="20261207104000 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Kilos mortales: roomies</title>
+    <sub-title lang="es">Ep. 5 - Es hora de dar un paso adelante</sub-title>
+    <sub-title lang="en">Step Yo Game Up</sub-title>
+    <desc lang="es">Ante la posibilidad de mudarse a un hogar de cuidados, Jaz lucha en rehabilitación contra sus miedos y dudas. Mientras tanto, el ambicioso nuevo proyecto de Nesha provoca tensiones con su madre.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.4.</episode-num>
   </programme>
   <programme start="20261207035600 -0600" stop="20261207044400 -0600" air_time_start="20261207035600 -0600" air_time_end="20261207044400 -0600" start_utc="20261207095600 +0000" stop_utc="20261207104400 +0000" air_time_start_utc="20261207095600 +0000" air_time_end_utc="20261207104400 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Kilos mortales: roomies</title>
@@ -1867,6 +2193,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">5.10.</episode-num>
   </programme>
+  <programme start="20261207044000 -0600" stop="20261207052800 -0600" air_time_start="20261207044000 -0600" air_time_end="20261207052800 -0600" start_utc="20261207104000 +0000" stop_utc="20261207112800 +0000" air_time_start_utc="20261207104000 +0000" air_time_end_utc="20261207112800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Sala de emergencias: Historias inéditas</title>
+    <sub-title lang="es">Ep. 3 - El peor día</sub-title>
+    <sub-title lang="en">Worst Day Ever</sub-title>
+    <desc lang="es">En este episodio, personas que jamás imaginaron que se convertirían en “shish kebabs humanos”.</desc>
+    <date>2015</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
   <programme start="20261207044400 -0600" stop="20261207053200 -0600" air_time_start="20261207044400 -0600" air_time_end="20261207053200 -0600" start_utc="20261207104400 +0000" stop_utc="20261207113200 +0000" air_time_start_utc="20261207104400 +0000" air_time_end_utc="20261207113200 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Sala de emergencias: Historias inéditas</title>
     <sub-title lang="es">Ep. 3 - El peor día</sub-title>
@@ -1904,6 +2239,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">7.9.</episode-num>
   </programme>
+  <programme start="20261207052800 -0600" stop="20261207060000 -0600" air_time_start="20261207052800 -0600" air_time_end="20261207060000 -0600" start_utc="20261207112800 +0000" stop_utc="20261207120000 +0000" air_time_start_utc="20261207112800 +0000" air_time_end_utc="20261207120000 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Vecinos bajo la mira</title>
+    <sub-title lang="es">Ep. 3 - Los peligros de la crianza</sub-title>
+    <sub-title lang="en">Perils Of Parenting, The</sub-title>
+    <desc lang="es">El comportamiento de los niños y los errores de los padres solían ser privados. Pero cuando tu propia casa graba todo, los momentos de pánico, incredulidad, asombro y vergüenza quedan expuestos, mientras padres e hijos se vuelven locos entre sí.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
   <programme start="20261207053200 -0600" stop="20261207060000 -0600" air_time_start="20261207053200 -0600" air_time_end="20261207060000 -0600" start_utc="20261207113200 +0000" stop_utc="20261207120000 +0000" air_time_start_utc="20261207113200 +0000" air_time_end_utc="20261207120000 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Vecinos bajo la mira</title>
     <sub-title lang="es">Ep. 3 - Los peligros de la crianza</sub-title>
@@ -1940,7 +2284,7 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">3.4.</episode-num>
   </programme>
-  <programme start="20261207060000 -0300" stop="20261207065000 -0300" air_time_start="20261207060000 -0300" air_time_end="20261207065000 -0300" start_utc="20261207090000 +0000" stop_utc="20261207095000 +0000" air_time_start_utc="20261207090000 +0000" air_time_end_utc="20261207095000 +0000" is_live="false" channel="DHH_AR.ar">
+  <programme start="20261207060000 -0300" stop="20261207070000 -0300" air_time_start="20261207060000 -0300" air_time_end="20261207070000 -0300" start_utc="20261207090000 +0000" stop_utc="20261207100000 +0000" air_time_start_utc="20261207090000 +0000" air_time_end_utc="20261207100000 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Sala de emergencias: Historias inéditas</title>
     <sub-title lang="es">Ep. 10 - El tacón</sub-title>
     <sub-title lang="en">Heeled</sub-title>
@@ -1958,7 +2302,7 @@
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
-  <programme start="20261207060000 -0300" stop="20261207064800 -0300" air_time_start="20261207060000 -0300" air_time_end="20261207064800 -0300" start_utc="20261207090000 +0000" stop_utc="20261207094800 +0000" air_time_start_utc="20261207090000 +0000" air_time_end_utc="20261207094800 +0000" is_live="false" channel="DHH_VZ_CL.co">
+  <programme start="20261207060000 -0300" stop="20261207064700 -0300" air_time_start="20261207060000 -0300" air_time_end="20261207064700 -0300" start_utc="20261207090000 +0000" stop_utc="20261207094700 +0000" air_time_start_utc="20261207090000 +0000" air_time_end_utc="20261207094700 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">Sala de emergencias: Historias inéditas</title>
     <sub-title lang="es">Ep. 10 - El tacón</sub-title>
     <sub-title lang="en">Heeled</sub-title>
@@ -1967,7 +2311,7 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">10.9.</episode-num>
   </programme>
-  <programme start="20261207060000 -0500" stop="20261207062500 -0500" air_time_start="20261207060000 -0500" air_time_end="20261207062500 -0500" start_utc="20261207110000 +0000" stop_utc="20261207112500 +0000" air_time_start_utc="20261207110000 +0000" air_time_end_utc="20261207112500 +0000" is_live="false" channel="DHH_PAN.co">
+  <programme start="20261207060000 -0500" stop="20261207064500 -0500" air_time_start="20261207060000 -0500" air_time_end="20261207064500 -0500" start_utc="20261207110000 +0000" stop_utc="20261207114500 +0000" air_time_start_utc="20261207110000 +0000" air_time_end_utc="20261207114500 +0000" is_live="false" channel="DHH_PAN.co">
     <title lang="es">Novias XL: la boutique</title>
     <sub-title lang="es">Ep. 7 - El episodio de Sally C</sub-title>
     <sub-title lang="en">Sally C Episode, The</sub-title>
@@ -1976,7 +2320,7 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">1.6.</episode-num>
   </programme>
-  <programme start="20261207060000 -0500" stop="20261207062500 -0500" air_time_start="20261207060000 -0500" air_time_end="20261207062500 -0500" start_utc="20261207110000 +0000" stop_utc="20261207112500 +0000" air_time_start_utc="20261207110000 +0000" air_time_end_utc="20261207112500 +0000" is_live="false" channel="DHH_CAR.co">
+  <programme start="20261207060000 -0500" stop="20261207064500 -0500" air_time_start="20261207060000 -0500" air_time_end="20261207064500 -0500" start_utc="20261207110000 +0000" stop_utc="20261207114500 +0000" air_time_start_utc="20261207110000 +0000" air_time_end_utc="20261207114500 +0000" is_live="false" channel="DHH_CAR.co">
     <title lang="es">Curvy Brides Boutique</title>
     <sub-title lang="es">Ep. 7 - The Sally C episode</sub-title>
     <sub-title lang="en">Sally C Episode, The</sub-title>
@@ -2014,7 +2358,7 @@
     <episode-num system="xmltv_ns">0.8.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/wmhPcUcOCCr9gziCxrrhxjFK2W5.jpg"/>
   </programme>
-  <programme start="20261207064400 -0300" stop="20261207073400 -0300" air_time_start="20261207064400 -0300" air_time_end="20261207073400 -0300" start_utc="20261207094400 +0000" stop_utc="20261207103400 +0000" air_time_start_utc="20261207094400 +0000" air_time_end_utc="20261207103400 +0000" is_live="false" channel="DHH_BR.br">
+  <programme start="20261207064400 -0300" stop="20261207073200 -0300" air_time_start="20261207064400 -0300" air_time_end="20261207073200 -0300" start_utc="20261207094400 +0000" stop_utc="20261207103200 +0000" air_time_start_utc="20261207094400 +0000" air_time_end_utc="20261207103200 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Cake Wars (Season 1)</title>
     <sub-title lang="pt">Ep.6 - Lego</sub-title>
     <sub-title lang="en">Lego</sub-title>
@@ -2022,6 +2366,36 @@
     <date>2015</date>
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
+  <programme start="20261207064500 -0500" stop="20261207073200 -0500" air_time_start="20261207064500 -0500" air_time_end="20261207073200 -0500" start_utc="20261207114500 +0000" stop_utc="20261207123200 +0000" air_time_start_utc="20261207114500 +0000" air_time_end_utc="20261207123200 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 9 - Triángulo de la muerte</sub-title>
+    <sub-title lang="en">Triangle Of Death</sub-title>
+    <desc lang="es">Jason se aísla debido a un enorme crecimiento en el cuello; Marisa teme las arañas vasculares después de la cirugía; Kobe tararea para mantenerse calmado mientras le extirpan un gran bulto cerca del ojo.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/wmhPcUcOCCr9gziCxrrhxjFK2W5.jpg"/>
+  </programme>
+  <programme start="20261207064500 -0500" stop="20261207073200 -0500" air_time_start="20261207064500 -0500" air_time_end="20261207073200 -0500" start_utc="20261207114500 +0000" stop_utc="20261207123200 +0000" air_time_start_utc="20261207114500 +0000" air_time_end_utc="20261207123200 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">Dr. Pimple Popper: Breaking Out</title>
+    <sub-title lang="es">Ep. 9 - Triangle of Death</sub-title>
+    <sub-title lang="en">Triangle Of Death</sub-title>
+    <desc lang="es">Jason isolates due to a giant neck growth; Marisa dreads spider veins after surgery; Kobe hums to stay calm as a huge bump near his eye is removed.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.8.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/wmhPcUcOCCr9gziCxrrhxjFK2W5.jpg"/>
+  </programme>
+  <programme start="20261207064700 -0300" stop="20261207073800 -0300" air_time_start="20261207064700 -0300" air_time_end="20261207073800 -0300" start_utc="20261207094700 +0000" stop_utc="20261207103800 +0000" air_time_start_utc="20261207094700 +0000" air_time_end_utc="20261207103800 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Sala de emergencias: Historias inéditas</title>
+    <sub-title lang="es">Ep. 1 - Torguta hambrienta</sub-title>
+    <sub-title lang="en">Turtle Trouble</sub-title>
+    <desc lang="es">Bo intentaba pescar bagres con las manos cuando una tortuga de 11 kg lo atrapó por el cuello. Bo no puede soltarse y podría cortarle la arteria carótida.</desc>
+    <date>2014</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">8.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/f7XB74tJEgKjPtdKzX6gSctSb2a.jpg"/>
   </programme>
   <programme start="20261207064800 -0300" stop="20261207073600 -0300" air_time_start="20261207064800 -0300" air_time_end="20261207073600 -0300" start_utc="20261207094800 +0000" stop_utc="20261207103600 +0000" air_time_start_utc="20261207094800 +0000" air_time_end_utc="20261207103600 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">Sala de emergencias: Historias inéditas</title>
@@ -2033,7 +2407,7 @@
     <episode-num system="xmltv_ns">8.0.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/f7XB74tJEgKjPtdKzX6gSctSb2a.jpg"/>
   </programme>
-  <programme start="20261207064800 -0600" stop="20261207073600 -0600" air_time_start="20261207064800 -0600" air_time_end="20261207073600 -0600" start_utc="20261207124800 +0000" stop_utc="20261207133600 +0000" air_time_start_utc="20261207124800 +0000" air_time_end_utc="20261207133600 +0000" is_live="false" channel="DHH_MX.mx">
+  <programme start="20261207064800 -0600" stop="20261207073400 -0600" air_time_start="20261207064800 -0600" air_time_end="20261207073400 -0600" start_utc="20261207124800 +0000" stop_utc="20261207133400 +0000" air_time_start_utc="20261207124800 +0000" air_time_end_utc="20261207133400 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Campeonato de reposteros: fiestas</title>
     <sub-title lang="es">Ep. 6 - Nuevos clásicos familiares</sub-title>
     <sub-title lang="en">New Family Classics</sub-title>
@@ -2044,6 +2418,16 @@
     <icon src="https://media.themoviedb.org/t/p/w500/bX0VMHKTg6pVmBKbwU37DW7Xrf2.jpg"/>
   </programme>
   <programme start="20261207065000 -0300" stop="20261207074000 -0300" air_time_start="20261207065000 -0300" air_time_end="20261207074000 -0300" start_utc="20261207095000 +0000" stop_utc="20261207104000 +0000" air_time_start_utc="20261207095000 +0000" air_time_end_utc="20261207104000 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Sala de emergencias: Historias inéditas</title>
+    <sub-title lang="es">Ep. 1 - Torguta hambrienta</sub-title>
+    <sub-title lang="en">Turtle Trouble</sub-title>
+    <desc lang="es">Bo intentaba pescar bagres con las manos cuando una tortuga de 11 kg lo atrapó por el cuello. Bo no puede soltarse y podría cortarle la arteria carótida.</desc>
+    <date>2014</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">8.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/f7XB74tJEgKjPtdKzX6gSctSb2a.jpg"/>
+  </programme>
+  <programme start="20261207070000 -0300" stop="20261207074500 -0300" air_time_start="20261207070000 -0300" air_time_end="20261207074500 -0300" start_utc="20261207100000 +0000" stop_utc="20261207104500 +0000" air_time_start_utc="20261207100000 +0000" air_time_end_utc="20261207104500 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Sala de emergencias: Historias inéditas</title>
     <sub-title lang="es">Ep. 1 - Torguta hambrienta</sub-title>
     <sub-title lang="en">Turtle Trouble</sub-title>
@@ -2071,6 +2455,34 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
+  <programme start="20261207073200 -0300" stop="20261207075700 -0300" air_time_start="20261207073200 -0300" air_time_end="20261207075700 -0300" start_utc="20261207103200 +0000" stop_utc="20261207105700 +0000" air_time_start_utc="20261207103200 +0000" air_time_end_utc="20261207105700 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Cake Boss</title>
+    <sub-title lang="pt">Ep. 11 - Declaração de Guerra</sub-title>
+    <sub-title lang="en">Color Camouflage And Cupcake Day</sub-title>
+    <desc lang="pt">A guerra é declarada quando o pessoal da confeitaria é desafiado a mostrar suas habilidades de disparo para fazer um bolo em forma de arma de paintball. Buddy faz uma mudança no dia do cannoli.</desc>
+    <date>2010</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.10.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/ifwX5KPTkdL5J4cNqcG1raGVJJz.jpg"/>
+  </programme>
+  <programme start="20261207073200 -0500" stop="20261207082100 -0500" air_time_start="20261207073200 -0500" air_time_end="20261207082100 -0500" start_utc="20261207123200 +0000" stop_utc="20261207132100 +0000" air_time_start_utc="20261207123200 +0000" air_time_end_utc="20261207132100 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Renovación facial</title>
+    <sub-title lang="es">Ep. 1 - Tumor máximo</sub-title>
+    <sub-title lang="en">Tumorous Maximous</sub-title>
+    <desc lang="es">Al tratar a un hombre cuya mejilla está a punto de estallar debido a un tumor de dos kilos, el Dr. Panossian teme que pueda ser mortal. Una mujer cuyo labio inferior no deja de crecer recurre al Dr. Rovelo en busca de ayuda.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261207073200 -0500" stop="20261207082100 -0500" air_time_start="20261207073200 -0500" air_time_end="20261207082100 -0500" start_utc="20261207123200 +0000" stop_utc="20261207132100 +0000" air_time_start_utc="20261207123200 +0000" air_time_end_utc="20261207132100 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">About Face</title>
+    <sub-title lang="es">Ep. 1 - Tumorous Maximous</sub-title>
+    <sub-title lang="en">Tumorous Maximous</sub-title>
+    <desc lang="es">When faced with treating a man whose cheek is about to pop due to a 4lb tumor, Dr. Panossian worries it could become a deadly situation. A woman who's lower lip won’t stop growing turns to Dr. Rovelo for help.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
   <programme start="20261207073400 -0300" stop="20261207075900 -0300" air_time_start="20261207073400 -0300" air_time_end="20261207075900 -0300" start_utc="20261207103400 +0000" stop_utc="20261207105900 +0000" air_time_start_utc="20261207103400 +0000" air_time_end_utc="20261207105900 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Cake Boss</title>
     <sub-title lang="pt">Ep. 11 - Declaração de Guerra</sub-title>
@@ -2080,6 +2492,16 @@
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">2.10.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/ifwX5KPTkdL5J4cNqcG1raGVJJz.jpg"/>
+  </programme>
+  <programme start="20261207073400 -0600" stop="20261207090700 -0600" air_time_start="20261207073400 -0600" air_time_end="20261207090700 -0600" start_utc="20261207133400 +0000" stop_utc="20261207150700 +0000" air_time_start_utc="20261207133400 +0000" air_time_end_utc="20261207150700 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Todo en 90 días: Antes del viaje</title>
+    <sub-title lang="es">Ep. 16 -  Un verano loco</sub-title>
+    <sub-title lang="en">One Crazy Summer</sub-title>
+    <desc lang="es">Un desacuerdo amenaza la relación de Statler y Dempsey. Riley recibe una noticia impactante. Razvan no sabe si su relación con Amanda pueda arreglarse. Cleo se preocupa por el compromiso de Christian. La entrevista para la visa de Jasmine sale mal.</desc>
+    <date>2023</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">5.15.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/8sZ5j2bctUcUhIjyvz7JkHx4Y0I.jpg"/>
   </programme>
   <programme start="20261207073600 -0300" stop="20261207082600 -0300" air_time_start="20261207073600 -0300" air_time_end="20261207082600 -0300" start_utc="20261207103600 +0000" stop_utc="20261207112600 +0000" air_time_start_utc="20261207103600 +0000" air_time_end_utc="20261207112600 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">Sala de emergencias: Historias inéditas</title>
@@ -2101,6 +2523,16 @@
     <episode-num system="xmltv_ns">5.15.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/8sZ5j2bctUcUhIjyvz7JkHx4Y0I.jpg"/>
   </programme>
+  <programme start="20261207073800 -0300" stop="20261207082800 -0300" air_time_start="20261207073800 -0300" air_time_end="20261207082800 -0300" start_utc="20261207103800 +0000" stop_utc="20261207112800 +0000" air_time_start_utc="20261207103800 +0000" air_time_end_utc="20261207112800 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Sala de emergencias: Historias inéditas</title>
+    <sub-title lang="es">Ep. 2 - Brocheta de paracaidistas</sub-title>
+    <sub-title lang="en">Skewered Skydivers</sub-title>
+    <desc lang="es">Dos paracaidistas en caída libre quedan enganchados juntos luego de un aterrizaje forzoso en el poste de una cerca.  De milagro llegan a la sala de emergencias con reacción y aún empalados por el poste.</desc>
+    <date>2014</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">8.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/vEh6E6nJcoPYFJPTpDjPSBg6iTr.jpg"/>
+  </programme>
   <programme start="20261207074000 -0300" stop="20261207083000 -0300" air_time_start="20261207074000 -0300" air_time_end="20261207083000 -0300" start_utc="20261207104000 +0000" stop_utc="20261207113000 +0000" air_time_start_utc="20261207104000 +0000" air_time_end_utc="20261207113000 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Sala de emergencias: Historias inéditas</title>
     <sub-title lang="es">Ep. 2 - Brocheta de paracaidistas</sub-title>
@@ -2110,6 +2542,26 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">8.1.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/vEh6E6nJcoPYFJPTpDjPSBg6iTr.jpg"/>
+  </programme>
+  <programme start="20261207074500 -0300" stop="20261207083200 -0300" air_time_start="20261207074500 -0300" air_time_end="20261207083200 -0300" start_utc="20261207104500 +0000" stop_utc="20261207113200 +0000" air_time_start_utc="20261207104500 +0000" air_time_end_utc="20261207113200 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Sala de emergencias: Historias inéditas</title>
+    <sub-title lang="es">Ep. 2 - Brocheta de paracaidistas</sub-title>
+    <sub-title lang="en">Skewered Skydivers</sub-title>
+    <desc lang="es">Dos paracaidistas en caída libre quedan enganchados juntos luego de un aterrizaje forzoso en el poste de una cerca.  De milagro llegan a la sala de emergencias con reacción y aún empalados por el poste.</desc>
+    <date>2014</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">8.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/vEh6E6nJcoPYFJPTpDjPSBg6iTr.jpg"/>
+  </programme>
+  <programme start="20261207075700 -0300" stop="20261207082100 -0300" air_time_start="20261207075700 -0300" air_time_end="20261207082100 -0300" start_utc="20261207105700 +0000" stop_utc="20261207112100 +0000" air_time_start_utc="20261207105700 +0000" air_time_end_utc="20261207112100 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Cake Boss</title>
+    <sub-title lang="pt">Ep. 12 - Bolo Retrô</sub-title>
+    <sub-title lang="en">Key To The City And A Keytar Cake</sub-title>
+    <desc lang="pt">Buddy se diverte com o passado quando recebe uma encomenda para fazer um bolo retrô para uma banda de tributo aos anos 80. Além disso, ele recebe a chave da cidade em que nasceu, Little Ferry, no estado de Nova Jersey.</desc>
+    <date>2010</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.11.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/lX50M5Sus6jOhVFr0VlVZNVZK4h.jpg"/>
   </programme>
   <programme start="20261207075900 -0300" stop="20261207082400 -0300" air_time_start="20261207075900 -0300" air_time_end="20261207082400 -0300" start_utc="20261207105900 +0000" stop_utc="20261207112400 +0000" air_time_start_utc="20261207105900 +0000" air_time_end_utc="20261207112400 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Cake Boss</title>
@@ -2139,6 +2591,34 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
   </programme>
+  <programme start="20261207082100 -0300" stop="20261207084700 -0300" air_time_start="20261207082100 -0300" air_time_end="20261207084700 -0300" start_utc="20261207112100 +0000" stop_utc="20261207114700 +0000" air_time_start_utc="20261207112100 +0000" air_time_end_utc="20261207114700 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Cake Boss</title>
+    <sub-title lang="pt">Ep. 13 - Touro Mecânico</sub-title>
+    <sub-title lang="en">Barbers And Bulls</sub-title>
+    <desc lang="pt">Buddy precisa fazer um bolo de touro mecânico que se mexe. Também é o aniversário da barbearia onde Buddy corta seu cabelo desde criança, e ele pretende preparar um bolo que eles jamais esquecerão.</desc>
+    <date>2010</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.12.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/4zOxPRPa5e2lO1Xct4E3joRMHjm.jpg"/>
+  </programme>
+  <programme start="20261207082100 -0500" stop="20261207090800 -0500" air_time_start="20261207082100 -0500" air_time_end="20261207090800 -0500" start_utc="20261207132100 +0000" stop_utc="20261207140800 +0000" air_time_start_utc="20261207132100 +0000" air_time_end_utc="20261207140800 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Renovación facial</title>
+    <sub-title lang="es">Ep. 2 - Marcada al nacer</sub-title>
+    <sub-title lang="en">Marked At Birth</sub-title>
+    <desc lang="es">El Dr. Roostaeian ayuda a una joven que vive con la marca de nacimiento más grande que jamás haya visto; pero la cirugía podría poner en peligro su vida. Tras ser atropellada por un conductor ebrio, la paciente del Dr. Rovelo no puede cerrar la boca.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
+  <programme start="20261207082100 -0500" stop="20261207090800 -0500" air_time_start="20261207082100 -0500" air_time_end="20261207090800 -0500" start_utc="20261207132100 +0000" stop_utc="20261207140800 +0000" air_time_start_utc="20261207132100 +0000" air_time_end_utc="20261207140800 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">About Face</title>
+    <sub-title lang="es">Ep. 2 - Marked at Birth</sub-title>
+    <sub-title lang="en">Marked At Birth</sub-title>
+    <desc lang="es">Dr. Roostaeian wants to help a young woman living with the largest birthmark he's ever seen, however, surgery could be life-threatening. After being hit by a drunk driver, Dr. Rovelo's patient hasn't been able to close his mouth.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+  </programme>
   <programme start="20261207082400 -0300" stop="20261207085000 -0300" air_time_start="20261207082400 -0300" air_time_end="20261207085000 -0300" start_utc="20261207112400 +0000" stop_utc="20261207115000 +0000" air_time_start_utc="20261207112400 +0000" air_time_end_utc="20261207115000 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Cake Boss</title>
     <sub-title lang="pt">Ep. 13 - Touro Mecânico</sub-title>
@@ -2158,10 +2638,34 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">3.6.</episode-num>
   </programme>
+  <programme start="20261207082800 -0300" stop="20261207091900 -0300" air_time_start="20261207082800 -0300" air_time_end="20261207091900 -0300" start_utc="20261207112800 +0000" stop_utc="20261207121900 +0000" air_time_start_utc="20261207112800 +0000" air_time_end_utc="20261207121900 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Dra. Sandra Lee: Especialista en piel</title>
+    <sub-title lang="es">Ep. 7 - ¡Burbujas, burbujas en la oreja!</sub-title>
+    <sub-title lang="en">Bubble Bubble Ears In Trouble</sub-title>
+    <desc lang="es">Roger tiene un gran bulto en su hombro que él llama su 'segunda cabeza'. Jenna es una adolescente alegre con una burbuja grande detrás de la oreja. Susan está cubierta de pies a cabeza de bultos que interfieren con su vida cotidiana.</desc>
+    <date>2021</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">3.6.</episode-num>
+  </programme>
   <programme start="20261207083000 -0300" stop="20261207090000 -0300" air_time_start="20261207083000 -0300" air_time_end="20261207090000 -0300" start_utc="20261207113000 +0000" stop_utc="20261207120000 +0000" air_time_start_utc="20261207113000 +0000" air_time_end_utc="20261207120000 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Group Name</title>
     <desc lang="es">Group Name</desc>
     <category lang="es">Estilo de vida</category>
+  </programme>
+  <programme start="20261207083200 -0300" stop="20261207090200 -0300" air_time_start="20261207083200 -0300" air_time_end="20261207090200 -0300" start_utc="20261207113200 +0000" stop_utc="20261207120200 +0000" air_time_start_utc="20261207113200 +0000" air_time_end_utc="20261207120200 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Group Name</title>
+    <desc lang="es">Group Name</desc>
+    <category lang="es">Estilo de vida</category>
+  </programme>
+  <programme start="20261207084700 -0300" stop="20261207091300 -0300" air_time_start="20261207084700 -0300" air_time_end="20261207091300 -0300" start_utc="20261207114700 +0000" stop_utc="20261207121300 +0000" air_time_start_utc="20261207114700 +0000" air_time_end_utc="20261207121300 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Cake Boss</title>
+    <sub-title lang="pt">Ep. 15 - Dia do Trem</sub-title>
+    <sub-title lang="en">Helmet Cake Healthy Mauro And Huge Train Cake</sub-title>
+    <desc lang="pt">No Dia Nacional do Trem, a equipe da padaria precisa fazer um bolo enorme, com túneis para trens em miniatura e tudo mais. Joey quer fazer um bolo com tema inspirado nos bombeiros em homenagem a seu capitão da corporação, que está se aposentando.</desc>
+    <date>2010</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.14.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/jccSuzGa0J7gkPUGCOPVL9fVRJz.jpg"/>
   </programme>
   <programme start="20261207085000 -0300" stop="20261207091500 -0300" air_time_start="20261207085000 -0300" air_time_end="20261207091500 -0300" start_utc="20261207115000 +0000" stop_utc="20261207121500 +0000" air_time_start_utc="20261207115000 +0000" air_time_end_utc="20261207121500 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Cake Boss</title>
@@ -2197,6 +2701,49 @@
     <desc lang="es">Group Name</desc>
     <category lang="es">Estilo de vida</category>
   </programme>
+  <programme start="20261207090200 -0300" stop="20261207093200 -0300" air_time_start="20261207090200 -0300" air_time_end="20261207093200 -0300" start_utc="20261207120200 +0000" stop_utc="20261207123200 +0000" air_time_start_utc="20261207120200 +0000" air_time_end_utc="20261207123200 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Group Name</title>
+    <desc lang="es">Group Name</desc>
+    <category lang="es">Estilo de vida</category>
+  </programme>
+  <programme start="20261207090700 -0600" stop="20261207095600 -0600" air_time_start="20261207090700 -0600" air_time_end="20261207095600 -0600" start_utc="20261207150700 +0000" stop_utc="20261207155600 +0000" air_time_start_utc="20261207150700 +0000" air_time_end_utc="20261207155600 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Clínica de la piel</title>
+    <sub-title lang="es">Ep. 4 - Rachael, Paul, John, Janette</sub-title>
+    <sub-title lang="en">Episode 4</sub-title>
+    <desc lang="es">Rachael padece una condición tan extrema en la piel que todo su cuerpo está cubierto de cientos de bultos. Cansada de que todos la miren, Rachael quiere saber si la dra. Emma puede ayudarla a tener una vida normal.</desc>
+    <date>2019</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+  </programme>
+  <programme start="20261207090800 -0500" stop="20261207095800 -0500" air_time_start="20261207090800 -0500" air_time_end="20261207095800 -0500" start_utc="20261207140800 +0000" stop_utc="20261207145800 +0000" air_time_start_utc="20261207140800 +0000" air_time_end_utc="20261207145800 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Historias de peso: clínica de obesidad</title>
+    <sub-title lang="es">Ep. 1</sub-title>
+    <sub-title lang="en">Episode 1</sub-title>
+    <desc lang="es">Rosarita Sapone dice que ama su obesidad, no ve problema en la cantidad que come. Ahora, necesita la ayuda del Dr. Giardiello para bajar de peso.</desc>
+    <date>2017</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/65RTrl8yqsEqTjjoOStI5wqulpJ.jpg"/>
+  </programme>
+  <programme start="20261207090800 -0500" stop="20261207095800 -0500" air_time_start="20261207090800 -0500" air_time_end="20261207095800 -0500" start_utc="20261207140800 +0000" stop_utc="20261207145800 +0000" air_time_start_utc="20261207140800 +0000" air_time_end_utc="20261207145800 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">La Clinica per Rinascere: Obesity Center Caserta</title>
+    <sub-title lang="es">Episode 1</sub-title>
+    <desc lang="es">Rosarita Sapone says she loves her obesity, she doesn’t see a problem in the amount of food she eats. Now, she needs Dr. Giardiello’s help to lose weight.</desc>
+    <date>2017</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/dxxrqefP7CfJMJyOt9ySdncA7k9.jpg"/>
+  </programme>
+  <programme start="20261207091300 -0300" stop="20261207110000 -0300" air_time_start="20261207091300 -0300" air_time_end="20261207110000 -0300" start_utc="20261207121300 +0000" stop_utc="20261207140000 +0000" air_time_start_utc="20261207121300 +0000" air_time_end_utc="20261207140000 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">90 Dias para Casar: Felizes para Sempre?</title>
+    <sub-title lang="pt">Ep. 2 – Proposta Indecente</sub-title>
+    <sub-title lang="en">Indecent Proposal</sub-title>
+    <desc lang="pt">Angela inicia uma transformação que mudará sua vida em Los Angeles. Tiffany chega ao limite com Roland. Kalani questiona a sinceridade de Asuelu. A família avalia a proposta de Andrei. Natalia acaba com a paciência de Mike.</desc>
+    <date>2021</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">5.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/uFUFh8MaY6LRiJ46trvVVR2XExf.jpg"/>
+  </programme>
   <programme start="20261207091400 -0600" stop="20261207100200 -0600" air_time_start="20261207091400 -0600" air_time_end="20261207100200 -0600" start_utc="20261207151400 +0000" stop_utc="20261207160200 +0000" air_time_start_utc="20261207151400 +0000" air_time_end_utc="20261207160200 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Clínica de la piel</title>
     <sub-title lang="es">Ep. 4 - Rachael, Paul, John, Janette</sub-title>
@@ -2226,7 +2773,22 @@
     <episode-num system="xmltv_ns">14.6.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/svkZS75YhBLuQjwXZ3hQOTeSgBo.jpg"/>
   </programme>
+  <programme start="20261207091900 -0300" stop="20261207100700 -0300" air_time_start="20261207091900 -0300" air_time_end="20261207100700 -0300" start_utc="20261207121900 +0000" stop_utc="20261207130700 +0000" air_time_start_utc="20261207121900 +0000" air_time_end_utc="20261207130700 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Masterchef</title>
+    <sub-title lang="es">Ep. 7 - Caja Misteriosa</sub-title>
+    <sub-title lang="en">Mystery Box</sub-title>
+    <desc lang="es">Los cinco dúos del equipo perdedor del reto anterior enfrentan la primera prueba de presión de la temporada: un desafío de Caja Misteriosa de postres.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">14.6.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/svkZS75YhBLuQjwXZ3hQOTeSgBo.jpg"/>
+  </programme>
   <programme start="20261207093000 -0300" stop="20261207100000 -0300" air_time_start="20261207093000 -0300" air_time_end="20261207100000 -0300" start_utc="20261207123000 +0000" stop_utc="20261207130000 +0000" air_time_start_utc="20261207123000 +0000" air_time_end_utc="20261207130000 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Group Name</title>
+    <desc lang="es">Group Name</desc>
+    <category lang="es">Estilo de vida</category>
+  </programme>
+  <programme start="20261207093200 -0300" stop="20261207100200 -0300" air_time_start="20261207093200 -0300" air_time_end="20261207100200 -0300" start_utc="20261207123200 +0000" stop_utc="20261207130200 +0000" air_time_start_utc="20261207123200 +0000" air_time_end_utc="20261207130200 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Group Name</title>
     <desc lang="es">Group Name</desc>
     <category lang="es">Estilo de vida</category>
@@ -2250,7 +2812,44 @@
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/xxW3Wuk4q2PUnancaj9aH8hMNIF.jpg"/>
   </programme>
+  <programme start="20261207095600 -0600" stop="20261207104900 -0600" air_time_start="20261207095600 -0600" air_time_end="20261207104900 -0600" start_utc="20261207155600 +0000" stop_utc="20261207164900 +0000" air_time_start_utc="20261207155600 +0000" air_time_end_utc="20261207164900 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Central de trasplantes</title>
+    <sub-title lang="es">Ep. 6 - Cuenta regresiva</sub-title>
+    <sub-title lang="en">Countdown</sub-title>
+    <desc lang="es">Un equipo multidisciplinario enfrenta una cirugía compleja que podría cambiar el destino de un joven con cirrosis. Un paciente con un caso grave de diabetes necesita un trasplante doble de páncreas-riñón.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
+  <programme start="20261207095800 -0500" stop="20261207104800 -0500" air_time_start="20261207095800 -0500" air_time_end="20261207104800 -0500" start_utc="20261207145800 +0000" stop_utc="20261207154800 +0000" air_time_start_utc="20261207145800 +0000" air_time_end_utc="20261207154800 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Historias de peso: clínica de obesidad</title>
+    <sub-title lang="es">Ep. 2</sub-title>
+    <sub-title lang="en">Episode 2</sub-title>
+    <desc lang="es">Pasquale, 26 años, obeso, que ha decidido volver a un peso normal. Acude al Dr. Giardiello en busca de ayuda.</desc>
+    <date>2017</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/tFJLgS9BNHuhSVbXRmqaqhYM5oX.jpg"/>
+  </programme>
+  <programme start="20261207095800 -0500" stop="20261207104800 -0500" air_time_start="20261207095800 -0500" air_time_end="20261207104800 -0500" start_utc="20261207145800 +0000" stop_utc="20261207154800 +0000" air_time_start_utc="20261207145800 +0000" air_time_end_utc="20261207154800 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">La Clinica per Rinascere: Obesity Center Caserta</title>
+    <sub-title lang="es">Episode 2</sub-title>
+    <desc lang="es">Pasquale, an obese 26-year-old, has decided to return to a normal weight. He goes to Dr. Giardiello looking for help.</desc>
+    <date>2017</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/xxW3Wuk4q2PUnancaj9aH8hMNIF.jpg"/>
+  </programme>
   <programme start="20261207100000 -0300" stop="20261207102300 -0300" air_time_start="20261207100000 -0300" air_time_end="20261207102300 -0300" start_utc="20261207130000 +0000" stop_utc="20261207132300 +0000" air_time_start_utc="20261207130000 +0000" air_time_end_utc="20261207132300 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Cake Boss</title>
+    <sub-title lang="es">Ep. 12 - Vuelta a casa</sub-title>
+    <sub-title lang="en">Bittersweet Homecoming, A</sub-title>
+    <desc lang="es">Una crisis sacude a la familia Valastro cuando la madre de Buddy regresa para celebrar la Pascua en Hoboken porque le diagnosticaron una enfermedad grave.  Para levantarle el ánimo a la familia, Buddy decide hacer un pastel único y especial.</desc>
+    <date>2012</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.11.</episode-num>
+  </programme>
+  <programme start="20261207100200 -0300" stop="20261207102800 -0300" air_time_start="20261207100200 -0300" air_time_end="20261207102800 -0300" start_utc="20261207130200 +0000" stop_utc="20261207132800 +0000" air_time_start_utc="20261207130200 +0000" air_time_end_utc="20261207132800 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Cake Boss</title>
     <sub-title lang="es">Ep. 12 - Vuelta a casa</sub-title>
     <sub-title lang="en">Bittersweet Homecoming, A</sub-title>
@@ -2278,7 +2877,27 @@
     <episode-num system="xmltv_ns">9.4.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/83hZmPTNHewOpkbDYb0GkwfbVRv.jpg"/>
   </programme>
+  <programme start="20261207100700 -0300" stop="20261207105500 -0300" air_time_start="20261207100700 -0300" air_time_end="20261207105500 -0300" start_utc="20261207130700 +0000" stop_utc="20261207135500 +0000" air_time_start_utc="20261207130700 +0000" air_time_end_utc="20261207135500 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Pesadilla en la cocina</title>
+    <sub-title lang="es">Ep. 5 - Restaurante Alemán de Renate</sub-title>
+    <sub-title lang="en">Renates German Restaurant</sub-title>
+    <desc lang="es">Gordon Ramsay visita el Restaurante Alemán de Renate en Illinois y lo encuentra en crisis debido a la falta de clientes y a una decoración anticuada. Debe renovar el menú y la imagen del local, mientras gestiona las dinámicas del personal.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">9.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/81lyHvZ8ATiTd45QKmybOP52Pth.jpg"/>
+  </programme>
   <programme start="20261207102300 -0300" stop="20261207110800 -0300" air_time_start="20261207102300 -0300" air_time_end="20261207110800 -0300" start_utc="20261207132300 +0000" stop_utc="20261207140800 +0000" air_time_start_utc="20261207132300 +0000" air_time_end_utc="20261207140800 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Masterchef</title>
+    <sub-title lang="es">Ep. 7 - Caja Misteriosa</sub-title>
+    <sub-title lang="en">Mystery Box</sub-title>
+    <desc lang="es">Los cinco dúos del equipo perdedor del reto anterior enfrentan la primera prueba de presión de la temporada: un desafío de Caja Misteriosa de postres.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">14.6.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/svkZS75YhBLuQjwXZ3hQOTeSgBo.jpg"/>
+  </programme>
+  <programme start="20261207102800 -0300" stop="20261207111300 -0300" air_time_start="20261207102800 -0300" air_time_end="20261207111300 -0300" start_utc="20261207132800 +0000" stop_utc="20261207141300 +0000" air_time_start_utc="20261207132800 +0000" air_time_end_utc="20261207141300 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Masterchef</title>
     <sub-title lang="es">Ep. 7 - Caja Misteriosa</sub-title>
     <sub-title lang="en">Mystery Box</sub-title>
@@ -2307,6 +2926,34 @@
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/pNH3kGE0xcIT78eDTS1Adguup5R.jpg"/>
   </programme>
+  <programme start="20261207104800 -0500" stop="20261207113800 -0500" air_time_start="20261207104800 -0500" air_time_end="20261207113800 -0500" start_utc="20261207154800 +0000" stop_utc="20261207163800 +0000" air_time_start_utc="20261207154800 +0000" air_time_end_utc="20261207163800 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Historias de peso: clínica de obesidad</title>
+    <sub-title lang="es">Ep. 3</sub-title>
+    <sub-title lang="en">Episode 3</sub-title>
+    <desc lang="es">María Elena, es obesa y tiene una grave patología. Ha decidido que es hora de volver a un peso normal con la ayuda del Dr. Giardiello.</desc>
+    <date>2017</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/mgT3uQ3akysXG1r2ByFv1CVsuOG.jpg"/>
+  </programme>
+  <programme start="20261207104800 -0500" stop="20261207113800 -0500" air_time_start="20261207104800 -0500" air_time_end="20261207113800 -0500" start_utc="20261207154800 +0000" stop_utc="20261207163800 +0000" air_time_start_utc="20261207154800 +0000" air_time_end_utc="20261207163800 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">La Clinica per Rinascere: Obesity Center Caserta</title>
+    <sub-title lang="es">Episode 3</sub-title>
+    <desc lang="es">María Elena is obese and has a serious condition. She has decided that it’s time to go back to a normal weight with Dr. Giardiello’s help.</desc>
+    <date>2017</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/pNH3kGE0xcIT78eDTS1Adguup5R.jpg"/>
+  </programme>
+  <programme start="20261207104900 -0600" stop="20261207113800 -0600" air_time_start="20261207104900 -0600" air_time_end="20261207113800 -0600" start_utc="20261207164900 +0000" stop_utc="20261207173800 +0000" air_time_start_utc="20261207164900 +0000" air_time_end_utc="20261207173800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Pasiones peligrosas</title>
+    <sub-title lang="es">Ep. 7 - Lazos de sangre</sub-title>
+    <sub-title lang="en">Blood Ties</sub-title>
+    <desc lang="es">Kathy Augustine va por su cuarto esposo, Chaz Higgs, pero un romance apresurado que parece ideal pronto se transforma en un infierno.  Más tarde, su hija Dallas aprende que los triángulos amorosos no convencionales son los más mortales.</desc>
+    <date>2014</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.6.</episode-num>
+  </programme>
   <programme start="20261207105100 -0600" stop="20261207114000 -0600" air_time_start="20261207105100 -0600" air_time_end="20261207114000 -0600" start_utc="20261207165100 +0000" stop_utc="20261207174000 +0000" air_time_start_utc="20261207165100 +0000" air_time_end_utc="20261207174000 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Pasiones peligrosas</title>
     <sub-title lang="es">Ep. 7 - Lazos de sangre</sub-title>
@@ -2316,6 +2963,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">2.6.</episode-num>
   </programme>
+  <programme start="20261207105500 -0300" stop="20261207123400 -0300" air_time_start="20261207105500 -0300" air_time_end="20261207123400 -0300" start_utc="20261207135500 +0000" stop_utc="20261207153400 +0000" air_time_start_utc="20261207135500 +0000" air_time_end_utc="20261207153400 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Desafío de chefs en 24 horas</title>
+    <sub-title lang="es">Ep. 1 - Primer turno: estrategia</sub-title>
+    <sub-title lang="en">Shift 1 Strategy</sub-title>
+    <desc lang="es">Michael Symon y Esther Choi invitan a 24 de los mejores chefs de EE. UU. a una competencia de 24 desafíos durante 24 horas ininterrumpidas. En el primer turno, descubren pruebas inesperadas y deben impresionar al juez Jet Tila para seguir adelante.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.0.</episode-num>
+  </programme>
   <programme start="20261207105600 -0300" stop="20261207123600 -0300" air_time_start="20261207105600 -0300" air_time_end="20261207123600 -0300" start_utc="20261207135600 +0000" stop_utc="20261207153600 +0000" air_time_start_utc="20261207135600 +0000" air_time_end_utc="20261207153600 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">Desafío de chefs en 24 horas</title>
     <sub-title lang="es">Ep. 1 - Primer turno: estrategia</sub-title>
@@ -2324,6 +2980,16 @@
     <date>2026</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">2.0.</episode-num>
+  </programme>
+  <programme start="20261207110000 -0300" stop="20261207115100 -0300" air_time_start="20261207110000 -0300" air_time_end="20261207115100 -0300" start_utc="20261207140000 +0000" stop_utc="20261207145100 +0000" air_time_start_utc="20261207140000 +0000" air_time_end_utc="20261207145100 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">90 Dias para Casar: Felizes para Sempre?</title>
+    <sub-title lang="pt">Ep. 2 – Na Cama: Proposta Indecente</sub-title>
+    <sub-title lang="en">Pillow Talk Indecent Proposal</sub-title>
+    <desc lang="pt">Os participantes preferidos de “90 Dias para Casar” comentam o episódio mais recente de “Felizes para Sempre?”. Loren e Alexei, Stephanie e Magda, David e Annie, e Tim e Veronica não poupam opiniões.</desc>
+    <date>2021</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">5.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/uFUFh8MaY6LRiJ46trvVVR2XExf.jpg"/>
   </programme>
   <programme start="20261207110100 -0300" stop="20261207115500 -0300" air_time_start="20261207110100 -0300" air_time_end="20261207115500 -0300" start_utc="20261207140100 +0000" stop_utc="20261207145500 +0000" air_time_start_utc="20261207140100 +0000" air_time_end_utc="20261207145500 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">90 Dias para Casar: Felizes para Sempre?</title>
@@ -2345,6 +3011,16 @@
     <episode-num system="xmltv_ns">9.4.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/83hZmPTNHewOpkbDYb0GkwfbVRv.jpg"/>
   </programme>
+  <programme start="20261207111300 -0300" stop="20261207115900 -0300" air_time_start="20261207111300 -0300" air_time_end="20261207115900 -0300" start_utc="20261207141300 +0000" stop_utc="20261207145900 +0000" air_time_start_utc="20261207141300 +0000" air_time_end_utc="20261207145900 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Pesadilla en la cocina</title>
+    <sub-title lang="es">Ep. 5 - Restaurante Alemán de Renate</sub-title>
+    <sub-title lang="en">Renates German Restaurant</sub-title>
+    <desc lang="es">Gordon Ramsay visita el Restaurante Alemán de Renate en Illinois y lo encuentra en crisis debido a la falta de clientes y a una decoración anticuada. Debe renovar el menú y la imagen del local, mientras gestiona las dinámicas del personal.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">9.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/81lyHvZ8ATiTd45QKmybOP52Pth.jpg"/>
+  </programme>
   <programme start="20261207112700 -0500" stop="20261207121800 -0500" air_time_start="20261207112700 -0500" air_time_end="20261207121800 -0500" start_utc="20261207162700 +0000" stop_utc="20261207171800 +0000" air_time_start_utc="20261207162700 +0000" air_time_end_utc="20261207171800 +0000" is_live="false" channel="DHH_PAN.co">
     <title lang="es">Dra. Sandra Lee: directo al grano</title>
     <sub-title lang="es">Ep. 13 - Mi cabeza puso un huevo</sub-title>
@@ -2365,6 +3041,35 @@
     <episode-num system="xmltv_ns">0.12.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/6TbfIFJubzJ5F84RM9ezzHpDAJN.jpg"/>
   </programme>
+  <programme start="20261207113800 -0500" stop="20261207122400 -0500" air_time_start="20261207113800 -0500" air_time_end="20261207122400 -0500" start_utc="20261207163800 +0000" stop_utc="20261207172400 +0000" air_time_start_utc="20261207163800 +0000" air_time_end_utc="20261207172400 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 13 - Mi cabeza puso un huevo</sub-title>
+    <sub-title lang="en">My Head Laid An Egg</sub-title>
+    <desc lang="es">La Dra. Lee conoce a Stephanie, quien tiene un enorme bulto en el cuero cabelludo del tamaño de una pelota de béisbol. Además, Wesley cree que tiene una mina de lápiz incrustada en la palma de la mano.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/6TbfIFJubzJ5F84RM9ezzHpDAJN.jpg"/>
+  </programme>
+  <programme start="20261207113800 -0500" stop="20261207122400 -0500" air_time_start="20261207113800 -0500" air_time_end="20261207122400 -0500" start_utc="20261207163800 +0000" stop_utc="20261207172400 +0000" air_time_start_utc="20261207163800 +0000" air_time_end_utc="20261207172400 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">Dr. Pimple Popper: Breaking Out</title>
+    <sub-title lang="es">Ep. 13 - My Head Laid an Egg</sub-title>
+    <sub-title lang="en">My Head Laid An Egg</sub-title>
+    <desc lang="es">Dr. Lee meets Stephanie, who has a giant baseball-sized scalp bump. Plus, Wesley believes that a pencil lead is embedded in his palm.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/6TbfIFJubzJ5F84RM9ezzHpDAJN.jpg"/>
+  </programme>
+  <programme start="20261207113800 -0600" stop="20261207122800 -0600" air_time_start="20261207113800 -0600" air_time_end="20261207122800 -0600" start_utc="20261207173800 +0000" stop_utc="20261207182800 +0000" air_time_start_utc="20261207173800 +0000" air_time_end_utc="20261207182800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Pasiones peligrosas</title>
+    <sub-title lang="es">Ep. 8 - Lujuria virtual</sub-title>
+    <sub-title lang="en">Virtual Lust</sub-title>
+    <desc lang="es">Un hombre de Florida tiene una aventura con una azafata, pero los secretos de ella lo envolverán en una trama de traición y muerte.  En las afueras de Seattle, una desaparición deja al descubierto la verdadera vida de una familia que parecía perfecta.</desc>
+    <date>2014</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.7.</episode-num>
+  </programme>
   <programme start="20261207114000 -0600" stop="20261207122900 -0600" air_time_start="20261207114000 -0600" air_time_end="20261207122900 -0600" start_utc="20261207174000 +0000" stop_utc="20261207182900 +0000" air_time_start_utc="20261207174000 +0000" air_time_end_utc="20261207182900 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Pasiones peligrosas</title>
     <sub-title lang="es">Ep. 8 - Lujuria virtual</sub-title>
@@ -2373,6 +3078,15 @@
     <date>2014</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">2.7.</episode-num>
+  </programme>
+  <programme start="20261207115100 -0300" stop="20261207124000 -0300" air_time_start="20261207115100 -0300" air_time_end="20261207124000 -0300" start_utc="20261207145100 +0000" stop_utc="20261207154000 +0000" air_time_start_utc="20261207145100 +0000" air_time_end_utc="20261207154000 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Do Velho ao Novo</title>
+    <sub-title lang="pt">Ep. 13 - Santuário Natural</sub-title>
+    <sub-title lang="en">Baby Boomers Seek Sanctuary</sub-title>
+    <desc lang="pt">Chip e Joanna Gaines ajudam Marla Hendricks, uma veterinária recém-casada, a encontrar uma nova casa em meio à natureza em Waco, Texas, onde começará uma vida nova ao lado do marido.</desc>
+    <date>2013</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
   </programme>
   <programme start="20261207115400 -0300" stop="20261207132600 -0300" air_time_start="20261207115400 -0300" air_time_end="20261207132600 -0300" start_utc="20261207145400 +0000" stop_utc="20261207162600 +0000" air_time_start_utc="20261207145400 +0000" air_time_end_utc="20261207162600 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">MasterChef Celebrity Argentina</title>
@@ -2391,6 +3105,15 @@
     <date>2013</date>
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.12.</episode-num>
+  </programme>
+  <programme start="20261207115900 -0300" stop="20261207132400 -0300" air_time_start="20261207115900 -0300" air_time_end="20261207132400 -0300" start_utc="20261207145900 +0000" stop_utc="20261207162400 +0000" air_time_start_utc="20261207145900 +0000" air_time_end_utc="20261207162400 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">MasterChef Celebrity Argentina</title>
+    <sub-title lang="es">Episodio 43</sub-title>
+    <sub-title lang="en">Episode 43</sub-title>
+    <desc lang="es">¡El desafío comienza antes de encender las hornallas! Los participantes deben armarse de paciencia para conseguir sus ingredientes y ganar la medalla.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.42.</episode-num>
   </programme>
   <programme start="20261207121800 -0500" stop="20261207130900 -0500" air_time_start="20261207121800 -0500" air_time_end="20261207130900 -0500" start_utc="20261207171800 +0000" stop_utc="20261207180900 +0000" air_time_start_utc="20261207171800 +0000" air_time_end_utc="20261207180900 +0000" is_live="false" channel="DHH_PAN.co">
     <title lang="es">Dra. Sandra Lee: directo al grano</title>
@@ -2412,6 +3135,36 @@
     <episode-num system="xmltv_ns">0.13.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/kEABFaQT3c9jfvatc4Nd7Drki1X.jpg"/>
   </programme>
+  <programme start="20261207122400 -0500" stop="20261207131500 -0500" air_time_start="20261207122400 -0500" air_time_end="20261207131500 -0500" start_utc="20261207172400 +0000" stop_utc="20261207181500 +0000" air_time_start_utc="20261207172400 +0000" air_time_end_utc="20261207181500 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 14 - Necesito un poco de ayuda</sub-title>
+    <sub-title lang="en">Needle Little Help</sub-title>
+    <desc lang="es">Jimmy, bombero, tiene numerosos bultos en el torso que le provocan dolor al jugar con su hijo pequeño. Además, Steven tiene un bulto misterioso en la parte posterior de la cabeza.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.13.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/kEABFaQT3c9jfvatc4Nd7Drki1X.jpg"/>
+  </programme>
+  <programme start="20261207122400 -0500" stop="20261207131500 -0500" air_time_start="20261207122400 -0500" air_time_end="20261207131500 -0500" start_utc="20261207172400 +0000" stop_utc="20261207181500 +0000" air_time_start_utc="20261207172400 +0000" air_time_end_utc="20261207181500 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">Dr. Pimple Popper: Breaking Out</title>
+    <sub-title lang="es">Ep. 14 - Needle Little Help</sub-title>
+    <sub-title lang="en">Needle Little Help</sub-title>
+    <desc lang="es">Firefighter Jimmy has numerous torso bumps that make it painful to play with his young son. Plus, Steven has a mystery bump on the back of his head.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.13.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/kEABFaQT3c9jfvatc4Nd7Drki1X.jpg"/>
+  </programme>
+  <programme start="20261207122800 -0600" stop="20261207140300 -0600" air_time_start="20261207122800 -0600" air_time_end="20261207140300 -0600" start_utc="20261207182800 +0000" stop_utc="20261207200300 +0000" air_time_start_utc="20261207182800 +0000" air_time_end_utc="20261207200300 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Multimillonario encubierto</title>
+    <sub-title lang="es">Ep. 11 - El manifiesto</sub-title>
+    <sub-title lang="en">Manifesto, The</sub-title>
+    <desc lang="es">Elaine asegura una gran sociedad, pero las fallas en la comunicación dentro del equipo podrían complicar la apertura. Grant quiere comenzar a producir. Monique intensifica su juego con una nueva estrategia de venta.</desc>
+    <date>2020</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.10.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/psS6j4J2W6UcoxJWHHx7coDhPFm.jpg"/>
+  </programme>
   <programme start="20261207122900 -0600" stop="20261207140500 -0600" air_time_start="20261207122900 -0600" air_time_end="20261207140500 -0600" start_utc="20261207182900 +0000" stop_utc="20261207200500 +0000" air_time_start_utc="20261207182900 +0000" air_time_end_utc="20261207200500 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Multimillonario encubierto</title>
     <sub-title lang="es">Ep. 11 - El manifiesto</sub-title>
@@ -2422,6 +3175,16 @@
     <episode-num system="xmltv_ns">1.10.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/psS6j4J2W6UcoxJWHHx7coDhPFm.jpg"/>
   </programme>
+  <programme start="20261207123400 -0300" stop="20261207141300 -0300" air_time_start="20261207123400 -0300" air_time_end="20261207141300 -0300" start_utc="20261207153400 +0000" stop_utc="20261207171300 +0000" air_time_start_utc="20261207153400 +0000" air_time_end_utc="20261207171300 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">100 Cocineros</title>
+    <sub-title lang="es">Ep. 1 - Da el cien</sub-title>
+    <sub-title lang="en">Give It 100</sub-title>
+    <desc lang="es">El anfitrión Terry Crews selecciona al azar a más de 50 de los 100 cocineros aficionados para competir en cinco retos, como el mejor platillo de fideos, una batalla de pollo rostizado y una prueba a ciegas. Los jueces deciden quiénes son eliminados.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/XAw9Hg4QMVsc9haI4lpLpQMk9I.jpg"/>
+  </programme>
   <programme start="20261207123600 -0300" stop="20261207141600 -0300" air_time_start="20261207123600 -0300" air_time_end="20261207141600 -0300" start_utc="20261207153600 +0000" stop_utc="20261207171600 +0000" air_time_start_utc="20261207153600 +0000" air_time_end_utc="20261207171600 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">100 Cocineros</title>
     <sub-title lang="es">Ep. 1 - Da el cien</sub-title>
@@ -2431,6 +3194,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/XAw9Hg4QMVsc9haI4lpLpQMk9I.jpg"/>
+  </programme>
+  <programme start="20261207124000 -0300" stop="20261207133200 -0300" air_time_start="20261207124000 -0300" air_time_end="20261207133200 -0300" start_utc="20261207154000 +0000" stop_utc="20261207163200 +0000" air_time_start_utc="20261207154000 +0000" air_time_end_utc="20261207163200 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Property Brothers (Season 8r)</title>
+    <sub-title lang="pt">Ep. 12 - A Força dos Numeros</sub-title>
+    <sub-title lang="en">Strength In Numbers</sub-title>
+    <desc lang="pt">Um casal vendeu sua casa em Las Vegas antes de encontrar uma nova. Com sete filhos e mais um a caminho, eles estão desesperados para sair da casa da vovó. Jeremias descobre que nenhuma casa está pronta para dez pessoas.</desc>
+    <date>2015</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">7.11.</episode-num>
   </programme>
   <programme start="20261207124600 -0300" stop="20261207133800 -0300" air_time_start="20261207124600 -0300" air_time_end="20261207133800 -0300" start_utc="20261207154600 +0000" stop_utc="20261207163800 +0000" air_time_start_utc="20261207154600 +0000" air_time_end_utc="20261207163800 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Property Brothers (Season 8r)</title>
@@ -2455,6 +3227,29 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">7.100.</episode-num>
   </programme>
+  <programme start="20261207131500 -0500" stop="20261207145900 -0500" air_time_start="20261207131500 -0500" air_time_end="20261207145900 -0500" start_utc="20261207181500 +0000" stop_utc="20261207195900 +0000" air_time_start_utc="20261207181500 +0000" air_time_end_utc="20261207195900 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Masterchef Colombia Celebrity (Season 8)</title>
+    <sub-title lang="en">Episode 101</sub-title>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">7.100.</episode-num>
+  </programme>
+  <programme start="20261207131500 -0500" stop="20261207145900 -0500" air_time_start="20261207131500 -0500" air_time_end="20261207145900 -0500" start_utc="20261207181500 +0000" stop_utc="20261207195900 +0000" air_time_start_utc="20261207181500 +0000" air_time_end_utc="20261207195900 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">Masterchef Colombia Celebrity (Season 8)</title>
+    <sub-title lang="en">Episode 101</sub-title>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">7.100.</episode-num>
+  </programme>
+  <programme start="20261207132400 -0300" stop="20261207150200 -0300" air_time_start="20261207132400 -0300" air_time_end="20261207150200 -0300" start_utc="20261207162400 +0000" stop_utc="20261207180200 +0000" air_time_start_utc="20261207162400 +0000" air_time_end_utc="20261207180200 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Desafío de chefs en 24 horas</title>
+    <sub-title lang="es">Ep. 1 - Primer turno: estrategia</sub-title>
+    <sub-title lang="en">Shift 1 Strategy</sub-title>
+    <desc lang="es">Michael Symon y Esther Choi invitan a 24 de los mejores chefs de EE. UU. a una competencia de 24 desafíos durante 24 horas ininterrumpidas. En el primer turno, descubren pruebas inesperadas y deben impresionar al juez Jet Tila para seguir adelante.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.0.</episode-num>
+  </programme>
   <programme start="20261207132600 -0300" stop="20261207145800 -0300" air_time_start="20261207132600 -0300" air_time_end="20261207145800 -0300" start_utc="20261207162600 +0000" stop_utc="20261207175800 +0000" air_time_start_utc="20261207162600 +0000" air_time_end_utc="20261207175800 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Desafío de chefs en 24 horas</title>
     <sub-title lang="es">Ep. 1 - Primer turno: estrategia</sub-title>
@@ -2463,6 +3258,16 @@
     <date>2026</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">2.0.</episode-num>
+  </programme>
+  <programme start="20261207133200 -0300" stop="20261207142500 -0300" air_time_start="20261207133200 -0300" air_time_end="20261207142500 -0300" start_utc="20261207163200 +0000" stop_utc="20261207172500 +0000" air_time_start_utc="20261207163200 +0000" air_time_end_utc="20261207172500 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Te Devo Essa! Reforma das Estrelas</title>
+    <sub-title lang="pt">Episódio 6 - Cheryl Hines</sub-title>
+    <sub-title lang="en">Cheryl Hines Gifts A Garage Makeover</sub-title>
+    <desc lang="pt">A atriz indicada ao Emmy, Cheryl Hines, quer demonstrar gratidão a uma amizade de 20 anos com uma reforma surpresa. Ela se une a Jonathan e Drew para transformar uma garagem em uma suíte de hóspedes multifuncional.</desc>
+    <date>2021</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">2.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/nkGpMr022JRUihIxOXrAjbiruWu.jpg"/>
   </programme>
   <programme start="20261207133800 -0300" stop="20261207143000 -0300" air_time_start="20261207133800 -0300" air_time_end="20261207143000 -0300" start_utc="20261207163800 +0000" stop_utc="20261207173000 +0000" air_time_start_utc="20261207163800 +0000" air_time_end_utc="20261207173000 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Te Devo Essa! Reforma das Estrelas</title>
@@ -2474,6 +3279,15 @@
     <episode-num system="xmltv_ns">2.5.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/nkGpMr022JRUihIxOXrAjbiruWu.jpg"/>
   </programme>
+  <programme start="20261207140300 -0600" stop="20261207145300 -0600" air_time_start="20261207140300 -0600" air_time_end="20261207145300 -0600" start_utc="20261207200300 +0000" stop_utc="20261207205300 +0000" air_time_start_utc="20261207200300 +0000" air_time_end_utc="20261207205300 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Competencia de galletas de navidad</title>
+    <sub-title lang="es">Ep. 1 - Audiciones de renos</sub-title>
+    <sub-title lang="en">Reindeer Auditions</sub-title>
+    <desc lang="es">Santa está reclutando nuevos animales para su equipo, después de que los presentadores Ree Drummond y Eddie Jackson seleccionan qué renos de reemplazo forman parte del equipo, los cocineros crean muñecos de nieve tridimensionales únicos en su tipo.</desc>
+    <date>2021</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.0.</episode-num>
+  </programme>
   <programme start="20261207140500 -0600" stop="20261207145300 -0600" air_time_start="20261207140500 -0600" air_time_end="20261207145300 -0600" start_utc="20261207200500 +0000" stop_utc="20261207205300 +0000" air_time_start_utc="20261207200500 +0000" air_time_end_utc="20261207205300 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Competencia de galletas de navidad</title>
     <sub-title lang="es">Ep. 1 - Audiciones de renos</sub-title>
@@ -2482,6 +3296,16 @@
     <date>2021</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">4.0.</episode-num>
+  </programme>
+  <programme start="20261207141300 -0300" stop="20261207150300 -0300" air_time_start="20261207141300 -0300" air_time_end="20261207150300 -0300" start_utc="20261207171300 +0000" stop_utc="20261207180300 +0000" air_time_start_utc="20261207171300 +0000" air_time_end_utc="20261207180300 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Un chef de otro nivel, con Gordon Ramsay</title>
+    <sub-title lang="es">Ep. 1 - Audiciones - Chefs profesionales</sub-title>
+    <sub-title lang="en">Auditions  Pro Chefs</sub-title>
+    <desc lang="es">La nueva temporada de Un chef de otro nivel reúne a 24 especialistas culinarios de EE. UU. que compiten por un premio de 250 000 dólares. Participan ocho chefs profesionales, ocho creadores de contenido gastronómico y ocho cocineros caseros.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/k8N81vBv5cJgnHQ8zeCP5n4qC8d.jpg"/>
   </programme>
   <programme start="20261207141600 -0300" stop="20261207150600 -0300" air_time_start="20261207141600 -0300" air_time_end="20261207150600 -0300" start_utc="20261207171600 +0000" stop_utc="20261207180600 +0000" air_time_start_utc="20261207171600 +0000" air_time_end_utc="20261207180600 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">Un chef de otro nivel, con Gordon Ramsay</title>
@@ -2492,6 +3316,16 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">4.0.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/k8N81vBv5cJgnHQ8zeCP5n4qC8d.jpg"/>
+  </programme>
+  <programme start="20261207142500 -0300" stop="20261207151900 -0300" air_time_start="20261207142500 -0300" air_time_end="20261207151900 -0300" start_utc="20261207172500 +0000" stop_utc="20261207181900 +0000" air_time_start_utc="20261207172500 +0000" air_time_end_utc="20261207181900 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">100 Dias para Morar: Começando do Zero</title>
+    <sub-title lang="pt">Episódio 6 – Reformas Desafiadoras</sub-title>
+    <sub-title lang="en">Overseas And Oversees</sub-title>
+    <desc lang="pt">Brian e Mika ajudam uma cabeleireira a reformar a casa da mãe, enquanto ela está na Alemanha. Ela tenta executar as ideias da mãe sem sua orientação direta e ainda precisa morar na casa durante toda a reforma.</desc>
+    <date>2024</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/3Wlih2uolyogRy8JvG2GACmI1it.jpg"/>
   </programme>
   <programme start="20261207143000 -0300" stop="20261207152200 -0300" air_time_start="20261207143000 -0300" air_time_end="20261207152200 -0300" start_utc="20261207173000 +0000" stop_utc="20261207182200 +0000" air_time_start_utc="20261207173000 +0000" air_time_end_utc="20261207182200 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">100 Dias para Morar: Começando do Zero</title>
@@ -2521,7 +3355,7 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.2.</episode-num>
   </programme>
-  <programme start="20261207145300 -0600" stop="20261207153900 -0600" air_time_start="20261207145300 -0600" air_time_end="20261207153900 -0600" start_utc="20261207205300 +0000" stop_utc="20261207213900 +0000" air_time_start_utc="20261207205300 +0000" air_time_end_utc="20261207213900 +0000" is_live="false" channel="DHH_MX.mx">
+  <programme start="20261207145300 -0600" stop="20261207153800 -0600" air_time_start="20261207145300 -0600" air_time_end="20261207153800 -0600" start_utc="20261207205300 +0000" stop_utc="20261207213800 +0000" air_time_start_utc="20261207205300 +0000" air_time_end_utc="20261207213800 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">El socio</title>
     <sub-title lang="es">Ep. 1 - Concesionario Athans Motors</sub-title>
     <sub-title lang="en">Athans Motors</sub-title>
@@ -2541,6 +3375,44 @@
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/XAw9Hg4QMVsc9haI4lpLpQMk9I.jpg"/>
   </programme>
+  <programme start="20261207145900 -0500" stop="20261207155000 -0500" air_time_start="20261207145900 -0500" air_time_end="20261207155000 -0500" start_utc="20261207195900 +0000" stop_utc="20261207205000 +0000" air_time_start_utc="20261207195900 +0000" air_time_end_utc="20261207205000 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Corrige mi cirugía</title>
+    <sub-title lang="es">Ep. 3 - Deja de interferir</sub-title>
+    <sub-title lang="en">Butt Out</sub-title>
+    <desc lang="es">Después de que una fallida cirugía de banda gástrica le hiciera imposible tragar alimentos sólidos, Christina ha estado licuando sus comidas. El Dr. Caplin ayuda a una paciente cuya abdominoplastia la dejó con una grieta en lugar de estómago.</desc>
+    <date>2023</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261207145900 -0500" stop="20261207155000 -0500" air_time_start="20261207145900 -0500" air_time_end="20261207155000 -0500" start_utc="20261207195900 +0000" stop_utc="20261207205000 +0000" air_time_start_utc="20261207195900 +0000" air_time_end_utc="20261207205000 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">Botched Bariatrics</title>
+    <sub-title lang="es">Ep. 3 - Butt Out</sub-title>
+    <sub-title lang="en">Butt Out</sub-title>
+    <desc lang="es">After a botched lap band surgery made it impossible to swallow solid food, Christina has been blending her meals for over a decade. Dr. Caplin assists a patient whose tummy tuck left her with a butt crack for a stomach.</desc>
+    <date>2023</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+  </programme>
+  <programme start="20261207150200 -0300" stop="20261207163500 -0300" air_time_start="20261207150200 -0300" air_time_end="20261207163500 -0300" start_utc="20261207180200 +0000" stop_utc="20261207193500 +0000" air_time_start_utc="20261207180200 +0000" air_time_end_utc="20261207193500 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">100 Cocineros</title>
+    <sub-title lang="es">Ep. 1 - Da el cien</sub-title>
+    <sub-title lang="en">Give It 100</sub-title>
+    <desc lang="es">El anfitrión Terry Crews selecciona al azar a más de 50 de los 100 cocineros aficionados para competir en cinco retos, como el mejor platillo de fideos, una batalla de pollo rostizado y una prueba a ciegas. Los jueces deciden quiénes son eliminados.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/XAw9Hg4QMVsc9haI4lpLpQMk9I.jpg"/>
+  </programme>
+  <programme start="20261207150300 -0300" stop="20261207155500 -0300" air_time_start="20261207150300 -0300" air_time_end="20261207155500 -0300" start_utc="20261207180300 +0000" stop_utc="20261207185500 +0000" air_time_start_utc="20261207180300 +0000" air_time_end_utc="20261207185500 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Un chef de otro nivel, con Gordon Ramsay</title>
+    <sub-title lang="es">Ep. 2 - Audiciones - Chefs de redes sociales</sub-title>
+    <sub-title lang="en">Auditions  Social Media Chefs</sub-title>
+    <desc lang="es">Las audiciones continúan con ocho chefs expertos en redes sociales que transforman ingredientes de tiendas de conveniencia en platillos sorprendentes. Para ganar un lugar en la competencia, deberán crear recetas tan deliciosas como atractivas.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/zjQgr1fAqDlUwubQjaXEIyZVHdc.jpg"/>
+  </programme>
   <programme start="20261207150600 -0300" stop="20261207155600 -0300" air_time_start="20261207150600 -0300" air_time_end="20261207155600 -0300" start_utc="20261207180600 +0000" stop_utc="20261207185600 +0000" air_time_start_utc="20261207180600 +0000" air_time_end_utc="20261207185600 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">Un chef de otro nivel, con Gordon Ramsay</title>
     <sub-title lang="es">Ep. 2 - Audiciones - Chefs de redes sociales</sub-title>
@@ -2551,6 +3423,16 @@
     <episode-num system="xmltv_ns">4.1.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/zjQgr1fAqDlUwubQjaXEIyZVHdc.jpg"/>
   </programme>
+  <programme start="20261207151900 -0300" stop="20261207170600 -0300" air_time_start="20261207151900 -0300" air_time_end="20261207170600 -0300" start_utc="20261207181900 +0000" stop_utc="20261207200600 +0000" air_time_start_utc="20261207181900 +0000" air_time_end_utc="20261207200600 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">90 Dias para Casar: Antes dos 90 Dias</title>
+    <sub-title lang="pt">Ep. 8 - Esperando o Inesperado</sub-title>
+    <sub-title lang="en">Expecting The Unexpected</sub-title>
+    <desc lang="pt">A notícia de Ricky surpreende Ximena. Hazel baixa a guarda com Tarik. Michael se compromete com Angela. Marta enfrenta problemas com a imigração. Paul e Karine precisam lidar com uma notícia perturbadora.</desc>
+    <date>2018</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.7.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/9UWKZdiTFbhpMa0EMKVpQuJ0dgi.jpg"/>
+  </programme>
   <programme start="20261207152200 -0300" stop="20261207170600 -0300" air_time_start="20261207152200 -0300" air_time_end="20261207170600 -0300" start_utc="20261207182200 +0000" stop_utc="20261207200600 +0000" air_time_start_utc="20261207182200 +0000" air_time_end_utc="20261207200600 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">90 Dias para Casar: Antes dos 90 Dias</title>
     <sub-title lang="pt">Ep. 8 - Esperando o Inesperado</sub-title>
@@ -2560,6 +3442,15 @@
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">1.7.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/9UWKZdiTFbhpMa0EMKVpQuJ0dgi.jpg"/>
+  </programme>
+  <programme start="20261207153800 -0600" stop="20261207162800 -0600" air_time_start="20261207153800 -0600" air_time_end="20261207162800 -0600" start_utc="20261207213800 +0000" stop_utc="20261207222800 +0000" air_time_start_utc="20261207213800 +0000" air_time_end_utc="20261207222800 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Las investigadoras</title>
+    <sub-title lang="es">Ep. 1 - Mala sincronía</sub-title>
+    <sub-title lang="en">Wrong Place Wrong Time</sub-title>
+    <desc lang="es">Una compra de drogas deja un muerto y un hombre paralítico del cuello hacia abajo, y la detective Mitsch busca a los responsables.  Mientras tanto, la detective Benton busca al asesino del dueño de una tienda ubicada frente a su hogar.</desc>
+    <date>2014</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
   <programme start="20261207153900 -0600" stop="20261207162800 -0600" air_time_start="20261207153900 -0600" air_time_end="20261207162800 -0600" start_utc="20261207213900 +0000" stop_utc="20261207222800 +0000" air_time_start_utc="20261207213900 +0000" air_time_end_utc="20261207222800 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Las investigadoras</title>
@@ -2589,6 +3480,34 @@
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/am9D8MOXub3rArJVsQdxh4tpGmp.jpg"/>
   </programme>
+  <programme start="20261207155000 -0500" stop="20261207164100 -0500" air_time_start="20261207155000 -0500" air_time_end="20261207164100 -0500" start_utc="20261207205000 +0000" stop_utc="20261207214100 +0000" air_time_start_utc="20261207205000 +0000" air_time_end_utc="20261207214100 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Corrige mi cirugía</title>
+    <sub-title lang="es">Ep. 1 - Deja las tonterías</sub-title>
+    <sub-title lang="en">Cut The Crap</sub-title>
+    <desc lang="es">La pesadilla de Sean sigue haciéndose realidad: no puede dejar de defecar en el escenario. Sean le pide ayuda al Dr. Hodges. ¡Latoya quiere volver a pasar tiempo con sus hijos, lo que significa que la masa entre sus piernas debe desaparecer!</desc>
+    <date>2023</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261207155000 -0500" stop="20261207164100 -0500" air_time_start="20261207155000 -0500" air_time_end="20261207164100 -0500" start_utc="20261207205000 +0000" stop_utc="20261207214100 +0000" air_time_start_utc="20261207205000 +0000" air_time_end_utc="20261207214100 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">Botched Bariatrics</title>
+    <sub-title lang="es">Ep. 1 - Cut the Crap</sub-title>
+    <sub-title lang="en">Cut The Crap</sub-title>
+    <desc lang="es">Sean's nightmare keeps coming true -J49- he can't stop pooping himself on stage. Tired of dealing with explosive bowels, Sean asks Dr. Hodges for help. Latoya wants to spend time with her kids again which means the 10 pound mass between her legs needs to go!</desc>
+    <date>2023</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/am9D8MOXub3rArJVsQdxh4tpGmp.jpg"/>
+  </programme>
+  <programme start="20261207155500 -0300" stop="20261207174300 -0300" air_time_start="20261207155500 -0300" air_time_end="20261207174300 -0300" start_utc="20261207185500 +0000" stop_utc="20261207204300 +0000" air_time_start_utc="20261207185500 +0000" air_time_end_utc="20261207204300 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">MasterChef Chile</title>
+    <sub-title lang="es">Episodio 41</sub-title>
+    <sub-title lang="en">Episode 41</sub-title>
+    <desc lang="es">¡Noche de Eliminación! Solo quedan 13 participantes en carrera y cada plato puede marcar la diferencia. ¿Quién deberá despedirse de MasterChef?</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.40.</episode-num>
+  </programme>
   <programme start="20261207155600 -0300" stop="20261207173600 -0300" air_time_start="20261207155600 -0300" air_time_end="20261207173600 -0300" start_utc="20261207185600 +0000" stop_utc="20261207203600 +0000" air_time_start_utc="20261207185600 +0000" air_time_end_utc="20261207203600 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">MasterChef Chile</title>
     <sub-title lang="es">Episodio 41</sub-title>
@@ -2598,7 +3517,7 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">4.40.</episode-num>
   </programme>
-  <programme start="20261207162800 -0600" stop="20261207171800 -0600" air_time_start="20261207162800 -0600" air_time_end="20261207171800 -0600" start_utc="20261207222800 +0000" stop_utc="20261207231800 +0000" air_time_start_utc="20261207222800 +0000" air_time_end_utc="20261207231800 +0000" is_live="false" channel="DHH_MX.mx">
+  <programme start="20261207162800 -0600" stop="20261207171700 -0600" air_time_start="20261207162800 -0600" air_time_end="20261207171700 -0600" start_utc="20261207222800 +0000" stop_utc="20261207231700 +0000" air_time_start_utc="20261207222800 +0000" air_time_end_utc="20261207231700 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Las investigadoras</title>
     <sub-title lang="es">Ep. 2 - Un buen testigo</sub-title>
     <sub-title lang="en">One Good Witness</sub-title>
@@ -2631,7 +3550,31 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.102.</episode-num>
   </programme>
-  <programme start="20261207170600 -0300" stop="20261207175700 -0300" air_time_start="20261207170600 -0300" air_time_end="20261207175700 -0300" start_utc="20261207200600 +0000" stop_utc="20261207205700 +0000" air_time_start_utc="20261207200600 +0000" air_time_end_utc="20261207205700 +0000" is_live="false" channel="DHH_BR.br">
+  <programme start="20261207163500 -0300" stop="20261207172200 -0300" air_time_start="20261207163500 -0300" air_time_end="20261207172200 -0300" start_utc="20261207193500 +0000" stop_utc="20261207202200 +0000" air_time_start_utc="20261207193500 +0000" air_time_end_utc="20261207202200 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Un chef de otro nivel, con Gordon Ramsay</title>
+    <sub-title lang="es">Ep. 1 - Audiciones - Chefs profesionales</sub-title>
+    <sub-title lang="en">Auditions  Pro Chefs</sub-title>
+    <desc lang="es">La nueva temporada de Un chef de otro nivel reúne a 24 especialistas culinarios de EE. UU. que compiten por un premio de 250 000 dólares. Participan ocho chefs profesionales, ocho creadores de contenido gastronómico y ocho cocineros caseros.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/k8N81vBv5cJgnHQ8zeCP5n4qC8d.jpg"/>
+  </programme>
+  <programme start="20261207164100 -0500" stop="20261207172700 -0500" air_time_start="20261207164100 -0500" air_time_end="20261207172700 -0500" start_utc="20261207214100 +0000" stop_utc="20261207222700 +0000" air_time_start_utc="20261207214100 +0000" air_time_end_utc="20261207222700 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Efecto Brulee</title>
+    <sub-title lang="en">Episode 103</sub-title>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.102.</episode-num>
+  </programme>
+  <programme start="20261207164100 -0500" stop="20261207172700 -0500" air_time_start="20261207164100 -0500" air_time_end="20261207172700 -0500" start_utc="20261207214100 +0000" stop_utc="20261207222700 +0000" air_time_start_utc="20261207214100 +0000" air_time_end_utc="20261207222700 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">Efecto Brulee</title>
+    <sub-title lang="en">Episode 103</sub-title>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.102.</episode-num>
+  </programme>
+  <programme start="20261207170600 -0300" stop="20261207175800 -0300" air_time_start="20261207170600 -0300" air_time_end="20261207175800 -0300" start_utc="20261207200600 +0000" stop_utc="20261207205800 +0000" air_time_start_utc="20261207200600 +0000" air_time_end_utc="20261207205800 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Grandes Demais</title>
     <sub-title lang="pt">Episódio 4 - Preparado Para Uma Nova Esposa?</sub-title>
     <sub-title lang="en">Ready For A Skinny Wife</sub-title>
@@ -2639,6 +3582,15 @@
     <date>2022</date>
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">1.3.</episode-num>
+  </programme>
+  <programme start="20261207171700 -0600" stop="20261207180500 -0600" air_time_start="20261207171700 -0600" air_time_end="20261207180500 -0600" start_utc="20261207231700 +0000" stop_utc="20261208000500 +0000" air_time_start_utc="20261207231700 +0000" air_time_end_utc="20261208000500 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Limpiadores compulsivos</title>
+    <sub-title lang="es">Ep. 6 - Glen y David &amp; Zahra y Jo</sub-title>
+    <sub-title lang="en">Glen And David  Zahra And Jo</sub-title>
+    <desc lang="es">Glen pasa 13 horas semanales limpiando su apartamento de un cuarto.  Visita un antiguo hotel que ahora es propiedad de David, quien es acumulador de colecciones libros, máscaras africanas, paracaídas, uniformes militares y utilería de magos.</desc>
+    <date>2013</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
   </programme>
   <programme start="20261207171800 -0300" stop="20261207180500 -0300" air_time_start="20261207171800 -0300" air_time_end="20261207180500 -0300" start_utc="20261207201800 +0000" stop_utc="20261207210500 +0000" air_time_start_utc="20261207201800 +0000" air_time_end_utc="20261207210500 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Un chef de otro nivel, con Gordon Ramsay</title>
@@ -2673,7 +3625,41 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.103.</episode-num>
   </programme>
+  <programme start="20261207172200 -0300" stop="20261207180900 -0300" air_time_start="20261207172200 -0300" air_time_end="20261207180900 -0300" start_utc="20261207202200 +0000" stop_utc="20261207210900 +0000" air_time_start_utc="20261207202200 +0000" air_time_end_utc="20261207210900 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Un chef de otro nivel, con Gordon Ramsay</title>
+    <sub-title lang="es">Ep. 2 - Audiciones - Chefs de redes sociales</sub-title>
+    <sub-title lang="en">Auditions  Social Media Chefs</sub-title>
+    <desc lang="es">Las audiciones continúan con ocho chefs expertos en redes sociales que transforman ingredientes de tiendas de conveniencia en platillos sorprendentes. Para ganar un lugar en la competencia, deberán crear recetas tan deliciosas como atractivas.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/zjQgr1fAqDlUwubQjaXEIyZVHdc.jpg"/>
+  </programme>
+  <programme start="20261207172700 -0500" stop="20261207180800 -0500" air_time_start="20261207172700 -0500" air_time_end="20261207180800 -0500" start_utc="20261207222700 +0000" stop_utc="20261207230800 +0000" air_time_start_utc="20261207222700 +0000" air_time_end_utc="20261207230800 +0000" is_live="false" channel="DHH_PAN.co">
+    <title lang="es">Efecto Brulee</title>
+    <sub-title lang="en">Episode 104</sub-title>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.103.</episode-num>
+  </programme>
+  <programme start="20261207172700 -0500" stop="20261207180800 -0500" air_time_start="20261207172700 -0500" air_time_end="20261207180800 -0500" start_utc="20261207222700 +0000" stop_utc="20261207230800 +0000" air_time_start_utc="20261207222700 +0000" air_time_end_utc="20261207230800 +0000" is_live="false" channel="DHH_CAR.co">
+    <title lang="es">Efecto Brulee</title>
+    <sub-title lang="en">Episode 104</sub-title>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.103.</episode-num>
+  </programme>
   <programme start="20261207173600 -0300" stop="20261207182600 -0300" air_time_start="20261207173600 -0300" air_time_end="20261207182600 -0300" start_utc="20261207203600 +0000" stop_utc="20261207212600 +0000" air_time_start_utc="20261207203600 +0000" air_time_end_utc="20261207212600 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Remodelación en pareja: casas en la montaña</title>
+    <sub-title lang="es">Ep. 1 - Ya no estamos en Waco</sub-title>
+    <sub-title lang="en">Were Not In Waco Anymore</sub-title>
+    <desc lang="es">Chip y Jo llevan Remodelación en pareja fuera de Texas por primera vez. Con creatividad para superar retos de logística y diseño, comienzan a transformar una cabaña de los años 60 en un hogar para toda la familia.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/pCULpzbjo5sa1NxQucAgcgmECDh.jpg"/>
+  </programme>
+  <programme start="20261207174300 -0300" stop="20261207183400 -0300" air_time_start="20261207174300 -0300" air_time_end="20261207183400 -0300" start_utc="20261207204300 +0000" stop_utc="20261207213400 +0000" air_time_start_utc="20261207204300 +0000" air_time_end_utc="20261207213400 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">Remodelación en pareja: casas en la montaña</title>
     <sub-title lang="es">Ep. 1 - Ya no estamos en Waco</sub-title>
     <sub-title lang="en">Were Not In Waco Anymore</sub-title>
@@ -2693,6 +3679,16 @@
     <episode-num system="xmltv_ns">5.7.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/qibgiyMqRG66TSdSaV4qaU7pxYW.jpg"/>
   </programme>
+  <programme start="20261207175800 -0300" stop="20261207195400 -0300" air_time_start="20261207175800 -0300" air_time_end="20261207195400 -0300" start_utc="20261207205800 +0000" stop_utc="20261207225400 +0000" air_time_start_utc="20261207205800 +0000" air_time_end_utc="20261207225400 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Masterchef: Profissionais Brasil</title>
+    <sub-title lang="pt">Episódio 9</sub-title>
+    <sub-title lang="en">Episode 9</sub-title>
+    <desc lang="pt">No top 10, os cozinheiros se enfrentam em duelos. Para escapar da prova de eliminação, cada um precisa superar seu adversário.</desc>
+    <date>2026</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">5.8.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/es45BLYVFPBF9842yd0d02PZzvV.jpg"/>
+  </programme>
   <programme start="20261207180500 -0300" stop="20261207185200 -0300" air_time_start="20261207180500 -0300" air_time_end="20261207185200 -0300" start_utc="20261207210500 +0000" stop_utc="20261207215200 +0000" air_time_start_utc="20261207210500 +0000" air_time_end_utc="20261207215200 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Remodelación en pareja: casas en la montaña</title>
     <sub-title lang="es">Ep. 1 - Ya no estamos en Waco</sub-title>
@@ -2702,6 +3698,16 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/pCULpzbjo5sa1NxQucAgcgmECDh.jpg"/>
+  </programme>
+  <programme start="20261207180500 -0600" stop="20261207185400 -0600" air_time_start="20261207180500 -0600" air_time_end="20261207185400 -0600" start_utc="20261208000500 +0000" stop_utc="20261208005400 +0000" air_time_start_utc="20261208000500 +0000" air_time_end_utc="20261208005400 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 8 - Equipo protuberancias</sub-title>
+    <sub-title lang="en">Tag Team My Bumps</sub-title>
+    <desc lang="es">La Dra. Lee y Zoe tratan la piel costrosa de Mary Ann; Isaiah ignora un bulto creciente en su columna; Maressa teme tratar la piel supurante que cubre sus tobillos.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/sXwuMT3wbjTTdg3Te71bxyrrNWD.jpg"/>
   </programme>
   <programme start="20261207180800 -0500" stop="20261207190100 -0500" air_time_start="20261207180800 -0500" air_time_end="20261207190100 -0500" start_utc="20261207230800 +0000" stop_utc="20261208000100 +0000" air_time_start_utc="20261207230800 +0000" air_time_end_utc="20261208000100 +0000" is_live="false" channel="DHH_PAN.co">
     <title lang="es">Un día en mi cuerpo</title>
@@ -2731,6 +3737,16 @@
     <episode-num system="xmltv_ns">0.7.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/sXwuMT3wbjTTdg3Te71bxyrrNWD.jpg"/>
   </programme>
+  <programme start="20261207180900 -0300" stop="20261207185600 -0300" air_time_start="20261207180900 -0300" air_time_end="20261207185600 -0300" start_utc="20261207210900 +0000" stop_utc="20261207215600 +0000" air_time_start_utc="20261207210900 +0000" air_time_end_utc="20261207215600 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Remodelación en pareja: casas en la montaña</title>
+    <sub-title lang="es">Ep. 1 - Ya no estamos en Waco</sub-title>
+    <sub-title lang="en">Were Not In Waco Anymore</sub-title>
+    <desc lang="es">Chip y Jo llevan Remodelación en pareja fuera de Texas por primera vez. Con creatividad para superar retos de logística y diseño, comienzan a transformar una cabaña de los años 60 en un hogar para toda la familia.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/pCULpzbjo5sa1NxQucAgcgmECDh.jpg"/>
+  </programme>
   <programme start="20261207182600 -0300" stop="20261207191600 -0300" air_time_start="20261207182600 -0300" air_time_end="20261207191600 -0300" start_utc="20261207212600 +0000" stop_utc="20261207221600 +0000" air_time_start_utc="20261207212600 +0000" air_time_end_utc="20261207221600 +0000" is_live="false" channel="DHH_VZ_CL.co">
     <title lang="es">Un día en mi cuerpo</title>
     <sub-title lang="es">Ep. 5 - Hablando de la piel</sub-title>
@@ -2740,7 +3756,35 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.4.</episode-num>
   </programme>
+  <programme start="20261207183400 -0300" stop="20261207192600 -0300" air_time_start="20261207183400 -0300" air_time_end="20261207192600 -0300" start_utc="20261207213400 +0000" stop_utc="20261207222600 +0000" air_time_start_utc="20261207213400 +0000" air_time_end_utc="20261207222600 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Un día en mi cuerpo</title>
+    <sub-title lang="es">Ep. 5 - Hablando de la piel</sub-title>
+    <sub-title lang="en">Speaking Of Skin</sub-title>
+    <desc lang="es">Caroline solo puede comer dos alimentos sin sufrir anafilaxia. La “piel de mariposa” de Ariana se ampolla al contacto con casi cualquier cosa. El higroma quístico de Aleazia hinchó su mandíbula y lengua, dejando su boca permanentemente abierta.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
   <programme start="20261207185200 -0300" stop="20261207193900 -0300" air_time_start="20261207185200 -0300" air_time_end="20261207193900 -0300" start_utc="20261207215200 +0000" stop_utc="20261207223900 +0000" air_time_start_utc="20261207215200 +0000" air_time_end_utc="20261207223900 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Un día en mi cuerpo</title>
+    <sub-title lang="es">Ep. 5 - Hablando de la piel</sub-title>
+    <sub-title lang="en">Speaking Of Skin</sub-title>
+    <desc lang="es">Caroline solo puede comer dos alimentos sin sufrir anafilaxia. La “piel de mariposa” de Ariana se ampolla al contacto con casi cualquier cosa. El higroma quístico de Aleazia hinchó su mandíbula y lengua, dejando su boca permanentemente abierta.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261207185400 -0600" stop="20261207195000 -0600" air_time_start="20261207185400 -0600" air_time_end="20261207195000 -0600" start_utc="20261208005400 +0000" stop_utc="20261208015000 +0000" air_time_start_utc="20261208005400 +0000" air_time_end_utc="20261208015000 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Kilos Mortales México</title>
+    <sub-title lang="es">Ep. 4 - Jonás Martínez</sub-title>
+    <sub-title lang="en">Jons Martnez</sub-title>
+    <desc lang="es">Jonás pesa más de 250 kg y tiene un linfedema que compromete su pierna derecha. Por su exceso de peso debió abandonar su trabajo y afecta su entorno familiar.</desc>
+    <date>2022</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/wWNIm4Vy00Vu622YUNhnZBuwjj0.jpg"/>
+  </programme>
+  <programme start="20261207185600 -0300" stop="20261207194200 -0300" air_time_start="20261207185600 -0300" air_time_end="20261207194200 -0300" start_utc="20261207215600 +0000" stop_utc="20261207224200 +0000" air_time_start_utc="20261207215600 +0000" air_time_end_utc="20261207224200 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Un día en mi cuerpo</title>
     <sub-title lang="es">Ep. 5 - Hablando de la piel</sub-title>
     <sub-title lang="en">Speaking Of Skin</sub-title>
@@ -2786,6 +3830,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.5.</episode-num>
   </programme>
+  <programme start="20261207192600 -0300" stop="20261207201800 -0300" air_time_start="20261207192600 -0300" air_time_end="20261207201800 -0300" start_utc="20261207222600 +0000" stop_utc="20261207231800 +0000" air_time_start_utc="20261207222600 +0000" air_time_end_utc="20261207231800 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Un día en mi cuerpo</title>
+    <sub-title lang="es">Ep. 6 - Predicar con el ejemplo</sub-title>
+    <sub-title lang="en">Walk The Walk Talk The Talk</sub-title>
+    <desc lang="es">Zahra está confinada en casa por una rara enfermedad, pero unas nuevas prótesis podrían darle la libertad que tanto desea. La pierna de Mahogany pesa casi 45 kilos debido al linfedema. Joseph nació sin mandíbula, pero eso no le impide seguir adelante.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
   <programme start="20261207193900 -0300" stop="20261207202600 -0300" air_time_start="20261207193900 -0300" air_time_end="20261207202600 -0300" start_utc="20261207223900 +0000" stop_utc="20261207232600 +0000" air_time_start_utc="20261207223900 +0000" air_time_end_utc="20261207232600 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Un día en mi cuerpo</title>
     <sub-title lang="es">Ep. 6 - Predicar con el ejemplo</sub-title>
@@ -2794,6 +3847,24 @@
     <date>2025</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
+  <programme start="20261207194200 -0300" stop="20261207202800 -0300" air_time_start="20261207194200 -0300" air_time_end="20261207202800 -0300" start_utc="20261207224200 +0000" stop_utc="20261207232800 +0000" air_time_start_utc="20261207224200 +0000" air_time_end_utc="20261207232800 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Un día en mi cuerpo</title>
+    <sub-title lang="es">Ep. 6 - Predicar con el ejemplo</sub-title>
+    <sub-title lang="en">Walk The Walk Talk The Talk</sub-title>
+    <desc lang="es">Zahra está confinada en casa por una rara enfermedad, pero unas nuevas prótesis podrían darle la libertad que tanto desea. La pierna de Mahogany pesa casi 45 kilos debido al linfedema. Joseph nació sin mandíbula, pero eso no le impide seguir adelante.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+  </programme>
+  <programme start="20261207195000 -0600" stop="20261207204300 -0600" air_time_start="20261207195000 -0600" air_time_end="20261207204300 -0600" start_utc="20261208015000 +0000" stop_utc="20261208024300 +0000" air_time_start_utc="20261208015000 +0000" air_time_end_utc="20261208024300 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">El Gran Pastelero - Bake Off Celebrity México</title>
+    <sub-title lang="es">Ep. 6 - Chocolate</sub-title>
+    <sub-title lang="en">Chocolate</sub-title>
+    <desc lang="es">Las celebridades se encuentran con un ingrediente pecaminosamente delicioso: el chocolate.</desc>
+    <date>2022</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
   </programme>
   <programme start="20261207195100 -0300" stop="20261207212700 -0300" air_time_start="20261207195100 -0300" air_time_end="20261207212700 -0300" start_utc="20261207225100 +0000" stop_utc="20261208002700 +0000" air_time_start_utc="20261207225100 +0000" air_time_end_utc="20261208002700 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Pesadelo na Cozinha</title>
@@ -2813,6 +3884,16 @@
     <date>2022</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">1.5.</episode-num>
+  </programme>
+  <programme start="20261207195400 -0300" stop="20261207212800 -0300" air_time_start="20261207195400 -0300" air_time_end="20261207212800 -0300" start_utc="20261207225400 +0000" stop_utc="20261208002800 +0000" air_time_start_utc="20261207225400 +0000" air_time_end_utc="20261208002800 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Pesadelo na Cozinha</title>
+    <sub-title lang="pt">Episódio 6 - Fina Farina</sub-title>
+    <sub-title lang="en">Fina Farina</sub-title>
+    <desc lang="pt">Fina Farina é um restaurante italiano que fica na Vila Mariana, em São Paulo. Luciano, o proprietário do estabelecimento, tem dificuldades para pagar as contas, com cerca de R$ 120 mil em dívidas. Será que o chef Jacquin vai conseguir ajudar?</desc>
+    <date>2016</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/ege05WLpwdu8EWWeUseaYnYbJcb.jpg"/>
   </programme>
   <programme start="20261207195400 -0500" stop="20261207204700 -0500" air_time_start="20261207195400 -0500" air_time_end="20261207204700 -0500" start_utc="20261208005400 +0000" stop_utc="20261208014700 +0000" air_time_start_utc="20261208005400 +0000" air_time_end_utc="20261208014700 +0000" is_live="false" channel="DHH_PAN.co">
     <title lang="es">Un día en mi cuerpo</title>
@@ -2841,6 +3922,15 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
+  <programme start="20261207201800 -0300" stop="20261207211000 -0300" air_time_start="20261207201800 -0300" air_time_end="20261207211000 -0300" start_utc="20261207231800 +0000" stop_utc="20261208001000 +0000" air_time_start_utc="20261207231800 +0000" air_time_end_utc="20261208001000 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Un día en mi cuerpo</title>
+    <sub-title lang="es">Ep. 7 - Pequeñas revelaciones</sub-title>
+    <sub-title lang="en">Small Insights</sub-title>
+    <desc lang="es">Taffy, de 27 años, tiene la apariencia física de una niña de 4. Un raro trastorno ha dejado los ojos de Adrienne completamente cubiertos por piel. El bebé Brody se somete a una cirugía para corregir una grave fisura del paladar.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
   <programme start="20261207202600 -0300" stop="20261207211300 -0300" air_time_start="20261207202600 -0300" air_time_end="20261207211300 -0300" start_utc="20261207232600 +0000" stop_utc="20261208001300 +0000" air_time_start_utc="20261207232600 +0000" air_time_end_utc="20261208001300 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Un día en mi cuerpo</title>
     <sub-title lang="es">Ep. 7 - Pequeñas revelaciones</sub-title>
@@ -2850,7 +3940,16 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.6.</episode-num>
   </programme>
-  <programme start="20261207204300 -0600" stop="20261207213000 -0600" air_time_start="20261207204300 -0600" air_time_end="20261207213000 -0600" start_utc="20261208024300 +0000" stop_utc="20261208033000 +0000" air_time_start_utc="20261208024300 +0000" air_time_end_utc="20261208033000 +0000" is_live="false" channel="DHH_MX.mx">
+  <programme start="20261207202800 -0300" stop="20261207211500 -0300" air_time_start="20261207202800 -0300" air_time_end="20261207211500 -0300" start_utc="20261207232800 +0000" stop_utc="20261208001500 +0000" air_time_start_utc="20261207232800 +0000" air_time_end_utc="20261208001500 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Un día en mi cuerpo</title>
+    <sub-title lang="es">Ep. 7 - Pequeñas revelaciones</sub-title>
+    <sub-title lang="en">Small Insights</sub-title>
+    <desc lang="es">Taffy, de 27 años, tiene la apariencia física de una niña de 4. Un raro trastorno ha dejado los ojos de Adrienne completamente cubiertos por piel. El bebé Brody se somete a una cirugía para corregir una grave fisura del paladar.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
+  <programme start="20261207204300 -0600" stop="20261207213100 -0600" air_time_start="20261207204300 -0600" air_time_end="20261207213100 -0600" start_utc="20261208024300 +0000" stop_utc="20261208033100 +0000" air_time_start_utc="20261208024300 +0000" air_time_end_utc="20261208033100 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Pesadilla en la cocina</title>
     <sub-title lang="es">Ep. 5 - Restaurante Alemán de Renate</sub-title>
     <sub-title lang="en">Renates German Restaurant</sub-title>
@@ -2858,7 +3957,7 @@
     <date>2025</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">9.4.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/83hZmPTNHewOpkbDYb0GkwfbVRv.jpg"/>
+    <icon src="https://media.themoviedb.org/t/p/w500/81lyHvZ8ATiTd45QKmybOP52Pth.jpg"/>
   </programme>
   <programme start="20261207204700 -0500" stop="20261207213900 -0500" air_time_start="20261207204700 -0500" air_time_end="20261207213900 -0500" start_utc="20261208014700 +0000" stop_utc="20261208023900 +0000" air_time_start_utc="20261208014700 +0000" air_time_end_utc="20261208023900 +0000" is_live="false" channel="DHH_PAN.co">
     <title lang="es">Dra. Sandra Lee: directo al grano</title>
@@ -2890,7 +3989,27 @@
     <episode-num system="xmltv_ns">0.18.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/tLabMv6FR6oFK45OFL3clOwPyk5.jpg"/>
   </programme>
+  <programme start="20261207211000 -0300" stop="20261207220200 -0300" air_time_start="20261207211000 -0300" air_time_end="20261207220200 -0300" start_utc="20261208001000 +0000" stop_utc="20261208010200 +0000" air_time_start_utc="20261208001000 +0000" air_time_end_utc="20261208010200 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 19 - Mis nada encantadores bultos</sub-title>
+    <sub-title lang="en">My Unlovely Lady Lumps</sub-title>
+    <desc lang="es">La Dra. Lee conoce a Tobi, quien tiene bultos simétricos alrededor de la columna. Más tarde, el Dr. Tomassian aprende a extirpar un enorme bulto flácido en el brazo.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.18.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/tLabMv6FR6oFK45OFL3clOwPyk5.jpg"/>
+  </programme>
   <programme start="20261207211300 -0300" stop="20261207220000 -0300" air_time_start="20261207211300 -0300" air_time_end="20261207220000 -0300" start_utc="20261208001300 +0000" stop_utc="20261208010000 +0000" air_time_start_utc="20261208001300 +0000" air_time_end_utc="20261208010000 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 19 - Mis nada encantadores bultos</sub-title>
+    <sub-title lang="en">My Unlovely Lady Lumps</sub-title>
+    <desc lang="es">La Dra. Lee conoce a Tobi, quien tiene bultos simétricos alrededor de la columna. Más tarde, el Dr. Tomassian aprende a extirpar un enorme bulto flácido en el brazo.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.18.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/tLabMv6FR6oFK45OFL3clOwPyk5.jpg"/>
+  </programme>
+  <programme start="20261207211500 -0300" stop="20261207220200 -0300" air_time_start="20261207211500 -0300" air_time_end="20261207220200 -0300" start_utc="20261208001500 +0000" stop_utc="20261208010200 +0000" air_time_start_utc="20261208001500 +0000" air_time_end_utc="20261208010200 +0000" is_live="false" channel="DHH_AR.ar">
     <title lang="es">Dra. Sandra Lee: directo al grano</title>
     <sub-title lang="es">Ep. 19 - Mis nada encantadores bultos</sub-title>
     <sub-title lang="en">My Unlovely Lady Lumps</sub-title>
@@ -2910,7 +4029,26 @@
     <episode-num system="xmltv_ns">4.10.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/jDqIYvDgpRfAWYgTXp9g7CUIpW2.jpg"/>
   </programme>
+  <programme start="20261207212800 -0300" stop="20261207221000 -0300" air_time_start="20261207212800 -0300" air_time_end="20261207221000 -0300" start_utc="20261208002800 +0000" stop_utc="20261208011000 +0000" air_time_start_utc="20261208002800 +0000" air_time_end_utc="20261208011000 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Chefs de Alto Nível com Gordon Ramsay</title>
+    <sub-title lang="pt">Episódio 11 - Cada Chef por Si</sub-title>
+    <sub-title lang="en">Inseason Tournament, The</sub-title>
+    <desc lang="pt">A disputa agora é individual. Quem falhar na cozinha do topo desce para a do meio e pode acabar no porão, arriscando sua permanência.</desc>
+    <date>2025</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.10.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/jDqIYvDgpRfAWYgTXp9g7CUIpW2.jpg"/>
+  </programme>
   <programme start="20261207213000 -0600" stop="20261207221900 -0600" air_time_start="20261207213000 -0600" air_time_end="20261207221900 -0600" start_utc="20261208033000 +0000" stop_utc="20261208041900 +0000" air_time_start_utc="20261208033000 +0000" air_time_end_utc="20261208041900 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Pesadilla en la cocina México</title>
+    <sub-title lang="es">Ep. 5 - THE GANGSTER DINER - Una oportunidad que salió muy cara</sub-title>
+    <sub-title lang="en">Gangster Diner  An Opportunity That Cost Too M, The</sub-title>
+    <desc lang="es">Paty creyó encontrar una gran oportunidad en Gangster Diner. Pero las deudas, todo el caos y la falta de personal llevaron el negocio al límite. Benito lo transforma y, en la reapertura, el equipo deberá demostrar que puede operar sin Paty.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+  </programme>
+  <programme start="20261207213100 -0600" stop="20261207222300 -0600" air_time_start="20261207213100 -0600" air_time_end="20261207222300 -0600" start_utc="20261208033100 +0000" stop_utc="20261208042300 +0000" air_time_start_utc="20261208033100 +0000" air_time_end_utc="20261208042300 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Pesadilla en la cocina México</title>
     <sub-title lang="es">Ep. 5 - THE GANGSTER DINER - Una oportunidad que salió muy cara</sub-title>
     <sub-title lang="en">Gangster Diner  An Opportunity That Cost Too M, The</sub-title>
@@ -2959,7 +4097,27 @@
     <episode-num system="xmltv_ns">0.19.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/vDb9unLK4KBXyHAQZG4TLtYBd3W.jpg"/>
   </programme>
-  <programme start="20261207221000 -0300" stop="20261207225800 -0300" air_time_start="20261207221000 -0300" air_time_end="20261207225800 -0300" start_utc="20261208011000 +0000" stop_utc="20261208015800 +0000" air_time_start_utc="20261208011000 +0000" air_time_end_utc="20261208015800 +0000" is_live="false" channel="DHH_BR.br">
+  <programme start="20261207220200 -0300" stop="20261207225000 -0300" air_time_start="20261207220200 -0300" air_time_end="20261207225000 -0300" start_utc="20261208010200 +0000" stop_utc="20261208015000 +0000" air_time_start_utc="20261208010200 +0000" air_time_end_utc="20261208015000 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 20 - Un nudo en la garganta</sub-title>
+    <sub-title lang="en">Lump In My Throat</sub-title>
+    <desc lang="es">Jack se desmayó durante un intento previo de extirpar el bulto de su garganta. ¿Podrá la Dra. Lee ayudarlo esta vez? Además, el Dr. Tomassian reconstruye los lóbulos de las orejas de Victoria.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/vDb9unLK4KBXyHAQZG4TLtYBd3W.jpg"/>
+  </programme>
+  <programme start="20261207220200 -0300" stop="20261207225400 -0300" air_time_start="20261207220200 -0300" air_time_end="20261207225400 -0300" start_utc="20261208010200 +0000" stop_utc="20261208015400 +0000" air_time_start_utc="20261208010200 +0000" air_time_end_utc="20261208015400 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 20 - Un nudo en la garganta</sub-title>
+    <sub-title lang="en">Lump In My Throat</sub-title>
+    <desc lang="es">Jack se desmayó durante un intento previo de extirpar el bulto de su garganta. ¿Podrá la Dra. Lee ayudarlo esta vez? Además, el Dr. Tomassian reconstruye los lóbulos de las orejas de Victoria.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.19.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/vDb9unLK4KBXyHAQZG4TLtYBd3W.jpg"/>
+  </programme>
+  <programme start="20261207221000 -0300" stop="20261207225900 -0300" air_time_start="20261207221000 -0300" air_time_end="20261207225900 -0300" start_utc="20261208011000 +0000" stop_utc="20261208015900 +0000" air_time_start_utc="20261208011000 +0000" air_time_end_utc="20261208015900 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Chefs de Alto Nível com Gordon Ramsay</title>
     <sub-title lang="pt">Episódio 12 - Use a Cabeça... e a Massa</sub-title>
     <sub-title lang="en">Use Your Noodle</sub-title>
@@ -2978,14 +4136,23 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">0.9.</episode-num>
   </programme>
-  <programme start="20261207223000 -0500" stop="20261208001000 -0500" air_time_start="20261207223000 -0500" air_time_end="20261208001000 -0500" start_utc="20261208033000 +0000" stop_utc="20261208051000 +0000" air_time_start_utc="20261208033000 +0000" air_time_end_utc="20261208051000 +0000" is_live="false" channel="DHH_PAN.co">
+  <programme start="20261207222300 -0600" stop="20261207231100 -0600" air_time_start="20261207222300 -0600" air_time_end="20261207231100 -0600" start_utc="20261208042300 +0000" stop_utc="20261208051100 +0000" air_time_start_utc="20261208042300 +0000" air_time_end_utc="20261208051100 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Obsesivos</title>
+    <sub-title lang="es">Ep. 10 - Richie</sub-title>
+    <sub-title lang="en">Richie</sub-title>
+    <desc lang="es">El duelo por la muerte de su madre alimenta el trastorno de acumulación extrema de Richie. A lo largo de un año de terapia, intenta enfrentar emociones dolorosas y recuperar el control de su vida.</desc>
+    <date>2009</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.9.</episode-num>
+  </programme>
+  <programme start="20261207223000 -0500" stop="20261208001100 -0500" air_time_start="20261207223000 -0500" air_time_end="20261208001100 -0500" start_utc="20261208033000 +0000" stop_utc="20261208051100 +0000" air_time_start_utc="20261208033000 +0000" air_time_end_utc="20261208051100 +0000" is_live="false" channel="DHH_PAN.co">
     <title lang="es">Masterchef Colombia Celebrity (Season 8)</title>
     <sub-title lang="en">Episode 102</sub-title>
     <date>2026</date>
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">7.101.</episode-num>
   </programme>
-  <programme start="20261207223000 -0500" stop="20261208001000 -0500" air_time_start="20261207223000 -0500" air_time_end="20261208001000 -0500" start_utc="20261208033000 +0000" stop_utc="20261208051000 +0000" air_time_start_utc="20261208033000 +0000" air_time_end_utc="20261208051000 +0000" is_live="false" channel="DHH_CAR.co">
+  <programme start="20261207223000 -0500" stop="20261208001100 -0500" air_time_start="20261207223000 -0500" air_time_end="20261208001100 -0500" start_utc="20261208033000 +0000" stop_utc="20261208051100 +0000" air_time_start_utc="20261208033000 +0000" air_time_end_utc="20261208051100 +0000" is_live="false" channel="DHH_CAR.co">
     <title lang="es">Masterchef Colombia Celebrity (Season 8)</title>
     <sub-title lang="en">Episode 102</sub-title>
     <date>2026</date>
@@ -3012,6 +4179,26 @@
     <episode-num system="xmltv_ns">0.12.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/6TbfIFJubzJ5F84RM9ezzHpDAJN.jpg"/>
   </programme>
+  <programme start="20261207225000 -0300" stop="20261207233500 -0300" air_time_start="20261207225000 -0300" air_time_end="20261207233500 -0300" start_utc="20261208015000 +0000" stop_utc="20261208023500 +0000" air_time_start_utc="20261208015000 +0000" air_time_end_utc="20261208023500 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 13 - Mi cabeza puso un huevo</sub-title>
+    <sub-title lang="en">My Head Laid An Egg</sub-title>
+    <desc lang="es">La Dra. Lee conoce a Stephanie, quien tiene un enorme bulto en el cuero cabelludo del tamaño de una pelota de béisbol. Además, Wesley cree que tiene una mina de lápiz incrustada en la palma de la mano.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/6TbfIFJubzJ5F84RM9ezzHpDAJN.jpg"/>
+  </programme>
+  <programme start="20261207225400 -0300" stop="20261207234300 -0300" air_time_start="20261207225400 -0300" air_time_end="20261207234300 -0300" start_utc="20261208015400 +0000" stop_utc="20261208024300 +0000" air_time_start_utc="20261208015400 +0000" air_time_end_utc="20261208024300 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Dra. Sandra Lee: directo al grano</title>
+    <sub-title lang="es">Ep. 13 - Mi cabeza puso un huevo</sub-title>
+    <sub-title lang="en">My Head Laid An Egg</sub-title>
+    <desc lang="es">La Dra. Lee conoce a Stephanie, quien tiene un enorme bulto en el cuero cabelludo del tamaño de una pelota de béisbol. Además, Wesley cree que tiene una mina de lápiz incrustada en la palma de la mano.</desc>
+    <date>2024</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/6TbfIFJubzJ5F84RM9ezzHpDAJN.jpg"/>
+  </programme>
   <programme start="20261207225800 -0300" stop="20261207234600 -0300" air_time_start="20261207225800 -0300" air_time_end="20261207234600 -0300" start_utc="20261208015800 +0000" stop_utc="20261208024600 +0000" air_time_start_utc="20261208015800 +0000" air_time_end_utc="20261208024600 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Chefs de Alto Nível com Gordon Ramsay</title>
     <sub-title lang="pt">Episódio 13 - Um Brinde aos 250 Anos dos EUA</sub-title>
@@ -3021,7 +4208,26 @@
     <category lang="pt">Estilo de vida</category>
     <episode-num system="xmltv_ns">4.12.</episode-num>
   </programme>
+  <programme start="20261207225900 -0300" stop="20261207234700 -0300" air_time_start="20261207225900 -0300" air_time_end="20261207234700 -0300" start_utc="20261208015900 +0000" stop_utc="20261208024700 +0000" air_time_start_utc="20261208015900 +0000" air_time_end_utc="20261208024700 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Chefs de Alto Nível com Gordon Ramsay</title>
+    <sub-title lang="pt">Episódio 13 - Um Brinde aos 250 Anos dos EUA</sub-title>
+    <sub-title lang="en">Toast To Americas 250th, A</sub-title>
+    <desc lang="pt">Os chefs celebram os 250 anos dos Estados Unidos criando um coquetel e um aperitivo espetaculares para uma festa patriótica.</desc>
+    <date>2025</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">4.12.</episode-num>
+  </programme>
   <programme start="20261207230700 -0600" stop="20261207233100 -0600" air_time_start="20261207230700 -0600" air_time_end="20261207233100 -0600" start_utc="20261208050700 +0000" stop_utc="20261208053100 +0000" air_time_start_utc="20261208050700 +0000" air_time_end_utc="20261208053100 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Carol Brandão: la reina del bisturí</title>
+    <sub-title lang="es">Ep. 5 - Esto No Me Pertenece</sub-title>
+    <sub-title lang="en">This Doesnt Belong To Me</sub-title>
+    <desc lang="es">El Riquelme visita a la Dra. Caroline por un bulto en la espalda, y Verônica busca respuestas por un misterioso bulto axilar. El joven Matheus tiene una rara afección facial, pero busca tratamiento para socializar de nuevo.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/grWqlhUhl9hkmswm8WIHpnfFUSc.jpg"/>
+  </programme>
+  <programme start="20261207231100 -0600" stop="20261207233800 -0600" air_time_start="20261207231100 -0600" air_time_end="20261207233800 -0600" start_utc="20261208051100 +0000" stop_utc="20261208053800 +0000" air_time_start_utc="20261208051100 +0000" air_time_end_utc="20261208053800 +0000" is_live="false" channel="DHH_MX.mx">
     <title lang="es">Carol Brandão: la reina del bisturí</title>
     <sub-title lang="es">Ep. 5 - Esto No Me Pertenece</sub-title>
     <sub-title lang="en">This Doesnt Belong To Me</sub-title>
@@ -3059,7 +4265,43 @@
     <category lang="es">Estilo de vida</category>
     <episode-num system="xmltv_ns">6.10.</episode-num>
   </programme>
+  <programme start="20261207233500 -0300" stop="20261208002300 -0300" air_time_start="20261207233500 -0300" air_time_end="20261208002300 -0300" start_utc="20261208023500 +0000" stop_utc="20261208032300 +0000" air_time_start_utc="20261208023500 +0000" air_time_end_utc="20261208032300 +0000" is_live="false" channel="DHH_AR.ar">
+    <title lang="es">Madres adolescentes</title>
+    <sub-title lang="es">Ep. 11 - La crianza compartida de tu bebé</sub-title>
+    <sub-title lang="en">Coparenting Your Baby</sub-title>
+    <desc lang="es">Bryce le pide a Isabella conocer a su hija. El padre de Mia suaviza su regla principal. Amya regresa al lugar de su humillación pasada en busca de redención. La promesa del padre de Hunter de conocer al bebé Wes genera un optimismo cauteloso.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">6.10.</episode-num>
+  </programme>
+  <programme start="20261207233800 -0600" stop="20261208000200 -0600" air_time_start="20261207233800 -0600" air_time_end="20261208000200 -0600" start_utc="20261208053800 +0000" stop_utc="20261208060200 +0000" air_time_start_utc="20261208053800 +0000" air_time_end_utc="20261208060200 +0000" is_live="false" channel="DHH_MX.mx">
+    <title lang="es">Carol Brandão: la reina del bisturí</title>
+    <sub-title lang="es">Ep. 6 - El Despertar del Cisne</sub-title>
+    <sub-title lang="en">Awakening Of The Swan, The</sub-title>
+    <desc lang="es">La Dra. Caroline afronta casos que hieren el alma. André quiere quitarse un queloide para sentirse cómodo. Leopoldina se siente patito feo por una rara afección en todo su cuerpo. Mariana busca curar un problema crónico para volver a surfear.</desc>
+    <date>2026</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/s4NyrLYpS0srrOrOLGJ4qdemBoj.jpg"/>
+  </programme>
+  <programme start="20261207234300 -0300" stop="20261208003400 -0300" air_time_start="20261207234300 -0300" air_time_end="20261208003400 -0300" start_utc="20261208024300 +0000" stop_utc="20261208033400 +0000" air_time_start_utc="20261208024300 +0000" air_time_end_utc="20261208033400 +0000" is_live="false" channel="DHH_VZ_CL.co">
+    <title lang="es">Madres adolescentes</title>
+    <sub-title lang="es">Ep. 11 - La crianza compartida de tu bebé</sub-title>
+    <sub-title lang="en">Coparenting Your Baby</sub-title>
+    <desc lang="es">Bryce le pide a Isabella conocer a su hija. El padre de Mia suaviza su regla principal. Amya regresa al lugar de su humillación pasada en busca de redención. La promesa del padre de Hunter de conocer al bebé Wes genera un optimismo cauteloso.</desc>
+    <date>2025</date>
+    <category lang="es">Estilo de vida</category>
+    <episode-num system="xmltv_ns">6.10.</episode-num>
+  </programme>
   <programme start="20261207234600 -0300" stop="20261208003400 -0300" air_time_start="20261207234600 -0300" air_time_end="20261208003400 -0300" start_utc="20261208024600 +0000" stop_utc="20261208033400 +0000" air_time_start_utc="20261208024600 +0000" air_time_end_utc="20261208033400 +0000" is_live="false" channel="DHH_BR.br">
+    <title lang="pt">Profit (Season 2), The</title>
+    <sub-title lang="en">Courage B</sub-title>
+    <desc lang="pt">Tempers boil over at COURAGE. b, a family-run clothing company, when Marcus Lemonis pushes for his b</desc>
+    <date>2014</date>
+    <category lang="pt">Estilo de vida</category>
+    <episode-num system="xmltv_ns">1.8.</episode-num>
+  </programme>
+  <programme start="20261207234700 -0300" stop="20261208003300 -0300" air_time_start="20261207234700 -0300" air_time_end="20261208003300 -0300" start_utc="20261208024700 +0000" stop_utc="20261208033300 +0000" air_time_start_utc="20261208024700 +0000" air_time_end_utc="20261208033300 +0000" is_live="false" channel="DHH_BR.br">
     <title lang="pt">Profit (Season 2), The</title>
     <sub-title lang="en">Courage B</sub-title>
     <desc lang="pt">Tempers boil over at COURAGE. b, a family-run clothing company, when Marcus Lemonis pushes for his b</desc>
