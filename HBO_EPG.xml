@@ -24,15 +24,6 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/jlGmlFOcfo8n5tURmhC7YVd4Iyy.jpg" />
   </programme>
-  <programme start="20261205060000 -0300" stop="20261205075400 -0300" air_time_start="20261205060000 -0300" air_time_end="20261205075400 -0300" start_utc="20261205090000 +0000" stop_utc="20261205105400 +0000" air_time_start_utc="20261205090000 +0000" air_time_end_utc="20261205105400 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">La Leyenda de Tarzán</title>
-    <sub-title lang="es">The Legend of Tarzan</sub-title>
-    <desc lang="es">Hace casi una década que Tarzán, también conocido como John Clayton III, dejó África para vivir en la Inglaterra victoriana junto a su mujer Jane. El terror acecha en el horizonte cuando Leon Rom, un traicionero enviado del Rey Leopoldo, idea un plan que lleva a la pareja al Congo. Rom planea capturar a Tarzán y llevárselo a un viejo enemigo a cambio de diamantes. Cuando Jane es incluida en su retorcido complot, Tarzán deberá regresar a la selva para salvar a la mujer que ama.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Romance</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/btCaMm9aVW1PG485Ef8RMBBALzI.jpg" />
-  </programme>
   <programme start="20261205060000 -0400" stop="20261205075000 -0400" air_time_start="20261205060000 -0400" air_time_end="20261205075000 -0400" start_utc="20261205100000 +0000" stop_utc="20261205115000 +0000" air_time_start_utc="20261205100000 +0000" air_time_end_utc="20261205115000 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Going the Distance</title>
     <desc lang="es">Erin y Garrett son dos jóvenes que tienen una aventura de verano y caen perdidamente enamorados, pero ninguno de los dos cree que vaya a durar una vez que ella vuelva a casa a San Francisco y él se quede en Nueva York, donde trabaja. Con todo ambos deciden intentar mantener una relación a distancia, a pesar de que viven en ciudades que se encuentran tan alejadas entre sí.</desc>
@@ -1647,6 +1638,15 @@
     <category lang="es">Suspenso</category>
     <icon src="https://media.themoviedb.org/t/p/w500/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg" />
   </programme>
+  <programme start="20261208060000 -0300" stop="20261208075100 -0300" air_time_start="20261208060000 -0300" air_time_end="20261208075100 -0300" start_utc="20261208090000 +0000" stop_utc="20261208105100 +0000" air_time_start_utc="20261208090000 +0000" air_time_end_utc="20261208105100 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Rápido y Furioso</title>
+    <sub-title lang="es">The Fast and the Furious</sub-title>
+    <desc lang="es">Vin Diesel corre a gran velocidad en Rápido y Furioso, la primera entrega de la exitosa saga que se sumerge en el mundo de las carreras ilegales de autos. Diesel encarna a Dominic Toretto, conocido por ser el rey de las competiciones callejeras  y acusado  de ser el líder de una banda que se dedica al robo de mercancía de camiones. Apuestas millonarias, motores que rugen a gran volumen, adrenalina y chicas dispuestas a todo con tal de acercarse a los conductores más rápidos. Allí, en medio de una de las corridas nocturnas, Toretto conoce a Brian O'Conner personificado por Paul Walker (Bobby Z), un joven que aspira a ser el  vencedor de las pistas. Pero lo que nadie sospecha es que Brian es un agente encubierto, que fue enviado por el FBI para infiltrarse en la banda y encontrar al responsable de los robos. Dirige Robert Cohen (Triple X, Dragonheart), un experto en volar autos y filmar persecuciones furiosas.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/dMARcKLrv0T7kVJ4iQR3vqTTdtT.jpg" />
+  </programme>
   <programme start="20261208060000 -0300" stop="20261208070000 -0300" air_time_start="20261208060000 -0300" air_time_end="20261208070000 -0300" start_utc="20261208090000 +0000" stop_utc="20261208100000 +0000" air_time_start_utc="20261208090000 +0000" air_time_end_utc="20261208100000 +0000" is_live="false" channel="HBO_BBO.br">
     <title lang="pt">State of Play: Crianças Troféu</title>
     <sub-title lang="pt">STATE OF PLAY: TROPHY KIDS</sub-title>
@@ -1691,6 +1691,15 @@
     <category lang="pt">Terror</category>
     <icon src="https://media.themoviedb.org/t/p/w500/gVPjIcYo1gTaACF43OMsralrcUS.jpg" />
   </programme>
+  <programme start="20261208075100 -0300" stop="20261208095500 -0300" air_time_start="20261208075100 -0300" air_time_end="20261208095500 -0300" start_utc="20261208105100 +0000" stop_utc="20261208125500 +0000" air_time_start_utc="20261208105100 +0000" air_time_end_utc="20261208125500 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Pasante de Moda</title>
+    <sub-title lang="es">The Intern</sub-title>
+    <desc lang="es">En Pasante de moda, Ben Whittaker es un viudo de 70 años de edad que ha descubierto que la jubilación no es tan fabulosa como la cuentan. Al aprovechar una oportunidad para volver a la actividad, se convierte en practicante sénior en un sitio en línea de modas, fundado y manejado por Jules Ostin.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/i8Q2Ei2dPliMLgPWYhRTxIDzh7r.jpg" />
+  </programme>
   <programme start="20261208080800 -0300" stop="20261208095200 -0300" air_time_start="20261208080800 -0300" air_time_end="20261208095200 -0300" start_utc="20261208110800 +0000" stop_utc="20261208125200 +0000" air_time_start_utc="20261208110800 +0000" air_time_end_utc="20261208125200 +0000" is_live="false" channel="HBO_CHO.cl">
     <title lang="es">Una Película de Minecraft</title>
     <sub-title lang="es">A Minecraft Movie</sub-title>
@@ -1734,6 +1743,15 @@
     <category lang="es">Fantasía</category>
     <icon src="https://media.themoviedb.org/t/p/w500/zGLHX92Gk96O1DJvLil7ObJTbaL.jpg" />
   </programme>
+  <programme start="20261208095500 -0300" stop="20261208114000 -0300" air_time_start="20261208095500 -0300" air_time_end="20261208114000 -0300" start_utc="20261208125500 +0000" stop_utc="20261208144000 +0000" air_time_start_utc="20261208125500 +0000" air_time_end_utc="20261208144000 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Rascacielos: Rescate en las Alturas</title>
+    <sub-title lang="es">Skyscraper</sub-title>
+    <desc lang="es">Adaptación de High Rise, novela publicada por J.G. Ballard a mediados de los años ‘70. La historia narra la llegada del doctor Robert Laing a la Torre Elysium, un enorme rascacielos dentro del cual se desarrolla todo un mundo aparte, en el cual parece existir la sociedad ideal. Pero secretamente, el recién llegado se sentirá perturbado ante la posibilidad de que este orden utópico no sea tal. Sospechas que rápidamente serán corroboradas de la forma más siniestra.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/oMKFQmoVgB69fyXfSMu0lGlHJP2.jpg" />
+  </programme>
   <programme start="20261208102600 -0400" stop="20261208120200 -0400" air_time_start="20261208102600 -0400" air_time_end="20261208120200 -0400" start_utc="20261208142600 +0000" stop_utc="20261208160200 +0000" air_time_start_utc="20261208142600 +0000" air_time_end_utc="20261208160200 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Zombieland</title>
     <desc lang="es">To survive in a living dead outbreak, Jesse Eisenberg (The Social Network) has rules as ¿always take a look at the rear seat¿, Emma Stone (The Amazing Spider-Man) looks for shelter in an amusement park and Woody Harrelson (No Country for Old Men) tracks the last candies in the world. Zombie humor!</desc>
@@ -1758,6 +1776,18 @@
     <category lang="pt">Comédia</category>
     <category lang="pt">Família</category>
     <icon src="https://media.themoviedb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg" />
+  </programme>
+  <programme start="20261208114000 -0300" stop="20261208132700 -0300" air_time_start="20261208114000 -0300" air_time_end="20261208132700 -0300" start_utc="20261208144000 +0000" stop_utc="20261208162700 +0000" air_time_start_utc="20261208144000 +0000" air_time_end_utc="20261208162700 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Gato con Botas: El Último Deseo</title>
+    <sub-title lang="es">Las botas</sub-title>
+    <sub-title lang="en">Puss in Boots: The Last Wish</sub-title>
+    <desc lang="es">Al robar las botas encantadas de la Casa del Tesoro, Jack Espadín desencadena un peligroso viento del diablo que amenaza con consumir todo el tesoro del pueblo.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Infantil</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/jr8tSoJGj33XLgFBy6lmZhpGQNu.jpg" />
   </programme>
   <programme start="20261208120100 -0600" stop="20261208141900 -0600" air_time_start="20261208120100 -0600" air_time_end="20261208141900 -0600" start_utc="20261208180100 +0000" stop_utc="20261208201900 +0000" air_time_start_utc="20261208180100 +0000" air_time_end_utc="20261208201900 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">¡Shazam! La Furia de los Dioses</title>
@@ -1795,6 +1825,15 @@
     <category lang="pt">Aventura</category>
     <category lang="pt">Comédia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/swxhEJsAWms6X1fDZ4HdbvYBSf9.jpg" />
+  </programme>
+  <programme start="20261208132700 -0300" stop="20261208155400 -0300" air_time_start="20261208132700 -0300" air_time_end="20261208155400 -0300" start_utc="20261208162700 +0000" stop_utc="20261208185400 +0000" air_time_start_utc="20261208162700 +0000" air_time_end_utc="20261208185400 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Spider-Man: Un Nuevo Día</title>
+    <sub-title lang="es">Spider-Man: Brand New Day</sub-title>
+    <desc lang="es">Después de ser picado por una araña radioactiva, el joven Peter Parker descubre que ahora tiene superpoderes similares a las arañas. Con la esperanza de utilizar sus nuevas habilidades para la riqueza y la fama, deja que su ego lo ciegue a las necesidades de los demás, e indirectamente causa la muerte de su tío Ben cuando se niega a ayudar a un policía a atrapar a un criminal. Humillado por su fracaso, decide utilizar su talento para luchar contra el crimen, y se convierte en Spider-Man. Al luchar contra varios supervillanos, Peter también debe equilibrar su vida personal, con su novia Mary Jane, su trabajo como fotógrafo en Daily Bugle y un editor convencido de que Spider-man es un criminal que debe ser encarcelado.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg" />
   </programme>
   <programme start="20261208140900 -0300" stop="20261208160000 -0300" air_time_start="20261208140900 -0300" air_time_end="20261208160000 -0300" start_utc="20261208170900 +0000" stop_utc="20261208190000 +0000" air_time_start_utc="20261208170900 +0000" air_time_end_utc="20261208190000 +0000" is_live="false" channel="HBO_CHO.cl">
     <title lang="es">El Grinch</title>
@@ -1841,6 +1880,15 @@
     <category lang="pt">Fantasia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/kQV9sV0IbastbU5FYxuYwxfMawz.jpg" />
   </programme>
+  <programme start="20261208155400 -0300" stop="20261208174500 -0300" air_time_start="20261208155400 -0300" air_time_end="20261208174500 -0300" start_utc="20261208185400 +0000" stop_utc="20261208204500 +0000" air_time_start_utc="20261208185400 +0000" air_time_end_utc="20261208204500 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">El Grinch</title>
+    <sub-title lang="es">Dr. Seuss' How the Grinch Stole Christmas</sub-title>
+    <desc lang="es">En el pueblo de Who todos los habitantes adoran la Navidad y año tras año esperan impacientes la llegada de Papá Noel. Al norte de Who vive escondida una criatura verde que se hace llamar Grinch. Saturado del espíritu alegre y festivo que reina en el pueblo, el Grinch planea una estrategia para arruinar la fiesta navideña. Mientras realiza su plan comienza a sentir una extraña sensación que lo llevan a cuestionarse sobre sus verdaderos sentimientos hacia la navidad y comienza a reconsiderar su comportamiento.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg" />
+  </programme>
   <programme start="20261208160000 -0300" stop="20261208182400 -0300" air_time_start="20261208160000 -0300" air_time_end="20261208182400 -0300" start_utc="20261208190000 +0000" stop_utc="20261208212400 +0000" air_time_start_utc="20261208190000 +0000" air_time_end_utc="20261208212400 +0000" is_live="false" channel="HBO_CHO.cl">
     <title lang="es">Wicked: Por Siempre</title>
     <sub-title lang="es">Wicked: For Good</sub-title>
@@ -1868,6 +1916,16 @@
     <category lang="es">Acción</category>
     <category lang="es">Aventuras</category>
     <icon src="https://media.themoviedb.org/t/p/w500/heZQmyNvkH236ha2M3JckdUQQqb.jpg" />
+  </programme>
+  <programme start="20261208174500 -0300" stop="20261208201900 -0300" air_time_start="20261208174500 -0300" air_time_end="20261208201900 -0300" start_utc="20261208204500 +0000" stop_utc="20261208231900 +0000" air_time_start_utc="20261208204500 +0000" air_time_end_utc="20261208231900 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Harry Potter y el Misterio del Príncipe</title>
+    <sub-title lang="es">Harry Potter and the Half-Blood Prince</sub-title>
+    <desc lang="es">Harry Potter vuelve a Hogwarts para cursar el sexto año. Y tendrá que enfrentar una amenaza capaz de superar sus grandes poderes mágicos. Mientras los mortífagos, incentivados por la vuelta de Lord Voldemort, provocan el caos tanto en el mundo de los muggles como en el de los magos, Harry desconfía que un nuevo peligro acecha a Hogwarts. Dumbledore, que se apura para preparar a Harry para una batalla final que sabe se acerca, lo envía a una arriesgada misión para desbloquear las defensas de Voldemort. Mientras tanto, los alumnos sufren los ataques de otro adversario, ya que las hormonas de la adolescencia están en ebullición: la amistad de Harry con Ginny Weasley se convierte en algo más; Lavender Brown se le declara a Ron; Hermione muere de celos... y una caja de chocolates del amor termina en las manos equivocadas.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/mITJS77BV4TSqdFB5FPGBc7JKXj.jpg" />
   </programme>
   <programme start="20261208175400 -0300" stop="20261208195000 -0300" air_time_start="20261208175400 -0300" air_time_end="20261208195000 -0300" start_utc="20261208205400 +0000" stop_utc="20261208225000 +0000" air_time_start_utc="20261208205400 +0000" air_time_end_utc="20261208225000 +0000" is_live="false" channel="HBO_BBO.br">
     <title lang="pt">Premonição 6: Laços de Sangue</title>
@@ -1939,6 +1997,15 @@
     <category lang="es">Familiar</category>
     <icon src="https://media.themoviedb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg" />
   </programme>
+  <programme start="20261208201900 -0300" stop="20261208220000 -0300" air_time_start="20261208201900 -0300" air_time_end="20261208220000 -0300" start_utc="20261208231900 +0000" stop_utc="20261209010000 +0000" air_time_start_utc="20261208231900 +0000" air_time_end_utc="20261209010000 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">El Final de la Calle Oak</title>
+    <sub-title lang="es">The End of Oak Street</sub-title>
+    <desc lang="es">Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg" />
+  </programme>
   <programme start="20261208212900 -0300" stop="20261208220500 -0300" air_time_start="20261208212900 -0300" air_time_end="20261208220500 -0300" start_utc="20261209002900 +0000" stop_utc="20261209010500 +0000" air_time_start_utc="20261209002900 +0000" air_time_end_utc="20261209010500 +0000" is_live="false" channel="HBO_BBO.br">
     <title lang="pt">Entre Fãs com Tiago Abravanel</title>
     <sub-title lang="pt">Episódio 3</sub-title>
@@ -1964,6 +2031,15 @@
     <category lang="es">Musical</category>
     <category lang="es">Romance</category>
     <icon src="https://media.themoviedb.org/t/p/w500/l8pwO23MCvqYumzozpxynCNfck1.jpg" />
+  </programme>
+  <programme start="20261208220000 -0300" stop="20261209002900 -0300" air_time_start="20261208220000 -0300" air_time_end="20261209002900 -0300" start_utc="20261209010000 +0000" stop_utc="20261209032900 +0000" air_time_start_utc="20261209010000 +0000" air_time_end_utc="20261209032900 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Spider-Man: Un Nuevo Día</title>
+    <sub-title lang="es">Spider-Man: Brand New Day</sub-title>
+    <desc lang="es">Después de ser picado por una araña radioactiva, el joven Peter Parker descubre que ahora tiene superpoderes similares a las arañas. Con la esperanza de utilizar sus nuevas habilidades para la riqueza y la fama, deja que su ego lo ciegue a las necesidades de los demás, e indirectamente causa la muerte de su tío Ben cuando se niega a ayudar a un policía a atrapar a un criminal. Humillado por su fracaso, decide utilizar su talento para luchar contra el crimen, y se convierte en Spider-Man. Al luchar contra varios supervillanos, Peter también debe equilibrar su vida personal, con su novia Mary Jane, su trabajo como fotógrafo en Daily Bugle y un editor convencido de que Spider-man es un criminal que debe ser encarcelado.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg" />
   </programme>
   <programme start="20261208220000 -0600" stop="20261209002400 -0600" air_time_start="20261208220000 -0600" air_time_end="20261209002400 -0600" start_utc="20261209040000 +0000" stop_utc="20261209062400 +0000" air_time_start_utc="20261209040000 +0000" air_time_end_utc="20261209062400 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Wicked: Por Siempre</title>
@@ -2018,6 +2094,14 @@
     <category lang="es">Aventuras</category>
     <icon src="https://media.themoviedb.org/t/p/w500/heZQmyNvkH236ha2M3JckdUQQqb.jpg" />
   </programme>
+  <programme start="20261209002900 -0300" stop="20261209022100 -0300" air_time_start="20261209002900 -0300" air_time_end="20261209022100 -0300" start_utc="20261209032900 +0000" stop_utc="20261209052100 +0000" air_time_start_utc="20261209032900 +0000" air_time_end_utc="20261209052100 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">La Noche del Demonio: Están Entre Nosotros</title>
+    <sub-title lang="es">Insidious: Out of the Further</sub-title>
+    <desc lang="es">Un trío de acosadores se infiltra en un tranquilo suburbio y obliga a una nueva familia a entrar en el plano astral, donde descubren una verdad aterradora: el Más Allá se está filtrando al mundo real.</desc>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/p40lmrdI4blcAPZQMTPaiy5v5Ym.jpg" />
+  </programme>
   <programme start="20261209013800 -0300" stop="20261209034100 -0300" air_time_start="20261209013800 -0300" air_time_end="20261209034100 -0300" start_utc="20261209043800 +0000" stop_utc="20261209064100 +0000" air_time_start_utc="20261209043800 +0000" air_time_end_utc="20261209064100 +0000" is_live="false" channel="HBO_CHO.cl">
     <title lang="es">No Te Olvidaré</title>
     <sub-title lang="es">Reminders of Him</sub-title>
@@ -2041,6 +2125,14 @@
     <category lang="es">Drama</category>
     <category lang="es">Suspenso</category>
     <icon src="https://media.themoviedb.org/t/p/w500/akBGSguhkAj1TXOdZUcL11e1hpH.jpg" />
+  </programme>
+  <programme start="20261209022100 -0300" stop="20261209043900 -0300" air_time_start="20261209022100 -0300" air_time_end="20261209043900 -0300" start_utc="20261209052100 +0000" stop_utc="20261209073900 +0000" air_time_start_utc="20261209052100 +0000" air_time_end_utc="20261209073900 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">"Cumbres Borrascosas"</title>
+    <sub-title lang="es">"Wuthering Heights"</sub-title>
+    <desc lang="es">La tragedia golpea cuando Heathcliff se enamora de Catherine Earnshaw, una mujer de una familia adinerada de la Inglaterra del siglo XVIII</desc>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg" />
   </programme>
   <programme start="20261209022100 -0400" stop="20261209040300 -0400" air_time_start="20261209022100 -0400" air_time_end="20261209040300 -0400" start_utc="20261209062100 +0000" stop_utc="20261209080300 +0000" air_time_start_utc="20261209062100 +0000" air_time_end_utc="20261209080300 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Drop</title>
@@ -2081,5 +2173,12 @@
     <category lang="pt">Ação</category>
     <category lang="pt">Aventura</category>
     <icon src="https://media.themoviedb.org/t/p/w500/heZQmyNvkH236ha2M3JckdUQQqb.jpg" />
+  </programme>
+  <programme start="20261209043900 -0300" stop="20261209060000 -0300" air_time_start="20261209043900 -0300" air_time_end="20261209060000 -0300" start_utc="20261209073900 +0000" stop_utc="20261209090000 +0000" air_time_start_utc="20261209073900 +0000" air_time_end_utc="20261209090000 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">James Acaster: Permitido Interrumpir</title>
+    <sub-title lang="es">James Acaster: Hecklers Welcome</sub-title>
+    <category lang="es">Comedia</category>
+    <category lang="es">Especial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/p3Txuo5WTYxyo55gnXfPzeEY5nv.jpg" />
   </programme>
 </tv>

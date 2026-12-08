@@ -18,34 +18,11 @@
   <channel id="TNT_CL.cl">
     <display-name>TNT Chile</display-name>
   </channel>
-  <programme start="20261205025800 -0600" stop="20261205045600 -0600" air_time_start="20261205025800 -0600" air_time_end="20261205045600 -0600" start_utc="20261205085800 +0000" stop_utc="20261205105600 +0000" air_time_start_utc="20261205085800 +0000" air_time_end_utc="20261205105600 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">LA BATALLA DE RIDDICK</title>
-    <sub-title lang="es">THE CHRONICLES OF RIDDICK</sub-title>
-    <desc lang="es">"¿Qué sería de Vin Diesel si su participación en ""Pitch Black"" no hubiera existido? En esta segunda parte de la saga apocalíptica, el ahora actor estrella de Hollywood encarna otra vez a Richard B. Riddick, un soldado marginal que, en un planeta castigado por un sol calcinante, debe luchar contra zombies conocidos como Necromongers. El autor y director David Twohy fue nuevamente el encargado de dar vida a este mundo extraterrestre, donde la única forma de enfrentar al Mal es, parece, utilizar una fuerza igualmente diabólica. La gran Judi Dench interpreta a Aereon, líder de una raza del lugar. Su participación fue posible gracias a la gestión personal de Diesel, su admirador, que llenó su camarín de flores tras una función teatral, con el fin de que, al menos, accediera a leer el guión. "</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/lt3NqorBMWn786m9bzqM0OLdMS8.jpg" />
-  </programme>
-  <programme start="20261205045600 -0600" stop="20261205050600 -0600" air_time_start="20261205045600 -0600" air_time_end="20261205050600 -0600" start_utc="20261205105600 +0000" stop_utc="20261205110600 +0000" air_time_start_utc="20261205105600 +0000" air_time_end_utc="20261205110600 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.58.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
   <programme start="20261205050600 -0600" stop="20261205054300 -0600" air_time_start="20261205050600 -0600" air_time_end="20261205054300 -0600" start_utc="20261205110600 +0000" stop_utc="20261205114300 +0000" air_time_start_utc="20261205110600 +0000" air_time_end_utc="20261205114300 +0000" is_live="false" channel="TNT_MX.mx">
     <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
     <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
     <category lang="es">Entretenimiento</category>
     <episode-num system="xmltv_ns">.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261205051900 -0500" stop="20261205055600 -0500" air_time_start="20261205051900 -0500" air_time_end="20261205055600 -0500" start_utc="20261205101900 +0000" stop_utc="20261205105600 +0000" air_time_start_utc="20261205101900 +0000" air_time_end_utc="20261205105600 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="es">Entretenimiento</category>
-    <episode-num system="xmltv_ns">.19.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
   <programme start="20261205054300 -0600" stop="20261205060000 -0600" air_time_start="20261205054300 -0600" air_time_end="20261205060000 -0600" start_utc="20261205114300 +0000" stop_utc="20261205120000 +0000" air_time_start_utc="20261205114300 +0000" air_time_end_utc="20261205120000 +0000" is_live="false" channel="TNT_MX.mx">
@@ -54,18 +31,6 @@
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.63.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261205054900 -0500" stop="20261205060000 -0500" air_time_start="20261205054900 -0500" air_time_end="20261205060000 -0500" start_utc="20261205104900 +0000" stop_utc="20261205110000 +0000" air_time_start_utc="20261205104900 +0000" air_time_end_utc="20261205110000 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.53.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261205055600 -0500" stop="20261205060000 -0500" air_time_start="20261205055600 -0500" air_time_end="20261205060000 -0500" start_utc="20261205105600 +0000" stop_utc="20261205110000 +0000" air_time_start_utc="20261205105600 +0000" air_time_end_utc="20261205110000 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.114.</episode-num>
   </programme>
   <programme start="20261205060000 -0500" stop="20261205061300 -0500" air_time_start="20261205060000 -0500" air_time_end="20261205061300 -0500" start_utc="20261205110000 +0000" stop_utc="20261205111300 +0000" air_time_start_utc="20261205110000 +0000" air_time_end_utc="20261205111300 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">HOLLYWOOD ONE ON ONE</title>
@@ -2521,6 +2486,20 @@
     <episode-num system="xmltv_ns">.52.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
+  <programme start="20261208060000 -0300" stop="20261208063400 -0300" air_time_start="20261208060000 -0300" air_time_end="20261208063400 -0300" start_utc="20261208090000 +0000" stop_utc="20261208093400 +0000" air_time_start_utc="20261208090000 +0000" air_time_end_utc="20261208093400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="pt">Variedades</category>
+    <episode-num system="xmltv_ns">.19.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261208060000 -0300" stop="20261208063700 -0300" air_time_start="20261208060000 -0300" air_time_end="20261208063700 -0300" start_utc="20261208090000 +0000" stop_utc="20261208093700 +0000" air_time_start_utc="20261208090000 +0000" air_time_end_utc="20261208093700 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.21.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
   <programme start="20261208060000 -0400" stop="20261208084900 -0400" air_time_start="20261208060000 -0400" air_time_end="20261208084900 -0400" start_utc="20261208100000 +0000" stop_utc="20261208124900 +0000" air_time_start_utc="20261208100000 +0000" air_time_end_utc="20261208124900 +0000" is_live="false" channel="TNT_CL.cl">
     <title lang="es">BATMAN V SUPERMAN: EL ORIGEN DE LA JUSTICIA</title>
     <sub-title lang="es">BATMAN V SUPERMAN: DAWN OF JUSTICE</sub-title>
@@ -2530,6 +2509,13 @@
     <category lang="es">Fantasía</category>
     <icon src="https://media.themoviedb.org/t/p/w500/5fX1oSGuYdKgwWmUTAN5MNSQGzr.jpg" />
   </programme>
+  <programme start="20261208060000 -0500" stop="20261208061700 -0500" air_time_start="20261208060000 -0500" air_time_end="20261208061700 -0500" start_utc="20261208110000 +0000" stop_utc="20261208111700 +0000" air_time_start_utc="20261208110000 +0000" air_time_end_utc="20261208111700 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.57.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
   <programme start="20261208060000 -0500" stop="20261208063700 -0500" air_time_start="20261208060000 -0500" air_time_end="20261208063700 -0500" start_utc="20261208110000 +0000" stop_utc="20261208113700 +0000" air_time_start_utc="20261208110000 +0000" air_time_end_utc="20261208113700 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
     <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
@@ -2537,12 +2523,24 @@
     <episode-num system="xmltv_ns">.20.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
-  <programme start="20261208060000 -0500" stop="20261208061700 -0500" air_time_start="20261208060000 -0500" air_time_end="20261208061700 -0500" start_utc="20261208110000 +0000" stop_utc="20261208111700 +0000" air_time_start_utc="20261208110000 +0000" air_time_end_utc="20261208111700 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.57.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  <programme start="20261208060000 -0600" stop="20261208060200 -0600" air_time_start="20261208060000 -0600" air_time_end="20261208060200 -0600" start_utc="20261208120000 +0000" stop_utc="20261208120200 +0000" air_time_start_utc="20261208120000 +0000" air_time_end_utc="20261208120200 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.110.</episode-num>
+  </programme>
+  <programme start="20261208060200 -0600" stop="20261208060500 -0600" air_time_start="20261208060200 -0600" air_time_end="20261208060500 -0600" start_utc="20261208120200 +0000" stop_utc="20261208120500 +0000" air_time_start_utc="20261208120200 +0000" air_time_end_utc="20261208120500 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.126.</episode-num>
+  </programme>
+  <programme start="20261208060500 -0600" stop="20261208074900 -0600" air_time_start="20261208060500 -0600" air_time_end="20261208074900 -0600" start_utc="20261208120500 +0000" stop_utc="20261208134900 +0000" air_time_start_utc="20261208120500 +0000" air_time_end_utc="20261208134900 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">RUDO Y CURSI</title>
+    <sub-title lang="es">ROUGH AND VULGAR</sub-title>
+    <desc lang="es">Beto (Diego Luna) y Tato (Gael García Bernal) son dos hermanos que viven en un pueblito de México, trabajan en una plantación de bananas y juegan al fútbol en su tiempo libre. Beto sueña con poder darle una vida mejor a su familia; Tato, con convertirse en un músico famoso. Cuando un reclutador de talentos los descubre por casualidad y los lleva a la cuidad para jugar en equipos de primera división, los dos hermanos están seguros de que están a punto de cumplir todos sus sueños. Un cuento de ascenso y caída sobre las trampas de la fama y el valor de la familia en tono de comedia.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Deporte</category>
+    <category lang="es">Drama</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/bmjo4w9MoLag2BjayBIHCAl0w0e.jpg" />
   </programme>
   <programme start="20261208061700 -0500" stop="20261208085800 -0500" air_time_start="20261208061700 -0500" air_time_end="20261208085800 -0500" start_utc="20261208111700 +0000" stop_utc="20261208135800 +0000" air_time_start_utc="20261208111700 +0000" air_time_end_utc="20261208135800 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">BATMAN V SUPERMAN: EL ORIGEN DE LA JUSTICIA</title>
@@ -2552,6 +2550,20 @@
     <category lang="es">Aventuras</category>
     <category lang="es">Fantasía</category>
     <icon src="https://media.themoviedb.org/t/p/w500/5fX1oSGuYdKgwWmUTAN5MNSQGzr.jpg" />
+  </programme>
+  <programme start="20261208063400 -0300" stop="20261208070900 -0300" air_time_start="20261208063400 -0300" air_time_end="20261208070900 -0300" start_utc="20261208093400 +0000" stop_utc="20261208100900 +0000" air_time_start_utc="20261208093400 +0000" air_time_end_utc="20261208100900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="pt">Variedades</category>
+    <episode-num system="xmltv_ns">.20.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261208063700 -0300" stop="20261208065100 -0300" air_time_start="20261208063700 -0300" air_time_end="20261208065100 -0300" start_utc="20261208093700 +0000" stop_utc="20261208095100 +0000" air_time_start_utc="20261208093700 +0000" air_time_end_utc="20261208095100 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.63.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
   <programme start="20261208063700 -0500" stop="20261208065000 -0500" air_time_start="20261208063700 -0500" air_time_end="20261208065000 -0500" start_utc="20261208113700 +0000" stop_utc="20261208115000 +0000" air_time_start_utc="20261208113700 +0000" air_time_end_utc="20261208115000 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">HOLLYWOOD ONE ON ONE</title>
@@ -2567,12 +2579,68 @@
     <episode-num system="xmltv_ns">.63.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
+  <programme start="20261208065100 -0300" stop="20261208070500 -0300" air_time_start="20261208065100 -0300" air_time_end="20261208070500 -0300" start_utc="20261208095100 +0000" stop_utc="20261208100500 +0000" air_time_start_utc="20261208095100 +0000" air_time_end_utc="20261208100500 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.51.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
   <programme start="20261208070400 -0500" stop="20261208084600 -0500" air_time_start="20261208070400 -0500" air_time_end="20261208084600 -0500" start_utc="20261208120400 +0000" stop_utc="20261208134600 +0000" air_time_start_utc="20261208120400 +0000" air_time_end_utc="20261208134600 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">PLUS ONE</title>
     <desc lang="es">Forzados a atravesar una temporada repleta de bodas que no hace más que recordarles que están solos, Alice y Ben deciden que es más soportable atravesar esos eventos de a dos. Su acuerdo de ser siempre el "+1" del otro demuestra ser beneficioso y convierte esos momentos en algo divertido.</desc>
     <category lang="es">Comedia</category>
     <category lang="es">Drama</category>
     <icon src="https://media.themoviedb.org/t/p/w500/sjLo8RbshOyglJK2NLGqIfdzPCp.jpg" />
+  </programme>
+  <programme start="20261208070500 -0300" stop="20261208070700 -0300" air_time_start="20261208070500 -0300" air_time_end="20261208070700 -0300" start_utc="20261208100500 +0000" stop_utc="20261208100700 +0000" air_time_start_utc="20261208100500 +0000" air_time_end_utc="20261208100700 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.103.</episode-num>
+  </programme>
+  <programme start="20261208070700 -0300" stop="20261208071100 -0300" air_time_start="20261208070700 -0300" air_time_end="20261208071100 -0300" start_utc="20261208100700 +0000" stop_utc="20261208101100 +0000" air_time_start_utc="20261208100700 +0000" air_time_end_utc="20261208101100 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">14.105.</episode-num>
+  </programme>
+  <programme start="20261208070900 -0300" stop="20261208072200 -0300" air_time_start="20261208070900 -0300" air_time_end="20261208072200 -0300" start_utc="20261208100900 +0000" stop_utc="20261208102200 +0000" air_time_start_utc="20261208100900 +0000" air_time_end_utc="20261208102200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.48.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261208071100 -0300" stop="20261208084300 -0300" air_time_start="20261208071100 -0300" air_time_end="20261208084300 -0300" start_utc="20261208101100 +0000" stop_utc="20261208114300 +0000" air_time_start_utc="20261208101100 +0000" air_time_end_utc="20261208114300 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">PAPÁ ES UN ÍDOLO</title>
+    <sub-title lang="es">PAPA ES UN IDOLO</sub-title>
+    <desc lang="es">Pablo es un esquiador profesional que se retiró debido a un problema de salud. Vive junto a su hijo Martín. Como regalo de cumpleaños del pequeño, ambos viajan al centro de esquí Sierra Nevada, en España. Allí conocen a Ángela y a Vicky, quienes son madre e hija. Los niños se hacen amigos y Pablo comienza a enamorarse de Ángela. De repente aparece Melina, la mamá de Martín, junto a su nueva pareja, Mauricio, quien también es esquiador profesional. Pablo teme perder a su hijo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/uaHqIaMW3EAxwakbqvxpTZztN6u.jpg" />
+  </programme>
+  <programme start="20261208072200 -0300" stop="20261208095100 -0300" air_time_start="20261208072200 -0300" air_time_end="20261208095100 -0300" start_utc="20261208102200 +0000" stop_utc="20261208125100 +0000" air_time_start_utc="20261208102200 +0000" air_time_end_utc="20261208125100 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">BATMAN VS SUPERMAN: A ORIGEM DA JUSTIÇA</title>
+    <sub-title lang="pt">Batman v. Superman: Dawn of Justice</sub-title>
+    <desc lang="pt">Achando que as atitudes de Superman estão fugindo do controle, Batman enfrenta o Homem de Aço enquanto o mundo decide que tipo de herói realmente precisa.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Aventura</category>
+    <category lang="pt">Fantasia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/5fX1oSGuYdKgwWmUTAN5MNSQGzr.jpg" />
+  </programme>
+  <programme start="20261208074900 -0600" stop="20261208103000 -0600" air_time_start="20261208074900 -0600" air_time_end="20261208103000 -0600" start_utc="20261208134900 +0000" stop_utc="20261208163000 +0000" air_time_start_utc="20261208134900 +0000" air_time_end_utc="20261208163000 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">FURIOSA</title>
+    <desc lang="es">Mientras el mundo se derrumba, la joven Furiosa es secuestrada del Lugar Verde de Muchas Madres y cae en manos de una Horda de Motociclistas liderada por el Señor de la Guerra Dementus. Recorriendo la tierra baldía llega a la Ciudadela, presidida por Inmortan Joe. Mientras los dos tiranos luchan por el dominio de la zona, Furiosa deberá sobrevivir a muchas pruebas buscando volver a casa</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg" />
+  </programme>
+  <programme start="20261208084300 -0300" stop="20261208102400 -0300" air_time_start="20261208084300 -0300" air_time_end="20261208102400 -0300" start_utc="20261208114300 +0000" stop_utc="20261208132400 +0000" air_time_start_utc="20261208114300 +0000" air_time_end_utc="20261208132400 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">PAPÁ SE VOLVIÓ LOCO</title>
+    <sub-title lang="es">DADDY'S HERE!</sub-title>
+    <desc lang="es">Con el objetivo de reavivar su matrimonio, Juan y Ana emprenden un viaje a República Dominicana como "segunda luna de miel", si bien van acompañados por Camila, la hermana de Ana, y su marido Mario. Luego de una partida y un viaje en avión accidentados, los cuatro llegan al paraíso tropical. Pero al poco tiempo, Juan conoce a la hermosa Dolores, una mujer mucho más joven que él, y se enamora perdidamente, lo cual pondrá en riesgo su futuro y lo obligará a tomar una dolorosa decisión.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/Alt1OCbara7w7ROIiqeu3kJSfZZ.jpg" />
   </programme>
   <programme start="20261208084600 -0500" stop="20261208091000 -0500" air_time_start="20261208084600 -0500" air_time_end="20261208091000 -0500" start_utc="20261208134600 +0000" stop_utc="20261208141000 +0000" air_time_start_utc="20261208134600 +0000" air_time_end_utc="20261208141000 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">YO SOY BETTY LA FEA</title>
@@ -2612,6 +2680,56 @@
     <category lang="es">Fantasía</category>
     <icon src="https://media.themoviedb.org/t/p/w500/EnDlndEvw6Ptpp8HIwmRcSSNKQ.jpg" />
   </programme>
+  <programme start="20261208095100 -0300" stop="20261208101500 -0300" air_time_start="20261208095100 -0300" air_time_end="20261208101500 -0300" start_utc="20261208125100 +0000" stop_utc="20261208131500 +0000" air_time_start_utc="20261208125100 +0000" air_time_end_utc="20261208131500 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Três é Demais</sub-title>
+    <sub-title lang="en">THREE'S A CROWD</sub-title>
+    <desc lang="pt">Durante a viagem anual de Will e Carlton para uma estação de esqui, Carlton teme que o relacionamento de Will e Lisa estrague sua amizade com Will. Hilary se muda.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">4.12.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/yQ38qex2gntivN1Yqv3Z1pRgqba.jpg" />
+  </programme>
+  <programme start="20261208101500 -0300" stop="20261208104000 -0300" air_time_start="20261208101500 -0300" air_time_end="20261208104000 -0300" start_utc="20261208131500 +0000" stop_utc="20261208134000 +0000" air_time_start_utc="20261208131500 +0000" air_time_end_utc="20261208134000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Uma Mentira Inocente</sub-title>
+    <sub-title lang="en">IT'S A WONDERFUL LIE</sub-title>
+    <desc lang="pt">Will, Lisa e Ashley são pegos na mentira e sofrem as consequências.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">4.13.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/pWAfYwnAeD45yGzjOUUtobE5dVP.jpg" />
+  </programme>
+  <programme start="20261208102400 -0300" stop="20261208120300 -0300" air_time_start="20261208102400 -0300" air_time_end="20261208120300 -0300" start_utc="20261208132400 +0000" stop_utc="20261208150300 +0000" air_time_start_utc="20261208132400 +0000" air_time_end_utc="20261208150300 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">UN ARGENTINO EN NEW YORK</title>
+    <sub-title lang="es">AN ARGENTINIAN IN NEW YORK</sub-title>
+    <desc lang="es">Franco De Ricci (Guillermo Francella) es un músico de la Orquesta Sinfónica de Avellaneda, está separado hace 7 años, es sentimental y bonachón. Su hija Verónica (Natalia Oreiro) es una rebelde adolescente, es atractiva y siempre obtiene lo que quiere. A causa de un intercambio estudiantil, ella viaja a Nueva York por tres meses, pero sorpresivamente no vuelve en la fecha programada y decide quedarse a vivir en dicha ciudad. Cuando Franco se entera, resuelve ir a buscarla para convencerla de que vuelva a la Argentina. A pesar de que sea duro para él admitirlo, su hija maduró en los últimos meses en el extranjero. Formó una banda musical que está creciendo, y además se enamoró de un joven estadounidense que pondrá celoso a su padre. Nueva York es una ciudad vertiginosa para Franco, no obstante, durante su visita cambiará también su vida y su punto de vista sobre la relación de padre e hija.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/e8nQCq8gfDBB72WpVGiFF1puKWA.jpg" />
+  </programme>
+  <programme start="20261208103000 -0600" stop="20261208114500 -0600" air_time_start="20261208103000 -0600" air_time_end="20261208114500 -0600" start_utc="20261208163000 +0000" stop_utc="20261208174500 +0000" air_time_start_utc="20261208163000 +0000" air_time_end_utc="20261208174500 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">UEFA CHAMPIONS LEAGUE</title>
+    <desc lang="es">The first ever match of the UEFA Champions League, which was contested by Sporting CP from Portugal and Partizan Belgrade from Serbia.</desc>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/2oTdeTRenGwXH6NXb97Sns1pJR5.jpg" />
+  </programme>
+  <programme start="20261208104000 -0300" stop="20261208110500 -0300" air_time_start="20261208104000 -0300" air_time_end="20261208110500 -0300" start_utc="20261208134000 +0000" stop_utc="20261208140500 +0000" air_time_start_utc="20261208134000 +0000" air_time_end_utc="20261208140500 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Tiros em Bel-Air</sub-title>
+    <sub-title lang="en">BULLETS OVER BEL-AIR</sub-title>
+    <desc lang="pt">Will é baleado por um ladrão e Carlton fica traumatizado, reagindo de forma excessiva. Will pede a Lisa em casamento. A primeira parte de um episódio de duas partes, concluindo com "Uma Proposta Decente.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">4.14.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/hCLuVBT5mwtQn7PPUTsj6ZIkEL2.jpg" />
+  </programme>
+  <programme start="20261208110500 -0300" stop="20261208113000 -0300" air_time_start="20261208110500 -0300" air_time_end="20261208113000 -0300" start_utc="20261208140500 +0000" stop_utc="20261208143000 +0000" air_time_start_utc="20261208140500 +0000" air_time_end_utc="20261208143000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Uma Proposta do Coração</sub-title>
+    <sub-title lang="en">A DECENT PROPOSAL</sub-title>
+    <desc lang="pt">Conforme Will se recupera, Lisa começa a se desesperar com o pedido de casamento dele.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">4.15.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/b0WWzvzsjdqC5c0A30rvTZTr6Wr.jpg" />
+  </programme>
   <programme start="20261208111700 -0400" stop="20261208131100 -0400" air_time_start="20261208111700 -0400" air_time_end="20261208131100 -0400" start_utc="20261208151700 +0000" stop_utc="20261208171100 +0000" air_time_start_utc="20261208151700 +0000" air_time_end_utc="20261208171100 +0000" is_live="false" channel="TNT_CL.cl">
     <title lang="es">TANGO Y CASH</title>
     <desc lang="es">Tango y Cash, detectives de narcóticos, nunca pudieron tolerarse mientras sus carreras eran exitosas. Atrapados con el arma asesina en la escena del crimen, son enviados a prisión. Deberán confiar el uno en el otro si esperan limpiar sus nombres y capturar al responsable del homicidio.</desc>
@@ -2630,6 +2748,15 @@
     <category lang="es">Policial</category>
     <icon src="https://media.themoviedb.org/t/p/w500/vzvHhP8ZrDvOOx5fa9YC0OzDNIU.jpg" />
   </programme>
+  <programme start="20261208113000 -0300" stop="20261208115400 -0300" air_time_start="20261208113000 -0300" air_time_end="20261208115400 -0300" start_utc="20261208143000 +0000" stop_utc="20261208145400 +0000" air_time_start_utc="20261208143000 +0000" air_time_end_utc="20261208145400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/fhEKgiUmrBJY4NOH53yJciYwiHK.jpg" />
+  </programme>
   <programme start="20261208113300 -0500" stop="20261208132500 -0500" air_time_start="20261208113300 -0500" air_time_end="20261208132500 -0500" start_utc="20261208163300 +0000" stop_utc="20261208182500 +0000" air_time_start_utc="20261208163300 +0000" air_time_end_utc="20261208182500 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">TANGO Y CASH</title>
     <desc lang="es">Tango y Cash, detectives de narcóticos, nunca pudieron tolerarse mientras sus carreras eran exitosas. Atrapados con el arma asesina en la escena del crimen, son enviados a prisión. Deberán confiar el uno en el otro si esperan limpiar sus nombres y capturar al responsable del homicidio.</desc>
@@ -2638,6 +2765,55 @@
     <category lang="es">Crimen</category>
     <category lang="es">Policial</category>
     <icon src="https://media.themoviedb.org/t/p/w500/vzvHhP8ZrDvOOx5fa9YC0OzDNIU.jpg" />
+  </programme>
+  <programme start="20261208114500 -0600" stop="20261208134500 -0600" air_time_start="20261208114500 -0600" air_time_end="20261208134500 -0600" start_utc="20261208174500 +0000" stop_utc="20261208194500 +0000" air_time_start_utc="20261208174500 +0000" air_time_end_utc="20261208194500 +0000" is_live="false" channel="TNT_MX.mx">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">.91.</episode-num>
+  </programme>
+  <programme start="20261208115400 -0300" stop="20261208121800 -0300" air_time_start="20261208115400 -0300" air_time_end="20261208121800 -0300" start_utc="20261208145400 +0000" stop_utc="20261208151800 +0000" air_time_start_utc="20261208145400 +0000" air_time_end_utc="20261208151800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/oFUd9z4U959lbogZElzO5wtSPB7.jpg" />
+  </programme>
+  <programme start="20261208120300 -0300" stop="20261208134400 -0300" air_time_start="20261208120300 -0300" air_time_end="20261208134400 -0300" start_utc="20261208150300 +0000" stop_utc="20261208164400 +0000" air_time_start_utc="20261208150300 +0000" air_time_end_utc="20261208164400 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">INCORREGIBLES</title>
+    <sub-title lang="es">Nosotros los incorregibles</sub-title>
+    <sub-title lang="en">INCORREGIBLES</sub-title>
+    <desc lang="es">Rocío debe hacerse una operación en Estados Unidos. Para conseguir el dinero y así poder salvarle la vida, su hermano Pedro decide asaltar un banco. Allí toma de rehén a Pablo, empleado (y yerno del dueño) del lugar y se escapa con él. Pero cuando Pedro pide el rescate, este nunca llega: ni la mujer de Pablo ni su padre están dispuestos a pagar. Y lo que es peor, incluso intentan matarlo. Finalmente, y con la ayuda de Rocío, Pedro y Pablo deciden unir fuerzas y planear un robo que les podría costar la vida.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/slWw6DrknKoMamiaEeGCdjBdDRF.jpg" />
+  </programme>
+  <programme start="20261208121800 -0300" stop="20261208124100 -0300" air_time_start="20261208121800 -0300" air_time_end="20261208124100 -0300" start_utc="20261208151800 +0000" stop_utc="20261208154100 +0000" air_time_start_utc="20261208151800 +0000" air_time_end_utc="20261208154100 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/zThuwxhVzeSBkjEOr3e5sM860zn.jpg" />
+  </programme>
+  <programme start="20261208124100 -0300" stop="20261208130500 -0300" air_time_start="20261208124100 -0300" air_time_end="20261208130500 -0300" start_utc="20261208154100 +0000" stop_utc="20261208160500 +0000" air_time_start_utc="20261208154100 +0000" air_time_end_utc="20261208160500 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">O apartamento é arrombado e Julius e Rochelle decidem que seria uma boa ideia ter um cachorro, algo que Chris sempre quis. Infelizmente, Julius só está pensando na segurança e não na diversão, por isso, Chris receberá a tarefa de treinar o cachorro para ser um cão de ataque. Sem televisão para passar o tempo, Drew e Tonya encontram novas formas de se divertir, inclusive passar trotes pelo telefone.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.3.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/caHnn5yCGvvw75x3e7IM60eL89B.jpg" />
+  </programme>
+  <programme start="20261208130500 -0300" stop="20261208133000 -0300" air_time_start="20261208130500 -0300" air_time_end="20261208133000 -0300" start_utc="20261208160500 +0000" stop_utc="20261208163000 +0000" air_time_start_utc="20261208160500 +0000" air_time_end_utc="20261208163000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Sem atividades extracurriculares no seu nome, Chris decide se unir ao grupo de redatores do jornal escolar. Mas como as suas habilidades na escrita deixam a desejar, Chris trama uma história fictícia sobre um serial killer solto nas ruas de Bed-Stuy. A história acaba parando nas manchetes de um jornal local do Brooklyn, causando pânico na comunidade.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/hr56wadiCsQlKPdB0dFEszfGCr.jpg" />
   </programme>
   <programme start="20261208131100 -0400" stop="20261208150700 -0400" air_time_start="20261208131100 -0400" air_time_end="20261208150700 -0400" start_utc="20261208171100 +0000" stop_utc="20261208190700 +0000" air_time_start_utc="20261208171100 +0000" air_time_end_utc="20261208190700 +0000" is_live="false" channel="TNT_CL.cl">
     <title lang="es">FOCUS: MAESTROS DE LA ESTAFA</title>
@@ -2666,6 +2842,32 @@
     <category lang="es">Suspenso</category>
     <icon src="https://media.themoviedb.org/t/p/w500/cWWM1TTGnOoglZKLpVERGtQ6HJ4.jpg" />
   </programme>
+  <programme start="20261208133000 -0300" stop="20261208144300 -0300" air_time_start="20261208133000 -0300" air_time_end="20261208144300 -0300" start_utc="20261208163000 +0000" stop_utc="20261208174300 +0000" air_time_start_utc="20261208163000 +0000" air_time_end_utc="20261208174300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">PRÉ-JOGO UEFA CHAMPIONS LEAGUE 2026/27</title>
+    <desc lang="pt">A melhor cobertura dos jogos da UEFA CHAMPIONS LEAGUE e o melhor futebol do mundo, na programação da TNT Brasil.</desc>
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">.0.</episode-num>
+  </programme>
+  <programme start="20261208134400 -0300" stop="20261208154500 -0300" air_time_start="20261208134400 -0300" air_time_end="20261208154500 -0300" start_utc="20261208164400 +0000" stop_utc="20261208184500 +0000" air_time_start_utc="20261208164400 +0000" air_time_end_utc="20261208184500 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">CORAZON DE LEON</title>
+    <sub-title lang="es">LION'S HEART</sub-title>
+    <desc lang="es">Tras perder su móvil, una abogada recibe una llamada del hombre que lo encontró. Hablan y resultan llevarse genial, pero cuando lo conoce resulta ser muy bajito.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/47PuJrRvu3jNeuSbeks5kN9dHPd.jpg" />
+  </programme>
+  <programme start="20261208134500 -0600" stop="20261208140000 -0600" air_time_start="20261208134500 -0600" air_time_end="20261208140000 -0600" start_utc="20261208194500 +0000" stop_utc="20261208200000 +0000" air_time_start_utc="20261208194500 +0000" air_time_end_utc="20261208200000 +0000" is_live="false" channel="TNT_MX.mx">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+  </programme>
+  <programme start="20261208140000 -0600" stop="20261208160000 -0600" air_time_start="20261208140000 -0600" air_time_end="20261208160000 -0600" start_utc="20261208200000 +0000" stop_utc="20261208220000 +0000" air_time_start_utc="20261208200000 +0000" air_time_end_utc="20261208220000 +0000" is_live="false" channel="TNT_MX.mx">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">.94.</episode-num>
+  </programme>
+  <programme start="20261208144300 -0300" stop="20261208170100 -0300" air_time_start="20261208144300 -0300" air_time_end="20261208170100 -0300" start_utc="20261208174300 +0000" stop_utc="20261208200100 +0000" air_time_start_utc="20261208174300 +0000" air_time_end_utc="20261208200100 +0000" is_live="false" channel="TNT_BR.br">
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">.91.</episode-num>
+  </programme>
   <programme start="20261208150500 -0500" stop="20261208174400 -0500" air_time_start="20261208150500 -0500" air_time_end="20261208174400 -0500" start_utc="20261208200500 +0000" stop_utc="20261208224400 +0000" air_time_start_utc="20261208200500 +0000" air_time_end_utc="20261208224400 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">FURIOSA</title>
     <desc lang="es">Mientras el mundo se derrumba, la joven Furiosa es secuestrada del Lugar Verde de Muchas Madres y cae en manos de una Horda de Motociclistas liderada por el Señor de la Guerra Dementus. Recorriendo la tierra baldía llega a la Ciudadela, presidida por Inmortan Joe. Mientras los dos tiranos luchan por el dominio de la zona, Furiosa deberá sobrevivir a muchas pruebas buscando volver a casa</desc>
@@ -2690,12 +2892,41 @@
     <category lang="es">Ciencia Ficción</category>
     <icon src="https://media.themoviedb.org/t/p/w500/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg" />
   </programme>
+  <programme start="20261208154500 -0300" stop="20261208182300 -0300" air_time_start="20261208154500 -0300" air_time_end="20261208182300 -0300" start_utc="20261208184500 +0000" stop_utc="20261208212300 +0000" air_time_start_utc="20261208184500 +0000" air_time_end_utc="20261208212300 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">FURIOSA</title>
+    <desc lang="es">Mientras el mundo se derrumba, la joven Furiosa es secuestrada del Lugar Verde de Muchas Madres y cae en manos de una Horda de Motociclistas liderada por el Señor de la Guerra Dementus. Recorriendo la tierra baldía llega a la Ciudadela, presidida por Inmortan Joe. Mientras los dos tiranos luchan por el dominio de la zona, Furiosa deberá sobrevivir a muchas pruebas buscando volver a casa</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg" />
+  </programme>
+  <programme start="20261208160000 -0600" stop="20261208164500 -0600" air_time_start="20261208160000 -0600" air_time_end="20261208164500 -0600" start_utc="20261208220000 +0000" stop_utc="20261208224500 +0000" air_time_start_utc="20261208220000 +0000" air_time_end_utc="20261208224500 +0000" is_live="false" channel="TNT_MX.mx">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+  </programme>
+  <programme start="20261208164500 -0600" stop="20261208174500 -0600" air_time_start="20261208164500 -0600" air_time_end="20261208174500 -0600" start_utc="20261208224500 +0000" stop_utc="20261208234500 +0000" air_time_start_utc="20261208224500 +0000" air_time_end_utc="20261208234500 +0000" is_live="false" channel="TNT_MX.mx">
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+  </programme>
+  <programme start="20261208170100 -0300" stop="20261208190100 -0300" air_time_start="20261208170100 -0300" air_time_end="20261208190100 -0300" start_utc="20261208200100 +0000" stop_utc="20261208220100 +0000" air_time_start_utc="20261208200100 +0000" air_time_end_utc="20261208220100 +0000" is_live="false" channel="TNT_BR.br">
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">.94.</episode-num>
+  </programme>
   <programme start="20261208174400 -0500" stop="20261208193800 -0500" air_time_start="20261208174400 -0500" air_time_end="20261208193800 -0500" start_utc="20261208224400 +0000" stop_utc="20261209003800 +0000" air_time_start_utc="20261208224400 +0000" air_time_end_utc="20261209003800 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">JACK Y JILL</title>
     <sub-title lang="es">JACK AND JILL</sub-title>
     <desc lang="es">Jack Sadelstein tiene todo en la vida: una hermosa mujer, dos hijos encantadores, una enorme casa en Los Ángeles y un trabajo exitoso como ejecutivo de publicidad. Pero se acerca el día de Acción de Gracias, el cual Jack detesta porque implica la visita de su hermana Jill, con quien no se lleva nada bien. En el medio de todo esto, Dunkin¿ Donuts, su cliente más importante, le pide que convenza a Al Pacino de protagonizar una publicidad.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/kye3Xz5ojZcOy9sWYcFHvXLTNCk.jpg" />
+  </programme>
+  <programme start="20261208174500 -0600" stop="20261208203400 -0600" air_time_start="20261208174500 -0600" air_time_end="20261208203400 -0600" start_utc="20261208234500 +0000" stop_utc="20261209023400 +0000" air_time_start_utc="20261208234500 +0000" air_time_end_utc="20261209023400 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">BATMAN V SUPERMAN: EL ORIGEN DE LA JUSTICIA</title>
+    <sub-title lang="es">BATMAN V SUPERMAN: DAWN OF JUSTICE</sub-title>
+    <desc lang="es">Temiendo que las acciones de Superman no han sido supervisadas, Batman decide detener al Hombre de Acero, mientras el mundo intenta decidir qué tipo de héroe es el que en verdad necesita.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/5fX1oSGuYdKgwWmUTAN5MNSQGzr.jpg" />
   </programme>
   <programme start="20261208174800 -0400" stop="20261208201000 -0400" air_time_start="20261208174800 -0400" air_time_end="20261208201000 -0400" start_utc="20261208214800 +0000" stop_utc="20261209001000 +0000" air_time_start_utc="20261208214800 +0000" air_time_end_utc="20261209001000 +0000" is_live="false" channel="TNT_CL.cl">
     <title lang="es">CHARLIE Y LA FÁBRICA DE CHOCOLATE</title>
@@ -2713,6 +2944,22 @@
     <desc lang="es">Jack Sadelstein tiene todo en la vida: una hermosa mujer, dos hijos encantadores, una enorme casa en Los Ángeles y un trabajo exitoso como ejecutivo de publicidad. Pero se acerca el día de Acción de Gracias, el cual Jack detesta porque implica la visita de su hermana Jill, con quien no se lleva nada bien. En el medio de todo esto, Dunkin¿ Donuts, su cliente más importante, le pide que convenza a Al Pacino de protagonizar una publicidad.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/kye3Xz5ojZcOy9sWYcFHvXLTNCk.jpg" />
+  </programme>
+  <programme start="20261208182300 -0300" stop="20261208203500 -0300" air_time_start="20261208182300 -0300" air_time_end="20261208203500 -0300" start_utc="20261208212300 +0000" stop_utc="20261208233500 +0000" air_time_start_utc="20261208212300 +0000" air_time_end_utc="20261208233500 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">CHARLIE Y LA FÁBRICA DE CHOCOLATE</title>
+    <sub-title lang="es">CHARLIE &amp; THE CHOCOLATE FACTORY</sub-title>
+    <desc lang="es">"El aclamado director Tim Burton recrea el venerado clásico de Roald Dahl ""Charlie y la fábrica de chocolate"" con su inconfundible imaginación y una plétora de vibrantes personajes y máquinas coloridas. El excéntrico fabricante de chocolate Willy Wonka (Johnny Depp) anuncia un concurso mundial en el que cinco niños ganarán acceso exclusivo a su fábrica, que nadie ha visto en los últimos quince años. Charlie, un niño de una familia pobre que vive en las cercanías del establecimiento de Wonka, espera ser uno de los afortunados ganadores de un boleto dorado para este fantástico y deslumbrante mundo de chocolate. "</desc>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg" />
+  </programme>
+  <programme start="20261208190100 -0300" stop="20261208200000 -0300" air_time_start="20261208190100 -0300" air_time_end="20261208200000 -0300" start_utc="20261208220100 +0000" stop_utc="20261208230000 +0000" air_time_start_utc="20261208220100 +0000" air_time_end_utc="20261208230000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">PÓS-JOGO UEFA CHAMPIONS LEAGUE 2026/27</title>
+    <desc lang="pt">A melhor cobertura dos jogos da UEFA CHAMPIONS LEAGUE e o melhor futebol do mundo, na programação da TNT Brasil.</desc>
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">.0.</episode-num>
   </programme>
   <programme start="20261208193800 -0500" stop="20261208220000 -0500" air_time_start="20261208193800 -0500" air_time_end="20261208220000 -0500" start_utc="20261209003800 +0000" stop_utc="20261209030000 +0000" air_time_start_utc="20261209003800 +0000" air_time_end_utc="20261209030000 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">CHARLIE Y LA FÁBRICA DE CHOCOLATE</title>
@@ -2734,13 +2981,52 @@
     <category lang="es">Fantasía</category>
     <icon src="https://media.themoviedb.org/t/p/w500/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg" />
   </programme>
+  <programme start="20261208200000 -0300" stop="20261208210000 -0300" air_time_start="20261208200000 -0300" air_time_end="20261208210000 -0300" start_utc="20261208230000 +0000" stop_utc="20261209000000 +0000" air_time_start_utc="20261208230000 +0000" air_time_end_utc="20261209000000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">CONVOCADOS</title>
+    <desc lang="pt">Comandado por Taynah Espinoza, o Convocados reúne o elenco da TNT Sports em uma cobertura jornalística de alto nível que vai ao ar  após cada rodada da UEFA Champions League. O programa analisa os principais lances, as decisões táticas e os desdobramentos dos grandes confrontos europeus, além de entrevistas com os  personagens que escreveram a história de um dia de Champions.</desc>
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">.11.</episode-num>
+  </programme>
   <programme start="20261208201000 -0400" stop="20261208220000 -0400" air_time_start="20261208201000 -0400" air_time_end="20261208220000 -0400" start_utc="20261209001000 +0000" stop_utc="20261209020000 +0000" air_time_start_utc="20261209001000 +0000" air_time_end_utc="20261209020000 +0000" is_live="false" channel="TNT_CL.cl">
     <title lang="es">MASTERCHEF CHILE</title>
     <desc lang="es">La cocina más famosa del mundo abre sus puertas en Chile, donde cocineros aficionados compiten para convertirse en el próximo MasterChef.</desc>
     <category lang="es">Entretenimiento</category>
     <episode-num system="xmltv_ns">4.45.</episode-num>
   </programme>
+  <programme start="20261208203400 -0600" stop="20261208224500 -0600" air_time_start="20261208203400 -0600" air_time_end="20261208224500 -0600" start_utc="20261209023400 +0000" stop_utc="20261209044500 +0000" air_time_start_utc="20261209023400 +0000" air_time_end_utc="20261209044500 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">CHARLIE Y LA FÁBRICA DE CHOCOLATE</title>
+    <sub-title lang="es">CHARLIE &amp; THE CHOCOLATE FACTORY</sub-title>
+    <desc lang="es">"El aclamado director Tim Burton recrea el venerado clásico de Roald Dahl ""Charlie y la fábrica de chocolate"" con su inconfundible imaginación y una plétora de vibrantes personajes y máquinas coloridas. El excéntrico fabricante de chocolate Willy Wonka (Johnny Depp) anuncia un concurso mundial en el que cinco niños ganarán acceso exclusivo a su fábrica, que nadie ha visto en los últimos quince años. Charlie, un niño de una familia pobre que vive en las cercanías del establecimiento de Wonka, espera ser uno de los afortunados ganadores de un boleto dorado para este fantástico y deslumbrante mundo de chocolate. "</desc>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg" />
+  </programme>
+  <programme start="20261208203500 -0300" stop="20261208220400 -0300" air_time_start="20261208203500 -0300" air_time_end="20261208220400 -0300" start_utc="20261208233500 +0000" stop_utc="20261209010400 +0000" air_time_start_utc="20261208233500 +0000" air_time_end_utc="20261209010400 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">MASTERCHEF CELEBRITY ARGENTINA</title>
+    <desc lang="es">¡Se encienden las hornallas! Bajo la conducción de Wanda Nara, llega la nueva temporada de esta intensa competencia de sabores, donde distintas celebridades despliegan su talento culinario ante un exigente jurado de chefs. Damián Betular, Maru Botana y Germán Martitegui serán los encargados de evaluar cada plato y definir quiénes tienen lo necesario para seguir en competencia y quienes deberán que entregar su delantal.</desc>
+    <category lang="es">Animación</category>
+    <episode-num system="xmltv_ns">.47.</episode-num>
+  </programme>
+  <programme start="20261208210000 -0300" stop="20261208225700 -0300" air_time_start="20261208210000 -0300" air_time_end="20261208225700 -0300" start_utc="20261209000000 +0000" stop_utc="20261209015700 +0000" air_time_start_utc="20261209000000 +0000" air_time_end_utc="20261209015700 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">A FANTÁSTICA FÁBRICA DE CHOCOLATE</title>
+    <sub-title lang="pt">CHARLIE &amp; THE CHOCOLATE FACTORY</sub-title>
+    <desc lang="pt">Charlie Bucket é um garoto tão pobre que mora em uma casa torta e come sopa de repolho todos os dias. Ele mora com seus pais e quatro avós que não saem da cama. Um deles, o vovô Joe já trabalhou na fábrica mais mágica da cidade, a de Willy Wonka um excêntrico fabricante de doces que cria os mais malucos e inventivos do planeta. E é por sua figura que Charlie é fascinado. Seu sonho é conhecer a fábrica, mas sabe que nunca conseguirá, pois há anos ninguém nunca viu Willy Wonka sair de lá, ou mesmo alguém ultrapassar seus portões. Até que o empresário lança um concurso mundial: em cinco barras de seu chocolate, o Wonka Bar, há escondido um tíquete dourado que dá ao premiado o direito de visitar a fábrica. Cinco crianças serão as felizardas e Charlie sonha ser uma delas. Quando seu sonho vira realidade, ele entrará em um monte repleto de magia e sabores únicos.</desc>
+    <category lang="pt">Aventura</category>
+    <category lang="pt">Comédia</category>
+    <category lang="pt">Família</category>
+    <category lang="pt">Fantasia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg" />
+  </programme>
   <programme start="20261208220000 -0400" stop="20261208235300 -0400" air_time_start="20261208220000 -0400" air_time_end="20261208235300 -0400" start_utc="20261209020000 +0000" stop_utc="20261209035300 +0000" air_time_start_utc="20261209020000 +0000" air_time_end_utc="20261209035300 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">DESTINO FINAL 2</title>
+    <sub-title lang="es">FINAL DESTINATION 2</sub-title>
+    <desc lang="es">"Secuela del exitoso filme de terror ""Destino Final"", del 2000. Esta vez, el aterrorizante poder para anticipar la muerte persigue a Kimberly Corman, una joven que, mientras viaja por una carretera, tiene la visión de un trágico accidente con un camión, diversos autos y una serie de muertes, incluyendo la suya. Parte de la visión se confirma cuando, momentos después, un camión cargado de madera se acerca y causa un desastre. Kimberly, que consigue escapar ilesa, ayuda a salvar la vida de muchas personas. Sin embargo, ella no se da cuenta de que acaba de invadir un terreno en el que jamás debería haber entrado. En su intento desesperado por evitar lo que está por acontecer, ella cuenta con Clear Rivers (Ali Larter), la única sobreviviente del accidente aéreo ocurrido en el primer filme. ""Destino Final 2"" tuvo además una tercera parte filmada en el 2006."</desc>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/tKnmfO5lAyu8hpTZMyMaI4lhZpJ.jpg" />
+  </programme>
+  <programme start="20261208220000 -0500" stop="20261208234400 -0500" air_time_start="20261208220000 -0500" air_time_end="20261208234400 -0500" start_utc="20261209030000 +0000" stop_utc="20261209044400 +0000" air_time_start_utc="20261209030000 +0000" air_time_end_utc="20261209044400 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">DESTINO FINAL 2</title>
     <sub-title lang="es">FINAL DESTINATION 2</sub-title>
     <desc lang="es">"Secuela del exitoso filme de terror ""Destino Final"", del 2000. Esta vez, el aterrorizante poder para anticipar la muerte persigue a Kimberly Corman, una joven que, mientras viaja por una carretera, tiene la visión de un trágico accidente con un camión, diversos autos y una serie de muertes, incluyendo la suya. Parte de la visión se confirma cuando, momentos después, un camión cargado de madera se acerca y causa un desastre. Kimberly, que consigue escapar ilesa, ayuda a salvar la vida de muchas personas. Sin embargo, ella no se da cuenta de que acaba de invadir un terreno en el que jamás debería haber entrado. En su intento desesperado por evitar lo que está por acontecer, ella cuenta con Clear Rivers (Ali Larter), la única sobreviviente del accidente aéreo ocurrido en el primer filme. ""Destino Final 2"" tuvo además una tercera parte filmada en el 2006."</desc>
@@ -2754,12 +3040,54 @@
     <category lang="es">Terror</category>
     <icon src="https://media.themoviedb.org/t/p/w500/tKnmfO5lAyu8hpTZMyMaI4lhZpJ.jpg" />
   </programme>
-  <programme start="20261208220000 -0500" stop="20261208234400 -0500" air_time_start="20261208220000 -0500" air_time_end="20261208234400 -0500" start_utc="20261209030000 +0000" stop_utc="20261209044400 +0000" air_time_start_utc="20261209030000 +0000" air_time_end_utc="20261209044400 +0000" is_live="false" channel="TNT_PAN.co">
+  <programme start="20261208220400 -0300" stop="20261208234400 -0300" air_time_start="20261208220400 -0300" air_time_end="20261208234400 -0300" start_utc="20261209010400 +0000" stop_utc="20261209024400 +0000" air_time_start_utc="20261209010400 +0000" air_time_end_utc="20261209024400 +0000" is_live="false" channel="TNT_AR.ar">
     <title lang="es">DESTINO FINAL 2</title>
     <sub-title lang="es">FINAL DESTINATION 2</sub-title>
     <desc lang="es">"Secuela del exitoso filme de terror ""Destino Final"", del 2000. Esta vez, el aterrorizante poder para anticipar la muerte persigue a Kimberly Corman, una joven que, mientras viaja por una carretera, tiene la visión de un trágico accidente con un camión, diversos autos y una serie de muertes, incluyendo la suya. Parte de la visión se confirma cuando, momentos después, un camión cargado de madera se acerca y causa un desastre. Kimberly, que consigue escapar ilesa, ayuda a salvar la vida de muchas personas. Sin embargo, ella no se da cuenta de que acaba de invadir un terreno en el que jamás debería haber entrado. En su intento desesperado por evitar lo que está por acontecer, ella cuenta con Clear Rivers (Ali Larter), la única sobreviviente del accidente aéreo ocurrido en el primer filme. ""Destino Final 2"" tuvo además una tercera parte filmada en el 2006."</desc>
     <category lang="es">Terror</category>
     <icon src="https://media.themoviedb.org/t/p/w500/tKnmfO5lAyu8hpTZMyMaI4lhZpJ.jpg" />
+  </programme>
+  <programme start="20261208224500 -0600" stop="20261209002800 -0600" air_time_start="20261208224500 -0600" air_time_end="20261209002800 -0600" start_utc="20261209044500 +0000" stop_utc="20261209062800 +0000" air_time_start_utc="20261209044500 +0000" air_time_end_utc="20261209062800 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">DESTINO FINAL 2</title>
+    <sub-title lang="es">FINAL DESTINATION 2</sub-title>
+    <desc lang="es">"Secuela del exitoso filme de terror ""Destino Final"", del 2000. Esta vez, el aterrorizante poder para anticipar la muerte persigue a Kimberly Corman, una joven que, mientras viaja por una carretera, tiene la visión de un trágico accidente con un camión, diversos autos y una serie de muertes, incluyendo la suya. Parte de la visión se confirma cuando, momentos después, un camión cargado de madera se acerca y causa un desastre. Kimberly, que consigue escapar ilesa, ayuda a salvar la vida de muchas personas. Sin embargo, ella no se da cuenta de que acaba de invadir un terreno en el que jamás debería haber entrado. En su intento desesperado por evitar lo que está por acontecer, ella cuenta con Clear Rivers (Ali Larter), la única sobreviviente del accidente aéreo ocurrido en el primer filme. ""Destino Final 2"" tuvo además una tercera parte filmada en el 2006."</desc>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/tKnmfO5lAyu8hpTZMyMaI4lhZpJ.jpg" />
+  </programme>
+  <programme start="20261208225700 -0300" stop="20261208232000 -0300" air_time_start="20261208225700 -0300" air_time_end="20261208232000 -0300" start_utc="20261209015700 +0000" stop_utc="20261209022000 +0000" air_time_start_utc="20261209015700 +0000" air_time_end_utc="20261209022000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/fhEKgiUmrBJY4NOH53yJciYwiHK.jpg" />
+  </programme>
+  <programme start="20261208232000 -0300" stop="20261208234300 -0300" air_time_start="20261208232000 -0300" air_time_end="20261208234300 -0300" start_utc="20261209022000 +0000" stop_utc="20261209024300 +0000" air_time_start_utc="20261209022000 +0000" air_time_end_utc="20261209024300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/oFUd9z4U959lbogZElzO5wtSPB7.jpg" />
+  </programme>
+  <programme start="20261208234300 -0300" stop="20261209000500 -0300" air_time_start="20261208234300 -0300" air_time_end="20261209000500 -0300" start_utc="20261209024300 +0000" stop_utc="20261209030500 +0000" air_time_start_utc="20261209024300 +0000" air_time_end_utc="20261209030500 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/zThuwxhVzeSBkjEOr3e5sM860zn.jpg" />
+  </programme>
+  <programme start="20261208234400 -0300" stop="20261209012600 -0300" air_time_start="20261208234400 -0300" air_time_end="20261209012600 -0300" start_utc="20261209024400 +0000" stop_utc="20261209042600 +0000" air_time_start_utc="20261209024400 +0000" air_time_end_utc="20261209042600 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">DESTINO FINAL 3</title>
+    <sub-title lang="es">FINAL DESTINATION 3</sub-title>
+    <desc lang="es">En esta tercera parte de la serie Destino Final, la premonición de una estudiante sobre una montaña rusa mortal salva su vida y la de otros pocos afortunados, pero no de la muerte en sí, quien busca a aquellos que han escapado a su destino.</desc>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/nSV1NIAK0Sp5dM1oiobtqbJ8Jrv.jpg" />
   </programme>
   <programme start="20261208234400 -0500" stop="20261209012100 -0500" air_time_start="20261208234400 -0500" air_time_end="20261209012100 -0500" start_utc="20261209044400 +0000" stop_utc="20261209062100 +0000" air_time_start_utc="20261209044400 +0000" air_time_end_utc="20261209062100 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">DESTINO FINAL 3</title>
@@ -2785,7 +3113,58 @@
     <category lang="es">Terror</category>
     <icon src="https://media.themoviedb.org/t/p/w500/nSV1NIAK0Sp5dM1oiobtqbJ8Jrv.jpg" />
   </programme>
+  <programme start="20261209000500 -0300" stop="20261209002700 -0300" air_time_start="20261209000500 -0300" air_time_end="20261209002700 -0300" start_utc="20261209030500 +0000" stop_utc="20261209032700 +0000" air_time_start_utc="20261209030500 +0000" air_time_end_utc="20261209032700 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">O apartamento é arrombado e Julius e Rochelle decidem que seria uma boa ideia ter um cachorro, algo que Chris sempre quis. Infelizmente, Julius só está pensando na segurança e não na diversão, por isso, Chris receberá a tarefa de treinar o cachorro para ser um cão de ataque. Sem televisão para passar o tempo, Drew e Tonya encontram novas formas de se divertir, inclusive passar trotes pelo telefone.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.3.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/caHnn5yCGvvw75x3e7IM60eL89B.jpg" />
+  </programme>
+  <programme start="20261209002700 -0300" stop="20261209005000 -0300" air_time_start="20261209002700 -0300" air_time_end="20261209005000 -0300" start_utc="20261209032700 +0000" stop_utc="20261209035000 +0000" air_time_start_utc="20261209032700 +0000" air_time_end_utc="20261209035000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Sem atividades extracurriculares no seu nome, Chris decide se unir ao grupo de redatores do jornal escolar. Mas como as suas habilidades na escrita deixam a desejar, Chris trama uma história fictícia sobre um serial killer solto nas ruas de Bed-Stuy. A história acaba parando nas manchetes de um jornal local do Brooklyn, causando pânico na comunidade.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/hr56wadiCsQlKPdB0dFEszfGCr.jpg" />
+  </programme>
+  <programme start="20261209002800 -0600" stop="20261209020700 -0600" air_time_start="20261209002800 -0600" air_time_end="20261209020700 -0600" start_utc="20261209062800 +0000" stop_utc="20261209080700 +0000" air_time_start_utc="20261209062800 +0000" air_time_end_utc="20261209080700 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">DESTINO FINAL 3</title>
+    <sub-title lang="es">FINAL DESTINATION 3</sub-title>
+    <desc lang="es">En esta tercera parte de la serie Destino Final, la premonición de una estudiante sobre una montaña rusa mortal salva su vida y la de otros pocos afortunados, pero no de la muerte en sí, quien busca a aquellos que han escapado a su destino.</desc>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/nSV1NIAK0Sp5dM1oiobtqbJ8Jrv.jpg" />
+  </programme>
+  <programme start="20261209005000 -0300" stop="20261209011500 -0300" air_time_start="20261209005000 -0300" air_time_end="20261209011500 -0300" start_utc="20261209035000 +0000" stop_utc="20261209041500 +0000" air_time_start_utc="20261209035000 +0000" air_time_end_utc="20261209041500 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Três é Demais</sub-title>
+    <sub-title lang="en">THREE'S A CROWD</sub-title>
+    <desc lang="pt">Durante a viagem anual de Will e Carlton para uma estação de esqui, Carlton teme que o relacionamento de Will e Lisa estrague sua amizade com Will. Hilary se muda.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">4.12.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/yQ38qex2gntivN1Yqv3Z1pRgqba.jpg" />
+  </programme>
+  <programme start="20261209011500 -0300" stop="20261209013700 -0300" air_time_start="20261209011500 -0300" air_time_end="20261209013700 -0300" start_utc="20261209041500 +0000" stop_utc="20261209043700 +0000" air_time_start_utc="20261209041500 +0000" air_time_end_utc="20261209043700 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Uma Mentira Inocente</sub-title>
+    <sub-title lang="en">IT'S A WONDERFUL LIE</sub-title>
+    <desc lang="pt">Will, Lisa e Ashley são pegos na mentira e sofrem as consequências.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">4.13.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/pWAfYwnAeD45yGzjOUUtobE5dVP.jpg" />
+  </programme>
   <programme start="20261209012100 -0500" stop="20261209024100 -0500" air_time_start="20261209012100 -0500" air_time_end="20261209024100 -0500" start_utc="20261209062100 +0000" stop_utc="20261209074100 +0000" air_time_start_utc="20261209062100 +0000" air_time_end_utc="20261209074100 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">EL DESTINO FINAL 4</title>
+    <desc lang="es">Si de alguna manera, pudieras engañar a la Muerte, puedes estar seguro de que la Muerte te seguirá hasta que termine su trabajo... Esta vez, la premonición de Nick O'Bannon (Bobby Campo) sobre una fatal carrera de autos le salva la vida y a aquellos suertudos alrededor de él. Pero la Muerte no acepta un no como respuesta. Las terribles visiones sobre las muertes grotescas de los sobrevivientes, siguen llegando. Ahora, Nick debe encontrar la manera de engañar a la Muerte antes de que él mismo alcance su Destino Final.</desc>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/6j6YvWgmBSwqAEdGfwgWFZScDzY.jpg" />
+  </programme>
+  <programme start="20261209012600 -0300" stop="20261209024500 -0300" air_time_start="20261209012600 -0300" air_time_end="20261209024500 -0300" start_utc="20261209042600 +0000" stop_utc="20261209054500 +0000" air_time_start_utc="20261209042600 +0000" air_time_end_utc="20261209054500 +0000" is_live="false" channel="TNT_AR.ar">
     <title lang="es">EL DESTINO FINAL 4</title>
     <desc lang="es">Si de alguna manera, pudieras engañar a la Muerte, puedes estar seguro de que la Muerte te seguirá hasta que termine su trabajo... Esta vez, la premonición de Nick O'Bannon (Bobby Campo) sobre una fatal carrera de autos le salva la vida y a aquellos suertudos alrededor de él. Pero la Muerte no acepta un no como respuesta. Las terribles visiones sobre las muertes grotescas de los sobrevivientes, siguen llegando. Ahora, Nick debe encontrar la manera de engañar a la Muerte antes de que él mismo alcance su Destino Final.</desc>
     <category lang="es">Suspenso</category>
@@ -2806,7 +3185,50 @@
     <category lang="es">Terror</category>
     <icon src="https://media.themoviedb.org/t/p/w500/6j6YvWgmBSwqAEdGfwgWFZScDzY.jpg" />
   </programme>
+  <programme start="20261209013700 -0300" stop="20261209015900 -0300" air_time_start="20261209013700 -0300" air_time_end="20261209015900 -0300" start_utc="20261209043700 +0000" stop_utc="20261209045900 +0000" air_time_start_utc="20261209043700 +0000" air_time_end_utc="20261209045900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Tiros em Bel-Air</sub-title>
+    <sub-title lang="en">BULLETS OVER BEL-AIR</sub-title>
+    <desc lang="pt">Will é baleado por um ladrão e Carlton fica traumatizado, reagindo de forma excessiva. Will pede a Lisa em casamento. A primeira parte de um episódio de duas partes, concluindo com "Uma Proposta Decente.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">4.14.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/hCLuVBT5mwtQn7PPUTsj6ZIkEL2.jpg" />
+  </programme>
+  <programme start="20261209015900 -0300" stop="20261209022200 -0300" air_time_start="20261209015900 -0300" air_time_end="20261209022200 -0300" start_utc="20261209045900 +0000" stop_utc="20261209052200 +0000" air_time_start_utc="20261209045900 +0000" air_time_end_utc="20261209052200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Uma Proposta do Coração</sub-title>
+    <sub-title lang="en">A DECENT PROPOSAL</sub-title>
+    <desc lang="pt">Conforme Will se recupera, Lisa começa a se desesperar com o pedido de casamento dele.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">4.15.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/b0WWzvzsjdqC5c0A30rvTZTr6Wr.jpg" />
+  </programme>
+  <programme start="20261209020700 -0600" stop="20261209033000 -0600" air_time_start="20261209020700 -0600" air_time_end="20261209033000 -0600" start_utc="20261209080700 +0000" stop_utc="20261209093000 +0000" air_time_start_utc="20261209080700 +0000" air_time_end_utc="20261209093000 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">EL DESTINO FINAL 4</title>
+    <desc lang="es">Si de alguna manera, pudieras engañar a la Muerte, puedes estar seguro de que la Muerte te seguirá hasta que termine su trabajo... Esta vez, la premonición de Nick O'Bannon (Bobby Campo) sobre una fatal carrera de autos le salva la vida y a aquellos suertudos alrededor de él. Pero la Muerte no acepta un no como respuesta. Las terribles visiones sobre las muertes grotescas de los sobrevivientes, siguen llegando. Ahora, Nick debe encontrar la manera de engañar a la Muerte antes de que él mismo alcance su Destino Final.</desc>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/6j6YvWgmBSwqAEdGfwgWFZScDzY.jpg" />
+  </programme>
+  <programme start="20261209022200 -0300" stop="20261209034900 -0300" air_time_start="20261209022200 -0300" air_time_end="20261209034900 -0300" start_utc="20261209052200 +0000" stop_utc="20261209064900 +0000" air_time_start_utc="20261209052200 +0000" air_time_end_utc="20261209064900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">PREMONIÇÃO 3</title>
+    <sub-title lang="pt">Final Destination 3</sub-title>
+    <desc lang="pt">No terceiro filme da série "Premonição", a visão de uma estudante sobre um passeio mortal em uma montanha-russa salva a sua vida e de alguns outros sortudos. Mas a morte continua à espreita, esperando aqueles que escaparam do destino.</desc>
+    <category lang="pt">Suspense</category>
+    <category lang="pt">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/nSV1NIAK0Sp5dM1oiobtqbJ8Jrv.jpg" />
+  </programme>
   <programme start="20261209024100 -0500" stop="20261209044900 -0500" air_time_start="20261209024100 -0500" air_time_end="20261209044900 -0500" start_utc="20261209074100 +0000" stop_utc="20261209094900 +0000" air_time_start_utc="20261209074100 +0000" air_time_end_utc="20261209094900 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">GHOSTBUSTERS: EL LEGADO</title>
+    <sub-title lang="es">GHOSTBUSTERS: AFTERLIFE</sub-title>
+    <desc lang="es">Jason Reitman dirige este nuevo capítulo del universo de los Cazafantasmas protagonizado por Carrie Coon y Paul Rudd, y con apariciones de Bill Murray, Dan Aykroyd y Sigourney Weaver en sus papeles originales.</desc>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/EnDlndEvw6Ptpp8HIwmRcSSNKQ.jpg" />
+  </programme>
+  <programme start="20261209024500 -0300" stop="20261209045300 -0300" air_time_start="20261209024500 -0300" air_time_end="20261209045300 -0300" start_utc="20261209054500 +0000" stop_utc="20261209075300 +0000" air_time_start_utc="20261209054500 +0000" air_time_end_utc="20261209075300 +0000" is_live="false" channel="TNT_AR.ar">
     <title lang="es">GHOSTBUSTERS: EL LEGADO</title>
     <sub-title lang="es">GHOSTBUSTERS: AFTERLIFE</sub-title>
     <desc lang="es">Jason Reitman dirige este nuevo capítulo del universo de los Cazafantasmas protagonizado por Carrie Coon y Paul Rudd, y con apariciones de Bill Murray, Dan Aykroyd y Sigourney Weaver en sus papeles originales.</desc>
@@ -2836,6 +3258,24 @@
     <category lang="es">Fantasía</category>
     <icon src="https://media.themoviedb.org/t/p/w500/EnDlndEvw6Ptpp8HIwmRcSSNKQ.jpg" />
   </programme>
+  <programme start="20261209033000 -0600" stop="20261209054000 -0600" air_time_start="20261209033000 -0600" air_time_end="20261209054000 -0600" start_utc="20261209093000 +0000" stop_utc="20261209114000 +0000" air_time_start_utc="20261209093000 +0000" air_time_end_utc="20261209114000 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">GHOSTBUSTERS: EL LEGADO</title>
+    <sub-title lang="es">GHOSTBUSTERS: AFTERLIFE</sub-title>
+    <desc lang="es">Jason Reitman dirige este nuevo capítulo del universo de los Cazafantasmas protagonizado por Carrie Coon y Paul Rudd, y con apariciones de Bill Murray, Dan Aykroyd y Sigourney Weaver en sus papeles originales.</desc>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/EnDlndEvw6Ptpp8HIwmRcSSNKQ.jpg" />
+  </programme>
+  <programme start="20261209034900 -0300" stop="20261209050600 -0300" air_time_start="20261209034900 -0300" air_time_end="20261209050600 -0300" start_utc="20261209064900 +0000" stop_utc="20261209080600 +0000" air_time_start_utc="20261209064900 +0000" air_time_end_utc="20261209080600 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">PREMONIÇÃO 4</title>
+    <sub-title lang="pt">The Final Destination</sub-title>
+    <desc lang="pt">Se de alguma forma você conseguisse enganar a Morte, pode ter certeza de que ela o encontraria mesmo assim... Desta vez, Nick O'Bannon (Bobby Campo) tem uma premonição com uma corrida mortal de carros que tira sua vida e a de outros à sua volta. E a Morte não aceitará não como resposta. As visões não param enquanto cada um dos sobreviventes do acidente morre das formas mais aterrorizantes. Agora, Nick deverá encontrar uma maneira de enganar a Morte de uma vez por todas antes que ele também seja pego por ela.</desc>
+    <category lang="pt">Suspense</category>
+    <category lang="pt">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/6j6YvWgmBSwqAEdGfwgWFZScDzY.jpg" />
+  </programme>
   <programme start="20261209044900 -0500" stop="20261209052400 -0500" air_time_start="20261209044900 -0500" air_time_end="20261209052400 -0500" start_utc="20261209094900 +0000" stop_utc="20261209102400 +0000" air_time_start_utc="20261209094900 +0000" air_time_end_utc="20261209102400 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
     <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
@@ -2843,10 +3283,24 @@
     <episode-num system="xmltv_ns">.19.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
+  <programme start="20261209045300 -0300" stop="20261209052800 -0300" air_time_start="20261209045300 -0300" air_time_end="20261209052800 -0300" start_utc="20261209075300 +0000" stop_utc="20261209082800 +0000" air_time_start_utc="20261209075300 +0000" air_time_end_utc="20261209082800 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.17.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
   <programme start="20261209045500 -0500" stop="20261209053200 -0500" air_time_start="20261209045500 -0500" air_time_end="20261209053200 -0500" start_utc="20261209095500 +0000" stop_utc="20261209103200 +0000" air_time_start_utc="20261209095500 +0000" air_time_end_utc="20261209103200 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
     <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
     <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">.21.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261209050600 -0300" stop="20261209054100 -0300" air_time_start="20261209050600 -0300" air_time_end="20261209054100 -0300" start_utc="20261209080600 +0000" stop_utc="20261209084100 +0000" air_time_start_utc="20261209080600 +0000" air_time_end_utc="20261209084100 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="pt">Variedades</category>
     <episode-num system="xmltv_ns">.21.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
@@ -2864,11 +3318,39 @@
     <episode-num system="xmltv_ns">.20.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
+  <programme start="20261209052800 -0300" stop="20261209054400 -0300" air_time_start="20261209052800 -0300" air_time_end="20261209054400 -0300" start_utc="20261209082800 +0000" stop_utc="20261209084400 +0000" air_time_start_utc="20261209082800 +0000" air_time_end_utc="20261209084400 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.51.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
   <programme start="20261209053200 -0500" stop="20261209054600 -0500" air_time_start="20261209053200 -0500" air_time_end="20261209054600 -0500" start_utc="20261209103200 +0000" stop_utc="20261209104600 +0000" air_time_start_utc="20261209103200 +0000" air_time_end_utc="20261209104600 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">HOLLYWOOD ONE ON ONE</title>
     <category lang="es">Entrevistas</category>
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.51.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261209054000 -0600" stop="20261209060000 -0600" air_time_start="20261209054000 -0600" air_time_end="20261209060000 -0600" start_utc="20261209114000 +0000" stop_utc="20261209120000 +0000" air_time_start_utc="20261209114000 +0000" air_time_end_utc="20261209120000 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.60.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261209054100 -0300" stop="20261209055000 -0300" air_time_start="20261209054100 -0300" air_time_end="20261209055000 -0300" start_utc="20261209084100 +0000" stop_utc="20261209085000 +0000" air_time_start_utc="20261209084100 +0000" air_time_end_utc="20261209085000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.64.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261209054400 -0300" stop="20261209060000 -0300" air_time_start="20261209054400 -0300" air_time_end="20261209060000 -0300" start_utc="20261209084400 +0000" stop_utc="20261209090000 +0000" air_time_start_utc="20261209084400 +0000" air_time_end_utc="20261209090000 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.60.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
   <programme start="20261209054600 -0500" stop="20261209060000 -0500" air_time_start="20261209054600 -0500" air_time_end="20261209060000 -0500" start_utc="20261209104600 +0000" stop_utc="20261209110000 +0000" air_time_start_utc="20261209104600 +0000" air_time_end_utc="20261209110000 +0000" is_live="false" channel="TNT_CO.co">
@@ -2883,6 +3365,13 @@
     <category lang="es">Entrevistas</category>
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.49.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261209055000 -0300" stop="20261209060000 -0300" air_time_start="20261209055000 -0300" air_time_end="20261209060000 -0300" start_utc="20261209085000 +0000" stop_utc="20261209090000 +0000" air_time_start_utc="20261209085000 +0000" air_time_end_utc="20261209090000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.52.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
 </tv>

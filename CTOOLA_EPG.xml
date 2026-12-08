@@ -9,21 +9,6 @@
   <channel id="CTOO_BR.br">
     <display-name>Cartoonito Brasil</display-name>
   </channel>
-  <programme start="20261205054600 -0500" stop="20261205060000 -0500" air_time_start="20261205054600 -0500" air_time_end="20261205060000 -0500" start_utc="20261205104600 +0000" stop_utc="20261205110000 +0000" air_time_start_utc="20261205104600 +0000" air_time_end_utc="20261205110000 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">Creciendo con la Gallina Pintadita</title>
-    <sub-title lang="es">Little Chickadee Builds a Kite</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-  </programme>
-  <programme start="20261205060000 -0500" stop="20261205060300 -0500" air_time_start="20261205060000 -0500" air_time_end="20261205060300 -0500" start_utc="20261205110000 +0000" stop_utc="20261205110300 +0000" air_time_start_utc="20261205110000 +0000" air_time_end_utc="20261205110300 +0000" is_live="false" channel="CTOO_PAN.co">
-    <title lang="es">MORPHLE 3D: TEMPORADA 1</title>
-    <sub-title lang="es">Giant Animals</sub-title>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-  </programme>
   <programme start="20261205060300 -0500" stop="20261205060600 -0500" air_time_start="20261205060300 -0500" air_time_end="20261205060600 -0500" start_utc="20261205110300 +0000" stop_utc="20261205110600 +0000" air_time_start_utc="20261205110300 +0000" air_time_end_utc="20261205110600 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">MORPHLE 3D: TEMPORADA 1</title>
     <sub-title lang="es">Get a Move On</sub-title>
@@ -175,14 +160,6 @@
     <episode-num system="xmltv_ns">0.10.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/uETSwIud6TRC7XFW3hLQK5meMg3.jpg" />
   </programme>
-  <programme start="20261205074300 -0300" stop="20261205075000 -0300" air_time_start="20261205074300 -0300" air_time_end="20261205075000 -0300" start_utc="20261205104300 +0000" stop_utc="20261205105000 +0000" air_time_start_utc="20261205104300 +0000" air_time_end_utc="20261205105000 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">CUQUIN</title>
-    <sub-title lang="pt">FISH FOOD</sub-title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/8ZPnglENahImX68tj3t7zXR7KNc.jpg" />
-  </programme>
   <programme start="20261205074300 -0500" stop="20261205075000 -0500" air_time_start="20261205074300 -0500" air_time_end="20261205075000 -0500" start_utc="20261205124300 +0000" stop_utc="20261205125000 +0000" air_time_start_utc="20261205124300 +0000" air_time_end_utc="20261205125000 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">CUQUIN</title>
     <sub-title lang="es">FISH FOOD</sub-title>
@@ -190,15 +167,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">1.18.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/8ZPnglENahImX68tj3t7zXR7KNc.jpg" />
-  </programme>
-  <programme start="20261205075000 -0300" stop="20261205075600 -0300" air_time_start="20261205075000 -0300" air_time_end="20261205075600 -0300" start_utc="20261205105000 +0000" stop_utc="20261205105600 +0000" air_time_start_utc="20261205105000 +0000" air_time_end_utc="20261205105600 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Cuquín</title>
-    <sub-title lang="pt">Episódio 5</sub-title>
-    <sub-title lang="en">UNDERWATER</sub-title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Infantil</category>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/tya34K7D4jtDrVbvExyvTx97Aen.jpg" />
   </programme>
   <programme start="20261205075000 -0500" stop="20261205075600 -0500" air_time_start="20261205075000 -0500" air_time_end="20261205075600 -0500" start_utc="20261205125000 +0000" stop_utc="20261205125600 +0000" air_time_start_utc="20261205125000 +0000" air_time_end_utc="20261205125600 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">Cuquín</title>
@@ -208,15 +176,6 @@
     <category lang="es">Infantil</category>
     <episode-num system="xmltv_ns">0.4.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/tya34K7D4jtDrVbvExyvTx97Aen.jpg" />
-  </programme>
-  <programme start="20261205075600 -0300" stop="20261205080300 -0300" air_time_start="20261205075600 -0300" air_time_end="20261205080300 -0300" start_utc="20261205105600 +0000" stop_utc="20261205110300 +0000" air_time_start_utc="20261205105600 +0000" air_time_end_utc="20261205110300 +0000" is_live="false" channel="CTOO_BR.br">
-    <title lang="pt">Cuquín</title>
-    <sub-title lang="pt">Episódio 14</sub-title>
-    <sub-title lang="en">GIFT</sub-title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Infantil</category>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/xjcDbk4qPWtGQPx5Z0cMu4kqlWM.jpg" />
   </programme>
   <programme start="20261205075600 -0500" stop="20261205080300 -0500" air_time_start="20261205075600 -0500" air_time_end="20261205080300 -0500" start_utc="20261205125600 +0000" stop_utc="20261205130300 +0000" air_time_start_utc="20261205125600 +0000" air_time_end_utc="20261205130300 +0000" is_live="false" channel="CTOO_PAN.co">
     <title lang="es">Cuquín</title>

@@ -21,14 +21,6 @@
   <channel id="WARNER_MX.mx">
     <display-name>Warner Channel México</display-name>
   </channel>
-  <programme start="20261205043600 -0600" stop="20261205045800 -0600" air_time_start="20261205043600 -0600" air_time_end="20261205045800 -0600" start_utc="20261205103600 +0000" stop_utc="20261205105800 +0000" air_time_start_utc="20261205103600 +0000" air_time_end_utc="20261205105800 +0000" is_live="false" channel="WARNER_MX.mx">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Pájaros Grandes, Arañas y Mamá</sub-title>
-    <sub-title lang="en">LARGE BIRDS, SPIDERS AND MOM</sub-title>
-    <desc lang="es">Los maestros de Jake están cansados de tenerlo en clase así que lo mandan al instituto, pero días antes de que entre, Alan y Charlie le cuentan las cosas que les sucedió cuando ellos asistían. Al final lo asustan y él se las arregla para regresar a casa de Charlie en vez de ir a su primer día de clases.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/gMrXohA2CYiUQaQafpTwGgIG6mX.jpg" />
-  </programme>
   <programme start="20261205045800 -0600" stop="20261205054500 -0600" air_time_start="20261205045800 -0600" air_time_end="20261205054500 -0600" start_utc="20261205105800 +0000" stop_utc="20261205114500 +0000" air_time_start_utc="20261205105800 +0000" air_time_end_utc="20261205114500 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">ALL AMERICAN: SEASON 6</title>
     <sub-title lang="es">Pasándome de largo</sub-title>
@@ -39,24 +31,6 @@
     <episode-num system="xmltv_ns">5.6.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/aLYpEKEh9zdSg0ocdaQHLEk3mhg.jpg" />
   </programme>
-  <programme start="20261205050600 -0500" stop="20261205055100 -0500" air_time_start="20261205050600 -0500" air_time_end="20261205055100 -0500" start_utc="20261205100600 +0000" stop_utc="20261205105100 +0000" air_time_start_utc="20261205100600 +0000" air_time_end_utc="20261205105100 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">ALL AMERICAN: SEASON 6</title>
-    <sub-title lang="es">Pasándome de largo</sub-title>
-    <sub-title lang="en">PASSIN' ME BY</sub-title>
-    <desc lang="es">Spencer y Olivia quieren empezar el año juntos, Jordan trata un tema delicado con Layla y Asher se sincera con Jaymee.</desc>
-    <category lang="es">Deporte</category>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">5.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/aLYpEKEh9zdSg0ocdaQHLEk3mhg.jpg" />
-  </programme>
-  <programme start="20261205054500 -0500" stop="20261205060000 -0500" air_time_start="20261205054500 -0500" air_time_end="20261205060000 -0500" start_utc="20261205104500 +0000" stop_utc="20261205110000 +0000" air_time_start_utc="20261205104500 +0000" air_time_end_utc="20261205110000 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <episode-num system="xmltv_ns">.51.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
   <programme start="20261205054500 -0600" stop="20261205060000 -0600" air_time_start="20261205054500 -0600" air_time_end="20261205060000 -0600" start_utc="20261205114500 +0000" stop_utc="20261205120000 +0000" air_time_start_utc="20261205114500 +0000" air_time_end_utc="20261205120000 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
     <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
@@ -64,21 +38,6 @@
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.48.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261205055100 -0500" stop="20261205055300 -0500" air_time_start="20261205055100 -0500" air_time_end="20261205055300 -0500" start_utc="20261205105100 +0000" stop_utc="20261205105300 +0000" air_time_start_utc="20261205105100 +0000" air_time_end_utc="20261205105300 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.96.</episode-num>
-  </programme>
-  <programme start="20261205055300 -0500" stop="20261205055600 -0500" air_time_start="20261205055300 -0500" air_time_end="20261205055600 -0500" start_utc="20261205105300 +0000" stop_utc="20261205105600 +0000" air_time_start_utc="20261205105300 +0000" air_time_end_utc="20261205105600 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.98.</episode-num>
-  </programme>
-  <programme start="20261205055600 -0500" stop="20261205060000 -0500" air_time_start="20261205055600 -0500" air_time_end="20261205060000 -0500" start_utc="20261205105600 +0000" stop_utc="20261205110000 +0000" air_time_start_utc="20261205105600 +0000" air_time_end_utc="20261205110000 +0000" is_live="false" channel="WARNER_CO.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">14.100.</episode-num>
   </programme>
   <programme start="20261205060000 -0500" stop="20261205064500 -0500" air_time_start="20261205060000 -0500" air_time_end="20261205064500 -0500" start_utc="20261205110000 +0000" stop_utc="20261205114500 +0000" air_time_start_utc="20261205110000 +0000" air_time_end_utc="20261205114500 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">COBRA KAI: SEASON 4</title>
@@ -107,15 +66,6 @@
     <icon src="https://media.themoviedb.org/t/p/w500/pb06joaqZVmBl4INIoYdkiebtNf.jpg" />
   </programme>
   <programme start="20261205061200 -0500" stop="20261205064900 -0500" air_time_start="20261205061200 -0500" air_time_end="20261205064900 -0500" start_utc="20261205111200 +0000" stop_utc="20261205114900 +0000" air_time_start_utc="20261205111200 +0000" air_time_end_utc="20261205114900 +0000" is_live="false" channel="WARNER_AN.co">
-    <title lang="es">COBRA KAI: SEASON 4</title>
-    <sub-title lang="es">Campos minados</sub-title>
-    <sub-title lang="en">MINEFIELDS</sub-title>
-    <desc lang="es">Daniel invita a Anthony a unirse a Miyagi‑Do, pero descubre que no conoce a su hijo tanto como pensaba. Miguel se entera de la verdad sobre Johnny y Carmen.</desc>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/cFLXoAQhE31fwzvC8JmYXQvJ5GV.jpg" />
-  </programme>
-  <programme start="20261205061800 -0400" stop="20261205065400 -0400" air_time_start="20261205061800 -0400" air_time_end="20261205065400 -0400" start_utc="20261205101800 +0000" stop_utc="20261205105400 +0000" air_time_start_utc="20261205101800 +0000" air_time_end_utc="20261205105400 +0000" is_live="false" channel="WARNER_VE.ve">
     <title lang="es">COBRA KAI: SEASON 4</title>
     <sub-title lang="es">Campos minados</sub-title>
     <sub-title lang="en">MINEFIELDS</sub-title>
@@ -225,14 +175,6 @@
     <desc lang="es">Charlie está cansado de tener solo sexo y no una relación más o menos estable, así que Alan le propone salir a cenar con el, su nueva novia y Linda, una juez y su cita a ciegas. Al principio no acepta, pero después en la cita le sale todo mal y queda obsesionado con Linda. Le llama hasta el cansancio hasta que lo detienen y en el juzgado Linda le da otra oportunidad. Mientras tanto Jake no deja de hablar por teléfono con una chica.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/7YKQMc99JGmAv036Q44gmDiFTW3.jpg" />
-  </programme>
-  <programme start="20261205074200 -0300" stop="20261205080600 -0300" air_time_start="20261205074200 -0300" air_time_end="20261205080600 -0300" start_utc="20261205104200 +0000" stop_utc="20261205110600 +0000" air_time_start_utc="20261205104200 +0000" air_time_end_utc="20261205110600 +0000" is_live="false" channel="WARNER_AR.ar">
-    <title lang="es">TWO AND A HALF MEN</title>
-    <sub-title lang="es">Salón Comedor Mazmorra</sub-title>
-    <sub-title lang="en">MEDIA ROOM SLASH DUNGEON</sub-title>
-    <desc lang="es">Charlie empieza a salir con su madre, sin embargo resulta que era una trampa para que se acostara con la esposa de un cliente y así poder vender su casa. Mientras, Alan sale con Sara, alguien bipolar que además intenta Suicidio</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/uyw2yYaLXhJC0XvDirBmXmeoXEH.jpg" />
   </programme>
   <programme start="20261205074600 -0300" stop="20261205081000 -0300" air_time_start="20261205074600 -0300" air_time_end="20261205081000 -0300" start_utc="20261205104600 +0000" stop_utc="20261205111000 +0000" air_time_start_utc="20261205104600 +0000" air_time_end_utc="20261205111000 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">TWO AND A HALF MEN</title>
@@ -5233,6 +5175,15 @@
     <episode-num system="xmltv_ns">0.8.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/6fzQTqoAZzz4RuRRQkhwRFccpVI.jpg" />
   </programme>
+  <programme start="20261208060000 -0400" stop="20261208063800 -0400" air_time_start="20261208060000 -0400" air_time_end="20261208063800 -0400" start_utc="20261208100000 +0000" stop_utc="20261208103800 +0000" air_time_start_utc="20261208100000 +0000" air_time_end_utc="20261208103800 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">COBRA KAI: SEASON 5</title>
+    <sub-title lang="es">Topo</sub-title>
+    <sub-title lang="en">MOLÉ</sub-title>
+    <desc lang="es">Chozen y Daniel idean un arriesgado plan contra Terry. En México, Robby y Johnny buscan a Miguel, quien descubre la verdad sobre su padre.</desc>
+    <category lang="es">Drama</category>
+    <episode-num system="xmltv_ns">4.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/42mZ5yM4TZmmIxIER89VFFd2Iqp.jpg" />
+  </programme>
   <programme start="20261208060000 -0400" stop="20261208063400 -0400" air_time_start="20261208060000 -0400" air_time_end="20261208063400 -0400" start_utc="20261208100000 +0000" stop_utc="20261208103400 +0000" air_time_start_utc="20261208100000 +0000" air_time_end_utc="20261208103400 +0000" is_live="false" channel="WARNER_VE.ve">
     <title lang="es">COBRA KAI: SEASON 5</title>
     <sub-title lang="es">Muy lejos de casa</sub-title>
@@ -5250,6 +5201,15 @@
     <category lang="es">Drama</category>
     <episode-num system="xmltv_ns">4.1.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/42mZ5yM4TZmmIxIER89VFFd2Iqp.jpg" />
+  </programme>
+  <programme start="20261208060000 -0500" stop="20261208063000 -0500" air_time_start="20261208060000 -0500" air_time_end="20261208063000 -0500" start_utc="20261208110000 +0000" stop_utc="20261208113000 +0000" air_time_start_utc="20261208110000 +0000" air_time_end_utc="20261208113000 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">COBRA KAI: SEASON 5</title>
+    <sub-title lang="es">Muy lejos de casa</sub-title>
+    <sub-title lang="en">LONG, LONG WAY FROM HOME</sub-title>
+    <desc lang="es">El nuevo aliado y compañero de casa de Daniel pone a prueba la paciencia de Amanda. Miguel busca a su padre en México. Terry empieza a transformar Cobra Kai.</desc>
+    <category lang="es">Drama</category>
+    <episode-num system="xmltv_ns">4.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/cU8Tug99ZvLzjtYvON6PoISUVI3.jpg" />
   </programme>
   <programme start="20261208060000 -0600" stop="20261208063300 -0600" air_time_start="20261208060000 -0600" air_time_end="20261208063300 -0600" start_utc="20261208120000 +0000" stop_utc="20261208123300 +0000" air_time_start_utc="20261208120000 +0000" air_time_end_utc="20261208123300 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">COBRA KAI: SEASON 5</title>
@@ -5269,6 +5229,15 @@
     <category lang="pt">Drama</category>
     <episode-num system="xmltv_ns">0.9.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/nWQaSH4LSwdIUbXqveaBprohpHa.jpg" />
+  </programme>
+  <programme start="20261208063000 -0500" stop="20261208071000 -0500" air_time_start="20261208063000 -0500" air_time_end="20261208071000 -0500" start_utc="20261208113000 +0000" stop_utc="20261208121000 +0000" air_time_start_utc="20261208113000 +0000" air_time_end_utc="20261208121000 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">COBRA KAI: SEASON 5</title>
+    <sub-title lang="es">Topo</sub-title>
+    <sub-title lang="en">MOLÉ</sub-title>
+    <desc lang="es">Chozen y Daniel idean un arriesgado plan contra Terry. En México, Robby y Johnny buscan a Miguel, quien descubre la verdad sobre su padre.</desc>
+    <category lang="es">Drama</category>
+    <episode-num system="xmltv_ns">4.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/42mZ5yM4TZmmIxIER89VFFd2Iqp.jpg" />
   </programme>
   <programme start="20261208063300 -0300" stop="20261208071000 -0300" air_time_start="20261208063300 -0300" air_time_end="20261208071000 -0300" start_utc="20261208093300 +0000" stop_utc="20261208101000 +0000" air_time_start_utc="20261208093300 +0000" air_time_end_utc="20261208101000 +0000" is_live="false" channel="WARNER_AR.ar">
     <title lang="es">COBRA KAI: SEASON 5</title>
@@ -5305,6 +5274,14 @@
     <category lang="pt">Aventura</category>
     <icon src="https://media.themoviedb.org/t/p/w500/hpgda6P9GutvdkDX5MUJ92QG9aj.jpg" />
   </programme>
+  <programme start="20261208063800 -0400" stop="20261208065400 -0400" air_time_start="20261208063800 -0400" air_time_end="20261208065400 -0400" start_utc="20261208103800 +0000" stop_utc="20261208105400 +0000" air_time_start_utc="20261208103800 +0000" air_time_end_utc="20261208105400 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.48.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
   <programme start="20261208064400 -0500" stop="20261208070700 -0500" air_time_start="20261208064400 -0500" air_time_end="20261208070700 -0500" start_utc="20261208114400 +0000" stop_utc="20261208120700 +0000" air_time_start_utc="20261208114400 +0000" air_time_end_utc="20261208120700 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">SEARCH PARTY</title>
     <sub-title lang="es">Evidencia irrefutable</sub-title>
@@ -5313,6 +5290,22 @@
     <category lang="es">Drama</category>
     <episode-num system="xmltv_ns">2.8.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/gvc2ALzRpquYuUklaftMvBRAVOR.jpg" />
+  </programme>
+  <programme start="20261208065400 -0400" stop="20261208070300 -0400" air_time_start="20261208065400 -0400" air_time_end="20261208070300 -0400" start_utc="20261208105400 +0000" stop_utc="20261208110300 +0000" air_time_start_utc="20261208105400 +0000" air_time_end_utc="20261208110300 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.49.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261208070300 -0400" stop="20261208072900 -0400" air_time_start="20261208070300 -0400" air_time_end="20261208072900 -0400" start_utc="20261208110300 +0000" stop_utc="20261208112900 +0000" air_time_start_utc="20261208110300 +0000" air_time_end_utc="20261208112900 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Huevos con Bechamel Descartados</sub-title>
+    <sub-title lang="en">DAMN YOU, EGGS BENEDICT</sub-title>
+    <desc lang="es">Charlie busca ampliar sus horizontes y mejorar su vida sexual mediante la adopción de la cocina, pero su enfoque en las recetas de huevo tiene un resultado inesperado. Alan y Jake tratan de emular el estilo de vida de Charlie: Alan por salir con dos mujeres a la vez, y Jake por emborracharse, pero descubren la manera dura que forma de vida de Charlie no es para ellos. Jake termina vómitos violentamente, con Charlie a su lado. La primera cita de Alan se entera de que tiene otra mujer, a causa de su incapacidad para mentir convincentemente, y cuando se trata de la "honestidad es la mejor política" enfoque con la otra mujer, él termina siendo tasered.Referencia de título: Charlie, una vez que se da cuenta de que ha cometido un error en su receta de huevo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/ljsm7GOW70wscAolH5bspd6EBqC.jpg" />
   </programme>
   <programme start="20261208070700 -0500" stop="20261208073100 -0500" air_time_start="20261208070700 -0500" air_time_end="20261208073100 -0500" start_utc="20261208120700 +0000" stop_utc="20261208123100 +0000" air_time_start_utc="20261208120700 +0000" air_time_end_utc="20261208123100 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
@@ -5323,6 +5316,16 @@
     <icon src="https://media.themoviedb.org/t/p/w500/ljsm7GOW70wscAolH5bspd6EBqC.jpg" />
   </programme>
   <programme start="20261208071000 -0300" stop="20261208073900 -0300" air_time_start="20261208071000 -0300" air_time_end="20261208073900 -0300" start_utc="20261208101000 +0000" stop_utc="20261208103900 +0000" air_time_start_utc="20261208101000 +0000" air_time_end_utc="20261208103900 +0000" is_live="false" channel="WARNER_AR.ar">
+    <title lang="es">SEARCH PARTY - TEMPORADA 4</title>
+    <sub-title lang="es">Huida a ninguna parte</sub-title>
+    <sub-title lang="en">ESCAPE TO NOWHERE</sub-title>
+    <desc lang="es">Dory escapa, el pasado resurgimiento de Drew, Portia conoce al director de su película, y Elliott abraza su nuevo papel en la cadena.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <episode-num system="xmltv_ns">3.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/tjbqdnSbdgr6qGN5QnkXcbJqm7I.jpg" />
+  </programme>
+  <programme start="20261208071000 -0500" stop="20261208073800 -0500" air_time_start="20261208071000 -0500" air_time_end="20261208073800 -0500" start_utc="20261208121000 +0000" stop_utc="20261208123800 +0000" air_time_start_utc="20261208121000 +0000" air_time_end_utc="20261208123800 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">SEARCH PARTY - TEMPORADA 4</title>
     <sub-title lang="es">Huida a ninguna parte</sub-title>
     <sub-title lang="en">ESCAPE TO NOWHERE</sub-title>
@@ -5348,6 +5351,13 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/AaGE6RCNpxwkxyOAnLFz8ZhzBtO.jpg" />
   </programme>
+  <programme start="20261208072900 -0400" stop="20261208075400 -0400" air_time_start="20261208072900 -0400" air_time_end="20261208075400 -0400" start_utc="20261208112900 +0000" stop_utc="20261208115400 +0000" air_time_start_utc="20261208112900 +0000" air_time_end_utc="20261208115400 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">FLAVING' AND THE MAVIN' , THE</sub-title>
+    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
+  </programme>
   <programme start="20261208073100 -0500" stop="20261208075600 -0500" air_time_start="20261208073100 -0500" air_time_end="20261208075600 -0500" start_utc="20261208123100 +0000" stop_utc="20261208125600 +0000" air_time_start_utc="20261208123100 +0000" air_time_end_utc="20261208125600 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">FLAVING' AND THE MAVIN' , THE</sub-title>
@@ -5371,12 +5381,28 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/39ds6dc9DUWftKdaAv1NMC8kLU3.jpg" />
   </programme>
+  <programme start="20261208073800 -0500" stop="20261208080200 -0500" air_time_start="20261208073800 -0500" air_time_end="20261208080200 -0500" start_utc="20261208123800 +0000" stop_utc="20261208130200 +0000" air_time_start_utc="20261208123800 +0000" air_time_end_utc="20261208130200 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Pero Cállate, Herb</sub-title>
+    <sub-title lang="en">PIE HOLE, HERB</sub-title>
+    <desc lang="es">Alan presta a Charlie $ 38, que Charlie no tiene interés en pagar. Alan busca venganza para recuperar el dinero, y pone bombas de gas desde el Mercedes de Charlie a la suya, pero todavía afirma que Charlie le debe $ 24.78 ya que no había suficiente gasolina en el tanque para amortizar el total $ 38. Charlie acusa a Alan de ser barato, termina con rabia lanzándolo fuera de la casa, por lo que Alan y Jake van temporalmente con Herb amable y Judith enojada. Pero después de los bonos Herb va con Charlie y Alan cruza una línea con Judith, ella toma medidas para restablecer la situación, obligando a Alan a pedir disculpas a Charlie y obligando a Charlie a llevarlo de regreso. Sin embargo, después de que ella y Herb lo dejan, Charlie, negándose a que Alan se quede nuevo, lo encierra fuera de la casa. Mientras tanto, Evelyn ofrece a Jake su primer trabajo.Referencia de título: Judith, a Herb, cuando le pide a Alan donde va a quedar después de que Charlie lo echa.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/39ds6dc9DUWftKdaAv1NMC8kLU3.jpg" />
+  </programme>
   <programme start="20261208073900 -0300" stop="20261208080100 -0300" air_time_start="20261208073900 -0300" air_time_end="20261208080100 -0300" start_utc="20261208103900 +0000" stop_utc="20261208110100 +0000" air_time_start_utc="20261208103900 +0000" air_time_end_utc="20261208110100 +0000" is_live="false" channel="WARNER_AR.ar">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">FLAVING' AND THE MAVIN' , THE</sub-title>
     <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
+  </programme>
+  <programme start="20261208075400 -0400" stop="20261208082000 -0400" air_time_start="20261208075400 -0400" air_time_end="20261208082000 -0400" start_utc="20261208115400 +0000" stop_utc="20261208122000 +0000" air_time_start_utc="20261208115400 +0000" air_time_end_utc="20261208122000 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Suspensorio en el Infierno</sub-title>
+    <sub-title lang="en">A JOCK STRAP IN HELL</sub-title>
+    <desc lang="es">Los chicos chocan con la exmaestra de Jake, Delores Pasternak (ahora interpretado por Alicia Witt, antes desempeñado por Missi Pyle) que les dice que la manera de Charlie la dejó causado que ella tenga un ataque de nervios, perder su trabajo como maestro y convertirse en una bailarina de estriptis. La culpa del pánico, Charlie intenta ayudarla con una habitación en su casa y un trabajo de tutoría a su exestudiante de Jake, pero más tarde se entera de que ella también se ha convertido estrictamente religioso. La solución de Charlie es la misma que la primera vez.Referencia de título: Jake, preguntando si se requiere tal atuendo si mueres y no entrar en el Cielo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/pbugkbNkbIlfNeSJV9gmjRdErNm.jpg" />
   </programme>
   <programme start="20261208075600 -0500" stop="20261208082200 -0500" air_time_start="20261208075600 -0500" air_time_end="20261208082200 -0500" start_utc="20261208125600 +0000" stop_utc="20261208132200 +0000" air_time_start_utc="20261208125600 +0000" air_time_end_utc="20261208132200 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
@@ -5410,6 +5436,22 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/pbugkbNkbIlfNeSJV9gmjRdErNm.jpg" />
   </programme>
+  <programme start="20261208080200 -0500" stop="20261208082500 -0500" air_time_start="20261208080200 -0500" air_time_end="20261208082500 -0500" start_utc="20261208130200 +0000" stop_utc="20261208132500 +0000" air_time_start_utc="20261208130200 +0000" air_time_end_utc="20261208132500 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Huevos con Bechamel Descartados</sub-title>
+    <sub-title lang="en">DAMN YOU, EGGS BENEDICT</sub-title>
+    <desc lang="es">Charlie busca ampliar sus horizontes y mejorar su vida sexual mediante la adopción de la cocina, pero su enfoque en las recetas de huevo tiene un resultado inesperado. Alan y Jake tratan de emular el estilo de vida de Charlie: Alan por salir con dos mujeres a la vez, y Jake por emborracharse, pero descubren la manera dura que forma de vida de Charlie no es para ellos. Jake termina vómitos violentamente, con Charlie a su lado. La primera cita de Alan se entera de que tiene otra mujer, a causa de su incapacidad para mentir convincentemente, y cuando se trata de la "honestidad es la mejor política" enfoque con la otra mujer, él termina siendo tasered.Referencia de título: Charlie, una vez que se da cuenta de que ha cometido un error en su receta de huevo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/ljsm7GOW70wscAolH5bspd6EBqC.jpg" />
+  </programme>
+  <programme start="20261208082000 -0400" stop="20261208084600 -0400" air_time_start="20261208082000 -0400" air_time_end="20261208084600 -0400" start_utc="20261208122000 +0000" stop_utc="20261208124600 +0000" air_time_start_utc="20261208122000 +0000" air_time_end_utc="20261208124600 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Siempre es la Semana Nazi</sub-title>
+    <sub-title lang="en">IT'S ALWAYS NAZI WEEK</sub-title>
+    <desc lang="es">Herb le dice a Charlie y Alan que él y Judith ha estado teniendo problemas maritales. Charlie ofrece asesoramiento a Herb sobre la forma de ponerse de pie por sí mismo, lo que resulta con Judith patear a Herb fuera de la casa. Alan, alborozada por la situación, va a la casa de Judith fingiendo que él tiene que recoger algunos libros de la escuela de Jake olvidados, y se enfrenta a su llanto. Él la abraza y la tranquiliza, dando lugar a los dos de ellos de tener relaciones sexuales. Mientras tanto, Jake ha sido enviada a Charlie durante tres meses, y los bonos de la hierba con Charlie.Referencia de título: Alan, quejándose de un programa de televisión que vigila de Charlie.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/bCHTjLn7cKGcXwYzCKEGrCnRvvE.jpg" />
+  </programme>
   <programme start="20261208082000 -0600" stop="20261208084200 -0600" air_time_start="20261208082000 -0600" air_time_end="20261208084200 -0600" start_utc="20261208142000 +0000" stop_utc="20261208144200 +0000" air_time_start_utc="20261208142000 +0000" air_time_end_utc="20261208144200 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">FLAVING' AND THE MAVIN' , THE</sub-title>
@@ -5440,6 +5482,13 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/bCHTjLn7cKGcXwYzCKEGrCnRvvE.jpg" />
   </programme>
+  <programme start="20261208082500 -0500" stop="20261208084800 -0500" air_time_start="20261208082500 -0500" air_time_end="20261208084800 -0500" start_utc="20261208132500 +0000" stop_utc="20261208134800 +0000" air_time_start_utc="20261208132500 +0000" air_time_end_utc="20261208134800 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">FLAVING' AND THE MAVIN' , THE</sub-title>
+    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
+  </programme>
   <programme start="20261208084200 -0600" stop="20261208090500 -0600" air_time_start="20261208084200 -0600" air_time_end="20261208090500 -0600" start_utc="20261208144200 +0000" stop_utc="20261208150500 +0000" air_time_start_utc="20261208144200 +0000" air_time_end_utc="20261208150500 +0000" is_live="false" channel="WARNER_MX.mx">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Suspensorio en el Infierno</sub-title>
@@ -5456,6 +5505,14 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/pbugkbNkbIlfNeSJV9gmjRdErNm.jpg" />
   </programme>
+  <programme start="20261208084600 -0400" stop="20261208091400 -0400" air_time_start="20261208084600 -0400" air_time_end="20261208091400 -0400" start_utc="20261208124600 +0000" stop_utc="20261208131400 +0000" air_time_start_utc="20261208124600 +0000" air_time_end_utc="20261208131400 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">COBRA KAI: SEASON 1</title>
+    <sub-title lang="es">ESQUELETO</sub-title>
+    <desc lang="es">Con la idea de vigilar a Sam, Daniel se ofrece como chaperón para el baile de Halloween. Johnny intenta conseguir más alumnos para su flamante proyecto.</desc>
+    <category lang="es">Drama</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/jId5woFWEPksXHImivp1Rh1apWZ.jpg" />
+  </programme>
   <programme start="20261208084800 -0500" stop="20261208091700 -0500" air_time_start="20261208084800 -0500" air_time_end="20261208091700 -0500" start_utc="20261208134800 +0000" stop_utc="20261208141700 +0000" air_time_start_utc="20261208134800 +0000" air_time_end_utc="20261208141700 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">COBRA KAI: SEASON 1</title>
     <sub-title lang="es">ESQUELETO</sub-title>
@@ -5463,6 +5520,14 @@
     <category lang="es">Drama</category>
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/jId5woFWEPksXHImivp1Rh1apWZ.jpg" />
+  </programme>
+  <programme start="20261208084800 -0500" stop="20261208091100 -0500" air_time_start="20261208084800 -0500" air_time_end="20261208091100 -0500" start_utc="20261208134800 +0000" stop_utc="20261208141100 +0000" air_time_start_utc="20261208134800 +0000" air_time_end_utc="20261208141100 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Suspensorio en el Infierno</sub-title>
+    <sub-title lang="en">A JOCK STRAP IN HELL</sub-title>
+    <desc lang="es">Los chicos chocan con la exmaestra de Jake, Delores Pasternak (ahora interpretado por Alicia Witt, antes desempeñado por Missi Pyle) que les dice que la manera de Charlie la dejó causado que ella tenga un ataque de nervios, perder su trabajo como maestro y convertirse en una bailarina de estriptis. La culpa del pánico, Charlie intenta ayudarla con una habitación en su casa y un trabajo de tutoría a su exestudiante de Jake, pero más tarde se entera de que ella también se ha convertido estrictamente religioso. La solución de Charlie es la misma que la primera vez.Referencia de título: Jake, preguntando si se requiere tal atuendo si mueres y no entrar en el Cielo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/pbugkbNkbIlfNeSJV9gmjRdErNm.jpg" />
   </programme>
   <programme start="20261208084900 -0300" stop="20261208091700 -0300" air_time_start="20261208084900 -0300" air_time_end="20261208091700 -0300" start_utc="20261208114900 +0000" stop_utc="20261208121700 +0000" air_time_start_utc="20261208114900 +0000" air_time_end_utc="20261208121700 +0000" is_live="false" channel="WARNER_AR.ar">
     <title lang="es">COBRA KAI: SEASON 1</title>
@@ -5495,6 +5560,23 @@
     <desc lang="es">Herb le dice a Charlie y Alan que él y Judith ha estado teniendo problemas maritales. Charlie ofrece asesoramiento a Herb sobre la forma de ponerse de pie por sí mismo, lo que resulta con Judith patear a Herb fuera de la casa. Alan, alborozada por la situación, va a la casa de Judith fingiendo que él tiene que recoger algunos libros de la escuela de Jake olvidados, y se enfrenta a su llanto. Él la abraza y la tranquiliza, dando lugar a los dos de ellos de tener relaciones sexuales. Mientras tanto, Jake ha sido enviada a Charlie durante tres meses, y los bonos de la hierba con Charlie.Referencia de título: Alan, quejándose de un programa de televisión que vigila de Charlie.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/bCHTjLn7cKGcXwYzCKEGrCnRvvE.jpg" />
+  </programme>
+  <programme start="20261208091100 -0500" stop="20261208093400 -0500" air_time_start="20261208091100 -0500" air_time_end="20261208093400 -0500" start_utc="20261208141100 +0000" stop_utc="20261208143400 +0000" air_time_start_utc="20261208141100 +0000" air_time_end_utc="20261208143400 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Siempre es la Semana Nazi</sub-title>
+    <sub-title lang="en">IT'S ALWAYS NAZI WEEK</sub-title>
+    <desc lang="es">Herb le dice a Charlie y Alan que él y Judith ha estado teniendo problemas maritales. Charlie ofrece asesoramiento a Herb sobre la forma de ponerse de pie por sí mismo, lo que resulta con Judith patear a Herb fuera de la casa. Alan, alborozada por la situación, va a la casa de Judith fingiendo que él tiene que recoger algunos libros de la escuela de Jake olvidados, y se enfrenta a su llanto. Él la abraza y la tranquiliza, dando lugar a los dos de ellos de tener relaciones sexuales. Mientras tanto, Jake ha sido enviada a Charlie durante tres meses, y los bonos de la hierba con Charlie.Referencia de título: Alan, quejándose de un programa de televisión que vigila de Charlie.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/bCHTjLn7cKGcXwYzCKEGrCnRvvE.jpg" />
+  </programme>
+  <programme start="20261208091400 -0400" stop="20261208111700 -0400" air_time_start="20261208091400 -0400" air_time_end="20261208111700 -0400" start_utc="20261208131400 +0000" stop_utc="20261208151700 +0000" air_time_start_utc="20261208131400 +0000" air_time_end_utc="20261208151700 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">Rápido y Furioso: Reto Tokio</title>
+    <sub-title lang="es">The Fast and the Furious: Tokyo Drift</sub-title>
+    <desc lang="es">Un nuevo estilo de carreras domina el submundo de Tokio mientras un joven que fue hallado culpable de participar en carreras callejeras intenta seguir con su vida en Japón. Pero al poco tiempo comienza a intentar hacerse un nombre en el circuito de carreras ilegales. La tercera entrega de esta exitosa serie de películas desborda de escenas de riesgo impresionantes y secuencias de carreras llenas de adrenalina.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/dMARcKLrv0T7kVJ4iQR3vqTTdtT.jpg" />
   </programme>
   <programme start="20261208091700 -0300" stop="20261208111300 -0300" air_time_start="20261208091700 -0300" air_time_end="20261208111300 -0300" start_utc="20261208121700 +0000" stop_utc="20261208141300 +0000" air_time_start_utc="20261208121700 +0000" air_time_end_utc="20261208141300 +0000" is_live="false" channel="WARNER_AR.ar">
     <title lang="es">Rápido y Furioso: Reto Tokio</title>
@@ -5538,6 +5620,14 @@
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/jId5woFWEPksXHImivp1Rh1apWZ.jpg" />
   </programme>
+  <programme start="20261208093400 -0500" stop="20261208100000 -0500" air_time_start="20261208093400 -0500" air_time_end="20261208100000 -0500" start_utc="20261208143400 +0000" stop_utc="20261208150000 +0000" air_time_start_utc="20261208143400 +0000" air_time_end_utc="20261208150000 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">COBRA KAI: SEASON 1</title>
+    <sub-title lang="es">ESQUELETO</sub-title>
+    <desc lang="es">Con la idea de vigilar a Sam, Daniel se ofrece como chaperón para el baile de Halloween. Johnny intenta conseguir más alumnos para su flamante proyecto.</desc>
+    <category lang="es">Drama</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/jId5woFWEPksXHImivp1Rh1apWZ.jpg" />
+  </programme>
   <programme start="20261208094900 -0300" stop="20261208101200 -0300" air_time_start="20261208094900 -0300" air_time_end="20261208101200 -0300" start_utc="20261208124900 +0000" stop_utc="20261208131200 +0000" air_time_start_utc="20261208124900 +0000" air_time_end_utc="20261208131200 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">TWO AND A HALF MEN</title>
     <sub-title lang="pt">Malditos Ovos</sub-title>
@@ -5556,6 +5646,15 @@
     <icon src="https://media.themoviedb.org/t/p/w500/dMARcKLrv0T7kVJ4iQR3vqTTdtT.jpg" />
   </programme>
   <programme start="20261208095700 -0400" stop="20261208114700 -0400" air_time_start="20261208095700 -0400" air_time_end="20261208114700 -0400" start_utc="20261208135700 +0000" stop_utc="20261208154700 +0000" air_time_start_utc="20261208135700 +0000" air_time_end_utc="20261208154700 +0000" is_live="false" channel="WARNER_VE.ve">
+    <title lang="es">Rápido y Furioso: Reto Tokio</title>
+    <sub-title lang="es">The Fast and the Furious: Tokyo Drift</sub-title>
+    <desc lang="es">Un nuevo estilo de carreras domina el submundo de Tokio mientras un joven que fue hallado culpable de participar en carreras callejeras intenta seguir con su vida en Japón. Pero al poco tiempo comienza a intentar hacerse un nombre en el circuito de carreras ilegales. La tercera entrega de esta exitosa serie de películas desborda de escenas de riesgo impresionantes y secuencias de carreras llenas de adrenalina.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/dMARcKLrv0T7kVJ4iQR3vqTTdtT.jpg" />
+  </programme>
+  <programme start="20261208100000 -0500" stop="20261208114900 -0500" air_time_start="20261208100000 -0500" air_time_end="20261208114900 -0500" start_utc="20261208150000 +0000" stop_utc="20261208164900 +0000" air_time_start_utc="20261208150000 +0000" air_time_end_utc="20261208164900 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">Rápido y Furioso: Reto Tokio</title>
     <sub-title lang="es">The Fast and the Furious: Tokyo Drift</sub-title>
     <desc lang="es">Un nuevo estilo de carreras domina el submundo de Tokio mientras un joven que fue hallado culpable de participar en carreras callejeras intenta seguir con su vida en Japón. Pero al poco tiempo comienza a intentar hacerse un nombre en el circuito de carreras ilegales. La tercera entrega de esta exitosa serie de películas desborda de escenas de riesgo impresionantes y secuencias de carreras llenas de adrenalina.</desc>
@@ -5590,6 +5689,15 @@
     <icon src="https://media.themoviedb.org/t/p/w500/dlVwpxv7I7GDsgkteiSalCCVcdS.jpg" />
   </programme>
   <programme start="20261208111300 -0300" stop="20261208135100 -0300" air_time_start="20261208111300 -0300" air_time_end="20261208135100 -0300" start_utc="20261208141300 +0000" stop_utc="20261208165100 +0000" air_time_start_utc="20261208141300 +0000" air_time_end_utc="20261208165100 +0000" is_live="false" channel="WARNER_AR.ar">
+    <title lang="es">Rápidos y Furiosos 7</title>
+    <sub-title lang="es">Furious 7</sub-title>
+    <desc lang="es">Dominic Toretto, Brian O¿Conner y su equipo vuelven a Estados Unidos a vivir una vida normal, pero Deckard Shaw, hermano de Owen, está en busca de Dominic para vengar a su hermano, situación que pone a todo el group en peligro.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/ehzI1mVcnHqB58NqPyQwpMqcVoz.jpg" />
+  </programme>
+  <programme start="20261208111700 -0400" stop="20261208135500 -0400" air_time_start="20261208111700 -0400" air_time_end="20261208135500 -0400" start_utc="20261208151700 +0000" stop_utc="20261208175500 +0000" air_time_start_utc="20261208151700 +0000" air_time_end_utc="20261208175500 +0000" is_live="false" channel="WARNER_CL.cl">
     <title lang="es">Rápidos y Furiosos 7</title>
     <sub-title lang="es">Furious 7</sub-title>
     <desc lang="es">Dominic Toretto, Brian O¿Conner y su equipo vuelven a Estados Unidos a vivir una vida normal, pero Deckard Shaw, hermano de Owen, está en busca de Dominic para vengar a su hermano, situación que pone a todo el group en peligro.</desc>
@@ -5640,6 +5748,15 @@
     <desc lang="pt">Depois de entender que não será fácil descarregar sua memória num robô, Sheldon tentará encontrar novos métodos para prolongar sua existência.</desc>
     <category lang="pt">Comédia</category>
   </programme>
+  <programme start="20261208114900 -0500" stop="20261208141500 -0500" air_time_start="20261208114900 -0500" air_time_end="20261208141500 -0500" start_utc="20261208164900 +0000" stop_utc="20261208191500 +0000" air_time_start_utc="20261208164900 +0000" air_time_end_utc="20261208191500 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">Rápidos y Furiosos 7</title>
+    <sub-title lang="es">Furious 7</sub-title>
+    <desc lang="es">Dominic Toretto, Brian O¿Conner y su equipo vuelven a Estados Unidos a vivir una vida normal, pero Deckard Shaw, hermano de Owen, está en busca de Dominic para vengar a su hermano, situación que pone a todo el group en peligro.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/ehzI1mVcnHqB58NqPyQwpMqcVoz.jpg" />
+  </programme>
   <programme start="20261208121100 -0300" stop="20261208123400 -0300" air_time_start="20261208121100 -0300" air_time_end="20261208123400 -0300" start_utc="20261208151100 +0000" stop_utc="20261208153400 +0000" air_time_start_utc="20261208151100 +0000" air_time_end_utc="20261208153400 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">THE BIG BANG THEORY</title>
     <sub-title lang="pt">ZAZZY SUBSTITUTION, THE</sub-title>
@@ -5688,6 +5805,15 @@
     <category lang="es">Suspenso</category>
     <icon src="https://media.themoviedb.org/t/p/w500/3IJ8kG8i84PncXkSovu0PaZQfjM.jpg" />
   </programme>
+  <programme start="20261208135500 -0400" stop="20261208163100 -0400" air_time_start="20261208135500 -0400" air_time_end="20261208163100 -0400" start_utc="20261208175500 +0000" stop_utc="20261208203100 +0000" air_time_start_utc="20261208175500 +0000" air_time_end_utc="20261208203100 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">Rápidos y Furiosos 8</title>
+    <sub-title lang="es">The Fate of the Furious</sub-title>
+    <desc lang="es">Con Dom y Letty de luna de miel, Brian y Mia fuera del juego y el resto de la pandilla exonerada de todo cargo, el equipo está instalado en una vida aparentemente normal. Pero cuando una misteriosa mujer (Theron) seduce a Dom (Diesel) para regresar nuevamente al mundo del crimen, se ve incapaz de rechazar la oportunidad, traicionando así a todo el mundo cercano a él.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/3IJ8kG8i84PncXkSovu0PaZQfjM.jpg" />
+  </programme>
   <programme start="20261208140700 -0300" stop="20261208143200 -0300" air_time_start="20261208140700 -0300" air_time_end="20261208143200 -0300" start_utc="20261208170700 +0000" stop_utc="20261208173200 +0000" air_time_start_utc="20261208170700 +0000" air_time_end_utc="20261208173200 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">2 BROKE GIRLS</title>
     <sub-title lang="pt">E as Duas Inaugurações</sub-title>
@@ -5707,6 +5833,15 @@
     <icon src="https://media.themoviedb.org/t/p/w500/3IJ8kG8i84PncXkSovu0PaZQfjM.jpg" />
   </programme>
   <programme start="20261208141100 -0400" stop="20261208163600 -0400" air_time_start="20261208141100 -0400" air_time_end="20261208163600 -0400" start_utc="20261208181100 +0000" stop_utc="20261208203600 +0000" air_time_start_utc="20261208181100 +0000" air_time_end_utc="20261208203600 +0000" is_live="false" channel="WARNER_VE.ve">
+    <title lang="es">Rápidos y Furiosos 8</title>
+    <sub-title lang="es">The Fate of the Furious</sub-title>
+    <desc lang="es">Con Dom y Letty de luna de miel, Brian y Mia fuera del juego y el resto de la pandilla exonerada de todo cargo, el equipo está instalado en una vida aparentemente normal. Pero cuando una misteriosa mujer (Theron) seduce a Dom (Diesel) para regresar nuevamente al mundo del crimen, se ve incapaz de rechazar la oportunidad, traicionando así a todo el mundo cercano a él.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/3IJ8kG8i84PncXkSovu0PaZQfjM.jpg" />
+  </programme>
+  <programme start="20261208141500 -0500" stop="20261208164200 -0500" air_time_start="20261208141500 -0500" air_time_end="20261208164200 -0500" start_utc="20261208191500 +0000" stop_utc="20261208214200 +0000" air_time_start_utc="20261208191500 +0000" air_time_end_utc="20261208214200 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">Rápidos y Furiosos 8</title>
     <sub-title lang="es">The Fate of the Furious</sub-title>
     <desc lang="es">Con Dom y Letty de luna de miel, Brian y Mia fuera del juego y el resto de la pandilla exonerada de todo cargo, el equipo está instalado en una vida aparentemente normal. Pero cuando una misteriosa mujer (Theron) seduce a Dom (Diesel) para regresar nuevamente al mundo del crimen, se ve incapaz de rechazar la oportunidad, traicionando así a todo el mundo cercano a él.</desc>
@@ -5766,6 +5901,14 @@
     <category lang="es">Aventuras</category>
     <icon src="https://media.themoviedb.org/t/p/w500/hpgda6P9GutvdkDX5MUJ92QG9aj.jpg" />
   </programme>
+  <programme start="20261208163100 -0400" stop="20261208191400 -0400" air_time_start="20261208163100 -0400" air_time_end="20261208191400 -0400" start_utc="20261208203100 +0000" stop_utc="20261208231400 +0000" air_time_start_utc="20261208203100 +0000" air_time_end_utc="20261208231400 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">Rápidos y Furiosos: Hobbs &amp; Shaw</title>
+    <sub-title lang="es">Fast &amp; Furious: Hobbs &amp; Shaw</sub-title>
+    <desc lang="es">Un grupo de adolescentes se infiltra en una liga de automovilismo de élite controlada por una malvada organización que persigue dominar el mundo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/hpgda6P9GutvdkDX5MUJ92QG9aj.jpg" />
+  </programme>
   <programme start="20261208163600 -0400" stop="20261208191200 -0400" air_time_start="20261208163600 -0400" air_time_end="20261208191200 -0400" start_utc="20261208203600 +0000" stop_utc="20261208231200 +0000" air_time_start_utc="20261208203600 +0000" air_time_end_utc="20261208231200 +0000" is_live="false" channel="WARNER_VE.ve">
     <title lang="es">Rápidos y Furiosos: Hobbs &amp; Shaw</title>
     <sub-title lang="es">Fast &amp; Furious: Hobbs &amp; Shaw</sub-title>
@@ -5775,6 +5918,14 @@
     <icon src="https://media.themoviedb.org/t/p/w500/hpgda6P9GutvdkDX5MUJ92QG9aj.jpg" />
   </programme>
   <programme start="20261208163700 -0600" stop="20261208191500 -0600" air_time_start="20261208163700 -0600" air_time_end="20261208191500 -0600" start_utc="20261208223700 +0000" stop_utc="20261209011500 +0000" air_time_start_utc="20261208223700 +0000" air_time_end_utc="20261209011500 +0000" is_live="false" channel="WARNER_MX.mx">
+    <title lang="es">Rápidos y Furiosos: Hobbs &amp; Shaw</title>
+    <sub-title lang="es">Fast &amp; Furious: Hobbs &amp; Shaw</sub-title>
+    <desc lang="es">Un grupo de adolescentes se infiltra en una liga de automovilismo de élite controlada por una malvada organización que persigue dominar el mundo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/hpgda6P9GutvdkDX5MUJ92QG9aj.jpg" />
+  </programme>
+  <programme start="20261208164200 -0500" stop="20261208191800 -0500" air_time_start="20261208164200 -0500" air_time_end="20261208191800 -0500" start_utc="20261208214200 +0000" stop_utc="20261209001800 +0000" air_time_start_utc="20261208214200 +0000" air_time_end_utc="20261209001800 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">Rápidos y Furiosos: Hobbs &amp; Shaw</title>
     <sub-title lang="es">Fast &amp; Furious: Hobbs &amp; Shaw</sub-title>
     <desc lang="es">Un grupo de adolescentes se infiltra en una liga de automovilismo de élite controlada por una malvada organización que persigue dominar el mundo.</desc>
@@ -5816,7 +5967,25 @@
     <category lang="es">Suspenso</category>
     <icon src="https://media.themoviedb.org/t/p/w500/xXHZeb1yhJvnSHPzZDqee0zfMb6.jpg" />
   </programme>
+  <programme start="20261208191400 -0400" stop="20261208220000 -0400" air_time_start="20261208191400 -0400" air_time_end="20261208220000 -0400" start_utc="20261208231400 +0000" stop_utc="20261209020000 +0000" air_time_start_utc="20261208231400 +0000" air_time_end_utc="20261209020000 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">Rápidos y Furiosos 9</title>
+    <sub-title lang="es">F9: The Fast Saga</sub-title>
+    <desc lang="es">Domic Toretto lleva una vida tranquila, lejos de todo, con Letty y su hijo, el pequeño Brian. el peligro está siempre al acecho. Esta vez, esta amenaza obligará a Domic Toretto a enfrentarse a los pecados de su pasado para salvar a los que más quiere. Su equipo se reúne de nuevo para detener un plan que conmocionó al mundo, liderado por el mejor piloto y el mayor asesino que han encontrado: Jakob, el hermano abandonado de Domic.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/xXHZeb1yhJvnSHPzZDqee0zfMb6.jpg" />
+  </programme>
   <programme start="20261208191500 -0600" stop="20261208220000 -0600" air_time_start="20261208191500 -0600" air_time_end="20261208220000 -0600" start_utc="20261209011500 +0000" stop_utc="20261209040000 +0000" air_time_start_utc="20261209011500 +0000" air_time_end_utc="20261209040000 +0000" is_live="false" channel="WARNER_MX.mx">
+    <title lang="es">Rápidos y Furiosos 9</title>
+    <sub-title lang="es">F9: The Fast Saga</sub-title>
+    <desc lang="es">Domic Toretto lleva una vida tranquila, lejos de todo, con Letty y su hijo, el pequeño Brian. el peligro está siempre al acecho. Esta vez, esta amenaza obligará a Domic Toretto a enfrentarse a los pecados de su pasado para salvar a los que más quiere. Su equipo se reúne de nuevo para detener un plan que conmocionó al mundo, liderado por el mejor piloto y el mayor asesino que han encontrado: Jakob, el hermano abandonado de Domic.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/xXHZeb1yhJvnSHPzZDqee0zfMb6.jpg" />
+  </programme>
+  <programme start="20261208191800 -0500" stop="20261208220000 -0500" air_time_start="20261208191800 -0500" air_time_end="20261208220000 -0500" start_utc="20261209001800 +0000" stop_utc="20261209030000 +0000" air_time_start_utc="20261209001800 +0000" air_time_end_utc="20261209030000 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">Rápidos y Furiosos 9</title>
     <sub-title lang="es">F9: The Fast Saga</sub-title>
     <desc lang="es">Domic Toretto lleva una vida tranquila, lejos de todo, con Letty y su hijo, el pequeño Brian. el peligro está siempre al acecho. Esta vez, esta amenaza obligará a Domic Toretto a enfrentarse a los pecados de su pasado para salvar a los que más quiere. Su equipo se reúne de nuevo para detener un plan que conmocionó al mundo, liderado por el mejor piloto y el mayor asesino que han encontrado: Jakob, el hermano abandonado de Domic.</desc>
@@ -5864,6 +6033,15 @@
     <category lang="es">Terror</category>
     <icon src="https://media.themoviedb.org/t/p/w500/5mzr6JZbrqnqD8rCEvPhuCE5Fw2.jpg" />
   </programme>
+  <programme start="20261208220000 -0400" stop="20261209001600 -0400" air_time_start="20261208220000 -0400" air_time_end="20261209001600 -0400" start_utc="20261209020000 +0000" stop_utc="20261209041600 +0000" air_time_start_utc="20261209020000 +0000" air_time_end_utc="20261209041600 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">Megalodón 2: El Gran Abismo</title>
+    <sub-title lang="es">Meg 2: The Trench</sub-title>
+    <desc lang="es">Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un malévolo operativo minero amenaza su misión y los obliga a librar una batalla de alto riesgo por la supervivencia. Enfrentados a colosales Megalodones y a implacables saqueadores medioambientales, nuestros héroes deben correr más rápido, ser más astutos y nadar a mayor velocidad que sus despiadados depredadores en una trepidante carrera contra el tiempo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/5mzr6JZbrqnqD8rCEvPhuCE5Fw2.jpg" />
+  </programme>
   <programme start="20261208220000 -0400" stop="20261209001200 -0400" air_time_start="20261208220000 -0400" air_time_end="20261209001200 -0400" start_utc="20261209020000 +0000" stop_utc="20261209041200 +0000" air_time_start_utc="20261209020000 +0000" air_time_end_utc="20261209041200 +0000" is_live="false" channel="WARNER_VE.ve">
     <title lang="es">Megalodón 2: El Gran Abismo</title>
     <sub-title lang="es">Meg 2: The Trench</sub-title>
@@ -5874,6 +6052,15 @@
     <icon src="https://media.themoviedb.org/t/p/w500/5mzr6JZbrqnqD8rCEvPhuCE5Fw2.jpg" />
   </programme>
   <programme start="20261208220000 -0500" stop="20261209001600 -0500" air_time_start="20261208220000 -0500" air_time_end="20261209001600 -0500" start_utc="20261209030000 +0000" stop_utc="20261209051600 +0000" air_time_start_utc="20261209030000 +0000" air_time_end_utc="20261209051600 +0000" is_live="false" channel="WARNER_CO.co">
+    <title lang="es">Megalodón 2: El Gran Abismo</title>
+    <sub-title lang="es">Meg 2: The Trench</sub-title>
+    <desc lang="es">Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un malévolo operativo minero amenaza su misión y los obliga a librar una batalla de alto riesgo por la supervivencia. Enfrentados a colosales Megalodones y a implacables saqueadores medioambientales, nuestros héroes deben correr más rápido, ser más astutos y nadar a mayor velocidad que sus despiadados depredadores en una trepidante carrera contra el tiempo.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/5mzr6JZbrqnqD8rCEvPhuCE5Fw2.jpg" />
+  </programme>
+  <programme start="20261208220000 -0500" stop="20261209000500 -0500" air_time_start="20261208220000 -0500" air_time_end="20261209000500 -0500" start_utc="20261209030000 +0000" stop_utc="20261209050500 +0000" air_time_start_utc="20261209030000 +0000" air_time_end_utc="20261209050500 +0000" is_live="false" channel="WARNER_AN.co">
     <title lang="es">Megalodón 2: El Gran Abismo</title>
     <sub-title lang="es">Meg 2: The Trench</sub-title>
     <desc lang="es">Un equipo de investigación inicia una misión que va a explorar las profundidades más abismales del mar. Pero su viaje se convierte en caos cuando un malévolo operativo minero amenaza su misión y los obliga a librar una batalla de alto riesgo por la supervivencia. Enfrentados a colosales Megalodones y a implacables saqueadores medioambientales, nuestros héroes deben correr más rápido, ser más astutos y nadar a mayor velocidad que sus despiadados depredadores en una trepidante carrera contra el tiempo.</desc>
@@ -5906,6 +6093,12 @@
     <category lang="pt">Terror</category>
     <icon src="https://media.themoviedb.org/t/p/w500/5mzr6JZbrqnqD8rCEvPhuCE5Fw2.jpg" />
   </programme>
+  <programme start="20261209000500 -0500" stop="20261209002800 -0500" air_time_start="20261209000500 -0500" air_time_end="20261209002800 -0500" start_utc="20261209050500 +0000" stop_utc="20261209052800 +0000" air_time_start_utc="20261209050500 +0000" air_time_end_utc="20261209052800 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">CRUCIFEROUS VEGETABLE AMPLIFICATION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
   <programme start="20261209001000 -0300" stop="20261209003500 -0300" air_time_start="20261209001000 -0300" air_time_end="20261209003500 -0300" start_utc="20261209031000 +0000" stop_utc="20261209033500 +0000" air_time_start_utc="20261209031000 +0000" air_time_end_utc="20261209033500 +0000" is_live="false" channel="WARNER_AR.ar">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">CRUCIFEROUS VEGETABLE AMPLIFICATION, THE</sub-title>
@@ -5924,9 +6117,21 @@
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
+  <programme start="20261209001600 -0400" stop="20261209003900 -0400" air_time_start="20261209001600 -0400" air_time_end="20261209003900 -0400" start_utc="20261209041600 +0000" stop_utc="20261209043900 +0000" air_time_start_utc="20261209041600 +0000" air_time_end_utc="20261209043900 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">CRUCIFEROUS VEGETABLE AMPLIFICATION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
   <programme start="20261209001600 -0500" stop="20261209004100 -0500" air_time_start="20261209001600 -0500" air_time_end="20261209004100 -0500" start_utc="20261209051600 +0000" stop_utc="20261209054100 +0000" air_time_start_utc="20261209051600 +0000" air_time_end_utc="20261209054100 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">CRUCIFEROUS VEGETABLE AMPLIFICATION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
+  <programme start="20261209002800 -0500" stop="20261209005200 -0500" air_time_start="20261209002800 -0500" air_time_end="20261209005200 -0500" start_utc="20261209052800 +0000" stop_utc="20261209055200 +0000" air_time_start_utc="20261209052800 +0000" air_time_end_utc="20261209055200 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">ZAZZY SUBSTITUTION, THE</sub-title>
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
@@ -5956,9 +6161,21 @@
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
+  <programme start="20261209003900 -0400" stop="20261209010400 -0400" air_time_start="20261209003900 -0400" air_time_end="20261209010400 -0400" start_utc="20261209043900 +0000" stop_utc="20261209050400 +0000" air_time_start_utc="20261209043900 +0000" air_time_end_utc="20261209050400 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">ZAZZY SUBSTITUTION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
   <programme start="20261209004100 -0500" stop="20261209010700 -0500" air_time_start="20261209004100 -0500" air_time_end="20261209010700 -0500" start_utc="20261209054100 +0000" stop_utc="20261209060700 +0000" air_time_start_utc="20261209054100 +0000" air_time_end_utc="20261209060700 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">ZAZZY SUBSTITUTION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
+  <programme start="20261209005200 -0500" stop="20261209011300 -0500" air_time_start="20261209005200 -0500" air_time_end="20261209011300 -0500" start_utc="20261209055200 +0000" stop_utc="20261209061300 +0000" air_time_start_utc="20261209055200 +0000" air_time_end_utc="20261209061300 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">HOT TROLL DEVIATION, THE</sub-title>
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
@@ -5988,9 +6205,21 @@
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
+  <programme start="20261209010400 -0400" stop="20261209012600 -0400" air_time_start="20261209010400 -0400" air_time_end="20261209012600 -0400" start_utc="20261209050400 +0000" stop_utc="20261209052600 +0000" air_time_start_utc="20261209050400 +0000" air_time_end_utc="20261209052600 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">HOT TROLL DEVIATION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
   <programme start="20261209010700 -0500" stop="20261209012900 -0500" air_time_start="20261209010700 -0500" air_time_end="20261209012900 -0500" start_utc="20261209060700 +0000" stop_utc="20261209062900 +0000" air_time_start_utc="20261209060700 +0000" air_time_end_utc="20261209062900 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">HOT TROLL DEVIATION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
+  <programme start="20261209011300 -0500" stop="20261209013600 -0500" air_time_start="20261209011300 -0500" air_time_end="20261209013600 -0500" start_utc="20261209061300 +0000" stop_utc="20261209063600 +0000" air_time_start_utc="20261209061300 +0000" air_time_end_utc="20261209063600 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">DESPERATION EMANATION, THE</sub-title>
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
@@ -6020,9 +6249,21 @@
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
+  <programme start="20261209012600 -0400" stop="20261209014800 -0400" air_time_start="20261209012600 -0400" air_time_end="20261209014800 -0400" start_utc="20261209052600 +0000" stop_utc="20261209054800 +0000" air_time_start_utc="20261209052600 +0000" air_time_end_utc="20261209054800 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">DESPERATION EMANATION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
   <programme start="20261209012900 -0500" stop="20261209015300 -0500" air_time_start="20261209012900 -0500" air_time_end="20261209015300 -0500" start_utc="20261209062900 +0000" stop_utc="20261209065300 +0000" air_time_start_utc="20261209062900 +0000" air_time_end_utc="20261209065300 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">DESPERATION EMANATION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
+  <programme start="20261209013600 -0500" stop="20261209015900 -0500" air_time_start="20261209013600 -0500" air_time_end="20261209015900 -0500" start_utc="20261209063600 +0000" stop_utc="20261209065900 +0000" air_time_start_utc="20261209063600 +0000" air_time_end_utc="20261209065900 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">IRISH PUB FORMULATION, THE</sub-title>
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
@@ -6045,6 +6286,12 @@
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
+  <programme start="20261209014800 -0400" stop="20261209021200 -0400" air_time_start="20261209014800 -0400" air_time_end="20261209021200 -0400" start_utc="20261209054800 +0000" stop_utc="20261209061200 +0000" air_time_start_utc="20261209054800 +0000" air_time_end_utc="20261209061200 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">IRISH PUB FORMULATION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
   <programme start="20261209015000 -0300" stop="20261209021100 -0300" air_time_start="20261209015000 -0300" air_time_end="20261209021100 -0300" start_utc="20261209045000 +0000" stop_utc="20261209051100 +0000" air_time_start_utc="20261209045000 +0000" air_time_end_utc="20261209051100 +0000" is_live="false" channel="WARNER_AR.ar">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">IRISH PUB FORMULATION, THE</sub-title>
@@ -6054,6 +6301,12 @@
   <programme start="20261209015300 -0500" stop="20261209021700 -0500" air_time_start="20261209015300 -0500" air_time_end="20261209021700 -0500" start_utc="20261209065300 +0000" stop_utc="20261209071700 +0000" air_time_start_utc="20261209065300 +0000" air_time_end_utc="20261209071700 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">IRISH PUB FORMULATION, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
+  <programme start="20261209015900 -0500" stop="20261209022000 -0500" air_time_start="20261209015900 -0500" air_time_end="20261209022000 -0500" start_utc="20261209065900 +0000" stop_utc="20261209072000 +0000" air_time_start_utc="20261209065900 +0000" air_time_end_utc="20261209072000 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">APOLOGY INSUFFICIENCY, THE</sub-title>
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
@@ -6083,11 +6336,25 @@
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
   </programme>
+  <programme start="20261209021200 -0400" stop="20261209023500 -0400" air_time_start="20261209021200 -0400" air_time_end="20261209023500 -0400" start_utc="20261209061200 +0000" stop_utc="20261209063500 +0000" air_time_start_utc="20261209061200 +0000" air_time_end_utc="20261209063500 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">THE BIG BANG THEORY</title>
+    <sub-title lang="es">APOLOGY INSUFFICIENCY, THE</sub-title>
+    <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
+    <category lang="es">Comedia</category>
+  </programme>
   <programme start="20261209021700 -0500" stop="20261209024000 -0500" air_time_start="20261209021700 -0500" air_time_end="20261209024000 -0500" start_utc="20261209071700 +0000" stop_utc="20261209074000 +0000" air_time_start_utc="20261209071700 +0000" air_time_end_utc="20261209074000 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">THE BIG BANG THEORY</title>
     <sub-title lang="es">APOLOGY INSUFFICIENCY, THE</sub-title>
     <desc lang="es">Leonard y Sheldon son dos físicos que comparten trabajo y apartamento. La serie comienza con la mudanza de Penny, su nueva y atractiva vecina, y hace hincapié en la dificultad de los físicos para relacionarse con personas fuera de su entorno para dar lugar a situaciones cómicas.</desc>
     <category lang="es">Comedia</category>
+  </programme>
+  <programme start="20261209022000 -0500" stop="20261209024300 -0500" air_time_start="20261209022000 -0500" air_time_end="20261209024300 -0500" start_utc="20261209072000 +0000" stop_utc="20261209074300 +0000" air_time_start_utc="20261209072000 +0000" air_time_end_utc="20261209074300 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">¿Es el Cabezón Fruto de Nuestro Amor?</sub-title>
+    <sub-title lang="en">TATERHEAD IS OUR LOVE CHILD</sub-title>
+    <desc lang="es">Charlie corre a una exnovia, Chrissy (Rena Sofer), y tiene un hijo llamado Chuck que se ve, se viste y actúa de forma preocupante como Charlie. Alan toma gran toma de placer divertido de la situación. Charlie se entera de que los condones son solamente 98% eficaz y, pensando que Chuck es su hijo, él paga a Chrissy una gran suma global y se compromete a enviarle un cheque cada mes, para el mantenimiento de Chuck. Justo después de que Charlie deja el apartamento de Chrissy, se revela que ella es en realidad sólo niñera de Chuck.Referencia de título: Charlie, Alan, satirizando una observación por Alan, por cuya lógica Jake podría ser su hijo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/AaGE6RCNpxwkxyOAnLFz8ZhzBtO.jpg" />
   </programme>
   <programme start="20261209022600 -0300" stop="20261209024900 -0300" air_time_start="20261209022600 -0300" air_time_end="20261209024900 -0300" start_utc="20261209052600 +0000" stop_utc="20261209054900 +0000" air_time_start_utc="20261209052600 +0000" air_time_end_utc="20261209054900 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">TWO AND A HALF MEN</title>
@@ -6121,6 +6388,14 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/AaGE6RCNpxwkxyOAnLFz8ZhzBtO.jpg" />
   </programme>
+  <programme start="20261209023500 -0400" stop="20261209025800 -0400" air_time_start="20261209023500 -0400" air_time_end="20261209025800 -0400" start_utc="20261209063500 +0000" stop_utc="20261209065800 +0000" air_time_start_utc="20261209063500 +0000" air_time_end_utc="20261209065800 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">¿Es el Cabezón Fruto de Nuestro Amor?</sub-title>
+    <sub-title lang="en">TATERHEAD IS OUR LOVE CHILD</sub-title>
+    <desc lang="es">Charlie corre a una exnovia, Chrissy (Rena Sofer), y tiene un hijo llamado Chuck que se ve, se viste y actúa de forma preocupante como Charlie. Alan toma gran toma de placer divertido de la situación. Charlie se entera de que los condones son solamente 98% eficaz y, pensando que Chuck es su hijo, él paga a Chrissy una gran suma global y se compromete a enviarle un cheque cada mes, para el mantenimiento de Chuck. Justo después de que Charlie deja el apartamento de Chrissy, se revela que ella es en realidad sólo niñera de Chuck.Referencia de título: Charlie, Alan, satirizando una observación por Alan, por cuya lógica Jake podría ser su hijo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/AaGE6RCNpxwkxyOAnLFz8ZhzBtO.jpg" />
+  </programme>
   <programme start="20261209024000 -0500" stop="20261209030300 -0500" air_time_start="20261209024000 -0500" air_time_end="20261209030300 -0500" start_utc="20261209074000 +0000" stop_utc="20261209080300 +0000" air_time_start_utc="20261209074000 +0000" air_time_end_utc="20261209080300 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">¿Es el Cabezón Fruto de Nuestro Amor?</sub-title>
@@ -6128,6 +6403,14 @@
     <desc lang="es">Charlie corre a una exnovia, Chrissy (Rena Sofer), y tiene un hijo llamado Chuck que se ve, se viste y actúa de forma preocupante como Charlie. Alan toma gran toma de placer divertido de la situación. Charlie se entera de que los condones son solamente 98% eficaz y, pensando que Chuck es su hijo, él paga a Chrissy una gran suma global y se compromete a enviarle un cheque cada mes, para el mantenimiento de Chuck. Justo después de que Charlie deja el apartamento de Chrissy, se revela que ella es en realidad sólo niñera de Chuck.Referencia de título: Charlie, Alan, satirizando una observación por Alan, por cuya lógica Jake podría ser su hijo.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/AaGE6RCNpxwkxyOAnLFz8ZhzBtO.jpg" />
+  </programme>
+  <programme start="20261209024300 -0500" stop="20261209030700 -0500" air_time_start="20261209024300 -0500" air_time_end="20261209030700 -0500" start_utc="20261209074300 +0000" stop_utc="20261209080700 +0000" air_time_start_utc="20261209074300 +0000" air_time_end_utc="20261209080700 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Pero Cállate, Herb</sub-title>
+    <sub-title lang="en">PIE HOLE, HERB</sub-title>
+    <desc lang="es">Alan presta a Charlie $ 38, que Charlie no tiene interés en pagar. Alan busca venganza para recuperar el dinero, y pone bombas de gas desde el Mercedes de Charlie a la suya, pero todavía afirma que Charlie le debe $ 24.78 ya que no había suficiente gasolina en el tanque para amortizar el total $ 38. Charlie acusa a Alan de ser barato, termina con rabia lanzándolo fuera de la casa, por lo que Alan y Jake van temporalmente con Herb amable y Judith enojada. Pero después de los bonos Herb va con Charlie y Alan cruza una línea con Judith, ella toma medidas para restablecer la situación, obligando a Alan a pedir disculpas a Charlie y obligando a Charlie a llevarlo de regreso. Sin embargo, después de que ella y Herb lo dejan, Charlie, negándose a que Alan se quede nuevo, lo encierra fuera de la casa. Mientras tanto, Evelyn ofrece a Jake su primer trabajo.Referencia de título: Judith, a Herb, cuando le pide a Alan donde va a quedar después de que Charlie lo echa.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/39ds6dc9DUWftKdaAv1NMC8kLU3.jpg" />
   </programme>
   <programme start="20261209024900 -0300" stop="20261209030900 -0300" air_time_start="20261209024900 -0300" air_time_end="20261209030900 -0300" start_utc="20261209054900 +0000" stop_utc="20261209060900 +0000" air_time_start_utc="20261209054900 +0000" air_time_end_utc="20261209060900 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">THE BIG BANG THEORY</title>
@@ -6159,6 +6442,14 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/39ds6dc9DUWftKdaAv1NMC8kLU3.jpg" />
   </programme>
+  <programme start="20261209025800 -0400" stop="20261209032200 -0400" air_time_start="20261209025800 -0400" air_time_end="20261209032200 -0400" start_utc="20261209065800 +0000" stop_utc="20261209072200 +0000" air_time_start_utc="20261209065800 +0000" air_time_end_utc="20261209072200 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Pero Cállate, Herb</sub-title>
+    <sub-title lang="en">PIE HOLE, HERB</sub-title>
+    <desc lang="es">Alan presta a Charlie $ 38, que Charlie no tiene interés en pagar. Alan busca venganza para recuperar el dinero, y pone bombas de gas desde el Mercedes de Charlie a la suya, pero todavía afirma que Charlie le debe $ 24.78 ya que no había suficiente gasolina en el tanque para amortizar el total $ 38. Charlie acusa a Alan de ser barato, termina con rabia lanzándolo fuera de la casa, por lo que Alan y Jake van temporalmente con Herb amable y Judith enojada. Pero después de los bonos Herb va con Charlie y Alan cruza una línea con Judith, ella toma medidas para restablecer la situación, obligando a Alan a pedir disculpas a Charlie y obligando a Charlie a llevarlo de regreso. Sin embargo, después de que ella y Herb lo dejan, Charlie, negándose a que Alan se quede nuevo, lo encierra fuera de la casa. Mientras tanto, Evelyn ofrece a Jake su primer trabajo.Referencia de título: Judith, a Herb, cuando le pide a Alan donde va a quedar después de que Charlie lo echa.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/39ds6dc9DUWftKdaAv1NMC8kLU3.jpg" />
+  </programme>
   <programme start="20261209030300 -0500" stop="20261209032700 -0500" air_time_start="20261209030300 -0500" air_time_end="20261209032700 -0500" start_utc="20261209080300 +0000" stop_utc="20261209082700 +0000" air_time_start_utc="20261209080300 +0000" air_time_end_utc="20261209082700 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Pero Cállate, Herb</sub-title>
@@ -6166,6 +6457,14 @@
     <desc lang="es">Alan presta a Charlie $ 38, que Charlie no tiene interés en pagar. Alan busca venganza para recuperar el dinero, y pone bombas de gas desde el Mercedes de Charlie a la suya, pero todavía afirma que Charlie le debe $ 24.78 ya que no había suficiente gasolina en el tanque para amortizar el total $ 38. Charlie acusa a Alan de ser barato, termina con rabia lanzándolo fuera de la casa, por lo que Alan y Jake van temporalmente con Herb amable y Judith enojada. Pero después de los bonos Herb va con Charlie y Alan cruza una línea con Judith, ella toma medidas para restablecer la situación, obligando a Alan a pedir disculpas a Charlie y obligando a Charlie a llevarlo de regreso. Sin embargo, después de que ella y Herb lo dejan, Charlie, negándose a que Alan se quede nuevo, lo encierra fuera de la casa. Mientras tanto, Evelyn ofrece a Jake su primer trabajo.Referencia de título: Judith, a Herb, cuando le pide a Alan donde va a quedar después de que Charlie lo echa.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/39ds6dc9DUWftKdaAv1NMC8kLU3.jpg" />
+  </programme>
+  <programme start="20261209030700 -0500" stop="20261209032900 -0500" air_time_start="20261209030700 -0500" air_time_end="20261209032900 -0500" start_utc="20261209080700 +0000" stop_utc="20261209082900 +0000" air_time_start_utc="20261209080700 +0000" air_time_end_utc="20261209082900 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Huevos con Bechamel Descartados</sub-title>
+    <sub-title lang="en">DAMN YOU, EGGS BENEDICT</sub-title>
+    <desc lang="es">Charlie busca ampliar sus horizontes y mejorar su vida sexual mediante la adopción de la cocina, pero su enfoque en las recetas de huevo tiene un resultado inesperado. Alan y Jake tratan de emular el estilo de vida de Charlie: Alan por salir con dos mujeres a la vez, y Jake por emborracharse, pero descubren la manera dura que forma de vida de Charlie no es para ellos. Jake termina vómitos violentamente, con Charlie a su lado. La primera cita de Alan se entera de que tiene otra mujer, a causa de su incapacidad para mentir convincentemente, y cuando se trata de la "honestidad es la mejor política" enfoque con la otra mujer, él termina siendo tasered.Referencia de título: Charlie, una vez que se da cuenta de que ha cometido un error en su receta de huevo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/ljsm7GOW70wscAolH5bspd6EBqC.jpg" />
   </programme>
   <programme start="20261209030900 -0300" stop="20261209033200 -0300" air_time_start="20261209030900 -0300" air_time_end="20261209033200 -0300" start_utc="20261209060900 +0000" stop_utc="20261209063200 +0000" air_time_start_utc="20261209060900 +0000" air_time_end_utc="20261209063200 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">THE BIG BANG THEORY</title>
@@ -6197,6 +6496,14 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/ljsm7GOW70wscAolH5bspd6EBqC.jpg" />
   </programme>
+  <programme start="20261209032200 -0400" stop="20261209034400 -0400" air_time_start="20261209032200 -0400" air_time_end="20261209034400 -0400" start_utc="20261209072200 +0000" stop_utc="20261209074400 +0000" air_time_start_utc="20261209072200 +0000" air_time_end_utc="20261209074400 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Huevos con Bechamel Descartados</sub-title>
+    <sub-title lang="en">DAMN YOU, EGGS BENEDICT</sub-title>
+    <desc lang="es">Charlie busca ampliar sus horizontes y mejorar su vida sexual mediante la adopción de la cocina, pero su enfoque en las recetas de huevo tiene un resultado inesperado. Alan y Jake tratan de emular el estilo de vida de Charlie: Alan por salir con dos mujeres a la vez, y Jake por emborracharse, pero descubren la manera dura que forma de vida de Charlie no es para ellos. Jake termina vómitos violentamente, con Charlie a su lado. La primera cita de Alan se entera de que tiene otra mujer, a causa de su incapacidad para mentir convincentemente, y cuando se trata de la "honestidad es la mejor política" enfoque con la otra mujer, él termina siendo tasered.Referencia de título: Charlie, una vez que se da cuenta de que ha cometido un error en su receta de huevo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/ljsm7GOW70wscAolH5bspd6EBqC.jpg" />
+  </programme>
   <programme start="20261209032700 -0500" stop="20261209035000 -0500" air_time_start="20261209032700 -0500" air_time_end="20261209035000 -0500" start_utc="20261209082700 +0000" stop_utc="20261209085000 +0000" air_time_start_utc="20261209082700 +0000" air_time_end_utc="20261209085000 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">Huevos con Bechamel Descartados</sub-title>
@@ -6204,6 +6511,13 @@
     <desc lang="es">Charlie busca ampliar sus horizontes y mejorar su vida sexual mediante la adopción de la cocina, pero su enfoque en las recetas de huevo tiene un resultado inesperado. Alan y Jake tratan de emular el estilo de vida de Charlie: Alan por salir con dos mujeres a la vez, y Jake por emborracharse, pero descubren la manera dura que forma de vida de Charlie no es para ellos. Jake termina vómitos violentamente, con Charlie a su lado. La primera cita de Alan se entera de que tiene otra mujer, a causa de su incapacidad para mentir convincentemente, y cuando se trata de la "honestidad es la mejor política" enfoque con la otra mujer, él termina siendo tasered.Referencia de título: Charlie, una vez que se da cuenta de que ha cometido un error en su receta de huevo.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/ljsm7GOW70wscAolH5bspd6EBqC.jpg" />
+  </programme>
+  <programme start="20261209032900 -0500" stop="20261209035100 -0500" air_time_start="20261209032900 -0500" air_time_end="20261209035100 -0500" start_utc="20261209082900 +0000" stop_utc="20261209085100 +0000" air_time_start_utc="20261209082900 +0000" air_time_end_utc="20261209085100 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">FLAVING' AND THE MAVIN' , THE</sub-title>
+    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
   </programme>
   <programme start="20261209033200 -0300" stop="20261209035200 -0300" air_time_start="20261209033200 -0300" air_time_end="20261209035200 -0300" start_utc="20261209063200 +0000" stop_utc="20261209065200 +0000" air_time_start_utc="20261209063200 +0000" air_time_end_utc="20261209065200 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">THE BIG BANG THEORY</title>
@@ -6232,12 +6546,27 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
   </programme>
+  <programme start="20261209034400 -0400" stop="20261209040700 -0400" air_time_start="20261209034400 -0400" air_time_end="20261209040700 -0400" start_utc="20261209074400 +0000" stop_utc="20261209080700 +0000" air_time_start_utc="20261209074400 +0000" air_time_end_utc="20261209080700 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">FLAVING' AND THE MAVIN' , THE</sub-title>
+    <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
+  </programme>
   <programme start="20261209035000 -0500" stop="20261209041200 -0500" air_time_start="20261209035000 -0500" air_time_end="20261209041200 -0500" start_utc="20261209085000 +0000" stop_utc="20261209091200 +0000" air_time_start_utc="20261209085000 +0000" air_time_end_utc="20261209091200 +0000" is_live="false" channel="WARNER_CO.co">
     <title lang="es">TWO AND A HALF MEN</title>
     <sub-title lang="es">FLAVING' AND THE MAVIN' , THE</sub-title>
     <desc lang="es">Charlie Harper un soltero que tiene todo lo que un hombre necesita: Dinero, un jaguar en el garaje y mujeres. Su informal estilo de vida en Malibú, es interrupida drásticamente con la llegada de su hermano Alan quien está muy deprimido tras afrontar un divorcio, y de su hijo de 10 años, Jake, que se mudan para quedarse a vivir con él. De este modo, juntos inician un camino en el que deben afrontar los retos e ir madurando poco a poco.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/tSshhfXAIfUJ4v7P2eecIOGDYrU.jpg" />
+  </programme>
+  <programme start="20261209035100 -0500" stop="20261209041400 -0500" air_time_start="20261209035100 -0500" air_time_end="20261209041400 -0500" start_utc="20261209085100 +0000" stop_utc="20261209091400 +0000" air_time_start_utc="20261209085100 +0000" air_time_end_utc="20261209091400 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Suspensorio en el Infierno</sub-title>
+    <sub-title lang="en">A JOCK STRAP IN HELL</sub-title>
+    <desc lang="es">Los chicos chocan con la exmaestra de Jake, Delores Pasternak (ahora interpretado por Alicia Witt, antes desempeñado por Missi Pyle) que les dice que la manera de Charlie la dejó causado que ella tenga un ataque de nervios, perder su trabajo como maestro y convertirse en una bailarina de estriptis. La culpa del pánico, Charlie intenta ayudarla con una habitación en su casa y un trabajo de tutoría a su exestudiante de Jake, pero más tarde se entera de que ella también se ha convertido estrictamente religioso. La solución de Charlie es la misma que la primera vez.Referencia de título: Jake, preguntando si se requiere tal atuendo si mueres y no entrar en el Cielo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/pbugkbNkbIlfNeSJV9gmjRdErNm.jpg" />
   </programme>
   <programme start="20261209035200 -0300" stop="20261209041200 -0300" air_time_start="20261209035200 -0300" air_time_end="20261209041200 -0300" start_utc="20261209065200 +0000" stop_utc="20261209071200 +0000" air_time_start_utc="20261209065200 +0000" air_time_end_utc="20261209071200 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">THE BIG BANG THEORY</title>
@@ -6269,6 +6598,14 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/pbugkbNkbIlfNeSJV9gmjRdErNm.jpg" />
   </programme>
+  <programme start="20261209040700 -0400" stop="20261209043000 -0400" air_time_start="20261209040700 -0400" air_time_end="20261209043000 -0400" start_utc="20261209080700 +0000" stop_utc="20261209083000 +0000" air_time_start_utc="20261209080700 +0000" air_time_end_utc="20261209083000 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Suspensorio en el Infierno</sub-title>
+    <sub-title lang="en">A JOCK STRAP IN HELL</sub-title>
+    <desc lang="es">Los chicos chocan con la exmaestra de Jake, Delores Pasternak (ahora interpretado por Alicia Witt, antes desempeñado por Missi Pyle) que les dice que la manera de Charlie la dejó causado que ella tenga un ataque de nervios, perder su trabajo como maestro y convertirse en una bailarina de estriptis. La culpa del pánico, Charlie intenta ayudarla con una habitación en su casa y un trabajo de tutoría a su exestudiante de Jake, pero más tarde se entera de que ella también se ha convertido estrictamente religioso. La solución de Charlie es la misma que la primera vez.Referencia de título: Jake, preguntando si se requiere tal atuendo si mueres y no entrar en el Cielo.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/pbugkbNkbIlfNeSJV9gmjRdErNm.jpg" />
+  </programme>
   <programme start="20261209041200 -0300" stop="20261209043400 -0300" air_time_start="20261209041200 -0300" air_time_end="20261209043400 -0300" start_utc="20261209071200 +0000" stop_utc="20261209073400 +0000" air_time_start_utc="20261209071200 +0000" air_time_end_utc="20261209073400 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">THE BIG BANG THEORY</title>
     <sub-title lang="pt">IRISH PUB FORMULATION, THE</sub-title>
@@ -6282,6 +6619,14 @@
     <desc lang="es">Los chicos chocan con la exmaestra de Jake, Delores Pasternak (ahora interpretado por Alicia Witt, antes desempeñado por Missi Pyle) que les dice que la manera de Charlie la dejó causado que ella tenga un ataque de nervios, perder su trabajo como maestro y convertirse en una bailarina de estriptis. La culpa del pánico, Charlie intenta ayudarla con una habitación en su casa y un trabajo de tutoría a su exestudiante de Jake, pero más tarde se entera de que ella también se ha convertido estrictamente religioso. La solución de Charlie es la misma que la primera vez.Referencia de título: Jake, preguntando si se requiere tal atuendo si mueres y no entrar en el Cielo.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/pbugkbNkbIlfNeSJV9gmjRdErNm.jpg" />
+  </programme>
+  <programme start="20261209041400 -0500" stop="20261209043600 -0500" air_time_start="20261209041400 -0500" air_time_end="20261209043600 -0500" start_utc="20261209091400 +0000" stop_utc="20261209093600 +0000" air_time_start_utc="20261209091400 +0000" air_time_end_utc="20261209093600 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Siempre es la Semana Nazi</sub-title>
+    <sub-title lang="en">IT'S ALWAYS NAZI WEEK</sub-title>
+    <desc lang="es">Herb le dice a Charlie y Alan que él y Judith ha estado teniendo problemas maritales. Charlie ofrece asesoramiento a Herb sobre la forma de ponerse de pie por sí mismo, lo que resulta con Judith patear a Herb fuera de la casa. Alan, alborozada por la situación, va a la casa de Judith fingiendo que él tiene que recoger algunos libros de la escuela de Jake olvidados, y se enfrenta a su llanto. Él la abraza y la tranquiliza, dando lugar a los dos de ellos de tener relaciones sexuales. Mientras tanto, Jake ha sido enviada a Charlie durante tres meses, y los bonos de la hierba con Charlie.Referencia de título: Alan, quejándose de un programa de televisión que vigila de Charlie.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/bCHTjLn7cKGcXwYzCKEGrCnRvvE.jpg" />
   </programme>
   <programme start="20261209042000 -0400" stop="20261209044300 -0400" air_time_start="20261209042000 -0400" air_time_end="20261209044300 -0400" start_utc="20261209082000 +0000" stop_utc="20261209084300 +0000" air_time_start_utc="20261209082000 +0000" air_time_end_utc="20261209084300 +0000" is_live="false" channel="WARNER_VE.ve">
     <title lang="es">TWO AND A HALF MEN</title>
@@ -6307,6 +6652,14 @@
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/bCHTjLn7cKGcXwYzCKEGrCnRvvE.jpg" />
   </programme>
+  <programme start="20261209043000 -0400" stop="20261209045200 -0400" air_time_start="20261209043000 -0400" air_time_end="20261209045200 -0400" start_utc="20261209083000 +0000" stop_utc="20261209085200 +0000" air_time_start_utc="20261209083000 +0000" air_time_end_utc="20261209085200 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">TWO AND A HALF MEN</title>
+    <sub-title lang="es">Siempre es la Semana Nazi</sub-title>
+    <sub-title lang="en">IT'S ALWAYS NAZI WEEK</sub-title>
+    <desc lang="es">Herb le dice a Charlie y Alan que él y Judith ha estado teniendo problemas maritales. Charlie ofrece asesoramiento a Herb sobre la forma de ponerse de pie por sí mismo, lo que resulta con Judith patear a Herb fuera de la casa. Alan, alborozada por la situación, va a la casa de Judith fingiendo que él tiene que recoger algunos libros de la escuela de Jake olvidados, y se enfrenta a su llanto. Él la abraza y la tranquiliza, dando lugar a los dos de ellos de tener relaciones sexuales. Mientras tanto, Jake ha sido enviada a Charlie durante tres meses, y los bonos de la hierba con Charlie.Referencia de título: Alan, quejándose de un programa de televisión que vigila de Charlie.</desc>
+    <category lang="es">Comedia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/bCHTjLn7cKGcXwYzCKEGrCnRvvE.jpg" />
+  </programme>
   <programme start="20261209043400 -0300" stop="20261209045600 -0300" air_time_start="20261209043400 -0300" air_time_end="20261209045600 -0300" start_utc="20261209073400 +0000" stop_utc="20261209075600 +0000" air_time_start_utc="20261209073400 +0000" air_time_end_utc="20261209075600 +0000" is_live="false" channel="WARNER_BR.br">
     <title lang="pt">THE BIG BANG THEORY</title>
     <sub-title lang="pt">APOLOGY INSUFFICIENCY, THE</sub-title>
@@ -6320,6 +6673,16 @@
     <desc lang="es">Herb le dice a Charlie y Alan que él y Judith ha estado teniendo problemas maritales. Charlie ofrece asesoramiento a Herb sobre la forma de ponerse de pie por sí mismo, lo que resulta con Judith patear a Herb fuera de la casa. Alan, alborozada por la situación, va a la casa de Judith fingiendo que él tiene que recoger algunos libros de la escuela de Jake olvidados, y se enfrenta a su llanto. Él la abraza y la tranquiliza, dando lugar a los dos de ellos de tener relaciones sexuales. Mientras tanto, Jake ha sido enviada a Charlie durante tres meses, y los bonos de la hierba con Charlie.Referencia de título: Alan, quejándose de un programa de televisión que vigila de Charlie.</desc>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/bCHTjLn7cKGcXwYzCKEGrCnRvvE.jpg" />
+  </programme>
+  <programme start="20261209043600 -0500" stop="20261209052000 -0500" air_time_start="20261209043600 -0500" air_time_end="20261209052000 -0500" start_utc="20261209093600 +0000" stop_utc="20261209102000 +0000" air_time_start_utc="20261209093600 +0000" air_time_end_utc="20261209102000 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">ALL AMERICAN: SEASON 6</title>
+    <sub-title lang="es">El siguiente episodio</sub-title>
+    <sub-title lang="en">THE NEXT EPISODE</sub-title>
+    <desc lang="es">Un viaje de novios no sale según lo planeado, Coop se la juega, y Jordan y Layla tienen noticias del lugar donde se celebrará su boda.</desc>
+    <category lang="es">Deporte</category>
+    <category lang="es">Drama</category>
+    <episode-num system="xmltv_ns">5.10.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/eRkhvvDZtguy9DmMYdEzYVcvV5W.jpg" />
   </programme>
   <programme start="20261209044300 -0400" stop="20261209052700 -0400" air_time_start="20261209044300 -0400" air_time_end="20261209052700 -0400" start_utc="20261209084300 +0000" stop_utc="20261209092700 +0000" air_time_start_utc="20261209084300 +0000" air_time_end_utc="20261209092700 +0000" is_live="false" channel="WARNER_VE.ve">
     <title lang="es">ALL AMERICAN: SEASON 6</title>
@@ -6342,6 +6705,16 @@
     <icon src="https://media.themoviedb.org/t/p/w500/eRkhvvDZtguy9DmMYdEzYVcvV5W.jpg" />
   </programme>
   <programme start="20261209044900 -0300" stop="20261209053400 -0300" air_time_start="20261209044900 -0300" air_time_end="20261209053400 -0300" start_utc="20261209074900 +0000" stop_utc="20261209083400 +0000" air_time_start_utc="20261209074900 +0000" air_time_end_utc="20261209083400 +0000" is_live="false" channel="WARNER_AR.ar">
+    <title lang="es">ALL AMERICAN: SEASON 6</title>
+    <sub-title lang="es">El siguiente episodio</sub-title>
+    <sub-title lang="en">THE NEXT EPISODE</sub-title>
+    <desc lang="es">Un viaje de novios no sale según lo planeado, Coop se la juega, y Jordan y Layla tienen noticias del lugar donde se celebrará su boda.</desc>
+    <category lang="es">Deporte</category>
+    <category lang="es">Drama</category>
+    <episode-num system="xmltv_ns">5.10.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/eRkhvvDZtguy9DmMYdEzYVcvV5W.jpg" />
+  </programme>
+  <programme start="20261209045200 -0400" stop="20261209053700 -0400" air_time_start="20261209045200 -0400" air_time_end="20261209053700 -0400" start_utc="20261209085200 +0000" stop_utc="20261209093700 +0000" air_time_start_utc="20261209085200 +0000" air_time_end_utc="20261209093700 +0000" is_live="false" channel="WARNER_CL.cl">
     <title lang="es">ALL AMERICAN: SEASON 6</title>
     <sub-title lang="es">El siguiente episodio</sub-title>
     <sub-title lang="en">THE NEXT EPISODE</sub-title>
@@ -6379,6 +6752,15 @@
     <episode-num system="xmltv_ns">5.1.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/dlVwpxv7I7GDsgkteiSalCCVcdS.jpg" />
   </programme>
+  <programme start="20261209052000 -0500" stop="20261209055000 -0500" air_time_start="20261209052000 -0500" air_time_end="20261209055000 -0500" start_utc="20261209102000 +0000" stop_utc="20261209105000 +0000" air_time_start_utc="20261209102000 +0000" air_time_end_utc="20261209105000 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">COBRA KAI: SEASON 5</title>
+    <sub-title lang="es">Muy lejos de casa</sub-title>
+    <sub-title lang="en">LONG, LONG WAY FROM HOME</sub-title>
+    <desc lang="es">El nuevo aliado y compañero de casa de Daniel pone a prueba la paciencia de Amanda. Miguel busca a su padre en México. Terry empieza a transformar Cobra Kai.</desc>
+    <category lang="es">Drama</category>
+    <episode-num system="xmltv_ns">4.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/cU8Tug99ZvLzjtYvON6PoISUVI3.jpg" />
+  </programme>
   <programme start="20261209052700 -0400" stop="20261209060000 -0400" air_time_start="20261209052700 -0400" air_time_end="20261209060000 -0400" start_utc="20261209092700 +0000" stop_utc="20261209100000 +0000" air_time_start_utc="20261209092700 +0000" air_time_end_utc="20261209100000 +0000" is_live="false" channel="WARNER_VE.ve">
     <title lang="es">COBRA KAI: SEASON 5</title>
     <sub-title lang="es">Muy lejos de casa</sub-title>
@@ -6403,6 +6785,14 @@
     <category lang="es">Entrevistas</category>
     <category lang="es">Noticias De Entretenimiento</category>
     <episode-num system="xmltv_ns">.51.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261209053700 -0400" stop="20261209055000 -0400" air_time_start="20261209053700 -0400" air_time_end="20261209055000 -0400" start_utc="20261209093700 +0000" stop_utc="20261209095000 +0000" air_time_start_utc="20261209093700 +0000" air_time_end_utc="20261209095000 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.60.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
   <programme start="20261209054200 -0300" stop="20261209055000 -0300" air_time_start="20261209054200 -0300" air_time_end="20261209055000 -0300" start_utc="20261209084200 +0000" stop_utc="20261209085000 +0000" air_time_start_utc="20261209084200 +0000" air_time_end_utc="20261209085000 +0000" is_live="false" channel="WARNER_BR.br">
@@ -6435,6 +6825,22 @@
     <category lang="pt">Talk Show</category>
     <category lang="pt">Notícias De Entretenimento</category>
     <episode-num system="xmltv_ns">.47.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261209055000 -0400" stop="20261209060000 -0400" air_time_start="20261209055000 -0400" air_time_end="20261209060000 -0400" start_utc="20261209095000 +0000" stop_utc="20261209100000 +0000" air_time_start_utc="20261209095000 +0000" air_time_end_utc="20261209100000 +0000" is_live="false" channel="WARNER_CL.cl">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.52.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261209055000 -0500" stop="20261209060000 -0500" air_time_start="20261209055000 -0500" air_time_end="20261209060000 -0500" start_utc="20261209105000 +0000" stop_utc="20261209110000 +0000" air_time_start_utc="20261209105000 +0000" air_time_end_utc="20261209110000 +0000" is_live="false" channel="WARNER_AN.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <episode-num system="xmltv_ns">.52.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
   </programme>
   <programme start="20261209055600 -0500" stop="20261209060000 -0500" air_time_start="20261209055600 -0500" air_time_end="20261209060000 -0500" start_utc="20261209105600 +0000" stop_utc="20261209110000 +0000" air_time_start_utc="20261209105600 +0000" air_time_end_utc="20261209110000 +0000" is_live="false" channel="WARNER_CO.co">
