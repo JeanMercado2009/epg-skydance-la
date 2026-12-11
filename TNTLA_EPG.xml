@@ -26,16 +26,6 @@
     <category lang="es">Ciencia Ficción</category>
     <icon src="https://media.themoviedb.org/t/p/w500/raph7qjAGTMXaIjVxt6ZDSXRzUr.jpg" />
   </programme>
-  <programme start="20261208084900 -0400" stop="20261208111700 -0400" air_time_start="20261208084900 -0400" air_time_end="20261208111700 -0400" start_utc="20261208124900 +0000" stop_utc="20261208151700 +0000" air_time_start_utc="20261208124900 +0000" air_time_end_utc="20261208151700 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">GHOSTBUSTERS: EL LEGADO</title>
-    <sub-title lang="es">GHOSTBUSTERS: AFTERLIFE</sub-title>
-    <desc lang="es">Jason Reitman dirige este nuevo capítulo del universo de los Cazafantasmas protagonizado por Carrie Coon y Paul Rudd, y con apariciones de Bill Murray, Dan Aykroyd y Sigourney Weaver en sus papeles originales.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/EnDlndEvw6Ptpp8HIwmRcSSNKQ.jpg" />
-  </programme>
   <programme start="20261208085800 -0500" stop="20261208112000 -0500" air_time_start="20261208085800 -0500" air_time_end="20261208112000 -0500" start_utc="20261208135800 +0000" stop_utc="20261208162000 +0000" air_time_start_utc="20261208135800 +0000" air_time_end_utc="20261208162000 +0000" is_live="false" channel="TNT_PAN.co">
     <title lang="es">GHOSTBUSTERS: EL LEGADO</title>
     <sub-title lang="es">GHOSTBUSTERS: AFTERLIFE</sub-title>
@@ -55,13 +45,6 @@
     <category lang="es">Comedia</category>
     <category lang="es">Fantasía</category>
     <icon src="https://media.themoviedb.org/t/p/w500/EnDlndEvw6Ptpp8HIwmRcSSNKQ.jpg" />
-  </programme>
-  <programme start="20261208102400 -0300" stop="20261208120300 -0300" air_time_start="20261208102400 -0300" air_time_end="20261208120300 -0300" start_utc="20261208132400 +0000" stop_utc="20261208150300 +0000" air_time_start_utc="20261208132400 +0000" air_time_end_utc="20261208150300 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">UN ARGENTINO EN NEW YORK</title>
-    <sub-title lang="es">AN ARGENTINIAN IN NEW YORK</sub-title>
-    <desc lang="es">Franco De Ricci (Guillermo Francella) es un músico de la Orquesta Sinfónica de Avellaneda, está separado hace 7 años, es sentimental y bonachón. Su hija Verónica (Natalia Oreiro) es una rebelde adolescente, es atractiva y siempre obtiene lo que quiere. A causa de un intercambio estudiantil, ella viaja a Nueva York por tres meses, pero sorpresivamente no vuelve en la fecha programada y decide quedarse a vivir en dicha ciudad. Cuando Franco se entera, resuelve ir a buscarla para convencerla de que vuelva a la Argentina. A pesar de que sea duro para él admitirlo, su hija maduró en los últimos meses en el extranjero. Formó una banda musical que está creciendo, y además se enamoró de un joven estadounidense que pondrá celoso a su padre. Nueva York es una ciudad vertiginosa para Franco, no obstante, durante su visita cambiará también su vida y su punto de vista sobre la relación de padre e hija.</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/e8nQCq8gfDBB72WpVGiFF1puKWA.jpg" />
   </programme>
   <programme start="20261208103000 -0600" stop="20261208114500 -0600" air_time_start="20261208103000 -0600" air_time_end="20261208114500 -0600" start_utc="20261208163000 +0000" stop_utc="20261208174500 +0000" air_time_start_utc="20261208163000 +0000" air_time_end_utc="20261208174500 +0000" is_live="false" channel="TNT_MX.mx">
     <title lang="es">UEFA CHAMPIONS LEAGUE</title>
@@ -100,15 +83,6 @@
   <programme start="20261208114500 -0600" stop="20261208134500 -0600" air_time_start="20261208114500 -0600" air_time_end="20261208134500 -0600" start_utc="20261208174500 +0000" stop_utc="20261208194500 +0000" air_time_start_utc="20261208174500 +0000" air_time_end_utc="20261208194500 +0000" is_live="false" channel="TNT_MX.mx">
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">.91.</episode-num>
-  </programme>
-  <programme start="20261208115400 -0300" stop="20261208121800 -0300" air_time_start="20261208115400 -0300" air_time_end="20261208121800 -0300" start_utc="20261208145400 +0000" stop_utc="20261208151800 +0000" air_time_start_utc="20261208145400 +0000" air_time_end_utc="20261208151800 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
-    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
-    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
-    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/oFUd9z4U959lbogZElzO5wtSPB7.jpg" />
   </programme>
   <programme start="20261208120300 -0300" stop="20261208134400 -0300" air_time_start="20261208120300 -0300" air_time_end="20261208134400 -0300" start_utc="20261208150300 +0000" stop_utc="20261208164400 +0000" air_time_start_utc="20261208150300 +0000" air_time_end_utc="20261208164400 +0000" is_live="false" channel="TNT_AR.ar">
     <title lang="es">INCORREGIBLES</title>

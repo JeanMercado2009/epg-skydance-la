@@ -6,28 +6,6 @@
   <channel id="CNLA_BR.br">
     <display-name>Cartoon Network Brasil</display-name>
   </channel>
-  <programme start="20261208095200 -0500" stop="20261208100400 -0500" air_time_start="20261208095200 -0500" air_time_end="20261208100400 -0500" start_utc="20261208145200 +0000" stop_utc="20261208150400 +0000" air_time_start_utc="20261208145200 +0000" air_time_end_utc="20261208150400 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El Maravillosamente Extraño Mundo de Gumball</title>
-    <sub-title lang="es">La Mofa</sub-title>
-    <sub-title lang="en">THE PUNISHMENT</sub-title>
-    <desc lang="es">Cuando sus comentarios ofensivos lo avergüenzan delante de todo el pueblo, Gumball promete dejar de ser tan engreído.</desc>
-    <date>2025</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.27.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/j7rNUpvrXYc57aBKGHLCHSZGM0K.jpg" />
-  </programme>
-  <programme start="20261208100400 -0500" stop="20261208101800 -0500" air_time_start="20261208100400 -0500" air_time_end="20261208101800 -0500" start_utc="20261208150400 +0000" stop_utc="20261208151800 +0000" air_time_start_utc="20261208150400 +0000" air_time_end_utc="20261208151800 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Los Jóvenes Titanes En Acción</title>
-    <sub-title lang="es">Desenmascarando - La Historia de Los Jóvenes Titanes</sub-title>
-    <sub-title lang="en">Unmasking - The Teen Titans Story</sub-title>
-    <desc lang="es">Un vistazo entre bastidores a la historia de Los Jóvenes Titanes en acción.</desc>
-    <date>2025</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">8.506.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/gbqA9LqNrSmiXOH1Pjwp97tkX06.jpg" />
-  </programme>
   <programme start="20261208101800 -0500" stop="20261208103300 -0500" air_time_start="20261208101800 -0500" air_time_end="20261208103300 -0500" start_utc="20261208151800 +0000" stop_utc="20261208153300 +0000" air_time_start_utc="20261208151800 +0000" air_time_end_utc="20261208153300 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">Los Jóvenes Titanes En Acción</title>
     <sub-title lang="es">EL FANTASMA DE FANTASMAS</sub-title>
@@ -125,13 +103,6 @@
     <episode-num system="xmltv_ns">3.59.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/9llgD9YoFCXHpUbp5KrGdwnLxZ7.jpg" />
   </programme>
-  <programme start="20261208115500 -0300" stop="20261208120600 -0300" air_time_start="20261208115500 -0300" air_time_end="20261208120600 -0300" start_utc="20261208145500 +0000" stop_utc="20261208150600 +0000" air_time_start_utc="20261208145500 +0000" air_time_end_utc="20261208150600 +0000" is_live="false" channel="CNLA_BR.br">
-    <sub-title lang="pt">Neide, make me popular</sub-title>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-  </programme>
   <programme start="20261208120100 -0500" stop="20261208122700 -0500" air_time_start="20261208120100 -0500" air_time_end="20261208122700 -0500" start_utc="20261208170100 +0000" stop_utc="20261208172700 +0000" air_time_start_utc="20261208170100 +0000" air_time_end_utc="20261208172700 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El mundo de craig</title>
     <sub-title lang="es">EL OTRO LADO</sub-title>
@@ -142,27 +113,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">1.50.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/6GkLxORNwmbayCgKzRNVd9llHLg.jpg" />
-  </programme>
-  <programme start="20261208120600 -0300" stop="20261208121800 -0300" air_time_start="20261208120600 -0300" air_time_end="20261208121800 -0300" start_utc="20261208150600 +0000" stop_utc="20261208151800 +0000" air_time_start_utc="20261208150600 +0000" air_time_end_utc="20261208151800 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <sub-title lang="pt">ASISTENTE</sub-title>
-    <sub-title lang="en">SIDEKICK</sub-title>
-    <desc lang="pt">Mutano evita ser ¿o bobão¿ tornando os outros Titãs mais bobões. Agora só cabe a Silkie salvar o dia.</desc>
-    <date>2013</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/fnX0pnRHicSYioNuakAPrSffgtk.jpg" />
-  </programme>
-  <programme start="20261208121800 -0300" stop="20261208122900 -0300" air_time_start="20261208121800 -0300" air_time_end="20261208122900 -0300" start_utc="20261208151800 +0000" stop_utc="20261208152900 +0000" air_time_start_utc="20261208151800 +0000" air_time_end_utc="20261208152900 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <sub-title lang="pt">365!</sub-title>
-    <desc lang="pt">Conheça Robin, Ciborgue, Estelar, Ravena e Mutano. Claro, eles ainda são super-heróis que salvam o dia, mas o que acontece quando terminam suas missões?</desc>
-    <date>2022</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">6.363.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/j48Whd4I0m7MfTeBfP4gZI01XSX.jpg" />
   </programme>
   <programme start="20261208122700 -0500" stop="20261208123800 -0500" air_time_start="20261208122700 -0500" air_time_end="20261208123800 -0500" start_utc="20261208172700 +0000" stop_utc="20261208173800 +0000" air_time_start_utc="20261208172700 +0000" air_time_end_utc="20261208173800 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">CLARENCE</title>
@@ -7517,9 +7467,9 @@
   </programme>
   <programme start="20261211080500 -0500" stop="20261211081900 -0500" air_time_start="20261211080500 -0500" air_time_end="20261211081900 -0500" start_utc="20261211130500 +0000" stop_utc="20261211131900 +0000" air_time_start_utc="20261211130500 +0000" air_time_end_utc="20261211131900 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El Maravillosamente Extraño Mundo de Gumball</title>
-    <sub-title lang="es">El Marcador</sub-title>
+    <sub-title lang="es">La Tacañavidad</sub-title>
     <sub-title lang="en">THE CHEAPMAS</sub-title>
-    <desc lang="es">Gumball y Darwin intentan ayudar a Ocho a superar su ira y descubren que su vida es mucho más difícil que la de ellos.</desc>
+    <desc lang="es">Cuando la Navidad se cancela porque los habitantes de Elmore no tienen dinero, Gumball y Darwin deciden hacer lo posible por salvarla.</desc>
     <date>2025</date>
     <category lang="es">Animación</category>
     <category lang="es">Comedia</category>
@@ -8337,9 +8287,9 @@
   </programme>
   <programme start="20261211160000 -0500" stop="20261211161400 -0500" air_time_start="20261211160000 -0500" air_time_end="20261211161400 -0500" start_utc="20261211210000 +0000" stop_utc="20261211211400 +0000" air_time_start_utc="20261211210000 +0000" air_time_end_utc="20261211211400 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El Maravillosamente Extraño Mundo de Gumball</title>
-    <sub-title lang="es">El Marcador</sub-title>
+    <sub-title lang="es">La Tacañavidad</sub-title>
     <sub-title lang="en">THE CHEAPMAS</sub-title>
-    <desc lang="es">Gumball y Darwin intentan ayudar a Ocho a superar su ira y descubren que su vida es mucho más difícil que la de ellos.</desc>
+    <desc lang="es">Cuando la Navidad se cancela porque los habitantes de Elmore no tienen dinero, Gumball y Darwin deciden hacer lo posible por salvarla.</desc>
     <date>2025</date>
     <category lang="es">Animación</category>
     <category lang="es">Comedia</category>
@@ -8763,9 +8713,9 @@
   </programme>
   <programme start="20261211213400 -0500" stop="20261211215000 -0500" air_time_start="20261211213400 -0500" air_time_end="20261211215000 -0500" start_utc="20261212023400 +0000" stop_utc="20261212025000 +0000" air_time_start_utc="20261212023400 +0000" air_time_end_utc="20261212025000 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El Maravillosamente Extraño Mundo de Gumball</title>
-    <sub-title lang="es">El Marcador</sub-title>
+    <sub-title lang="es">La Tacañavidad</sub-title>
     <sub-title lang="en">THE CHEAPMAS</sub-title>
-    <desc lang="es">Gumball y Darwin intentan ayudar a Ocho a superar su ira y descubren que su vida es mucho más difícil que la de ellos.</desc>
+    <desc lang="es">Cuando la Navidad se cancela porque los habitantes de Elmore no tienen dinero, Gumball y Darwin deciden hacer lo posible por salvarla.</desc>
     <date>2025</date>
     <category lang="es">Animación</category>
     <category lang="es">Comedia</category>
