@@ -6,25 +6,6 @@
   <channel id="TOONLA_BR.br">
     <display-name>Tooncast Brasil</display-name>
   </channel>
-  <programme start="20261208122200 -0300" stop="20261208123300 -0300" air_time_start="20261208122200 -0300" air_time_end="20261208123300 -0300" start_utc="20261208152200 +0000" stop_utc="20261208153300 +0000" air_time_start_utc="20261208152200 +0000" air_time_end_utc="20261208153300 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS PEQUEÑOS LOONEY TUNES</title>
-    <sub-title lang="es">MOVE IT!</sub-title>
-    <desc lang="es">¡Aquí vienen! Son los Looney Tunes en versión pequeños preescolares, y están listos para aprender y hacerlos reír. En esta serie, verán algunas caras muy conocidas, como a Bugs Bunny, Lola Bunny, Pato Lucas, Taz y Silvestre, y muchos más. Los Pequeños Looney Tunes son muy curiosos y quieren aprender todo lo que les enseña su anciana abuelita. ¡Prepárense para las carcajadas!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.37.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/oDik7B1QaKKanvfHckSg36lCz4Y.jpg" />
-  </programme>
-  <programme start="20261208122200 -0300" stop="20261208123300 -0300" air_time_start="20261208122200 -0300" air_time_end="20261208123300 -0300" start_utc="20261208152200 +0000" stop_utc="20261208153300 +0000" air_time_start_utc="20261208152200 +0000" air_time_end_utc="20261208153300 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">BABY LOONEY TUNES</title>
-    <sub-title lang="pt">Episódio 76</sub-title>
-    <sub-title lang="en">MOVE IT!</sub-title>
-    <desc lang="pt">Aí vêm eles, os pequeninos Looney Tunes. Eles estão prontos para aprender e ainda farão você rir muito. Nesta série, você verá personagens famosos como Pernalonga, Lola, Patolino, Taz, Frajola e muitos outros. Os Baby Looney Tunes são muito curiosos e têm muito a aprender com a Vovó. Prepare-se para dar altas gargalhadas!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.37.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/oDik7B1QaKKanvfHckSg36lCz4Y.jpg" />
-  </programme>
   <programme start="20261208123300 -0300" stop="20261208125300 -0300" air_time_start="20261208123300 -0300" air_time_end="20261208125300 -0300" start_utc="20261208153300 +0000" stop_utc="20261208155300 +0000" air_time_start_utc="20261208153300 +0000" air_time_end_utc="20261208155300 +0000" is_live="false" channel="TOONLA_PAN.co">
     <title lang="es">SCOOBY-DOO ¿DÓNDE ESTÁS?</title>
     <sub-title lang="es">El Fantasma de Ciudad de Oro</sub-title>
