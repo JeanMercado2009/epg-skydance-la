@@ -783,22 +783,36 @@ def process_daily_feed(root, feed_cfg, net_config, file_path):
         ep_num_val = str(row.get("EPISODE_NUMBER", "")).strip()
         year_val = str(row.get("YEAR_OF_PRODUCTION", "")).strip()
 
+        def _clean_val(v):
+            s = str(v or "").strip()
+            return "" if s.lower() in ("", "nan", "none", "null") else s
+
+        c_local_series = _clean_val(local_series)
+        c_series = _clean_val(series_name)
+        c_local_prog = _clean_val(local_prog)
+        c_prog = _clean_val(prog_name)
+        c_title_en = _clean_val(title_en)
+        c_desc_es = _clean_val(desc_es)
+        c_desc_en = _clean_val(desc_en)
+
         is_movie = prog_type == "MOVIE"
+        prog_combined = f"{prog_type} {c_series} {c_prog} {c_local_series} {c_local_prog}".lower()
+        is_cineclub = cineclub_enabled and (is_movie or "cineclub" in prog_combined or "cine club" in prog_combined)
 
-        title_val = local_series if local_series and local_series.lower() != "nan" else series_name
-        if not title_val or title_val.lower() == "nan":
-            title_val = prog_name if prog_name and prog_name.lower() != "nan" else ""
+        if is_movie or is_cineclub:
+            title_val = c_local_prog or c_local_series or c_prog or c_series or c_title_en
+        else:
+            title_val = c_local_series or c_series or c_local_prog or c_prog or c_title_en
 
-        sub_es = "" if is_movie else (local_prog if local_prog and local_prog.lower() != "nan" else "")
-        sub_en = "" if is_movie else (title_en if title_en and title_en.lower() != "nan" else "")
+        sub_es = "" if is_movie else c_local_prog
+        sub_en = "" if is_movie else c_title_en
 
-        if not desc_es or desc_es.lower() == "nan":
-            if is_movie and local_prog and local_prog.lower() != "nan":
-                desc_es = local_prog
-            elif desc_en and desc_en.lower() != "nan":
-                desc_es = desc_en
-            else:
-                desc_es = ""
+        if c_desc_es:
+            desc_es = c_desc_es
+        elif c_desc_en:
+            desc_es = c_desc_en
+        else:
+            desc_es = ""
 
         xmltv_season_ep = ""
         if not is_movie:
@@ -813,8 +827,6 @@ def process_daily_feed(root, feed_cfg, net_config, file_path):
                 pass
 
         year_clean = year_val.split(".")[0] if year_val and year_val.replace(".", "", 1).isdigit() else ""
-        prog_combined = f"{prog_type} {series_name} {prog_name} {local_series} {local_prog}".lower()
-        is_cineclub = cineclub_enabled and (is_movie or "cineclub" in prog_combined or "cine club" in prog_combined)
 
         icon_url = ""
         if title_val:
