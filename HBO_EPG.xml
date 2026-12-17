@@ -15,291 +15,6 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261213041800 -0600" stop="20261213060000 -0600" air_time_start="20261213041800 -0600" air_time_end="20261213060000 -0600" start_utc="20261213101800 +0000" stop_utc="20261213120000 +0000" air_time_start_utc="20261213101800 +0000" air_time_end_utc="20261213120000 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Los Huéspedes</title>
-    <sub-title lang="es">The Visit</sub-title>
-    <desc lang="es">Mientras su madre toma vacaciones, dos chicos pasan una semana en la granja de sus abuelos (Peter McRobbie, Lincoln) y graban un documental sobre la visita. Pronto descubren que las reglas de la casa deben respetadarse. Y que los ancianos ocultan un peligroso secreto.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/p3dOzDESVsKpV36enYI9P2gZxxO.jpg" />
-  </programme>
-  <programme start="20261213060000 -0400" stop="20261213083100 -0400" air_time_start="20261213060000 -0400" air_time_end="20261213083100 -0400" start_utc="20261213100000 +0000" stop_utc="20261213123100 +0000" air_time_start_utc="20261213100000 +0000" air_time_end_utc="20261213123100 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Man of Steel</title>
-    <desc lang="es">Superman takes to the skies once more as Henry Cavill dons the mantle of the Man of Steel -- wrestling with a past he can't comprehend and a future he cannot escape. With an all-star cast that includes Diane Lane and Kevin Costner as Clark's earthbound parents; Oscar® winner Russell Crowe as Superman's Kryptonian father; Amy Adams as Daily Planet reporter Lois Lane; Laurence Fishburne as editor Perry White; and Michael Shannon as Superman's otherworldly archenemy General Zod, the sky's the limit for the last son of Krypton. Alive with the directorial stylings of 300's Zack Snyder and the production team behind Christopher Nolan's Dark Knight trilogy, Man of Steel offers up an entirely new Superman: alienated, misunderstood, but forever a beacon of hope for all humanity.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/69EFgWWPFWbRNHmQgYdSnyJ94Ge.jpg" />
-  </programme>
-  <programme start="20261213060000 -0600" stop="20261213083100 -0600" air_time_start="20261213060000 -0600" air_time_end="20261213083100 -0600" start_utc="20261213120000 +0000" stop_utc="20261213143100 +0000" air_time_start_utc="20261213120000 +0000" air_time_end_utc="20261213143100 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">El Hombre de Acero</title>
-    <sub-title lang="es">Man of Steel</sub-title>
-    <desc lang="es">Superman surca el cielo una vez más, con Henry Cavill portando la capa del Hombre de Acero, luchando con un pasado que no ha logrado comprender y un futuro del cual no podrá escapar. Con un importante elenco que incluye a Diane Lane y Kevin Costner como los padres terrícolas de Clark; el ganador del Oscar®, Russell Crowe como el padre kriptoniano de Superman; Amy Adams como la reportera del Daily Planet, Lois Lane; Laurence Fishburne como el editor Perry White; y Michael Shannon como archienemigo extraterrestre de Superman, el General Zod, el cielo es el límite para el último hijo de Krypton. Cobrando vida a través de la visión del director 300, Zack Snyder y el equipo de producción detrás de la trilogía Dark Knight  de Christopher Nolan, Man of Steel presenta a un nuevo Superman: alienado, incomprendido, pero siempre un faro de esperanza para toda la humanidad.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/69EFgWWPFWbRNHmQgYdSnyJ94Ge.jpg" />
-  </programme>
-  <programme start="20261213073900 -0300" stop="20261213093800 -0300" air_time_start="20261213073900 -0300" air_time_end="20261213093800 -0300" start_utc="20261213103900 +0000" stop_utc="20261213123800 +0000" air_time_start_utc="20261213103900 +0000" air_time_end_utc="20261213123800 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Sé Lo Que Hicieron el Verano Pasado</title>
-    <sub-title lang="es">I Know What You Did Last Summer</sub-title>
-    <desc lang="es">En una ciudad hawaiana bañada por el sol con un pasado misterioso, un grupo de amigos se queda con un oscuro secreto después de un trágico accidente. Un año después, un miembro del grupo recibe un mensaje amenazante y los amigos ahora saben que alguien tiene la intención de hacerles pagar el verano pasado.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/gVPjIcYo1gTaACF43OMsralrcUS.jpg" />
-  </programme>
-  <programme start="20261213081000 -0300" stop="20261213095700 -0300" air_time_start="20261213081000 -0300" air_time_end="20261213095700 -0300" start_utc="20261213111000 +0000" stop_utc="20261213125700 +0000" air_time_start_utc="20261213111000 +0000" air_time_end_utc="20261213125700 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Una Película de Minecraft</title>
-    <sub-title lang="es">A Minecraft Movie</sub-title>
-    <desc lang="es">Henry, Natalie, Dawn y Garrett, cuatro inadaptados, son arrastrados a un misterioso portal hacia el extraño y cúbico mundo principal. Para volver a casa, tendrán que dominar este mundo con la ayuda de un artesano inesperado y experto llamado, Steve, mientras se embarcan en una búsqueda mágica.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg" />
-  </programme>
-  <programme start="20261213083000 -0300" stop="20261213102900 -0300" air_time_start="20261213083000 -0300" air_time_end="20261213102900 -0300" start_utc="20261213113000 +0000" stop_utc="20261213132900 +0000" air_time_start_utc="20261213113000 +0000" air_time_end_utc="20261213132900 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Terremoto: A Falha de San Andreas</title>
-    <sub-title lang="pt">San Andreas</sub-title>
-    <desc lang="pt">Raymond Gaines é um piloto do Departamento de Resgate e Segurança de Los Angeles que está enfrentando um terrível divórcio. Após um terremoto destruir a Califórnia, Ray terá de enfrentar perigos para salvar sua ex-mulher e sua jovem filha.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Suspense</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zcySy6dnSmyqiichtDgO7AEeZoq.jpg" />
-  </programme>
-  <programme start="20261213083100 -0400" stop="20261213090300 -0400" air_time_start="20261213083100 -0400" air_time_end="20261213090300 -0400" start_utc="20261213123100 +0000" stop_utc="20261213130300 +0000" air_time_start_utc="20261213123100 +0000" air_time_end_utc="20261213130300 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Finding Harry: The Craft Behind the Magic</title>
-    <desc lang="es">Narrado por Nick Frost, que interpreta a Hagrid en Harry Potter de HBO, y con la participación de miembros clave del reparto directamente desde la mesa de profesores, como John Lithgow, Janet McTeer y Paapa Essiedu, este especial exclusivo promete una mirada al interior de la escala épica y el cuidado meticuloso que hay detrás de la nueva serie.</desc>
-    <category lang="es">Documental</category>
-    <category lang="es">Especial</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/3S2YwyacgPspDSHbUhnApjEx2Wp.jpg" />
-  </programme>
-  <programme start="20261213083100 -0600" stop="20261213090400 -0600" air_time_start="20261213083100 -0600" air_time_end="20261213090400 -0600" start_utc="20261213143100 +0000" stop_utc="20261213150400 +0000" air_time_start_utc="20261213143100 +0000" air_time_end_utc="20261213150400 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">En Busca de Harry: El Arte Detrás de la Magia</title>
-    <sub-title lang="es">Finding Harry: The Craft Behind the Magic</sub-title>
-    <desc lang="es">Narrado por Nick Frost, que interpreta a Hagrid en Harry Potter de HBO, y con la participación de miembros clave del reparto directamente desde la mesa de profesores, como John Lithgow, Janet McTeer y Paapa Essiedu, este especial exclusivo promete una mirada al interior de la escala épica y el cuidado meticuloso que hay detrás de la nueva serie.</desc>
-    <category lang="es">Documental</category>
-    <category lang="es">Especial</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/3S2YwyacgPspDSHbUhnApjEx2Wp.jpg" />
-  </programme>
-  <programme start="20261213090300 -0400" stop="20261213104400 -0400" air_time_start="20261213090300 -0400" air_time_end="20261213104400 -0400" start_utc="20261213130300 +0000" stop_utc="20261213144400 +0000" air_time_start_utc="20261213130300 +0000" air_time_end_utc="20261213144400 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">The Pout-Pout Fish</title>
-    <desc lang="es">Makoto Misumi era un adolescente normal y corriente que de repente fue invocado a otro mundo como "héroe". Pero la diosa de este mundo le llamó feo y le quitó su condición de héroe, enviándolo a los confines del mundo. En los páramos, se encuentra con dragones, arañas, orcos, enanos y muchas otras razas no humanas. Makoto consigue mostrarse promoetedor en el uso de la magia y combatiendo, lo que no habría podido hacer en su anterior mundo. Tiene numerosos encuentros, pero ¿será capaz de sobrevivir a este nuevo mundo?</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Infantil</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/6qQQhhF87Rm1z2TYhXAmoPiEHME.jpg" />
-  </programme>
-  <programme start="20261213090400 -0600" stop="20261213104300 -0600" air_time_start="20261213090400 -0600" air_time_end="20261213104300 -0600" start_utc="20261213150400 +0000" stop_utc="20261213164300 +0000" air_time_start_utc="20261213150400 +0000" air_time_end_utc="20261213164300 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">El Pez Pucheros</title>
-    <sub-title lang="es">The Pout-Pout Fish</sub-title>
-    <desc lang="es">Cuando se produce una catástrofe, el huraño y susceptible Pez Pucheros y su hiperactivo compañero, el dragón marino Pip, deben embarcarse en una aventura en busca de un pez mítico que les conceda el deseo de salvar sus hogares.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Infantil</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/6qQQhhF87Rm1z2TYhXAmoPiEHME.jpg" />
-  </programme>
-  <programme start="20261213093800 -0300" stop="20261213112300 -0300" air_time_start="20261213093800 -0300" air_time_end="20261213112300 -0300" start_utc="20261213123800 +0000" stop_utc="20261213142300 +0000" air_time_start_utc="20261213123800 +0000" air_time_end_utc="20261213142300 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Papá a Cargo</title>
-    <sub-title lang="es">The Breadwinner</sub-title>
-    <desc lang="es">Narra las desventuras de Nate Wilcox, cuya esposa Katie consigue un contrato único en el programa Shark Tank que la lleva a un largo viaje de negocios. Nate, un vendedor promedio, debe convertirse en padre de tiempo completo para cuidar de sus tres hijas. Sin experiencia en la gestión del hogar, descubre rápidamente que mantener a su familia unida es el trabajo más difícil que ha tenido.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familiar</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg" />
-  </programme>
-  <programme start="20261213095700 -0300" stop="20261213114800 -0300" air_time_start="20261213095700 -0300" air_time_end="20261213114800 -0300" start_utc="20261213125700 +0000" stop_utc="20261213144800 +0000" air_time_start_utc="20261213125700 +0000" air_time_end_utc="20261213144800 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Los Pitufos 2</title>
-    <sub-title lang="es">The Smurfs 2</sub-title>
-    <desc lang="es">El malvado hechicero Gargamel crea un par de desastrosas criaturas parecidas a los pitufos que llamó los Traviesos esperando que ellos le permitan obtener la esencia Pitufo mágica. Sin embargo, pronto descubre que necesita la ayuda de Pitufina, quien conoce el secreto para convertir a los Traviesos en Pitufos reales. Cuando Gargamel y sus Traviesos secuestran a Pitufina de la Aldea Pitufo y la llevan a París, ¡es tarea de Papá Pitufo, Tontín, Gruñón y Vanidoso reunirse con sus amigos humanos, Patrick y Grace Winslow para rescatarla!</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/aIyvMthA7UGV6ix6AUUM88ZXfeU.jpg" />
-  </programme>
-  <programme start="20261213102900 -0300" stop="20261213130100 -0300" air_time_start="20261213102900 -0300" air_time_end="20261213130100 -0300" start_utc="20261213132900 +0000" stop_utc="20261213160100 +0000" air_time_start_utc="20261213132900 +0000" air_time_end_utc="20261213160100 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Homem-Aranha: Um Novo Dia</title>
-    <sub-title lang="pt">Spider-Man: Brand New Day</sub-title>
-    <desc lang="pt">Após a morte da mãe e o desaparecimento do pai, Joyce é criada pelos tios, Darío e Flávia. Embora Darío tenha uma relação de carinho com a sobrinha, Joyce sofre com a hostilidade da tia. Porém, recebe as atenções da prima, Sônia, sete anos mais velha, capaz de tudo para agradá-la.No entanto, as primas passam a viver um triângulo amoroso quando Joyce se apaixona pelo namorado de Sônia, o médico Paulo Villani. A situação traz de volta o passado perturbador de Flávia, envolvendo sua irmã Senhorinha, mãe de Joyce, e Darío. Os dois haviam tido uma relação amorosa quando jovens, formando um triângulo amoroso com Flávia.Um quarto elemento surge com Carlos, de origem humilde. Decidido a conquistar o amor de Joyce, o rapaz esconde sua classe social. Porém, Joyce só está interessada em Paulo. Para tê-lo, ela manipula Sônia para que ela abra mão do amado a seu favor, chegando a fingir uma cegueira após um acidente, como forma de despertar a compaixão e atenção de todos.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Ficção Científica</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg" />
-  </programme>
-  <programme start="20261213104300 -0600" stop="20261213131700 -0600" air_time_start="20261213104300 -0600" air_time_end="20261213131700 -0600" start_utc="20261213164300 +0000" stop_utc="20261213191700 +0000" air_time_start_utc="20261213164300 +0000" air_time_end_utc="20261213191700 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Harry Potter y las Reliquias de la Muerte: Parte 1</title>
-    <sub-title lang="es">Harry Potter and the Deathly Hallows: Part 1</sub-title>
-    <desc lang="es">Harry, Ron y Hermione emprenden la peligrosa misión de localizar y destruir el secreto de la inmortalidad y destrucción de Voldemort - los Horrocruxes. Los tres amigos ahora deben valerse por su propia cuenta y deben depender unos de otros más que nunca... pero las fuerzas oscuras amenazan con separarlos.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/slW0M2G9txC0aUbftCTm1nYX1K8.jpg" />
-  </programme>
-  <programme start="20261213104400 -0400" stop="20261213131800 -0400" air_time_start="20261213104400 -0400" air_time_end="20261213131800 -0400" start_utc="20261213144400 +0000" stop_utc="20261213171800 +0000" air_time_start_utc="20261213144400 +0000" air_time_end_utc="20261213171800 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Harry Potter and the Deathly Hallows: Part 1</title>
-    <desc lang="es">Harry, Ron and Hermione set out on their perilous mission to track down and destroy the secret to Voldemort's immortality and destruction - the Horcruxes. On their own and on the run, the three friends must now rely on one another more than ever... but dark forces in their midst threaten to tear them apart.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg" />
-  </programme>
-  <programme start="20261213112300 -0300" stop="20261213135600 -0300" air_time_start="20261213112300 -0300" air_time_end="20261213135600 -0300" start_utc="20261213142300 +0000" stop_utc="20261213165600 +0000" air_time_start_utc="20261213142300 +0000" air_time_end_utc="20261213165600 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Harry Potter y las Reliquias de la Muerte: Parte 1</title>
-    <sub-title lang="es">Harry Potter and the Deathly Hallows: Part 1</sub-title>
-    <desc lang="es">Harry, Ron y Hermione emprenden la peligrosa misión de localizar y destruir el secreto de la inmortalidad y destrucción de Voldemort - los Horrocruxes. Los tres amigos ahora deben valerse por su propia cuenta y deben depender unos de otros más que nunca... pero las fuerzas oscuras amenazan con separarlos.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/slW0M2G9txC0aUbftCTm1nYX1K8.jpg" />
-  </programme>
-  <programme start="20261213114800 -0300" stop="20261213140800 -0300" air_time_start="20261213114800 -0300" air_time_end="20261213140800 -0300" start_utc="20261213144800 +0000" stop_utc="20261213170800 +0000" air_time_start_utc="20261213144800 +0000" air_time_end_utc="20261213170800 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Jurassic World: Renace</title>
-    <sub-title lang="es">Jurassic World: Rebirth</sub-title>
-    <desc lang="es">Ambientada en paralelo a los hechos narrados en "Jurassic World", cuenta la historia de seis adolescentes que son elegidos para vivir una aventura única: acampar en una zona cercana a la Isla Nublar. Pero cuando los dinosaurios salen de sus jaulas y crean el caos, estos jóvenes tendrán que sobrevivir a una situación hostil.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zNriRTr0kWwyaXPzdg1EIxf0BWk.jpg" />
-  </programme>
-  <programme start="20261213130100 -0300" stop="20261213153200 -0300" air_time_start="20261213130100 -0300" air_time_end="20261213153200 -0300" start_utc="20261213160100 +0000" stop_utc="20261213183200 +0000" air_time_start_utc="20261213160100 +0000" air_time_end_utc="20261213183200 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Harry Potter e as Relíquias da Morte: Parte 1</title>
-    <sub-title lang="pt">Harry Potter and the Deathly Hallows: Part 1</sub-title>
-    <desc lang="pt">No final épico, a batalha entre as forças do bem e do mal no mundo da bruxaria toma proporções de uma guerra mundial. As apostas nunca foram tão altas e ninguém está a salvo. Mas é harry que pode ser convocado para fazer um derradeiro sacrifício, à medida que ele se aproxima cada vez mais do confronto final com Lorde Voldemort. Tudo termina aqui.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg" />
-  </programme>
-  <programme start="20261213131700 -0600" stop="20261213153600 -0600" air_time_start="20261213131700 -0600" air_time_end="20261213153600 -0600" start_utc="20261213191700 +0000" stop_utc="20261213213600 +0000" air_time_start_utc="20261213191700 +0000" air_time_end_utc="20261213213600 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Harry Potter y las Reliquias de la Muerte: Parte 2</title>
-    <sub-title lang="es">Harry Potter and the Deathly Hallows: Part 2</sub-title>
-    <desc lang="es">El evento cinematográfico de toda una generación llega a su final con la segunda parte del capítulo final de la monumental serie de Harry Potter. Siguiendo al filme de 2010, la aventura final del chico mago concluye en una épica batalla entre "El Niño que Sobrevivió" y elSeñor Oscuro, Voldemort (Ralph Fiennes).</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/slW0M2G9txC0aUbftCTm1nYX1K8.jpg" />
-  </programme>
-  <programme start="20261213131800 -0400" stop="20261213153700 -0400" air_time_start="20261213131800 -0400" air_time_end="20261213153700 -0400" start_utc="20261213171800 +0000" stop_utc="20261213193700 +0000" air_time_start_utc="20261213171800 +0000" air_time_end_utc="20261213193700 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Harry Potter and the Deathly Hallows: Part 2</title>
-    <desc lang="es">The motion picture event of the generation comes to a close in the second part of the final chapter in the monumental Harry Potter series. Following 2010's first installment, the boy wizard's final adventure concludes with the climactic final battle between "The Boy Who Lived" and the Dark Lord Voldemort (Ralph Fiennes).</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/eKUk4oN4ucwnLJml7wRnjuB9AQH.jpg" />
-  </programme>
-  <programme start="20261213135600 -0300" stop="20261213161300 -0300" air_time_start="20261213135600 -0300" air_time_end="20261213161300 -0300" start_utc="20261213165600 +0000" stop_utc="20261213191300 +0000" air_time_start_utc="20261213165600 +0000" air_time_end_utc="20261213191300 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Harry Potter y las Reliquias de la Muerte: Parte 2</title>
-    <sub-title lang="es">Harry Potter and the Deathly Hallows: Part 2</sub-title>
-    <desc lang="es">El evento cinematográfico de toda una generación llega a su final con la segunda parte del capítulo final de la monumental serie de Harry Potter. Siguiendo al filme de 2010, la aventura final del chico mago concluye en una épica batalla entre "El Niño que Sobrevivió" y elSeñor Oscuro, Voldemort (Ralph Fiennes).</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/slW0M2G9txC0aUbftCTm1nYX1K8.jpg" />
-  </programme>
-  <programme start="20261213140800 -0300" stop="20261213160700 -0300" air_time_start="20261213140800 -0300" air_time_end="20261213160700 -0300" start_utc="20261213170800 +0000" stop_utc="20261213190700 +0000" air_time_start_utc="20261213170800 +0000" air_time_end_utc="20261213190700 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">La Leyenda de Tarzán</title>
-    <sub-title lang="es">The Legend of Tarzan</sub-title>
-    <desc lang="es">Hace casi una década que Tarzán, también conocido como John Clayton III, dejó África para vivir en la Inglaterra victoriana junto a su mujer Jane. El terror acecha en el horizonte cuando Leon Rom, un traicionero enviado del Rey Leopoldo, idea un plan que lleva a la pareja al Congo. Rom planea capturar a Tarzán y llevárselo a un viejo enemigo a cambio de diamantes. Cuando Jane es incluida en su retorcido complot, Tarzán deberá regresar a la selva para salvar a la mujer que ama.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Romance</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/btCaMm9aVW1PG485Ef8RMBBALzI.jpg" />
-  </programme>
-  <programme start="20261213153200 -0300" stop="20261213175500 -0300" air_time_start="20261213153200 -0300" air_time_end="20261213175500 -0300" start_utc="20261213183200 +0000" stop_utc="20261213205500 +0000" air_time_start_utc="20261213183200 +0000" air_time_end_utc="20261213205500 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">"O Morro dos Ventos Uivantes"</title>
-    <sub-title lang="pt">"Wuthering Heights"</sub-title>
-    <desc lang="pt">O Morro dos Ventos Uivantes já teve várias versões para TV e cinema, incluindo uma em 1939, com Merle Oberon e Laurence Olivier, vencedora de um Oscar, e outra em 1992 com Juliette Binoche e Ralph Fiennes. É 1848, e Heathcliff é atormentado pela perda de Cathy, sua falecida amante e alma gêmea eterna. Heathcliff concebe um plano para espalhar seu ódio e vingança sobre aqueles que o rodeiam.</desc>
-    <category lang="pt">Drama</category>
-    <category lang="pt">Romance</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/2KArIXEUQbLuCYPnvPfQAZqnHpg.jpg" />
-  </programme>
-  <programme start="20261213153600 -0600" stop="20261213173400 -0600" air_time_start="20261213153600 -0600" air_time_end="20261213173400 -0600" start_utc="20261213213600 +0000" stop_utc="20261213233400 +0000" air_time_start_utc="20261213213600 +0000" air_time_end_utc="20261213233400 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Supergirl</title>
-    <sub-title lang="es">Las aventuras de Supergirl</sub-title>
-    <sub-title lang="en">Supergirl</sub-title>
-    <desc lang="es">Cuando una nueva amenaza emerge en National City, Kara / Supergirl forma equipo con su primo, Clark Kent / Superman, para detenerla. Kara se siente emocionada de tener familia en la ciudad pero eso deja a Alex sintiéndose un poco desplazada. Mientras tanto, Hank y Supergirl están sorprendidos por la nave que llegó a la Tierra.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/54KIfdTEzOliHDKx0OkzYGqAICx.jpg" />
-  </programme>
-  <programme start="20261213153700 -0400" stop="20261213173400 -0400" air_time_start="20261213153700 -0400" air_time_end="20261213173400 -0400" start_utc="20261213193700 +0000" stop_utc="20261213213400 +0000" air_time_start_utc="20261213193700 +0000" air_time_end_utc="20261213213400 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Supergirl</title>
-    <sub-title lang="es">Las aventuras de Supergirl</sub-title>
-    <sub-title lang="en">Supergirl</sub-title>
-    <desc lang="es">Cuando una nueva amenaza emerge en National City, Kara / Supergirl forma equipo con su primo, Clark Kent / Superman, para detenerla. Kara se siente emocionada de tener familia en la ciudad pero eso deja a Alex sintiéndose un poco desplazada. Mientras tanto, Hank y Supergirl están sorprendidos por la nave que llegó a la Tierra.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/54KIfdTEzOliHDKx0OkzYGqAICx.jpg" />
-  </programme>
-  <programme start="20261213160700 -0300" stop="20261213175600 -0300" air_time_start="20261213160700 -0300" air_time_end="20261213175600 -0300" start_utc="20261213190700 +0000" stop_utc="20261213205600 +0000" air_time_start_utc="20261213190700 +0000" air_time_end_utc="20261213205600 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Papá a Cargo</title>
-    <sub-title lang="es">The Breadwinner</sub-title>
-    <desc lang="es">Narra las desventuras de Nate Wilcox, cuya esposa Katie consigue un contrato único en el programa Shark Tank que la lleva a un largo viaje de negocios. Nate, un vendedor promedio, debe convertirse en padre de tiempo completo para cuidar de sus tres hijas. Sin experiencia en la gestión del hogar, descubre rápidamente que mantener a su familia unida es el trabajo más difícil que ha tenido.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familiar</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg" />
-  </programme>
-  <programme start="20261213161300 -0300" stop="20261213180100 -0300" air_time_start="20261213161300 -0300" air_time_end="20261213180100 -0300" start_utc="20261213191300 +0000" stop_utc="20261213210100 +0000" air_time_start_utc="20261213191300 +0000" air_time_end_utc="20261213210100 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Una Película de Minecraft</title>
-    <sub-title lang="es">A Minecraft Movie</sub-title>
-    <desc lang="es">Henry, Natalie, Dawn y Garrett, cuatro inadaptados, son arrastrados a un misterioso portal hacia el extraño y cúbico mundo principal. Para volver a casa, tendrán que dominar este mundo con la ayuda de un artesano inesperado y experto llamado, Steve, mientras se embarcan en una búsqueda mágica.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg" />
-  </programme>
-  <programme start="20261213173400 -0400" stop="20261213192200 -0400" air_time_start="20261213173400 -0400" air_time_end="20261213192200 -0400" start_utc="20261213213400 +0000" stop_utc="20261213232200 +0000" air_time_start_utc="20261213213400 +0000" air_time_end_utc="20261213232200 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">The End of Oak Street</title>
-    <desc lang="es">Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg" />
-  </programme>
-  <programme start="20261213173400 -0600" stop="20261213192300 -0600" air_time_start="20261213173400 -0600" air_time_end="20261213192300 -0600" start_utc="20261213233400 +0000" stop_utc="20261214012300 +0000" air_time_start_utc="20261213233400 +0000" air_time_end_utc="20261214012300 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">El Final de la Calle Oak</title>
-    <sub-title lang="es">The End of Oak Street</sub-title>
-    <desc lang="es">Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg" />
-  </programme>
-  <programme start="20261213175500 -0300" stop="20261213193900 -0300" air_time_start="20261213175500 -0300" air_time_end="20261213193900 -0300" start_utc="20261213205500 +0000" stop_utc="20261213223900 +0000" air_time_start_utc="20261213205500 +0000" air_time_end_utc="20261213223900 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Um Filme Minecraft</title>
-    <sub-title lang="pt">A Minecraft Movie</sub-title>
-    <desc lang="pt">Quatro desajustados são subitamente puxados por um portal misterioso ao Mundo Superior: um paraíso bizarro e cúbico que vive na base da imaginação. Para voltar para casa, eles embarcam em uma jornada mágica com um artesão experiente e inusitado, Steve. Juntos, sua aventura desafiará todos os cinco a serem ousados e se reconectarem com as qualidades que tornam cada um deles singularmente criativo.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg" />
-  </programme>
-  <programme start="20261213175600 -0300" stop="20261213194800 -0300" air_time_start="20261213175600 -0300" air_time_end="20261213194800 -0300" start_utc="20261213205600 +0000" stop_utc="20261213224800 +0000" air_time_start_utc="20261213205600 +0000" air_time_end_utc="20261213224800 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Una Película de Minecraft</title>
-    <sub-title lang="es">A Minecraft Movie</sub-title>
-    <desc lang="es">Henry, Natalie, Dawn y Garrett, cuatro inadaptados, son arrastrados a un misterioso portal hacia el extraño y cúbico mundo principal. Para volver a casa, tendrán que dominar este mundo con la ayuda de un artesano inesperado y experto llamado, Steve, mientras se embarcan en una búsqueda mágica.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg" />
-  </programme>
-  <programme start="20261213180100 -0300" stop="20261213194800 -0300" air_time_start="20261213180100 -0300" air_time_end="20261213194800 -0300" start_utc="20261213210100 +0000" stop_utc="20261213224800 +0000" air_time_start_utc="20261213210100 +0000" air_time_end_utc="20261213224800 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">El Final de la Calle Oak</title>
-    <sub-title lang="es">The End of Oak Street</sub-title>
-    <desc lang="es">Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg" />
-  </programme>
-  <programme start="20261213192200 -0400" stop="20261213211100 -0400" air_time_start="20261213192200 -0400" air_time_end="20261213211100 -0400" start_utc="20261213232200 +0000" stop_utc="20261214011100 +0000" air_time_start_utc="20261213232200 +0000" air_time_end_utc="20261214011100 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">The Breadwinner</title>
-    <desc lang="es">Narra las desventuras de Nate Wilcox, cuya esposa Katie consigue un contrato único en el programa Shark Tank que la lleva a un largo viaje de negocios. Nate, un vendedor promedio, debe convertirse en padre de tiempo completo para cuidar de sus tres hijas. Sin experiencia en la gestión del hogar, descubre rápidamente que mantener a su familia unida es el trabajo más difícil que ha tenido.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familiar</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg" />
-  </programme>
   <programme start="20261213192300 -0600" stop="20261213211100 -0600" air_time_start="20261213192300 -0600" air_time_end="20261213211100 -0600" start_utc="20261214012300 +0000" stop_utc="20261214031100 +0000" air_time_start_utc="20261214012300 +0000" air_time_end_utc="20261214031100 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Papá a Cargo</title>
     <sub-title lang="es">The Breadwinner</sub-title>
@@ -307,41 +22,6 @@
     <category lang="es">Comedia</category>
     <category lang="es">Familiar</category>
     <icon src="https://media.themoviedb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg" />
-  </programme>
-  <programme start="20261213193900 -0300" stop="20261213221300 -0300" air_time_start="20261213193900 -0300" air_time_end="20261213221300 -0300" start_utc="20261213223900 +0000" stop_utc="20261214011300 +0000" air_time_start_utc="20261213223900 +0000" air_time_end_utc="20261214011300 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Homem-Aranha: Um Novo Dia</title>
-    <sub-title lang="pt">Spider-Man: Brand New Day</sub-title>
-    <desc lang="pt">Após a morte da mãe e o desaparecimento do pai, Joyce é criada pelos tios, Darío e Flávia. Embora Darío tenha uma relação de carinho com a sobrinha, Joyce sofre com a hostilidade da tia. Porém, recebe as atenções da prima, Sônia, sete anos mais velha, capaz de tudo para agradá-la.No entanto, as primas passam a viver um triângulo amoroso quando Joyce se apaixona pelo namorado de Sônia, o médico Paulo Villani. A situação traz de volta o passado perturbador de Flávia, envolvendo sua irmã Senhorinha, mãe de Joyce, e Darío. Os dois haviam tido uma relação amorosa quando jovens, formando um triângulo amoroso com Flávia.Um quarto elemento surge com Carlos, de origem humilde. Decidido a conquistar o amor de Joyce, o rapaz esconde sua classe social. Porém, Joyce só está interessada em Paulo. Para tê-lo, ela manipula Sônia para que ela abra mão do amado a seu favor, chegando a fingir uma cegueira após um acidente, como forma de despertar a compaixão e atenção de todos.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Ficção Científica</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg" />
-  </programme>
-  <programme start="20261213194800 -0300" stop="20261213221000 -0300" air_time_start="20261213194800 -0300" air_time_end="20261213221000 -0300" start_utc="20261213224800 +0000" stop_utc="20261214011000 +0000" air_time_start_utc="20261213224800 +0000" air_time_end_utc="20261214011000 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Jurassic World: Renace</title>
-    <sub-title lang="es">Jurassic World: Rebirth</sub-title>
-    <desc lang="es">Ambientada en paralelo a los hechos narrados en "Jurassic World", cuenta la historia de seis adolescentes que son elegidos para vivir una aventura única: acampar en una zona cercana a la Isla Nublar. Pero cuando los dinosaurios salen de sus jaulas y crean el caos, estos jóvenes tendrán que sobrevivir a una situación hostil.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zNriRTr0kWwyaXPzdg1EIxf0BWk.jpg" />
-  </programme>
-  <programme start="20261213194800 -0300" stop="20261213221000 -0300" air_time_start="20261213194800 -0300" air_time_end="20261213221000 -0300" start_utc="20261213224800 +0000" stop_utc="20261214011000 +0000" air_time_start_utc="20261213224800 +0000" air_time_end_utc="20261214011000 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Jurassic World: Renace</title>
-    <sub-title lang="es">Jurassic World: Rebirth</sub-title>
-    <desc lang="es">Ambientada en paralelo a los hechos narrados en "Jurassic World", cuenta la historia de seis adolescentes que son elegidos para vivir una aventura única: acampar en una zona cercana a la Isla Nublar. Pero cuando los dinosaurios salen de sus jaulas y crean el caos, estos jóvenes tendrán que sobrevivir a una situación hostil.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zNriRTr0kWwyaXPzdg1EIxf0BWk.jpg" />
-  </programme>
-  <programme start="20261213211100 -0400" stop="20261213220200 -0400" air_time_start="20261213211100 -0400" air_time_end="20261213220200 -0400" start_utc="20261214011100 +0000" stop_utc="20261214020200 +0000" air_time_start_utc="20261214011100 +0000" air_time_end_utc="20261214020200 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">City of God: The Fight Rages On: Season 2</title>
-    <sub-title lang="es">City of God: The Fight Rages On 02 eps 06</sub-title>
-    <desc lang="es">Tras las impactantes revelaciones de Jerusa, Wilson recupera su puesto en el periódico y Delano y Leka se reconcilian.</desc>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Policial</category>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
   </programme>
   <programme start="20261213211100 -0600" stop="20261213221100 -0600" air_time_start="20261213211100 -0600" air_time_end="20261213221100 -0600" start_utc="20261214031100 +0000" stop_utc="20261214041100 +0000" air_time_start_utc="20261214031100 +0000" air_time_end_utc="20261214041100 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">La Edad Dorada: Temporada 4</title>
@@ -359,24 +39,6 @@
     <episode-num system="xmltv_ns">3.6.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/nkFjBlOfRiiT4pGjglc9KNeSAE4.jpg" />
   </programme>
-  <programme start="20261213221000 -0300" stop="20261213230200 -0300" air_time_start="20261213221000 -0300" air_time_end="20261213230200 -0300" start_utc="20261214011000 +0000" stop_utc="20261214020200 +0000" air_time_start_utc="20261214011000 +0000" air_time_end_utc="20261214020200 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Ciudad de Dios: La Lucha No Para: Temporada 2</title>
-    <desc lang="es">Tras las impactantes revelaciones de Jerusa, Wilson recupera su puesto en el periódico y Delano y Leka se reconcilian.</desc>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Policial</category>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
-  </programme>
-  <programme start="20261213221000 -0300" stop="20261213230100 -0300" air_time_start="20261213221000 -0300" air_time_end="20261213230100 -0300" start_utc="20261214011000 +0000" stop_utc="20261214020100 +0000" air_time_start_utc="20261214011000 +0000" air_time_end_utc="20261214020100 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Ciudad de Dios: La Lucha No Para: Temporada 2</title>
-    <desc lang="es">Tras las impactantes revelaciones de Jerusa, Wilson recupera su puesto en el periódico y Delano y Leka se reconcilian.</desc>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Policial</category>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
-  </programme>
   <programme start="20261213221100 -0600" stop="20261213225900 -0600" air_time_start="20261213221100 -0600" air_time_end="20261213225900 -0600" start_utc="20261214041100 +0000" stop_utc="20261214045900 +0000" air_time_start_utc="20261214041100 +0000" air_time_end_utc="20261214045900 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Ciudad de Dios: La Lucha No Para: Temporada 2</title>
     <sub-title lang="es">City of God: The Fight Rages On 02 eps 06</sub-title>
@@ -384,17 +46,6 @@
     <category lang="es">Crimen</category>
     <category lang="es">Drama</category>
     <category lang="es">Policial</category>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
-  </programme>
-  <programme start="20261213221300 -0300" stop="20261213230300 -0300" air_time_start="20261213221300 -0300" air_time_end="20261213230300 -0300" start_utc="20261214011300 +0000" stop_utc="20261214020300 +0000" air_time_start_utc="20261214011300 +0000" air_time_end_utc="20261214020300 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Cidade de Deus: A Luta Não Para: Temporada 2</title>
-    <sub-title lang="pt">Episódio 6</sub-title>
-    <sub-title lang="en">City of God: The Fight Rages On 02 eps 06</sub-title>
-    <desc lang="pt">Temendo por sua vida, Jerusa entrega provas contra Reginaldo para Berenice. Depois das revelações, Wilson recupera seu lugar no jornal, Leka e Delano fazem as pazes, e os traficantes tentam resgatar Geninho da cadeia.</desc>
-    <category lang="pt">Crime</category>
-    <category lang="pt">Drama</category>
-    <category lang="pt">Policial</category>
     <episode-num system="xmltv_ns">1.5.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
   </programme>
@@ -2258,5 +1909,564 @@
     <category lang="es">Aventuras</category>
     <category lang="es">Comedia</category>
     <icon src="https://media.themoviedb.org/t/p/w500/swxhEJsAWms6X1fDZ4HdbvYBSf9.jpg" />
+  </programme>
+  <programme start="20261217060000 -0300" stop="20261217082600 -0300" air_time_start="20261217060000 -0300" air_time_end="20261217082600 -0300" start_utc="20261217090000 +0000" stop_utc="20261217112600 +0000" air_time_start_utc="20261217090000 +0000" air_time_end_utc="20261217112600 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">El Sorprendente Hombre Araña</title>
+    <sub-title lang="es">The Amazing Spider-Man</sub-title>
+    <desc lang="es">Abandonado por sus padres cuando era un niño y criado por sus tíos, Peter Parker es un adolescente marginado que quiere conquistar a su compañera de colegio, Gwen Stacy. Mientras trata de resolver el misterio de su propio pasado, Peter encuentra un maletín de su padre que lo lleva a conocer al Dr. Connors, un ex compañero de trabajo de su padre. Su búsqueda por entender la desaparición de sus padres marcará el camino que lo conduce a convertirse en el Hombre Araña y lo llevará a enfrentarse al alter ego malvado de Connors, el Lagarto.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg" />
+  </programme>
+  <programme start="20261217060000 -0300" stop="20261217074300 -0300" air_time_start="20261217060000 -0300" air_time_end="20261217074300 -0300" start_utc="20261217090000 +0000" stop_utc="20261217104300 +0000" air_time_start_utc="20261217090000 +0000" air_time_end_utc="20261217104300 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Sé Lo Que Hicieron el Verano Pasado</title>
+    <sub-title lang="es">I Know What You Did Last Summer</sub-title>
+    <desc lang="es">El género gore que tanto éxito tuvo en la década de los 80 entre los jóvenes vuelve a finales de los 90, tras el éxito de Scream. Una noche de verano, un grupo adolescentes -  interpretados por Jennifer Love Hewitt, Sarah Michelle Gellar, Ryan Phillipe y Freddie Prinze Jr- decide pasar la noche del 4 de julio embriagándose en la playa. Volviendo a casa por una carretera desierta atropellan a un hombre. Confundidos y asustados, deciden tirar el cadáver al mar. Un año después, Julie -interpretada por la bellísima Jennifer Love Hewitt- recibe un mensaje en el que alguien dice saber lo que ella hizo el verano pasado. A pesar de no ver a sus amigos desde el día del incidente, Julie decide vencer la distancia y contactarlos. La vida de todos ha cambiado drásticamente -para mal- desde el accidente y lo que es peor,  todos han recibido el mismo sobre blanco con el mismo mensaje escrito en el interior. No pasará mucho tiempo hasta que un hombre vestido de gabán amarillo y dueño de un afilado garfio persiga al grupo de amigos, asesinándolos por turnos.</desc>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/gVPjIcYo1gTaACF43OMsralrcUS.jpg" />
+  </programme>
+  <programme start="20261217060000 -0300" stop="20261217083900 -0300" air_time_start="20261217060000 -0300" air_time_end="20261217083900 -0300" start_utc="20261217090000 +0000" stop_utc="20261217113900 +0000" air_time_start_utc="20261217090000 +0000" air_time_end_utc="20261217113900 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Batman - O Cavaleiro das Trevas</title>
+    <sub-title lang="pt">The Dark Knight</sub-title>
+    <desc lang="pt">Christian Bale e o diretor Christopher Nolan voltam a se reunir depois do sucesso estrondoso de Batman Begins! Desta vez, Heath Ledger se une ao elenco como Coringa e, Aaron Eckhart vive Harvey Dent. Com a ajuda do tenente Jim Gordan (Gary Oldman) e do novo promotor público Harvey Dent (Eckhart - Obrigado por Fumar), Batman se empenha em acabar com o crime organizado de Gotham City para sempre. Os três alcançam seu objetivo, mas logo se veem vítimas de um proeminente mestre do crime conhecido como Coringa (Ledger - O Segredo de Brokeback Mountain), que provoca uma anarquia em Gotham e empurra Batman em direção à tênue linha que o separa de um herói a um justiceiro.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Crime</category>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Suspense</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg" />
+  </programme>
+  <programme start="20261217060000 -0400" stop="20261217075600 -0400" air_time_start="20261217060000 -0400" air_time_end="20261217075600 -0400" start_utc="20261217100000 +0000" stop_utc="20261217115600 +0000" air_time_start_utc="20261217100000 +0000" air_time_end_utc="20261217115600 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">2 Fast 2 Furious</title>
+    <desc lang="es">Paul Walker returns in this action filled sequel. Brian O'Conner (Walker) has left LA due to his illegal actions from the first movie and now soars the streets of Miami making money here and there by street racing. Watched by Customs Agent Monica Fuentes (Mendes), Brian is caught by the police and is given a deal by Agent Markham and Bilkins to go undercover and try to bring down drug lord Carter Verone (Hauser) in exchange for his criminal record to be erased. Brian agrees but only if he is given permission to choose his partner. Brian heads home to Barsto, Arizona where he recruits an old friend Roman Pearce (Tyrese) to help him. Pearce agrees but only for the same deal Brian was offered. With the help of Monica, Brian and Rome work together to take down Verone.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/90ooE5SbUEO0OVJHewNO7pgySb6.jpg" />
+  </programme>
+  <programme start="20261217060000 -0600" stop="20261217075600 -0600" air_time_start="20261217060000 -0600" air_time_end="20261217075600 -0600" start_utc="20261217120000 +0000" stop_utc="20261217135600 +0000" air_time_start_utc="20261217120000 +0000" air_time_end_utc="20261217135600 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">Más Rápido, Más Furioso</title>
+    <sub-title lang="es">2 Fast 2 Furious</sub-title>
+    <desc lang="es">"Paul Walker retorna en este film cargado de acción -secuela de ""Rápido y Furioso"". Brian OConner (Walker) ha abandonado Los Angeles luego de haber dejado escapar a su amigo y jefe de una banda criminal y ahora recorre a ritmo vertiginoso las calles de Miami ganando dinero en carreras callejeras ilegales. Seguido de cerca por la atenta mirada de la agente Monica Fuentes (Eva Mendes), Brian es detenido por la policía. El objetivo: ofrecerle un trato difícil de rechazar. Los federales le proponen actuar como agente encubierto para intentar atrapar al jefe del narcotráfico Carter Verone (Cole Hauser) a cambio de borrar sus antecedentes penales. Brian acepta con la condición de poder elegir a su compañero y regresa a su tierra natal, Barsto -Arizona-, donde recluta a su viejo amigo Roman Pearce (Tyrese) para que lo ayude. Pearce se le une a cambio de recibir el mismo trato que Brian. Con la ayuda de Monica, Brian y Rome trabajarán juntos para atrapar a Verone. "</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/90ooE5SbUEO0OVJHewNO7pgySb6.jpg" />
+  </programme>
+  <programme start="20261217074300 -0300" stop="20261217091800 -0300" air_time_start="20261217074300 -0300" air_time_end="20261217091800 -0300" start_utc="20261217104300 +0000" stop_utc="20261217121800 +0000" air_time_start_utc="20261217104300 +0000" air_time_end_utc="20261217121800 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Hipnosis: Arma Invisible</title>
+    <sub-title lang="es">Hypnotic</sub-title>
+    <desc lang="es">Un detective se ve envuelto en un misterio en el que está involucrada su hija desaparecida y un programa secreto del gobierno mientras investiga una serie de atracos de alto nivel.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/d1Vu0DRCeJ43YX98UKMi9xJNwrR.jpg" />
+  </programme>
+  <programme start="20261217075600 -0400" stop="20261217092900 -0400" air_time_start="20261217075600 -0400" air_time_end="20261217092900 -0400" start_utc="20261217115600 +0000" stop_utc="20261217132900 +0000" air_time_start_utc="20261217115600 +0000" air_time_end_utc="20261217132900 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">Dr. Seuss' The Grinch</title>
+    <desc lang="es">Una versión musical de la clásica historia del malvado Grinch que planea robarle la Navidad a Whoville.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Infantil</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/6ClzcSlJLYKsAK1MJ1EhgKvWd3O.jpg" />
+  </programme>
+  <programme start="20261217075600 -0600" stop="20261217092900 -0600" air_time_start="20261217075600 -0600" air_time_end="20261217092900 -0600" start_utc="20261217135600 +0000" stop_utc="20261217152900 +0000" air_time_start_utc="20261217135600 +0000" air_time_end_utc="20261217152900 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">El Grinch</title>
+    <sub-title lang="es">Dr. Seuss' The Grinch</sub-title>
+    <desc lang="es">Dentro de un copo de nieve existe la tierra mágica de Villa Quien. En Villa Quien, viven los Quienes, que aman la Navidad, pero justo fuera de su querida villa quien vive el Grinch. El Grinch es una criatura desagradable que odia la Navidad, y trama  robarla de los Quien, a quienes igualmente aborrece. Sin embargo, una niña pequeña, Cindy Lou Quien, decide intentar hacer amistad con el Grinch.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Infantil</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg" />
+  </programme>
+  <programme start="20261217082600 -0300" stop="20261217095900 -0300" air_time_start="20261217082600 -0300" air_time_end="20261217095900 -0300" start_utc="20261217112600 +0000" stop_utc="20261217125900 +0000" air_time_start_utc="20261217112600 +0000" air_time_end_utc="20261217125900 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">El Grinch</title>
+    <sub-title lang="es">Dr. Seuss' The Grinch</sub-title>
+    <desc lang="es">Dentro de un copo de nieve existe la tierra mágica de Villa Quien. En Villa Quien, viven los Quienes, que aman la Navidad, pero justo fuera de su querida villa quien vive el Grinch. El Grinch es una criatura desagradable que odia la Navidad, y trama  robarla de los Quien, a quienes igualmente aborrece. Sin embargo, una niña pequeña, Cindy Lou Quien, decide intentar hacer amistad con el Grinch.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Infantil</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg" />
+  </programme>
+  <programme start="20261217083900 -0300" stop="20261217103000 -0300" air_time_start="20261217083900 -0300" air_time_end="20261217103000 -0300" start_utc="20261217113900 +0000" stop_utc="20261217133000 +0000" air_time_start_utc="20261217113900 +0000" air_time_end_utc="20261217133000 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Beekeeper: Rede de Vingança</title>
+    <sub-title lang="pt">The Beekeeper</sub-title>
+    <desc lang="pt">Clay está em busca de vingança e não vai parar até acabar com o sistema criminoso responsável pela morte de sua amiga. O plano brutal de Clay, um ex-agente de uma organização secreta poderosa conhecida como “Beekeepers”, ganha dimensões nacionais envolvendo governos e as instituições mais influentes do mundo. Determinado a fazer justiça com suas próprias mãos, ele está disposto a tudo e não vai poupar ninguém para concluir seu plano.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Crime</category>
+    <category lang="pt">Suspense</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/f0ACHVpV707zqu4etZrXnWNdSgL.jpg" />
+  </programme>
+  <programme start="20261217091800 -0300" stop="20261217111700 -0300" air_time_start="20261217091800 -0300" air_time_end="20261217111700 -0300" start_utc="20261217121800 +0000" stop_utc="20261217141700 +0000" air_time_start_utc="20261217121800 +0000" air_time_end_utc="20261217141700 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Terminator: La Salvación</title>
+    <sub-title lang="es">Terminator Salvation</sub-title>
+    <desc lang="es">John Connor es el hombre destinado a liderar la resistencia contra Skynet y su ejército de máquinas. Pero en el 2018, el futuro que su madre le había descrito se ve alterado por la misteriosa aparición de un híbrido llamado Marcus Wright y Connor deberá decidir si puede confiar en él o no. Mientras Skynet prepara su ataque final, Connor se embarca en una odisea que determinará el destino de la humanidad.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/uifaXfJxjTMeNttw5u04nHx1G5w.jpg" />
+  </programme>
+  <programme start="20261217092900 -0400" stop="20261217110400 -0400" air_time_start="20261217092900 -0400" air_time_end="20261217110400 -0400" start_utc="20261217132900 +0000" stop_utc="20261217150400 +0000" air_time_start_utc="20261217132900 +0000" air_time_end_utc="20261217150400 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">Zombieland</title>
+    <desc lang="es">To survive in a living dead outbreak, Jesse Eisenberg (The Social Network) has rules as ¿always take a look at the rear seat¿, Emma Stone (The Amazing Spider-Man) looks for shelter in an amusement park and Woody Harrelson (No Country for Old Men) tracks the last candies in the world. Zombie humor!</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/oihWVx3imvRKujnGmSDYhfG1gI5.jpg" />
+  </programme>
+  <programme start="20261217092900 -0600" stop="20261217110500 -0600" air_time_start="20261217092900 -0600" air_time_end="20261217110500 -0600" start_utc="20261217152900 +0000" stop_utc="20261217170500 +0000" air_time_start_utc="20261217152900 +0000" air_time_end_utc="20261217170500 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">Tierra de Zombies</title>
+    <sub-title lang="es">Zombieland</sub-title>
+    <desc lang="es">Para sobrevivir en una plaga de muertos vivos, Jesse Eisenberg (Red social) tiene reglas como ¿mira siempre el asiento trasero¿; Emma Stone (El sorprendente Hombre Araña) busca refugio en un parque de diversiones y Woody Harrelson (Sin lugar para los débiles) rastrea las últimas golosinas del mundo. ¡Humor zombie!</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/oihWVx3imvRKujnGmSDYhfG1gI5.jpg" />
+  </programme>
+  <programme start="20261217095900 -0300" stop="20261217123300 -0300" air_time_start="20261217095900 -0300" air_time_end="20261217123300 -0300" start_utc="20261217125900 +0000" stop_utc="20261217153300 +0000" air_time_start_utc="20261217125900 +0000" air_time_end_utc="20261217153300 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">Spider-Man: Un Nuevo Día</title>
+    <sub-title lang="es">Spider-Man: Brand New Day</sub-title>
+    <desc lang="es">Después de ser picado por una araña radioactiva, el joven Peter Parker descubre que ahora tiene superpoderes similares a las arañas. Con la esperanza de utilizar sus nuevas habilidades para la riqueza y la fama, deja que su ego lo ciegue a las necesidades de los demás, e indirectamente causa la muerte de su tío Ben cuando se niega a ayudar a un policía a atrapar a un criminal. Humillado por su fracaso, decide utilizar su talento para luchar contra el crimen, y se convierte en Spider-Man. Al luchar contra varios supervillanos, Peter también debe equilibrar su vida personal, con su novia Mary Jane, su trabajo como fotógrafo en Daily Bugle y un editor convencido de que Spider-man es un criminal que debe ser encarcelado.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg" />
+  </programme>
+  <programme start="20261217103000 -0300" stop="20261217130400 -0300" air_time_start="20261217103000 -0300" air_time_end="20261217130400 -0300" start_utc="20261217133000 +0000" stop_utc="20261217160400 +0000" air_time_start_utc="20261217133000 +0000" air_time_end_utc="20261217160400 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Bad Boys II</title>
+    <desc lang="pt">Os policiais especializados em narcóticos Mike Lowrey e Marcus Bennett encaram a missão de investigar o tráfico de ecstasy em Miami. A busca dos dois os leva a um perigoso chefão cujo plano de controlar o tráfico de drogas na cidade deu início a uma guerra no submundo. Enquanto isso, as coisas esquentam entre Mike e Syd, a irmã de Marcus.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Comédia</category>
+    <category lang="pt">Crime</category>
+    <category lang="pt">Policial</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/gxSVZCUlDd8upT1G2wdrUdz2hxG.jpg" />
+  </programme>
+  <programme start="20261217110400 -0400" stop="20261217130900 -0400" air_time_start="20261217110400 -0400" air_time_end="20261217130900 -0400" start_utc="20261217150400 +0000" stop_utc="20261217170900 +0000" air_time_start_utc="20261217150400 +0000" air_time_end_utc="20261217170900 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">Reminders of Him</title>
+    <desc lang="es">Cuando los abuelos de Diem, quienes tienen su custodia, rechazan con firmeza los intentos de Kenna por ver a su hija, ella encuentra una compasión inesperada —y luego algo más verdadero y profundo— en Ledger, exjugador de la NFL y dueño de un bar local. A medida que su romance secreto florece, también aumentan los peligros para ambos, llevando a Kenna hacia la desilusión y, finalmente, hacia la esperanza de una segunda oportunidad.</desc>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/1aZRLKVhDFQJvlCi9SPa1yGF9OJ.jpg" />
+  </programme>
+  <programme start="20261217110500 -0600" stop="20261217130900 -0600" air_time_start="20261217110500 -0600" air_time_end="20261217130900 -0600" start_utc="20261217170500 +0000" stop_utc="20261217190900 +0000" air_time_start_utc="20261217170500 +0000" air_time_end_utc="20261217190900 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">No Te Olvidaré</title>
+    <sub-title lang="es">Reminders of Him</sub-title>
+    <desc lang="es">Cuando los abuelos de Diem, quienes tienen su custodia, rechazan con firmeza los intentos de Kenna por ver a su hija, ella encuentra una compasión inesperada —y luego algo más verdadero y profundo— en Ledger, exjugador de la NFL y dueño de un bar local. A medida que su romance secreto florece, también aumentan los peligros para ambos, llevando a Kenna hacia la desilusión y, finalmente, hacia la esperanza de una segunda oportunidad.</desc>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/1aZRLKVhDFQJvlCi9SPa1yGF9OJ.jpg" />
+  </programme>
+  <programme start="20261217111700 -0300" stop="20261217124500 -0300" air_time_start="20261217111700 -0300" air_time_end="20261217124500 -0300" start_utc="20261217141700 +0000" stop_utc="20261217154500 +0000" air_time_start_utc="20261217141700 +0000" air_time_end_utc="20261217154500 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">El Grinch</title>
+    <sub-title lang="es">Dr. Seuss' The Grinch</sub-title>
+    <desc lang="es">Dentro de un copo de nieve existe la tierra mágica de Villa Quien. En Villa Quien, viven los Quienes, que aman la Navidad, pero justo fuera de su querida villa quien vive el Grinch. El Grinch es una criatura desagradable que odia la Navidad, y trama  robarla de los Quien, a quienes igualmente aborrece. Sin embargo, una niña pequeña, Cindy Lou Quien, decide intentar hacer amistad con el Grinch.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Infantil</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg" />
+  </programme>
+  <programme start="20261217123300 -0300" stop="20261217145900 -0300" air_time_start="20261217123300 -0300" air_time_end="20261217145900 -0300" start_utc="20261217153300 +0000" stop_utc="20261217175900 +0000" air_time_start_utc="20261217153300 +0000" air_time_end_utc="20261217175900 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">Wicked: Por Siempre</title>
+    <sub-title lang="es">Wicked: For Good</sub-title>
+    <desc lang="es">La historia de cómo una mujer de piel verde esmeralda se convierte en la Malvada Bruja del Oeste; largometraje basado en el musical de Broadway.</desc>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Musical</category>
+    <category lang="es">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/l8pwO23MCvqYumzozpxynCNfck1.jpg" />
+  </programme>
+  <programme start="20261217124500 -0300" stop="20261217151000 -0300" air_time_start="20261217124500 -0300" air_time_end="20261217151000 -0300" start_utc="20261217154500 +0000" stop_utc="20261217181000 +0000" air_time_start_utc="20261217154500 +0000" air_time_end_utc="20261217181000 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Spider-Man: Un Nuevo Día</title>
+    <sub-title lang="es">Spider-Man: Brand New Day</sub-title>
+    <desc lang="es">Después de ser picado por una araña radioactiva, el joven Peter Parker descubre que ahora tiene superpoderes similares a las arañas. Con la esperanza de utilizar sus nuevas habilidades para la riqueza y la fama, deja que su ego lo ciegue a las necesidades de los demás, e indirectamente causa la muerte de su tío Ben cuando se niega a ayudar a un policía a atrapar a un criminal. Humillado por su fracaso, decide utilizar su talento para luchar contra el crimen, y se convierte en Spider-Man. Al luchar contra varios supervillanos, Peter también debe equilibrar su vida personal, con su novia Mary Jane, su trabajo como fotógrafo en Daily Bugle y un editor convencido de que Spider-man es un criminal que debe ser encarcelado.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg" />
+  </programme>
+  <programme start="20261217130400 -0300" stop="20261217153500 -0300" air_time_start="20261217130400 -0300" air_time_end="20261217153500 -0300" start_utc="20261217160400 +0000" stop_utc="20261217183500 +0000" air_time_start_utc="20261217160400 +0000" air_time_end_utc="20261217183500 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Homem-Aranha: Um Novo Dia</title>
+    <sub-title lang="pt">Spider-Man: Brand New Day</sub-title>
+    <desc lang="pt">Após a morte da mãe e o desaparecimento do pai, Joyce é criada pelos tios, Darío e Flávia. Embora Darío tenha uma relação de carinho com a sobrinha, Joyce sofre com a hostilidade da tia. Porém, recebe as atenções da prima, Sônia, sete anos mais velha, capaz de tudo para agradá-la.No entanto, as primas passam a viver um triângulo amoroso quando Joyce se apaixona pelo namorado de Sônia, o médico Paulo Villani. A situação traz de volta o passado perturbador de Flávia, envolvendo sua irmã Senhorinha, mãe de Joyce, e Darío. Os dois haviam tido uma relação amorosa quando jovens, formando um triângulo amoroso com Flávia.Um quarto elemento surge com Carlos, de origem humilde. Decidido a conquistar o amor de Joyce, o rapaz esconde sua classe social. Porém, Joyce só está interessada em Paulo. Para tê-lo, ela manipula Sônia para que ela abra mão do amado a seu favor, chegando a fingir uma cegueira após um acidente, como forma de despertar a compaixão e atenção de todos.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Ficção Científica</category>
+    <category lang="pt">Fantasia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg" />
+  </programme>
+  <programme start="20261217130900 -0400" stop="20261217145700 -0400" air_time_start="20261217130900 -0400" air_time_end="20261217145700 -0400" start_utc="20261217170900 +0000" stop_utc="20261217185700 +0000" air_time_start_utc="20261217170900 +0000" air_time_end_utc="20261217185700 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">The Super Mario Galaxy Movie</title>
+    <desc lang="es">Mario y Luigi se enfrentan una nueva amenaza: Bowser Jr., quién está decidido liberar a su padre del cautiverio y restaurar el legado familiar. Junto con nuevos y viejos compañeros, los hermanos viajan a través de las estrellas para detener la cruzada del joven heredero.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Infantil</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg" />
+  </programme>
+  <programme start="20261217130900 -0600" stop="20261217145500 -0600" air_time_start="20261217130900 -0600" air_time_end="20261217145500 -0600" start_utc="20261217190900 +0000" stop_utc="20261217205500 +0000" air_time_start_utc="20261217190900 +0000" air_time_end_utc="20261217205500 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">Super Mario Galaxy: La Película</title>
+    <sub-title lang="es">The Super Mario Galaxy Movie</sub-title>
+    <desc lang="es">Mario y Luigi se enfrentan una nueva amenaza: Bowser Jr., quién está decidido liberar a su padre del cautiverio y restaurar el legado familiar. Junto con nuevos y viejos compañeros, los hermanos viajan a través de las estrellas para detener la cruzada del joven heredero.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Infantil</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg" />
+  </programme>
+  <programme start="20261217145500 -0600" stop="20261217154400 -0600" air_time_start="20261217145500 -0600" air_time_end="20261217154400 -0600" start_utc="20261217205500 +0000" stop_utc="20261217214400 +0000" air_time_start_utc="20261217205500 +0000" air_time_end_utc="20261217214400 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">Ciudad de Dios: La Lucha No Para: Temporada 2</title>
+    <sub-title lang="es">City of God: The Fight Rages On 02 eps 06</sub-title>
+    <desc lang="es">Tras las impactantes revelaciones de Jerusa, Wilson recupera su puesto en el periódico y Delano y Leka se reconcilian.</desc>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Policial</category>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
+  </programme>
+  <programme start="20261217145700 -0400" stop="20261217154500 -0400" air_time_start="20261217145700 -0400" air_time_end="20261217154500 -0400" start_utc="20261217185700 +0000" stop_utc="20261217194500 +0000" air_time_start_utc="20261217185700 +0000" air_time_end_utc="20261217194500 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">City of God: The Fight Rages On: Season 2</title>
+    <sub-title lang="es">City of God: The Fight Rages On 02 eps 06</sub-title>
+    <desc lang="es">Tras las impactantes revelaciones de Jerusa, Wilson recupera su puesto en el periódico y Delano y Leka se reconcilian.</desc>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Policial</category>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
+  </programme>
+  <programme start="20261217145900 -0300" stop="20261217171000 -0300" air_time_start="20261217145900 -0300" air_time_end="20261217171000 -0300" start_utc="20261217175900 +0000" stop_utc="20261217201000 +0000" air_time_start_utc="20261217175900 +0000" air_time_end_utc="20261217201000 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">Jumanji: En la Selva</title>
+    <sub-title lang="es">Jumanji: Welcome to the Jungle</sub-title>
+    <desc lang="es">Cuatro adolescentes descubren una vieja consola de videojuegos y son arrastrados a la selva donde transcurre el juego, convirtiéndose literalmente en los avatares adultos que ellos habían elegido. Lo que descubren es que uno solo juega al Jumanji: también hay que sobrevivirlo. Para ganar el juego y volver al mundo real, tendrán que embarcarse en la aventura más peligrosa de sus vidas, descubrir lo que Alan Parrish dejó 20 años atrás y cambiar la idea que tienen de ellos mismos, o quedarán atrapados en el juego para siempre.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cpz070zEKbPGXzCWuQsNt42PqXY.jpg" />
+  </programme>
+  <programme start="20261217151000 -0300" stop="20261217160000 -0300" air_time_start="20261217151000 -0300" air_time_end="20261217160000 -0300" start_utc="20261217181000 +0000" stop_utc="20261217190000 +0000" air_time_start_utc="20261217181000 +0000" air_time_end_utc="20261217190000 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Ciudad de Dios: La Lucha No Para: Temporada 2</title>
+    <desc lang="es">Tras las impactantes revelaciones de Jerusa, Wilson recupera su puesto en el periódico y Delano y Leka se reconcilian.</desc>
+    <category lang="es">Crimen</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Policial</category>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
+  </programme>
+  <programme start="20261217153500 -0300" stop="20261217175000 -0300" air_time_start="20261217153500 -0300" air_time_end="20261217175000 -0300" start_utc="20261217183500 +0000" stop_utc="20261217205000 +0000" air_time_start_utc="20261217183500 +0000" air_time_end_utc="20261217205000 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Da Magia à Sedução: Feitiço de Amor</title>
+    <sub-title lang="pt">Practical Magic 2</sub-title>
+    <desc lang="pt">Duas irmãs, criadas por tias feiticeiras, tentam levar uma vida comum não utilizando seus poderes mágicos.</desc>
+    <category lang="pt">Comédia</category>
+    <category lang="pt">Fantasia</category>
+    <category lang="pt">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg" />
+  </programme>
+  <programme start="20261217154400 -0600" stop="20261217181000 -0600" air_time_start="20261217154400 -0600" air_time_end="20261217181000 -0600" start_utc="20261217214400 +0000" stop_utc="20261218001000 +0000" air_time_start_utc="20261217214400 +0000" air_time_end_utc="20261218001000 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">El Conjuro 4: Últimos Ritos</title>
+    <sub-title lang="es">The Conjuring: Last Rites</sub-title>
+    <desc lang="es">En 1986, los investigadores paranormales, Ed y Lorraine Warren, salen de su retiro para investigar, junto con su hija adulta Judy y su compañero Tony, el caso Smurl, una entidad demoníaca más oscura.</desc>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/i8MupUe4xgmYXoRNAQMYvuoexSU.jpg" />
+  </programme>
+  <programme start="20261217154500 -0400" stop="20261217181100 -0400" air_time_start="20261217154500 -0400" air_time_end="20261217181100 -0400" start_utc="20261217194500 +0000" stop_utc="20261217221100 +0000" air_time_start_utc="20261217194500 +0000" air_time_end_utc="20261217221100 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">Captain Phillips</title>
+    <desc lang="es">In April 2009, Captain Richard Phillips and his crew are carrying freight through the Horn of Africa in the MV Maersk Alabama when four heavily armed Somali pirates led by Abduwali Muse hijack the ship. Phillips tells his crew members to hide and offers Muse 30,000 dollars that are in the ship¿s safe, but Muse¿s intentions are to ransom the ship and crew in exchange for millions of dollars.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/fLrGQzvfhTwn9m7AqlJh65FMFfG.jpg" />
+  </programme>
+  <programme start="20261217160000 -0300" stop="20261217174400 -0300" air_time_start="20261217160000 -0300" air_time_end="20261217174400 -0300" start_utc="20261217190000 +0000" stop_utc="20261217204400 +0000" air_time_start_utc="20261217190000 +0000" air_time_end_utc="20261217204400 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Papá a Cargo</title>
+    <sub-title lang="es">The Breadwinner</sub-title>
+    <desc lang="es">Narra las desventuras de Nate Wilcox, cuya esposa Katie consigue un contrato único en el programa Shark Tank que la lleva a un largo viaje de negocios. Nate, un vendedor promedio, debe convertirse en padre de tiempo completo para cuidar de sus tres hijas. Sin experiencia en la gestión del hogar, descubre rápidamente que mantener a su familia unida es el trabajo más difícil que ha tenido.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg" />
+  </programme>
+  <programme start="20261217171000 -0300" stop="20261217192400 -0300" air_time_start="20261217171000 -0300" air_time_end="20261217192400 -0300" start_utc="20261217201000 +0000" stop_utc="20261217222400 +0000" air_time_start_utc="20261217201000 +0000" air_time_end_utc="20261217222400 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">Blue Beetle</title>
+    <desc lang="es">Un adolescente mexicano encuentra un escarabajo alienígena que le proporciona una armadura superpoderosa.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/bVyFGnX8kt0XtJXdx2F1HyOkIic.jpg" />
+  </programme>
+  <programme start="20261217174400 -0300" stop="20261217195200 -0300" air_time_start="20261217174400 -0300" air_time_end="20261217195200 -0300" start_utc="20261217204400 +0000" stop_utc="20261217225200 +0000" air_time_start_utc="20261217204400 +0000" air_time_end_utc="20261217225200 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Cómo Entrenar a Tu Dragón</title>
+    <sub-title lang="es">How to Train Your Dragon</sub-title>
+    <desc lang="es">Dragones de DreamWorks empieza poco después de los acontecimientos de Cómo entrenar a tu dragón. Con Muerte Roja destruida, los vikingos de Berk hacen las paces con los dragones, aceptándolos en su pueblo y en sus vidas.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg" />
+  </programme>
+  <programme start="20261217175000 -0300" stop="20261217182500 -0300" air_time_start="20261217175000 -0300" air_time_end="20261217182500 -0300" start_utc="20261217205000 +0000" stop_utc="20261217212500 +0000" air_time_start_utc="20261217205000 +0000" air_time_end_utc="20261217212500 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Um Tanto Familiar com Pedro Andrade: Temporada 1</title>
+    <sub-title lang="pt">Episódio 7</sub-title>
+    <sub-title lang="en">Somewhat Familiar 01 eps 07</sub-title>
+    <category lang="pt">Documentário</category>
+    <category lang="pt">Família</category>
+    <category lang="pt">Cultural</category>
+    <episode-num system="xmltv_ns">0.6.</episode-num>
+  </programme>
+  <programme start="20261217181000 -0600" stop="20261217201300 -0600" air_time_start="20261217181000 -0600" air_time_end="20261217201300 -0600" start_utc="20261218001000 +0000" stop_utc="20261218021300 +0000" air_time_start_utc="20261218001000 +0000" air_time_end_utc="20261218021300 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">Terremoto: La Falla de San Andrés</title>
+    <sub-title lang="es">San Andreas</sub-title>
+    <desc lang="es">Raymond Gaines fue piloto de helicópteros en Afganistán y hoy es piloto de rescate para el Departamento de Bomberos de Los Ángeles. Está en pleno divorcio de su mujer Emma y su hija Blake está por empezar la universidad en San Francisco. Un investigador se da cuenta de que la falla de San Andrés se está moviendo, y que esto dará lugar a un enorme terremoto en Los Ángeles y San Francisco. Ray deberá rescatar a las víctimas y a su propia familia.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/zcySy6dnSmyqiichtDgO7AEeZoq.jpg" />
+  </programme>
+  <programme start="20261217181100 -0400" stop="20261217201300 -0400" air_time_start="20261217181100 -0400" air_time_end="20261217201300 -0400" start_utc="20261217221100 +0000" stop_utc="20261218001300 +0000" air_time_start_utc="20261217221100 +0000" air_time_end_utc="20261218001300 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">San Andreas</title>
+    <desc lang="es">A researcher realizes the San Andreas fault is moving, and that this will result in a huge earthquake in Los Angeles and San Francisco. Search pilot Ray Gaines must rescue the victims and his own family.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/zcySy6dnSmyqiichtDgO7AEeZoq.jpg" />
+  </programme>
+  <programme start="20261217182500 -0300" stop="20261217201000 -0300" air_time_start="20261217182500 -0300" air_time_end="20261217201000 -0300" start_utc="20261217212500 +0000" stop_utc="20261217231000 +0000" air_time_start_utc="20261217212500 +0000" air_time_end_utc="20261217231000 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">O Assobiador</title>
+    <sub-title lang="pt">The Whistler</sub-title>
+    <desc lang="pt">Diane Guerrero e Juan Pablo Raba protagonizam esta história de terror sobre um casal devastado pela morte da filha. Desesperados para contatá-la, realizam um ritual que liberta uma entidade cujo assobio aterrorizante anuncia a morte.</desc>
+    <category lang="pt">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/qz8m7DGpuhc4RJmCbHsdueQKkTg.jpg" />
+  </programme>
+  <programme start="20261217192400 -0300" stop="20261217215800 -0300" air_time_start="20261217192400 -0300" air_time_end="20261217215800 -0300" start_utc="20261217222400 +0000" stop_utc="20261218005800 +0000" air_time_start_utc="20261217222400 +0000" air_time_end_utc="20261218005800 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">Spider-Man: Un Nuevo Día</title>
+    <sub-title lang="es">Spider-Man: Brand New Day</sub-title>
+    <desc lang="es">Después de ser picado por una araña radioactiva, el joven Peter Parker descubre que ahora tiene superpoderes similares a las arañas. Con la esperanza de utilizar sus nuevas habilidades para la riqueza y la fama, deja que su ego lo ciegue a las necesidades de los demás, e indirectamente causa la muerte de su tío Ben cuando se niega a ayudar a un policía a atrapar a un criminal. Humillado por su fracaso, decide utilizar su talento para luchar contra el crimen, y se convierte en Spider-Man. Al luchar contra varios supervillanos, Peter también debe equilibrar su vida personal, con su novia Mary Jane, su trabajo como fotógrafo en Daily Bugle y un editor convencido de que Spider-man es un criminal que debe ser encarcelado.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg" />
+  </programme>
+  <programme start="20261217195200 -0300" stop="20261217220000 -0300" air_time_start="20261217195200 -0300" air_time_end="20261217220000 -0300" start_utc="20261217225200 +0000" stop_utc="20261218010000 +0000" air_time_start_utc="20261217225200 +0000" air_time_end_utc="20261218010000 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Parque Jurásico</title>
+    <sub-title lang="es">Jurassic Park</sub-title>
+    <desc lang="es">Un millonario construye un parque en una isla del Océano Pacífico donde junto con sus nietos; dos expertos en el tema, un matemático y un abogado,  reproducen dinosaurios provenientes de una molécula. Basado en la novela de Michael Crichton.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/yDouuYvRwt1Z8oAyi2ZplngPDrZ.jpg" />
+  </programme>
+  <programme start="20261217201000 -0300" stop="20261217210000 -0300" air_time_start="20261217201000 -0300" air_time_end="20261217210000 -0300" start_utc="20261217231000 +0000" stop_utc="20261218000000 +0000" air_time_start_utc="20261217231000 +0000" air_time_end_utc="20261218000000 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Cidade de Deus: A Luta Não Para: Temporada 2</title>
+    <sub-title lang="pt">Episódio 6</sub-title>
+    <sub-title lang="en">City of God: The Fight Rages On 02 eps 06</sub-title>
+    <desc lang="pt">Temendo por sua vida, Jerusa entrega provas contra Reginaldo para Berenice. Depois das revelações, Wilson recupera seu lugar no jornal, Leka e Delano fazem as pazes, e os traficantes tentam resgatar Geninho da cadeia.</desc>
+    <category lang="pt">Crime</category>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Policial</category>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
+  </programme>
+  <programme start="20261217201300 -0400" stop="20261217215800 -0400" air_time_start="20261217201300 -0400" air_time_end="20261217215800 -0400" start_utc="20261218001300 +0000" stop_utc="20261218015800 +0000" air_time_start_utc="20261218001300 +0000" air_time_end_utc="20261218015800 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">The Super Mario Galaxy Movie</title>
+    <desc lang="es">Mario y Luigi se enfrentan una nueva amenaza: Bowser Jr., quién está decidido liberar a su padre del cautiverio y restaurar el legado familiar. Junto con nuevos y viejos compañeros, los hermanos viajan a través de las estrellas para detener la cruzada del joven heredero.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Infantil</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg" />
+  </programme>
+  <programme start="20261217201300 -0600" stop="20261217220000 -0600" air_time_start="20261217201300 -0600" air_time_end="20261217220000 -0600" start_utc="20261218021300 +0000" stop_utc="20261218040000 +0000" air_time_start_utc="20261218021300 +0000" air_time_end_utc="20261218040000 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">Super Mario Galaxy: La Película</title>
+    <sub-title lang="es">The Super Mario Galaxy Movie</sub-title>
+    <desc lang="es">Mario y Luigi se enfrentan una nueva amenaza: Bowser Jr., quién está decidido liberar a su padre del cautiverio y restaurar el legado familiar. Junto con nuevos y viejos compañeros, los hermanos viajan a través de las estrellas para detener la cruzada del joven heredero.</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">Infantil</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg" />
+  </programme>
+  <programme start="20261217210000 -0300" stop="20261217230000 -0300" air_time_start="20261217210000 -0300" air_time_end="20261217230000 -0300" start_utc="20261218000000 +0000" stop_utc="20261218020000 +0000" air_time_start_utc="20261218000000 +0000" air_time_end_utc="20261218020000 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Relay: Contrato Perigoso</title>
+    <sub-title lang="pt">Relay</sub-title>
+    <desc lang="pt">Nenhuma ligação é identificada. Nenhuma conversa é gravada. Nenhum registro telefônico é mantido. Agora fale claramente e, quando terminar, diga: "prossiga". Um lucrativo corretor de suborno entre empresas corruptas e indivíduos que as ameaçam quebra suas próprias regras quando um novo cliente busca sua proteção para se manter vivo.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Suspense</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/1ZnEOaOUj2e2Fq6Y7wo9KeH5rS6.jpg" />
+  </programme>
+  <programme start="20261217215800 -0300" stop="20261218000200 -0300" air_time_start="20261217215800 -0300" air_time_end="20261218000200 -0300" start_utc="20261218005800 +0000" stop_utc="20261218030200 +0000" air_time_start_utc="20261218005800 +0000" air_time_end_utc="20261218030200 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">Mortal Kombat II</title>
+    <desc lang="es">Los campeones favoritos de los fans —ahora acompañados por el mismísimo Johnny Cage— se enfrentan entre sí en la batalla definitiva, sangrienta y sin reglas, para derrotar el oscuro dominio de Shao Kahn, que amenaza con destruir el Reino de la Tierra y a sus defensores.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/kKffDryQNDBNvj1tllxKDrAUZ3w.jpg" />
+  </programme>
+  <programme start="20261217215800 -0400" stop="20261218001200 -0400" air_time_start="20261217215800 -0400" air_time_end="20261218001200 -0400" start_utc="20261218015800 +0000" stop_utc="20261218041200 +0000" air_time_start_utc="20261218015800 +0000" air_time_end_utc="20261218041200 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">How to Train Your Dragon</title>
+    <desc lang="es">Dragones de DreamWorks empieza poco después de los acontecimientos de Cómo entrenar a tu dragón. Con Muerte Roja destruida, los vikingos de Berk hacen las paces con los dragones, aceptándolos en su pueblo y en sus vidas.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg" />
+  </programme>
+  <programme start="20261217220000 -0300" stop="20261218003100 -0300" air_time_start="20261217220000 -0300" air_time_end="20261218003100 -0300" start_utc="20261218010000 +0000" stop_utc="20261218033100 +0000" air_time_start_utc="20261218010000 +0000" air_time_end_utc="20261218033100 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Spider-Man: Un Nuevo Día</title>
+    <sub-title lang="es">Spider-Man: Brand New Day</sub-title>
+    <desc lang="es">Después de ser picado por una araña radioactiva, el joven Peter Parker descubre que ahora tiene superpoderes similares a las arañas. Con la esperanza de utilizar sus nuevas habilidades para la riqueza y la fama, deja que su ego lo ciegue a las necesidades de los demás, e indirectamente causa la muerte de su tío Ben cuando se niega a ayudar a un policía a atrapar a un criminal. Humillado por su fracaso, decide utilizar su talento para luchar contra el crimen, y se convierte en Spider-Man. Al luchar contra varios supervillanos, Peter también debe equilibrar su vida personal, con su novia Mary Jane, su trabajo como fotógrafo en Daily Bugle y un editor convencido de que Spider-man es un criminal que debe ser encarcelado.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg" />
+  </programme>
+  <programme start="20261217220000 -0600" stop="20261218001300 -0600" air_time_start="20261217220000 -0600" air_time_end="20261218001300 -0600" start_utc="20261218040000 +0000" stop_utc="20261218061300 +0000" air_time_start_utc="20261218040000 +0000" air_time_end_utc="20261218061300 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">Cómo Entrenar a Tu Dragón</title>
+    <sub-title lang="es">How to Train Your Dragon</sub-title>
+    <desc lang="es">Dragones de DreamWorks empieza poco después de los acontecimientos de Cómo entrenar a tu dragón. Con Muerte Roja destruida, los vikingos de Berk hacen las paces con los dragones, aceptándolos en su pueblo y en sus vidas.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">Fantasía</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg" />
+  </programme>
+  <programme start="20261217230000 -0300" stop="20261218013000 -0300" air_time_start="20261217230000 -0300" air_time_end="20261218013000 -0300" start_utc="20261218020000 +0000" stop_utc="20261218043000 +0000" air_time_start_utc="20261218020000 +0000" air_time_end_utc="20261218043000 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Homem-Aranha: Um Novo Dia</title>
+    <sub-title lang="pt">Spider-Man: Brand New Day</sub-title>
+    <desc lang="pt">Após a morte da mãe e o desaparecimento do pai, Joyce é criada pelos tios, Darío e Flávia. Embora Darío tenha uma relação de carinho com a sobrinha, Joyce sofre com a hostilidade da tia. Porém, recebe as atenções da prima, Sônia, sete anos mais velha, capaz de tudo para agradá-la.No entanto, as primas passam a viver um triângulo amoroso quando Joyce se apaixona pelo namorado de Sônia, o médico Paulo Villani. A situação traz de volta o passado perturbador de Flávia, envolvendo sua irmã Senhorinha, mãe de Joyce, e Darío. Os dois haviam tido uma relação amorosa quando jovens, formando um triângulo amoroso com Flávia.Um quarto elemento surge com Carlos, de origem humilde. Decidido a conquistar o amor de Joyce, o rapaz esconde sua classe social. Porém, Joyce só está interessada em Paulo. Para tê-lo, ela manipula Sônia para que ela abra mão do amado a seu favor, chegando a fingir uma cegueira após um acidente, como forma de despertar a compaixão e atenção de todos.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Ficção Científica</category>
+    <category lang="pt">Fantasia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/subj7knTn4DeS6KS7qI66EQKe9i.jpg" />
+  </programme>
+  <programme start="20261218000200 -0300" stop="20261218015000 -0300" air_time_start="20261218000200 -0300" air_time_end="20261218015000 -0300" start_utc="20261218030200 +0000" stop_utc="20261218045000 +0000" air_time_start_utc="20261218030200 +0000" air_time_end_utc="20261218045000 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">El Final de la Calle Oak</title>
+    <sub-title lang="es">The End of Oak Street</sub-title>
+    <desc lang="es">Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg" />
+  </programme>
+  <programme start="20261218001200 -0400" stop="20261218015800 -0400" air_time_start="20261218001200 -0400" air_time_end="20261218015800 -0400" start_utc="20261218041200 +0000" stop_utc="20261218055800 +0000" air_time_start_utc="20261218041200 +0000" air_time_end_utc="20261218055800 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">Those Who Wish Me Dead</title>
+    <desc lang="es">Oscar® winner Angelina Jolie plays Hannah, a firefighter who continues to be affected by the failure of her latest mission. When her path crosses that of Connor, a boy escaping from the murderers of her father in the Montana desert, Hanna must use all of her survival skills to protect him as a forest fire threatens to consume them all.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/ouOojiypBE6CD1aqcHPVq7cJf2R.jpg" />
+  </programme>
+  <programme start="20261218001300 -0600" stop="20261218022100 -0600" air_time_start="20261218001300 -0600" air_time_end="20261218022100 -0600" start_utc="20261218061300 +0000" stop_utc="20261218082100 +0000" air_time_start_utc="20261218061300 +0000" air_time_end_utc="20261218082100 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">M3GAN 2.0</title>
+    <desc lang="es">Secuela de ‘M3GAN’ (2023). Con el futuro de la existencia humana en juego, Gemma se da cuenta de que la única opción es resucitar a M3GAN y darle unas cuantas mejoras, haciéndola más rápida, más fuerte y más letal.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/cT9ZfwoPDk8JbgkessmQgxAWiaM.jpg" />
+  </programme>
+  <programme start="20261218003100 -0300" stop="20261218022100 -0300" air_time_start="20261218003100 -0300" air_time_end="20261218022100 -0300" start_utc="20261218033100 +0000" stop_utc="20261218052100 +0000" air_time_start_utc="20261218033100 +0000" air_time_end_utc="20261218052100 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">Beekeeper: Sentencia de Muerte</title>
+    <sub-title lang="es">The Beekeeper</sub-title>
+    <desc lang="es">La brutal campaña de venganza de un hombre adquiere dimensiones nacionales cuando se descubre que es un antiguo agente de una poderosa organización clandestina conocida como "Los apicultores".</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/f0ACHVpV707zqu4etZrXnWNdSgL.jpg" />
+  </programme>
+  <programme start="20261218013000 -0300" stop="20261218040500 -0300" air_time_start="20261218013000 -0300" air_time_end="20261218040500 -0300" start_utc="20261218043000 +0000" stop_utc="20261218070500 +0000" air_time_start_utc="20261218043000 +0000" air_time_end_utc="20261218070500 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Tenet</title>
+    <desc lang="pt">Armado com apenas uma palavra – Tenet – e lutando pela sobrevivência do mundo inteiro, o Protagonista viaja através de um mundo crepuscular de espionagem internacional em uma missão que irá desenrolar em algo para além do tempo real.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Ficção Científica</category>
+    <category lang="pt">Suspense</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/7BYtnXUfweV6EryNYDpZFeS31Ia.jpg" />
+  </programme>
+  <programme start="20261218015000 -0300" stop="20261218040000 -0300" air_time_start="20261218015000 -0300" air_time_end="20261218040000 -0300" start_utc="20261218045000 +0000" stop_utc="20261218070000 +0000" air_time_start_utc="20261218045000 +0000" air_time_end_utc="20261218070000 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">El Hombre Invisible</title>
+    <sub-title lang="es">The Invisible Man</sub-title>
+    <desc lang="es">Un hombre que ha sido sometido a un experimento se hace invisible y tiene la opción de ayudar a la gente sin que nadie lo descubra.</desc>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/tweDJNQzBGgsWVF5MC8JhSAk07p.jpg" />
+  </programme>
+  <programme start="20261218015800 -0400" stop="20261218040800 -0400" air_time_start="20261218015800 -0400" air_time_end="20261218040800 -0400" start_utc="20261218055800 +0000" stop_utc="20261218080800 +0000" air_time_start_utc="20261218055800 +0000" air_time_end_utc="20261218080800 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">Mary Queen of Scots</title>
+    <desc lang="es">Relato biográfico de una etapa de la vida de la reina María Estuardo de Escocia, que se enfrentó a su prima Isabel I cuando, al volver de Francia tras haber enviudado, reclamaba su derecho a la corona de Inglaterra.</desc>
+    <category lang="es">Biografía</category>
+    <category lang="es">Drama</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/iv5N169nQIzrS0pZ8MBEiemTtVt.jpg" />
+  </programme>
+  <programme start="20261218022100 -0300" stop="20261218041100 -0300" air_time_start="20261218022100 -0300" air_time_end="20261218041100 -0300" start_utc="20261218052100 +0000" stop_utc="20261218071100 +0000" air_time_start_utc="20261218052100 +0000" air_time_end_utc="20261218071100 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">La Noche del Demonio: Están Entre Nosotros</title>
+    <sub-title lang="es">Insidious: Out of the Further</sub-title>
+    <desc lang="es">Una familia descubre que los espíritus oscuros han invadido su hogar después de que su hijo inexplicablemente cae en un sueño sin fin. Cuando llegan a un profesional para obtener ayuda, aprenden que las cosas son mucho más personales de lo que pensaban.</desc>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/w2xDGa1252imRPgCbiY48AbkRBn.jpg" />
+  </programme>
+  <programme start="20261218022100 -0600" stop="20261218040900 -0600" air_time_start="20261218022100 -0600" air_time_end="20261218040900 -0600" start_utc="20261218082100 +0000" stop_utc="20261218100900 +0000" air_time_start_utc="20261218082100 +0000" air_time_end_utc="20261218100900 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">Aquellos Que Desean Mi Muerte</title>
+    <sub-title lang="es">Those Who Wish Me Dead</sub-title>
+    <desc lang="es">La ganadora del Oscar® Angelina Jolie interpreta a Hannah, una bombera que continúa afectada por el fracaso de su última misión. Cuando su camino se cruza con el de Connor, un niño escapando de los asesinos de su padre en el desierto de Montana, Hanna deberá utilizar todas sus dotes de supervivencia para protegerlo mientras un incendio forestal amenaza con consumirlos a todos.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/ouOojiypBE6CD1aqcHPVq7cJf2R.jpg" />
+  </programme>
+  <programme start="20261218040000 -0300" stop="20261218060000 -0300" air_time_start="20261218040000 -0300" air_time_end="20261218060000 -0300" start_utc="20261218070000 +0000" stop_utc="20261218090000 +0000" air_time_start_utc="20261218070000 +0000" air_time_end_utc="20261218090000 +0000" is_live="false" channel="HBO_CHO.cl">
+    <title lang="es">Cómplices del Engaño</title>
+    <sub-title lang="es">Hit Man</sub-title>
+    <desc lang="es">Un profesor puritano descubre su talento oculto como falso asesino a sueldo. Encuentra su pareja en un cliente que le roba el corazón y enciende un polvorín de engaño, deleite e identidades confusas. Inspirado en una increíble historia real.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Crimen</category>
+    <category lang="es">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/nv6F6tz7r61DUhE7zgHwLJFcTYp.jpg" />
+  </programme>
+  <programme start="20261218040500 -0300" stop="20261218060000 -0300" air_time_start="20261218040500 -0300" air_time_end="20261218060000 -0300" start_utc="20261218070500 +0000" stop_utc="20261218090000 +0000" air_time_start_utc="20261218070500 +0000" air_time_end_utc="20261218090000 +0000" is_live="false" channel="HBO_BBO.br">
+    <title lang="pt">Elysium</title>
+    <desc lang="pt">Em 2159, o mundo é dividido entre dois grupos: o primeiro, riquíssimo, mora na estação espacial Elysium, enquanto o segundo, pobre, vive na Terra, repleta de pessoas e em grande decadência. Por um lado, a secretária do governo Rhodes faz de tudo para preservar o estilo de vida luxuoso de Elysium, por outro, um pobre cidadão da Terra tenta um plano ousado para trazer de volta a igualdade entre as pessoas.</desc>
+    <category lang="pt">Ação</category>
+    <category lang="pt">Ficção Científica</category>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Suspense</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/oo9GyiNKvR4CU1etuYl081UJ1LE.jpg" />
+  </programme>
+  <programme start="20261218040800 -0400" stop="20261218060000 -0400" air_time_start="20261218040800 -0400" air_time_end="20261218060000 -0400" start_utc="20261218080800 +0000" stop_utc="20261218100000 +0000" air_time_start_utc="20261218080800 +0000" air_time_end_utc="20261218100000 +0000" is_live="false" channel="HBO_BCO.co">
+    <title lang="es">The Purge: Anarchy</title>
+    <desc lang="es">Serie de televisión basada en la franquicia cinematográfica “The Purge”, creada por James DeMonaco y Blumhouse Productions en 2013.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/blfZnm6StMPnTY35kaooPBCsSVp.jpg" />
+  </programme>
+  <programme start="20261218040900 -0600" stop="20261218060000 -0600" air_time_start="20261218040900 -0600" air_time_end="20261218060000 -0600" start_utc="20261218100900 +0000" stop_utc="20261218120000 +0000" air_time_start_utc="20261218100900 +0000" air_time_end_utc="20261218120000 +0000" is_live="false" channel="HBO_BMO.mx">
+    <title lang="es">12 Horas para Sobrevivir</title>
+    <sub-title lang="es">The Purge: Anarchy</sub-title>
+    <desc lang="es">El crimen hace estragos en Estados Unidos y las cárceles están llenas. El gobierno decide que una noche al año, durante doce horas, cualquier actividad criminal, incluso el asesinato, será legal. No se puede llamar a la policía, los hospitales no admiten pacientes, los ciudadanos deben arreglárselas solos porque cometer un delito no está castigado. Durante esa noche plagada de peligros, 5 personas que se han quedado fuera de sus casas deciden juntarse para poder enfrentarse mejor a los ciudadanos salvajes que buscan calmar sus ansias de violencia.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/blfZnm6StMPnTY35kaooPBCsSVp.jpg" />
+  </programme>
+  <programme start="20261218041100 -0300" stop="20261218060000 -0300" air_time_start="20261218041100 -0300" air_time_end="20261218060000 -0300" start_utc="20261218071100 +0000" stop_utc="20261218090000 +0000" air_time_start_utc="20261218071100 +0000" air_time_end_utc="20261218090000 +0000" is_live="false" channel="HBO_PAO.co">
+    <title lang="es">La Purga por Siempre</title>
+    <sub-title lang="es">The Forever Purge</sub-title>
+    <desc lang="es">Todas las reglas se rompen cuando una secta de merodeadores sin ley decide que la Purga anual no se detiene al amanecer y, en cambio, nunca debe terminar mientras persiguen a un grupo de inmigrantes a quienes quieren castigar debido a su duro pasado histórico.</desc>
+    <category lang="es">Acción</category>
+    <category lang="es">Terror</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/ciKBP3tgzUxp7sHFNZxofBXUS8k.jpg" />
   </programme>
 </tv>
