@@ -15,79 +15,6 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261213192300 -0600" stop="20261213211100 -0600" air_time_start="20261213192300 -0600" air_time_end="20261213211100 -0600" start_utc="20261214012300 +0000" stop_utc="20261214031100 +0000" air_time_start_utc="20261214012300 +0000" air_time_end_utc="20261214031100 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Papá a Cargo</title>
-    <sub-title lang="es">The Breadwinner</sub-title>
-    <desc lang="es">Narra las desventuras de Nate Wilcox, cuya esposa Katie consigue un contrato único en el programa Shark Tank que la lleva a un largo viaje de negocios. Nate, un vendedor promedio, debe convertirse en padre de tiempo completo para cuidar de sus tres hijas. Sin experiencia en la gestión del hogar, descubre rápidamente que mantener a su familia unida es el trabajo más difícil que ha tenido.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familiar</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg" />
-  </programme>
-  <programme start="20261213211100 -0600" stop="20261213221100 -0600" air_time_start="20261213211100 -0600" air_time_end="20261213221100 -0600" start_utc="20261214031100 +0000" stop_utc="20261214041100 +0000" air_time_start_utc="20261214031100 +0000" air_time_end_utc="20261214041100 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">La Edad Dorada: Temporada 4</title>
-    <sub-title lang="es">The Gilded Age 04 eps 07</sub-title>
-    <desc lang="es">Bertha and Larry orchestrate a risky plan, Peggy grapples with her future with William, and Marian agonizes over her decision.</desc>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/nkFjBlOfRiiT4pGjglc9KNeSAE4.jpg" />
-  </programme>
-  <programme start="20261213220200 -0400" stop="20261213225900 -0400" air_time_start="20261213220200 -0400" air_time_end="20261213225900 -0400" start_utc="20261214020200 +0000" stop_utc="20261214025900 +0000" air_time_start_utc="20261214020200 +0000" air_time_end_utc="20261214025900 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">The Gilded Age: Season 4</title>
-    <sub-title lang="es">The Gilded Age 04 eps 07</sub-title>
-    <desc lang="es">Bertha and Larry orchestrate a risky plan, Peggy grapples with her future with William, and Marian agonizes over her decision.</desc>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/nkFjBlOfRiiT4pGjglc9KNeSAE4.jpg" />
-  </programme>
-  <programme start="20261213221100 -0600" stop="20261213225900 -0600" air_time_start="20261213221100 -0600" air_time_end="20261213225900 -0600" start_utc="20261214041100 +0000" stop_utc="20261214045900 +0000" air_time_start_utc="20261214041100 +0000" air_time_end_utc="20261214045900 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Ciudad de Dios: La Lucha No Para: Temporada 2</title>
-    <sub-title lang="es">City of God: The Fight Rages On 02 eps 06</sub-title>
-    <desc lang="es">Tras las impactantes revelaciones de Jerusa, Wilson recupera su puesto en el periódico y Delano y Leka se reconcilian.</desc>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Policial</category>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
-  </programme>
-  <programme start="20261213225900 -0400" stop="20261214000000 -0400" air_time_start="20261213225900 -0400" air_time_end="20261214000000 -0400" start_utc="20261214025900 +0000" stop_utc="20261214040000 +0000" air_time_start_utc="20261214025900 +0000" air_time_end_utc="20261214040000 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">The Gilded Age: Season 4</title>
-    <sub-title lang="es">The Gilded Age 04 eps 07</sub-title>
-    <desc lang="es">Bertha and Larry orchestrate a risky plan, Peggy grapples with her future with William, and Marian agonizes over her decision.</desc>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/nkFjBlOfRiiT4pGjglc9KNeSAE4.jpg" />
-  </programme>
-  <programme start="20261213225900 -0600" stop="20261213233700 -0600" air_time_start="20261213225900 -0600" air_time_end="20261213233700 -0600" start_utc="20261214045900 +0000" stop_utc="20261214053700 +0000" air_time_start_utc="20261214045900 +0000" air_time_end_utc="20261214053700 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Oobah Butler: Engaños por un Futuro Mejor</title>
-    <sub-title lang="es">OOBAH: Scams for a Better Tomorrow 01 eps 04</sub-title>
-    <desc lang="es">Hoping to create a viral hit song, Oobah teams up with a composer and manufactures a fake popstar to infiltrate the music industry.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Documental</category>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/eAWgRQdKoNSmLdhhpsgrYsfYhzK.jpg" />
-  </programme>
-  <programme start="20261213230100 -0300" stop="20261214000200 -0300" air_time_start="20261213230100 -0300" air_time_end="20261214000200 -0300" start_utc="20261214020100 +0000" stop_utc="20261214030200 +0000" air_time_start_utc="20261214020100 +0000" air_time_end_utc="20261214030200 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">La Edad Dorada: Temporada 4</title>
-    <desc lang="es">Bertha and Larry orchestrate a risky plan, Peggy grapples with her future with William, and Marian agonizes over her decision.</desc>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/nkFjBlOfRiiT4pGjglc9KNeSAE4.jpg" />
-  </programme>
-  <programme start="20261213230200 -0300" stop="20261214000000 -0300" air_time_start="20261213230200 -0300" air_time_end="20261214000000 -0300" start_utc="20261214020200 +0000" stop_utc="20261214030000 +0000" air_time_start_utc="20261214020200 +0000" air_time_end_utc="20261214030000 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">La Edad Dorada: Temporada 4</title>
-    <desc lang="es">Bertha and Larry orchestrate a risky plan, Peggy grapples with her future with William, and Marian agonizes over her decision.</desc>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/nkFjBlOfRiiT4pGjglc9KNeSAE4.jpg" />
-  </programme>
-  <programme start="20261213230300 -0300" stop="20261213235800 -0300" air_time_start="20261213230300 -0300" air_time_end="20261213235800 -0300" start_utc="20261214020300 +0000" stop_utc="20261214025800 +0000" air_time_start_utc="20261214020300 +0000" air_time_end_utc="20261214025800 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">A Idade Dourada: Temporada 4</title>
-    <sub-title lang="pt">Episódio 7</sub-title>
-    <sub-title lang="en">The Gilded Age 04 eps 07</sub-title>
-    <desc lang="pt">Bertha and Larry orchestrate a risky plan, Peggy grapples with her future with William, and Marian agonizes over her decision.</desc>
-    <category lang="pt">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-  </programme>
   <programme start="20261213233700 -0600" stop="20261214003400 -0600" air_time_start="20261213233700 -0600" air_time_end="20261214003400 -0600" start_utc="20261214053700 +0000" stop_utc="20261214063400 +0000" air_time_start_utc="20261214053700 +0000" air_time_end_utc="20261214063400 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">La Edad Dorada: Temporada 4</title>
     <sub-title lang="es">The Gilded Age 04 eps 07</sub-title>
@@ -95,43 +22,6 @@
     <category lang="es">Drama</category>
     <episode-num system="xmltv_ns">3.6.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/nkFjBlOfRiiT4pGjglc9KNeSAE4.jpg" />
-  </programme>
-  <programme start="20261213235800 -0300" stop="20261214004200 -0300" air_time_start="20261213235800 -0300" air_time_end="20261214004200 -0300" start_utc="20261214025800 +0000" stop_utc="20261214034200 +0000" air_time_start_utc="20261214025800 +0000" air_time_end_utc="20261214034200 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Cidade de Deus: A Luta Não Para: Temporada 2</title>
-    <sub-title lang="pt">Episódio 6</sub-title>
-    <sub-title lang="en">City of God: The Fight Rages On 02 eps 06</sub-title>
-    <desc lang="pt">Temendo por sua vida, Jerusa entrega provas contra Reginaldo para Berenice. Depois das revelações, Wilson recupera seu lugar no jornal, Leka e Delano fazem as pazes, e os traficantes tentam resgatar Geninho da cadeia.</desc>
-    <category lang="pt">Crime</category>
-    <category lang="pt">Drama</category>
-    <category lang="pt">Policial</category>
-    <episode-num system="xmltv_ns">1.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/h65Ru6xcdrGmE5TVYSqJC0aGt2v.jpg" />
-  </programme>
-  <programme start="20261214000000 -0300" stop="20261214015700 -0300" air_time_start="20261214000000 -0300" air_time_end="20261214015700 -0300" start_utc="20261214030000 +0000" stop_utc="20261214045700 +0000" air_time_start_utc="20261214030000 +0000" air_time_end_utc="20261214045700 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Exterminio: El Templo de Huesos</title>
-    <sub-title lang="es">28 Years Later: The Bone Temple</sub-title>
-    <desc lang="es">Cuatro semanas después de que un misterioso e incurable virus se extendiera por todo el Reino Unido, un puñado de supervivientes intentan encontrar refugio.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/hHDNOlATHhre4eZ7aYz5cdyJLik.jpg" />
-  </programme>
-  <programme start="20261214000000 -0400" stop="20261214003500 -0400" air_time_start="20261214000000 -0400" air_time_end="20261214003500 -0400" start_utc="20261214040000 +0000" stop_utc="20261214043500 +0000" air_time_start_utc="20261214040000 +0000" air_time_end_utc="20261214043500 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">OOBAH: Scams for a Better Tomorrow</title>
-    <sub-title lang="es">OOBAH: Scams for a Better Tomorrow 01 eps 04</sub-title>
-    <desc lang="es">Hoping to create a viral hit song, Oobah teams up with a composer and manufactures a fake popstar to infiltrate the music industry.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Documental</category>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/eAWgRQdKoNSmLdhhpsgrYsfYhzK.jpg" />
-  </programme>
-  <programme start="20261214000200 -0300" stop="20261214020300 -0300" air_time_start="20261214000200 -0300" air_time_end="20261214020300 -0300" start_utc="20261214030200 +0000" stop_utc="20261214050300 +0000" air_time_start_utc="20261214030200 +0000" air_time_end_utc="20261214050300 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Cómplices del Engaño</title>
-    <sub-title lang="es">Hit Man</sub-title>
-    <desc lang="es">Un profesor puritano descubre su talento oculto como falso asesino a sueldo. Encuentra su pareja en un cliente que le roba el corazón y enciende un polvorín de engaño, deleite e identidades confusas. Inspirado en una increíble historia real.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Romance</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/nv6F6tz7r61DUhE7zgHwLJFcTYp.jpg" />
   </programme>
   <programme start="20261214003400 -0600" stop="20261214022900 -0600" air_time_start="20261214003400 -0600" air_time_end="20261214022900 -0600" start_utc="20261214063400 +0000" stop_utc="20261214082900 +0000" air_time_start_utc="20261214063400 +0000" air_time_end_utc="20261214082900 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Supergirl</title>
@@ -151,14 +41,6 @@
     <category lang="es">Aventuras</category>
     <icon src="https://media.themoviedb.org/t/p/w500/54KIfdTEzOliHDKx0OkzYGqAICx.jpg" />
   </programme>
-  <programme start="20261214004200 -0300" stop="20261214013800 -0300" air_time_start="20261214004200 -0300" air_time_end="20261214013800 -0300" start_utc="20261214034200 +0000" stop_utc="20261214043800 +0000" air_time_start_utc="20261214034200 +0000" air_time_end_utc="20261214043800 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">A Idade Dourada: Temporada 4</title>
-    <sub-title lang="pt">Episódio 7</sub-title>
-    <sub-title lang="en">The Gilded Age 04 eps 07</sub-title>
-    <desc lang="pt">Bertha and Larry orchestrate a risky plan, Peggy grapples with her future with William, and Marian agonizes over her decision.</desc>
-    <category lang="pt">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-  </programme>
   <programme start="20261214013800 -0300" stop="20261214032200 -0300" air_time_start="20261214013800 -0300" air_time_end="20261214032200 -0300" start_utc="20261214043800 +0000" stop_utc="20261214062200 +0000" air_time_start_utc="20261214043800 +0000" air_time_end_utc="20261214062200 +0000" is_live="false" channel="HBO_BBO.br">
     <title lang="pt">O Melhor de Nós Dois</title>
     <sub-title lang="pt">The Best You Can</sub-title>
@@ -167,20 +49,6 @@
     <category lang="pt">Drama</category>
     <category lang="pt">Romance</category>
     <icon src="https://media.themoviedb.org/t/p/w500/7mafzCFLilPIv5CV0asII5cAVAi.jpg" />
-  </programme>
-  <programme start="20261214015700 -0300" stop="20261214025800 -0300" air_time_start="20261214015700 -0300" air_time_end="20261214025800 -0300" start_utc="20261214045700 +0000" stop_utc="20261214055800 +0000" air_time_start_utc="20261214045700 +0000" air_time_end_utc="20261214055800 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">La Edad Dorada: Temporada 4</title>
-    <desc lang="es">Bertha and Larry orchestrate a risky plan, Peggy grapples with her future with William, and Marian agonizes over her decision.</desc>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/nkFjBlOfRiiT4pGjglc9KNeSAE4.jpg" />
-  </programme>
-  <programme start="20261214020300 -0300" stop="20261214030600 -0300" air_time_start="20261214020300 -0300" air_time_end="20261214030600 -0300" start_utc="20261214050300 +0000" stop_utc="20261214060600 +0000" air_time_start_utc="20261214050300 +0000" air_time_end_utc="20261214060600 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">La Edad Dorada: Temporada 4</title>
-    <desc lang="es">Bertha and Larry orchestrate a risky plan, Peggy grapples with her future with William, and Marian agonizes over her decision.</desc>
-    <category lang="es">Drama</category>
-    <episode-num system="xmltv_ns">3.6.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/nkFjBlOfRiiT4pGjglc9KNeSAE4.jpg" />
   </programme>
   <programme start="20261214022900 -0600" stop="20261214041500 -0600" air_time_start="20261214022900 -0600" air_time_end="20261214041500 -0600" start_utc="20261214082900 +0000" stop_utc="20261214101500 +0000" air_time_start_utc="20261214082900 +0000" air_time_end_utc="20261214101500 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Agente Salt</title>

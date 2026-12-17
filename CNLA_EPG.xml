@@ -6,293 +6,6 @@
   <channel id="CNLA_BR.br">
     <display-name>Cartoon Network Brasil</display-name>
   </channel>
-  <programme start="20261213210600 -0500" stop="20261213222800 -0500" air_time_start="20261213210600 -0500" air_time_end="20261213222800 -0500" start_utc="20261214020600 +0000" stop_utc="20261214032800 +0000" air_time_start_utc="20261214020600 +0000" air_time_end_utc="20261214032800 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Gato con Botas</title>
-    <sub-title lang="es">Las botas</sub-title>
-    <sub-title lang="en">Puss in Boots</sub-title>
-    <desc lang="es">Al robar las botas encantadas de la Casa del Tesoro, Jack Espadín desencadena un peligroso viento del diablo que amenaza con consumir todo el tesoro del pueblo.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/c5MCkebYhFuhmi32x760HfcvLIO.jpg" />
-  </programme>
-  <programme start="20261213222800 -0500" stop="20261213224000 -0500" air_time_start="20261213222800 -0500" air_time_end="20261213224000 -0500" start_utc="20261214032800 +0000" stop_utc="20261214034000 +0000" air_time_start_utc="20261214032800 +0000" air_time_end_utc="20261214034000 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Escandalositos</title>
-    <sub-title lang="es">La Pequeña Osirenita</sub-title>
-    <sub-title lang="en">THE LITTLE MER-BEAR</sub-title>
-    <desc lang="es">Para vivir bajo el agua, los osos deben transformarse en sirenas.</desc>
-    <date>2022</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/7lG49PemmJ6tLeE5YKT93F8baTG.jpg" />
-  </programme>
-  <programme start="20261213224000 -0500" stop="20261213225600 -0500" air_time_start="20261213224000 -0500" air_time_end="20261213225600 -0500" start_utc="20261214034000 +0000" stop_utc="20261214035600 +0000" air_time_start_utc="20261214034000 +0000" air_time_end_utc="20261214035600 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">Escandalositos</title>
-    <sub-title lang="es">Los tres tristes tigres</sub-title>
-    <sub-title lang="en">TRIPLE T TIGERS</sub-title>
-    <desc lang="es">Los osos conocen a tres tigres hermanos con mucho estilo. Pardo quiere ser como TK, el mayor, que tal vez no sea el mejor modelo para seguir.</desc>
-    <date>2022</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.15.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/rFr0KUWS4OaERW4RGEJ2QtmbB0A.jpg" />
-  </programme>
-  <programme start="20261213225600 -0500" stop="20261213230800 -0500" air_time_start="20261213225600 -0500" air_time_end="20261213230800 -0500" start_utc="20261214035600 +0000" stop_utc="20261214040800 +0000" air_time_start_utc="20261214035600 +0000" air_time_end_utc="20261214040800 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">HORA DE AVENTURA</title>
-    <sub-title lang="es">PODER ANIMAL</sub-title>
-    <sub-title lang="en">POWER ANIMAL</sub-title>
-    <desc lang="es">Jake debe mantener la concentración para rescatar a Finn, secuestrado por una pandilla de gnomos malvados que, literalmente, intentan poner la Tierra de Ooo patas para arriba.</desc>
-    <date>2010</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/6QAnaLC2aJXmj86I1Vw3Wl6cVFm.jpg" />
-  </programme>
-  <programme start="20261213230800 -0500" stop="20261213232200 -0500" air_time_start="20261213230800 -0500" air_time_end="20261213232200 -0500" start_utc="20261214040800 +0000" stop_utc="20261214042200 +0000" air_time_start_utc="20261214040800 +0000" air_time_end_utc="20261214042200 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">HORA DE AVENTURA</title>
-    <sub-title lang="es">OLVIDASTE TUS FLOTADORES</sub-title>
-    <sub-title lang="en">YOU FORGOT YOUR FLOATIES</sub-title>
-    <desc lang="es">Finn y Jake entran a la fuerza en la casa de Hombre Mágico para rescatar a su nuevo aprendiz.</desc>
-    <date>2014</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.96.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/8UXYEuLV0YAKc0wYgqY9bvYr3cL.jpg" />
-  </programme>
-  <programme start="20261213232200 -0500" stop="20261213233400 -0500" air_time_start="20261213232200 -0500" air_time_end="20261213233400 -0500" start_utc="20261214042200 +0000" stop_utc="20261214043400 +0000" air_time_start_utc="20261214042200 +0000" air_time_end_utc="20261214043400 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">HORA DE AVENTURA</title>
-    <sub-title lang="es">DENTISTA</sub-title>
-    <sub-title lang="en">THE DENTIST</sub-title>
-    <desc lang="es">El dolor de muela de Finn no le deja más remedio que IR A DENTISTA.</desc>
-    <date>2014</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.91.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yaJnWQQgE6su2Ix9YTMVHtSZG5g.jpg" />
-  </programme>
-  <programme start="20261213232500 -0300" stop="20261213233600 -0300" air_time_start="20261213232500 -0300" air_time_end="20261213233600 -0300" start_utc="20261214022500 +0000" stop_utc="20261214023600 +0000" air_time_start_utc="20261214022500 +0000" air_time_end_utc="20261214023600 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">Os Jovens Titãs em Ação</title>
-    <sub-title lang="pt">BREBRÉ PARTE 2</sub-title>
-    <sub-title lang="en">BBRAE: PT 2</sub-title>
-    <desc lang="pt">Mutano sai em turnê com sua música e acaba aborrecendo Ravena.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.169.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/gUBLX2QziXHoIt91ZBZuD4HOPzh.jpg" />
-  </programme>
-  <programme start="20261213233400 -0500" stop="20261213234800 -0500" air_time_start="20261213233400 -0500" air_time_end="20261213234800 -0500" start_utc="20261214043400 +0000" stop_utc="20261214044800 +0000" air_time_start_utc="20261214043400 +0000" air_time_end_utc="20261214044800 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">HORA DE AVENTURA</title>
-    <sub-title lang="es">MÁS ALLÁ DE LA GRUTA</sub-title>
-    <sub-title lang="en">BEYOND THE GROTTO OF THE SEA NYMPH</sub-title>
-    <desc lang="es">Cuando  Finn y Jake persiguen a una Manteca de Mar que se dio a la fuga, caen en un remolino que los lleva a una tierra extraña y desconocida.</desc>
-    <date>2016</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">7.234.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/lgO5YS1M7edQcZEIJKvLHV3BHCr.jpg" />
-  </programme>
-  <programme start="20261213233600 -0300" stop="20261213234700 -0300" air_time_start="20261213233600 -0300" air_time_end="20261213234700 -0300" start_utc="20261214023600 +0000" stop_utc="20261214024700 +0000" air_time_start_utc="20261214023600 +0000" air_time_end_utc="20261214024700 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">ESCUADRÓN ONION</sub-title>
-    <sub-title lang="en">ONION GANG</sub-title>
-    <desc lang="pt">Steven descobre o grupo secreto de amigos de Cebola.</desc>
-    <date>2016</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">3.110.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/iruSi4xoVEYJlt4mk1NYlb2Hms5.jpg" />
-  </programme>
-  <programme start="20261213234700 -0300" stop="20261213235900 -0300" air_time_start="20261213234700 -0300" air_time_end="20261213235900 -0300" start_utc="20261214024700 +0000" stop_utc="20261214025900 +0000" air_time_start_utc="20261214024700 +0000" air_time_end_utc="20261214025900 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">MANTENIÉNDOSE JUNTAS</sub-title>
-    <sub-title lang="en">KEEPING IT TOGETHER</sub-title>
-    <desc lang="pt">Steven e as Crystal Gems vão ao Jardim da infância e descobrem um segredo obscuro.</desc>
-    <date>2014</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">1.60.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/sE83OFN5LwM8LUgoaJsOHizH47w.jpg" />
-  </programme>
-  <programme start="20261213234800 -0500" stop="20261213235900 -0500" air_time_start="20261213234800 -0500" air_time_end="20261213235900 -0500" start_utc="20261214044800 +0000" stop_utc="20261214045900 +0000" air_time_start_utc="20261214044800 +0000" air_time_end_utc="20261214045900 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">HORA DE AVENTURA</title>
-    <sub-title lang="es">¿QUÉ ES LA VIDA?</sub-title>
-    <sub-title lang="en">WHAT IS LIFE?</sub-title>
-    <desc lang="es">Finn construye a NEPTOR, un robot que lanza pasteles sin fin, para vengarse de Jake. Pero el Rey Helado ataca la máquina con sus partículas privadas y la hace entrar en conflicto con su voluntad.</desc>
-    <date>2010</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/oVT8Omb1QW4hMRtUK13Wfe6jSYc.jpg" />
-  </programme>
-  <programme start="20261213235900 -0300" stop="20261214001000 -0300" air_time_start="20261213235900 -0300" air_time_end="20261214001000 -0300" start_utc="20261214025900 +0000" stop_utc="20261214031000 +0000" air_time_start_utc="20261214025900 +0000" air_time_end_utc="20261214031000 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">EL ZOOLÓGICO</sub-title>
-    <sub-title lang="en">THE ZOO</sub-title>
-    <desc lang="pt">Steven visita um zoológico especial.</desc>
-    <date>2016</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">3.118.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ejcPyJOFMXk1vPfvuFDeJtKpTck.jpg" />
-  </programme>
-  <programme start="20261213235900 -0500" stop="20261214001100 -0500" air_time_start="20261213235900 -0500" air_time_end="20261214001100 -0500" start_utc="20261214045900 +0000" stop_utc="20261214051100 +0000" air_time_start_utc="20261214045900 +0000" air_time_end_utc="20261214051100 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">ALMUERZO CON TABES</sub-title>
-    <sub-title lang="en">LUNCH WITH TABES</sub-title>
-    <desc lang="es">Cuando alguien se roba el almuerzo de Tabes, él organiza una investigación a fondo para hallar al culpable.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">2.60.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yFLBqi5oALFYVPTnGP3aKZFAh8n.jpg" />
-  </programme>
-  <programme start="20261214001000 -0300" stop="20261214002200 -0300" air_time_start="20261214001000 -0300" air_time_end="20261214002200 -0300" start_utc="20261214031000 +0000" stop_utc="20261214032200 +0000" air_time_start_utc="20261214031000 +0000" air_time_end_utc="20261214032200 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">ALMUERZO CON TABES</sub-title>
-    <sub-title lang="en">LUNCH WITH TABES</sub-title>
-    <desc lang="pt">Quando o almoço de Tabes é roubado, ela dá início a uma investigação para encontrar o culpado.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.60.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/yFLBqi5oALFYVPTnGP3aKZFAh8n.jpg" />
-  </programme>
-  <programme start="20261214001100 -0500" stop="20261214002400 -0500" air_time_start="20261214001100 -0500" air_time_end="20261214002400 -0500" start_utc="20261214051100 +0000" stop_utc="20261214052400 +0000" air_time_start_utc="20261214051100 +0000" air_time_end_utc="20261214052400 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">HOTEL PARA PERROS</sub-title>
-    <sub-title lang="en">DOG HOTEL</sub-title>
-    <desc lang="es">Cuando los Osos no tienen dónde quedarse mientras fumigan su cueva, reservan una noche en un hotel para perros.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">2.80.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/11pc1aH0pboiIxTIku8XTIzcrWK.jpg" />
-  </programme>
-  <programme start="20261214002200 -0300" stop="20261214003300 -0300" air_time_start="20261214002200 -0300" air_time_end="20261214003300 -0300" start_utc="20261214032200 +0000" stop_utc="20261214033300 +0000" air_time_start_utc="20261214032200 +0000" air_time_end_utc="20261214033300 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">HOTEL PARA PERROS</sub-title>
-    <sub-title lang="en">DOG HOTEL</sub-title>
-    <desc lang="pt">Sem ter onde ficar enquanto sua caverna é dedetizada, os ursos fazem uma reserva num hotel para cachorros.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.80.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/11pc1aH0pboiIxTIku8XTIzcrWK.jpg" />
-  </programme>
-  <programme start="20261214002400 -0500" stop="20261214003500 -0500" air_time_start="20261214002400 -0500" air_time_end="20261214003500 -0500" start_utc="20261214052400 +0000" stop_utc="20261214053500 +0000" air_time_start_utc="20261214052400 +0000" air_time_end_utc="20261214053500 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">COWBAR JONES: ORÍGENES</sub-title>
-    <sub-title lang="en">CROWBAR JONES: ORIGINS</sub-title>
-    <desc lang="es">Pardo presenta la precuela de su película de Crowbar Jones a Nom Nom, con la esperanza de que acepte actuar en la película.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.104.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/jaSFnm8mc0n0gxARbsN7NSE22dq.jpg" />
-  </programme>
-  <programme start="20261214003300 -0300" stop="20261214004400 -0300" air_time_start="20261214003300 -0300" air_time_end="20261214004400 -0300" start_utc="20261214033300 +0000" stop_utc="20261214034400 +0000" air_time_start_utc="20261214033300 +0000" air_time_end_utc="20261214034400 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">COWBAR JONES: ORÍGENES</sub-title>
-    <sub-title lang="en">CROWBAR JONES: ORIGINS</sub-title>
-    <desc lang="pt">Grizz apresenta a sequência do seu filme Crowbar Jones a Nom Nom, na esperança de que Nom Nom concorde em participar.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.104.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/jaSFnm8mc0n0gxARbsN7NSE22dq.jpg" />
-  </programme>
-  <programme start="20261214003500 -0500" stop="20261214004800 -0500" air_time_start="20261214003500 -0500" air_time_end="20261214004800 -0500" start_utc="20261214053500 +0000" stop_utc="20261214054800 +0000" air_time_start_utc="20261214053500 +0000" air_time_end_utc="20261214054800 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">PARDO, LA PELÍCULA</sub-title>
-    <sub-title lang="en">GRIZZLY THE MOVIE</sub-title>
-    <desc lang="es">¡Eligen a Pardo para que participe en una película sobre un oso pardo! Pero muy pronto,  Pardo se da cuenta de que la representación de los osos pardos de la película no se parece a lo que él tenía en mente.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.61.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dQAnzfW5iyaZ0aYkAcsAvJsCpyz.jpg" />
-  </programme>
-  <programme start="20261214004400 -0300" stop="20261214005600 -0300" air_time_start="20261214004400 -0300" air_time_end="20261214005600 -0300" start_utc="20261214034400 +0000" stop_utc="20261214035600 +0000" air_time_start_utc="20261214034400 +0000" air_time_end_utc="20261214035600 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">PARDO, LA PELÍCULA</sub-title>
-    <sub-title lang="en">GRIZZLY THE MOVIE</sub-title>
-    <desc lang="pt">Pardo é escalado para um filme sobre um urso pardo! Mas logo percebe que a representação do urso pardo na produção não é o que ele esperava.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.61.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dQAnzfW5iyaZ0aYkAcsAvJsCpyz.jpg" />
-  </programme>
-  <programme start="20261214004800 -0500" stop="20261214010000 -0500" air_time_start="20261214004800 -0500" air_time_end="20261214010000 -0500" start_utc="20261214054800 +0000" stop_utc="20261214060000 +0000" air_time_start_utc="20261214054800 +0000" air_time_end_utc="20261214060000 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">ESCANDALOSOS</title>
-    <sub-title lang="es">EL GIMNASIO</sub-title>
-    <sub-title lang="en">THE GYM</sub-title>
-    <desc lang="es">Los Osos van al gimnasio y hacen bastante ejercicio.</desc>
-    <date>2019</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">3.123.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/3bPKl2KwwDXyx7NgdUpeHuY6x0P.jpg" />
-  </programme>
-  <programme start="20261214005600 -0300" stop="20261214010700 -0300" air_time_start="20261214005600 -0300" air_time_end="20261214010700 -0300" start_utc="20261214035600 +0000" stop_utc="20261214040700 +0000" air_time_start_utc="20261214035600 +0000" air_time_end_utc="20261214040700 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">URSOS SEM CURSO</title>
-    <sub-title lang="pt">EL GIMNASIO</sub-title>
-    <sub-title lang="en">THE GYM</sub-title>
-    <desc lang="pt">Os Ursos vão à academia e suam a camisa.</desc>
-    <date>2019</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">3.123.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/3bPKl2KwwDXyx7NgdUpeHuY6x0P.jpg" />
-  </programme>
-  <programme start="20261214010000 -0500" stop="20261214011100 -0500" air_time_start="20261214010000 -0500" air_time_end="20261214011100 -0500" start_utc="20261214060000 +0000" stop_utc="20261214061100 +0000" air_time_start_utc="20261214060000 +0000" air_time_end_utc="20261214061100 +0000" is_live="false" channel="CNLA_PAN.co">
-    <title lang="es">El increíble mundo de gumball</title>
-    <sub-title lang="es">LA DAMA</sub-title>
-    <sub-title lang="en">THE LADY</sub-title>
-    <desc lang="es">Los niños descubren que Papá se ha vestido como una mujer para conocer amigos.</desc>
-    <date>2017</date>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.138.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/bN1jvkT5d40vvKYpyFGMt3p13Gi.jpg" />
-  </programme>
-  <programme start="20261214010700 -0300" stop="20261214011900 -0300" air_time_start="20261214010700 -0300" air_time_end="20261214011900 -0300" start_utc="20261214040700 +0000" stop_utc="20261214041900 +0000" air_time_start_utc="20261214040700 +0000" air_time_end_utc="20261214041900 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">LOS NIÑOS</sub-title>
-    <sub-title lang="en">THE KIDS</sub-title>
-    <desc lang="pt">Enquanto Gumball e Darwin se divertem dizendo que Mãe Nicole e Pai Ricardo estão velhos, a voz dos dois começa a falhar. Eles tentam ignorar o fato, mas todo mundo reage a essa voz nova e imprevisível. Gumball e Darwin finalmente decidem aproveitar sua infância ao máximo, enquanto ainda há tempo.MÚSICA: "Enjoy It While We Can", interpretada por Gumball e Darwin.</desc>
-    <date>2013</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.38.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/AefG5Omy9p1lECHQ4MdmwZGtMU8.jpg" />
-  </programme>
   <programme start="20261214011100 -0500" stop="20261214012500 -0500" air_time_start="20261214011100 -0500" air_time_end="20261214012500 -0500" start_utc="20261214061100 +0000" stop_utc="20261214062500 +0000" air_time_start_utc="20261214061100 +0000" air_time_end_utc="20261214062500 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El increíble mundo de gumball</title>
     <sub-title lang="es">EL FARSANTE</sub-title>
@@ -302,18 +15,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Aventuras</category>
     <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">4.117.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dcn3Erb18PKFbfOwvKANECm2he.jpg" />
-  </programme>
-  <programme start="20261214011900 -0300" stop="20261214013100 -0300" air_time_start="20261214011900 -0300" air_time_end="20261214013100 -0300" start_utc="20261214041900 +0000" stop_utc="20261214043100 +0000" air_time_start_utc="20261214041900 +0000" air_time_end_utc="20261214043100 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">EL FARSANTE</sub-title>
-    <sub-title lang="en">THE CATFISH</sub-title>
-    <desc lang="pt">O vovô Louie tem uma nova amiga online. O único problema é que ela não é real.</desc>
-    <date>2016</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
     <episode-num system="xmltv_ns">4.117.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/dcn3Erb18PKFbfOwvKANECm2he.jpg" />
   </programme>
@@ -329,18 +30,6 @@
     <episode-num system="xmltv_ns">1.37.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/n2hUwg3uZydZDCZMas9Mr1gpdo4.jpg" />
   </programme>
-  <programme start="20261214013100 -0300" stop="20261214014300 -0300" air_time_start="20261214013100 -0300" air_time_end="20261214014300 -0300" start_utc="20261214043100 +0000" stop_utc="20261214044300 +0000" air_time_start_utc="20261214043100 +0000" air_time_end_utc="20261214044300 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">EL MUNDO</sub-title>
-    <sub-title lang="en">THE WORLD</sub-title>
-    <desc lang="pt">O incrível mundo de Elmore é repleto de objetos inanimados que não são tão inanimados quanto você achava!</desc>
-    <date>2012</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.37.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/n2hUwg3uZydZDCZMas9Mr1gpdo4.jpg" />
-  </programme>
   <programme start="20261214013700 -0500" stop="20261214014900 -0500" air_time_start="20261214013700 -0500" air_time_end="20261214014900 -0500" start_utc="20261214063700 +0000" stop_utc="20261214064900 +0000" air_time_start_utc="20261214063700 +0000" air_time_end_utc="20261214064900 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El increíble mundo de gumball</title>
     <sub-title lang="es">LA REVUELTA</sub-title>
@@ -350,18 +39,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Aventuras</category>
     <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">5.172.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/6CNMXleMtoh1h5m09bkMxxJx1Kb.jpg" />
-  </programme>
-  <programme start="20261214014300 -0300" stop="20261214015500 -0300" air_time_start="20261214014300 -0300" air_time_end="20261214015500 -0300" start_utc="20261214044300 +0000" stop_utc="20261214045500 +0000" air_time_start_utc="20261214044300 +0000" air_time_end_utc="20261214045500 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">LA REVUELTA</sub-title>
-    <sub-title lang="en">THE REVOLT</sub-title>
-    <desc lang="pt">Darwin sente pena dos objetos domésticos de Elmore e os incentiva a se rebelarem.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
     <episode-num system="xmltv_ns">5.172.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/6CNMXleMtoh1h5m09bkMxxJx1Kb.jpg" />
   </programme>
@@ -377,18 +54,6 @@
     <episode-num system="xmltv_ns">2.49.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/sk9Qh7iH3UZmw4E51s3NyhAzqdK.jpg" />
   </programme>
-  <programme start="20261214015500 -0300" stop="20261214020700 -0300" air_time_start="20261214015500 -0300" air_time_end="20261214020700 -0300" start_utc="20261214045500 +0000" stop_utc="20261214050700 +0000" air_time_start_utc="20261214045500 +0000" air_time_end_utc="20261214050700 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">LOS HERMANOS</sub-title>
-    <sub-title lang="en">THE BROS</sub-title>
-    <desc lang="pt">Quando Darwin e Gumball revelam como gostariam de passar um dia perfeito, Gumball confessa que adoraria estar ao lado de Penny. Com ciúme, Darwin começa a falar mal dela, na esperança de separá-los. Enquanto isso, Gumball planeja dar o próximo passo na sua relação com Penny¿ pedindo-a em casamento!</desc>
-    <date>2013</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.49.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/sk9Qh7iH3UZmw4E51s3NyhAzqdK.jpg" />
-  </programme>
   <programme start="20261214020000 -0500" stop="20261214021400 -0500" air_time_start="20261214020000 -0500" air_time_end="20261214021400 -0500" start_utc="20261214070000 +0000" stop_utc="20261214071400 +0000" air_time_start_utc="20261214070000 +0000" air_time_end_utc="20261214071400 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El increíble mundo de gumball</title>
     <sub-title lang="es">LA MARIPOSA</sub-title>
@@ -398,18 +63,6 @@
     <category lang="es">Animación</category>
     <category lang="es">Aventuras</category>
     <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">2.51.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/8gzaWX6gw0NV6fHLWGirg4eDcE.jpg" />
-  </programme>
-  <programme start="20261214020700 -0300" stop="20261214021900 -0300" air_time_start="20261214020700 -0300" air_time_end="20261214021900 -0300" start_utc="20261214050700 +0000" stop_utc="20261214051900 +0000" air_time_start_utc="20261214050700 +0000" air_time_end_utc="20261214051900 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">LA MARIPOSA</sub-title>
-    <sub-title lang="en">THE BUTTERFLY</sub-title>
-    <desc lang="pt">Na aula de biologia, Gumball e Darwin estão esperando uma borboleta emergir da crisálida. Senhorita Símio os alerta sobre o Efeito Borboleta por meio do qual as batidas das asas de um inseto podem dar início a um tornado do outro lado do mundo. Sem dar muita atenção, Gumball solta a borboleta na floresta e Elmore sofre as consequências¿</desc>
-    <date>2013</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
     <episode-num system="xmltv_ns">2.51.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/8gzaWX6gw0NV6fHLWGirg4eDcE.jpg" />
   </programme>
@@ -425,18 +78,6 @@
     <episode-num system="xmltv_ns">1.36.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/AfHk2slLJyUZBizBJAB2TPo3qnc.jpg" />
   </programme>
-  <programme start="20261214021900 -0300" stop="20261214023100 -0300" air_time_start="20261214021900 -0300" air_time_end="20261214023100 -0300" start_utc="20261214051900 +0000" stop_utc="20261214053100 +0000" air_time_start_utc="20261214051900 +0000" air_time_end_utc="20261214053100 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">O INCRÍVEL MUNDO DE GUMBALL</title>
-    <sub-title lang="pt">LA LEY</sub-title>
-    <sub-title lang="en">THE LAW</sub-title>
-    <desc lang="pt">Gumball atravessa a rua distraído e é parado pelo Policial Rosquinha. Quando Gumball se recusa a parar, ele ouve do policial que a menor das contravenções pode levar a uma infração da lei. Em uma tentativa de impressionar os meninos, o Policial Rosquinha os leva para dar uma volta na sua viatura e acaba se empolgando e infringindo a lei. Ele logo prova que a menor das más condutas pode mesmo se transformar em uma baita infração!</desc>
-    <date>2013</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">2.45.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ymjIC8lie4KaUJs75SBFvWMsx6j.jpg" />
-  </programme>
   <programme start="20261214022600 -0500" stop="20261214023800 -0500" air_time_start="20261214022600 -0500" air_time_end="20261214023800 -0500" start_utc="20261214072600 +0000" stop_utc="20261214073800 +0000" air_time_start_utc="20261214072600 +0000" air_time_end_utc="20261214073800 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">El increíble mundo de gumball</title>
     <sub-title lang="es">LA LEY</sub-title>
@@ -448,19 +89,6 @@
     <category lang="es">Comedia</category>
     <episode-num system="xmltv_ns">2.45.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/ymjIC8lie4KaUJs75SBFvWMsx6j.jpg" />
-  </programme>
-  <programme start="20261214023100 -0300" stop="20261214024200 -0300" air_time_start="20261214023100 -0300" air_time_end="20261214024200 -0300" start_utc="20261214053100 +0000" stop_utc="20261214054200 +0000" air_time_start_utc="20261214053100 +0000" air_time_end_utc="20261214054200 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">EL ÚLTIMO EN SALIR DE CIUDAD PLAYA</sub-title>
-    <sub-title lang="en">LAST ONE OUT OF BEACH CITY</sub-title>
-    <desc lang="pt">Pérola, Steven e Ametista vão a um show de rock.</desc>
-    <date>2016</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">3.109.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/vJDeUBmru1otcFaY2qOBrN3oQJi.jpg" />
   </programme>
   <programme start="20261214023800 -0500" stop="20261214024900 -0500" air_time_start="20261214023800 -0500" air_time_end="20261214024900 -0500" start_utc="20261214073800 +0000" stop_utc="20261214074900 +0000" air_time_start_utc="20261214073800 +0000" air_time_end_utc="20261214074900 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE</title>
@@ -475,16 +103,6 @@
     <episode-num system="xmltv_ns">3.109.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/vJDeUBmru1otcFaY2qOBrN3oQJi.jpg" />
   </programme>
-  <programme start="20261214024200 -0300" stop="20261214025300 -0300" air_time_start="20261214024200 -0300" air_time_end="20261214025300 -0300" start_utc="20261214054200 +0000" stop_utc="20261214055300 +0000" air_time_start_utc="20261214054200 +0000" air_time_end_utc="20261214055300 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO: FUTURO</title>
-    <sub-title lang="pt">EL FUTURO</sub-title>
-    <sub-title lang="en">THE FUTURE</sub-title>
-    <desc lang="pt">Steven está finalmente pronto para seguir em frente.</desc>
-    <date>2017</date>
-    <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/lsFhAG9FyE8nT60a4tRtq8jXg7y.jpg" />
-  </programme>
   <programme start="20261214024900 -0500" stop="20261214030100 -0500" air_time_start="20261214024900 -0500" air_time_end="20261214030100 -0500" start_utc="20261214074900 +0000" stop_utc="20261214080100 +0000" air_time_start_utc="20261214074900 +0000" air_time_end_utc="20261214080100 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE: FUTURO</title>
     <sub-title lang="es">EL FUTURO</sub-title>
@@ -494,19 +112,6 @@
     <category lang="es">Animación</category>
     <episode-num system="xmltv_ns">0.19.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/lsFhAG9FyE8nT60a4tRtq8jXg7y.jpg" />
-  </programme>
-  <programme start="20261214025300 -0300" stop="20261214030500 -0300" air_time_start="20261214025300 -0300" air_time_end="20261214030500 -0300" start_utc="20261214055300 +0000" stop_utc="20261214060500 +0000" air_time_start_utc="20261214055300 +0000" air_time_end_utc="20261214060500 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO</title>
-    <sub-title lang="pt">SOLOS EN EL MAR</sub-title>
-    <sub-title lang="en">ALONE AT SEA</sub-title>
-    <desc lang="pt">Steven and Greg take a boat trip out to sea and find themselves in dangerous water.</desc>
-    <date>2015</date>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Musical</category>
-    <episode-num system="xmltv_ns">2.93.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/c0RJxD2wWmiXPvPGgRWxgmfBVTw.jpg" />
   </programme>
   <programme start="20261214030100 -0500" stop="20261214031500 -0500" air_time_start="20261214030100 -0500" air_time_end="20261214031500 -0500" start_utc="20261214080100 +0000" stop_utc="20261214081500 +0000" air_time_start_utc="20261214080100 +0000" air_time_end_utc="20261214081500 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE</title>
@@ -520,16 +125,6 @@
     <category lang="es">Musical</category>
     <episode-num system="xmltv_ns">2.93.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/c0RJxD2wWmiXPvPGgRWxgmfBVTw.jpg" />
-  </programme>
-  <programme start="20261214030500 -0300" stop="20261214031600 -0300" air_time_start="20261214030500 -0300" air_time_end="20261214031600 -0300" start_utc="20261214060500 +0000" stop_utc="20261214061600 +0000" air_time_start_utc="20261214060500 +0000" air_time_end_utc="20261214061600 +0000" is_live="false" channel="CNLA_BR.br">
-    <title lang="pt">STEVEN UNIVERSO: FUTURO</title>
-    <sub-title lang="pt">Pequeña graduación</sub-title>
-    <sub-title lang="en">Little Graduation</sub-title>
-    <desc lang="pt">Steven e as Gems comemoram a primeira turma de formandos da Mini Escola Natal.</desc>
-    <date>2019</date>
-    <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/wNjKbIBoRFXJJexiTDEtmLnfXtE.jpg" />
   </programme>
   <programme start="20261214031500 -0500" stop="20261214032600 -0500" air_time_start="20261214031500 -0500" air_time_end="20261214032600 -0500" start_utc="20261214081500 +0000" stop_utc="20261214082600 +0000" air_time_start_utc="20261214081500 +0000" air_time_end_utc="20261214082600 +0000" is_live="false" channel="CNLA_PAN.co">
     <title lang="es">STEVEN UNIVERSE: FUTURO</title>
