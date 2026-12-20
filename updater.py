@@ -1001,11 +1001,11 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
                     lang=lang,
                 )
 
-        if col_is_new and pd.notna(row.get(col_is_new)) and clean_unicode(row.get(col_is_new)).upper() == "Y":
-            if sub_es and not is_generic_ep_label(sub_es):
-                sub_es = f"{sub_es} (NUEVO EPISODIO)"
-            elif title_val:
-                title_val = f"{title_val} (NUEVO EPISODIO)"
+        is_new_ep_flag = False
+        if col_is_new and pd.notna(row.get(col_is_new)):
+            new_val = clean_unicode(row.get(col_is_new)).upper()
+            if new_val in ("Y", "YES", "SI", "SÍ", "TRUE", "1", "PREMIERE", "ESTRENO", "NEW", "NUEVO"):
+                is_new_ep_flag = True
 
         title_val = clean_unicode(title_val)
         sub_es = clean_unicode(sub_es)
@@ -1040,10 +1040,28 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
             "franchise": franchise_val if franchise_val.lower() != "nan" else "",
             "icon": clean_unicode(icon_url),
             "is_cine_cartoon": is_cine_cartoon,
+            "is_new_ep": is_new_ep_flag,
             "type": "show",
         })
 
     raw_events = sorted(raw_events, key=lambda x: x["start"])
+
+    # Construir conjunto de episodios ya emitidos en el XML existente para este canal
+    seen_episodes = set()
+    for p in root.findall("programme"):
+        if p.attrib.get("channel") != channel_id:
+            continue
+        p_title_el = p.find("title")
+        p_title_norm = normalize_title(p_title_el.text) if (p_title_el is not None and p_title_el.text) else ""
+        p_ep_num_el = p.find("episode-num")
+        p_ep_num = clean_unicode(p_ep_num_el.text) if (p_ep_num_el is not None and p_ep_num_el.text) else ""
+        p_sub_el = p.find("sub-title")
+        p_sub_norm = normalize_title(p_sub_el.text) if (p_sub_el is not None and p_sub_el.text) else ""
+        if p_title_norm and p_ep_num:
+            seen_episodes.add((p_title_norm, p_ep_num))
+        if p_title_norm and p_sub_norm:
+            seen_episodes.add((p_title_norm, p_sub_norm))
+
     new_programmes = []
     total_events = len(raw_events)
 
@@ -1113,6 +1131,23 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
             if ev.get("is_cine_cartoon") and "cine cartoon" not in added_cats:
                 ET.SubElement(prog, "category", {"lang": lang}).text = "Cine Cartoon"
                 added_cats.add("cine cartoon")
+
+            # Categoría "Nuevo Episodio" solo en la primera emisión (estreno), no en repeticiones
+            ev_title_norm = normalize_title(ev.get("title", ""))
+            ev_sub_norm = normalize_title(ev.get("sub_title_es", "") or ev.get("sub_title_en", ""))
+            ev_ep_num = clean_unicode(ev.get("episode_num", ""))
+            ep_keys = []
+            if ev_title_norm and ev_ep_num:
+                ep_keys.append((ev_title_norm, ev_ep_num))
+            if ev_title_norm and ev_sub_norm:
+                ep_keys.append((ev_title_norm, ev_sub_norm))
+
+            already_aired = any(k in seen_episodes for k in ep_keys)
+            if ev.get("is_new_ep") and not already_aired and "nuevo episodio" not in added_cats:
+                ET.SubElement(prog, "category", {"lang": "es"}).text = "Nuevo Episodio"
+                added_cats.add("nuevo episodio")
+            for k in ep_keys:
+                seen_episodes.add(k)
 
             if ev["episode_num"]:
                 ET.SubElement(prog, "episode-num", {"system": "xmltv_ns"}).text = clean_unicode(ev["episode_num"])
@@ -1202,4 +1237,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-``` [file-tag: code-generated-file-316bb6ae-5526-4098-9960-3c1782104b06]
