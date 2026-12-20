@@ -792,6 +792,7 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
     col_ep_desc = find_column(cols, ["Episode Sinopsis Prensa(ESPA)", "Episode Sinopsis Prensa(PORT)", "Episode Synopsis"])
     col_is_new = find_column(cols, ["Is Premiere", "New Episode", "Premiere", "Estreno", "Title Classification", "Y/N"])
     col_genre = find_column(cols, ["Genre", "Género"])
+    col_franchise = find_column(cols, ["Franchise Name", "Franchise", "Franquicia"])
     col_length = find_column(cols, ["Length", "Duración"])
 
     first_date_raw = clean_unicode(df.iloc[0].get(col_date, ""))
@@ -834,6 +835,7 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
         year_val = clean_unicode(row.get(col_year, "")) if col_year and pd.notna(row.get(col_year)) else ""
         genre_val = clean_unicode(row.get(col_genre, "")) if col_genre and pd.notna(row.get(col_genre)) else ""
         length_val = clean_unicode(row.get(col_length, "")) if col_length and pd.notna(row.get(col_length)) else ""
+        franchise_val = clean_unicode(row.get(col_franchise, "")) if col_franchise and pd.notna(row.get(col_franchise)) else ""
 
         stop_dt = None
         if length_val:
@@ -851,12 +853,15 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
         duration_mins = ((stop_dt - event_dt).total_seconds() / 60.0) if (stop_dt and stop_dt > event_dt) else 0
         has_ep_meta = bool(season_val or ep_num_val)
         prog_lower = prog_name_val.lower()
+        franchise_lower = franchise_val.lower()
         is_cnla_feed = "CNLA" in feed_cfg.get("feed_id", "")
+        has_franchise_cine_cartoon = ("cine cartoon" in franchise_lower or "cinecartoon" in franchise_lower)
 
         desc_es, desc_en = "", ""
         is_cine_cartoon = (
             "cine cartoon" in prog_lower
             or "cinecartoon" in prog_lower
+            or has_franchise_cine_cartoon
             or (
                 is_cnla_feed
                 and not has_ep_meta
@@ -871,6 +876,13 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
             ep_name_val, ep_name_en_val = "", ""
             desc_es = "Cartoon Network trae los clásicos del cine a la pantalla de TV. Ahora podrás disfrutar de estas historias inolvidables en la comodidad de tu hogar."
             desc_en = "Cartoon Network brings classic cinematic tales to the TV screen."
+            if genre_val:
+                if "cine cartoon" not in genre_val.lower():
+                    genre_val = f"{genre_val}, Cine Cartoon"
+            else:
+                genre_val = "Animación, Cine Cartoon"
+        elif has_franchise_cine_cartoon:
+            title_val = prog_name_val
             if genre_val:
                 if "cine cartoon" not in genre_val.lower():
                     genre_val = f"{genre_val}, Cine Cartoon"
