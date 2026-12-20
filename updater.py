@@ -102,7 +102,12 @@ def is_generic_synopsis(text):
 
 def _tmdb_get(url, headers, params):
     try:
-        res = http_session.get(url, headers=headers, params=params, timeout=4)
+        req_params = dict(params or {})
+        req_headers = dict(headers or {})
+        if not TMDB_TOKEN and TMDB_API_KEY and "api_key" not in req_params:
+            req_params["api_key"] = TMDB_API_KEY
+            req_headers.pop("Authorization", None)
+        res = http_session.get(url, headers=req_headers, params=req_params, timeout=4)
         if res.status_code == 200:
             return res.json()
     except Exception:
@@ -855,18 +860,25 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
         prog_lower = prog_name_val.lower()
         franchise_lower = franchise_val.lower()
         is_cnla_feed = "CNLA" in feed_cfg.get("feed_id", "")
-        has_franchise_cine_cartoon = ("cine cartoon" in franchise_lower or "cinecartoon" in franchise_lower)
+        has_franchise_cine_cartoon = (
+            "cine cartoon" in franchise_lower
+            or "cinecartoon" in franchise_lower
+            or "cinema cartoon" in franchise_lower
+        )
 
         desc_es, desc_en = "", ""
         is_cine_cartoon = (
             "cine cartoon" in prog_lower
             or "cinecartoon" in prog_lower
+            or "cinema cartoon" in prog_lower
             or has_franchise_cine_cartoon
             or (
                 is_cnla_feed
                 and not has_ep_meta
-                and duration_mins >= 60
-                and is_tmdb_movie(press_title_val or prog_name_val, alt_title=ep_name_val or ep_name_en_val, lang=lang)
+                and not ep_name_val
+                and not ep_name_en_val
+                and duration_mins >= 75
+                and is_tmdb_movie(press_title_val or prog_name_val, lang=lang)
             )
         )
 
@@ -1025,6 +1037,7 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
             "desc_en": desc_en if desc_en.lower() != "nan" else "",
             "year": year_val.split(".")[0] if year_val and year_val.replace(".", "", 1).isdigit() else "",
             "genre": genre_val if genre_val.lower() != "nan" else "",
+            "franchise": franchise_val if franchise_val.lower() != "nan" else "",
             "icon": clean_unicode(icon_url),
             "is_cine_cartoon": is_cine_cartoon,
             "type": "show",
@@ -1089,6 +1102,13 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
             else:
                 ET.SubElement(prog, "category", {"lang": lang}).text = "Animación"
                 added_cats.add("animación")
+
+            if ev.get("franchise"):
+                fr_clean = clean_unicode(ev["franchise"])
+                if fr_clean and fr_clean.lower() not in added_cats:
+                    ET.SubElement(prog, "category", {"lang": lang}).text = fr_clean
+                    added_cats.add(fr_clean.lower())
+                ET.SubElement(prog, "franchise").text = fr_clean
 
             if ev.get("is_cine_cartoon") and "cine cartoon" not in added_cats:
                 ET.SubElement(prog, "category", {"lang": lang}).text = "Cine Cartoon"
@@ -1182,3 +1202,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+``` [file-tag: code-generated-file-316bb6ae-5526-4098-9960-3c1782104b06]
