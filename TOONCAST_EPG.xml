@@ -6,119 +6,6 @@
   <channel id="TOONLA_BR.br">
     <display-name>Tooncast Brasil</display-name>
   </channel>
-  <programme start="20261217001100 -0300" stop="20261217002300 -0300" air_time_start="20261217001100 -0300" air_time_end="20261217002300 -0300" start_utc="20261217031100 +0000" stop_utc="20261217032300 +0000" air_time_start_utc="20261217031100 +0000" air_time_end_utc="20261217032300 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS PEQUEÑOS LOONEY TUNES</title>
-    <sub-title lang="es">DOLLY VANISHES, THE</sub-title>
-    <desc lang="es">¡Aquí vienen! Son los Looney Tunes en versión pequeños preescolares, y están listos para aprender y hacerlos reír. En esta serie, verán algunas caras muy conocidas, como a Bugs Bunny, Lola Bunny, Pato Lucas, Taz y Silvestre, y muchos más. Los Pequeños Looney Tunes son muy curiosos y quieren aprender todo lo que les enseña su anciana abuelita. ¡Prepárense para las carcajadas!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.51.</episode-num>
-  </programme>
-  <programme start="20261217001100 -0300" stop="20261217002300 -0300" air_time_start="20261217001100 -0300" air_time_end="20261217002300 -0300" start_utc="20261217031100 +0000" stop_utc="20261217032300 +0000" air_time_start_utc="20261217031100 +0000" air_time_end_utc="20261217032300 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">BABY LOONEY TUNES</title>
-    <sub-title lang="pt">DOLLY VANISHES, THE</sub-title>
-    <desc lang="pt">Aí vêm eles, os pequeninos Looney Tunes. Eles estão prontos para aprender e ainda farão você rir muito. Nesta série, você verá personagens famosos como Pernalonga, Lola, Patolino, Taz, Frajola e muitos outros. Os Baby Looney Tunes são muito curiosos e têm muito a aprender com a Vovó. Prepare-se para dar altas gargalhadas!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.51.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/noKsMbxrc7BMRfFeI8G2dlcwIg5.jpg" />
-  </programme>
-  <programme start="20261217002300 -0300" stop="20261217003500 -0300" air_time_start="20261217002300 -0300" air_time_end="20261217003500 -0300" start_utc="20261217032300 +0000" stop_utc="20261217033500 +0000" air_time_start_utc="20261217032300 +0000" air_time_end_utc="20261217033500 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">LOS PEQUEÑOS LOONEY TUNES</title>
-    <sub-title lang="es">BABY-GATE</sub-title>
-    <desc lang="es">¡Aquí vienen! Son los Looney Tunes en versión pequeños preescolares, y están listos para aprender y hacerlos reír. En esta serie, verán algunas caras muy conocidas, como a Bugs Bunny, Lola Bunny, Pato Lucas, Taz y Silvestre, y muchos más. Los Pequeños Looney Tunes son muy curiosos y quieren aprender todo lo que les enseña su anciana abuelita. ¡Prepárense para las carcajadas!</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.31.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9CFCemMeTKyhYRCVmFqZifOlPD0.jpg" />
-  </programme>
-  <programme start="20261217002300 -0300" stop="20261217003500 -0300" air_time_start="20261217002300 -0300" air_time_end="20261217003500 -0300" start_utc="20261217032300 +0000" stop_utc="20261217033500 +0000" air_time_start_utc="20261217032300 +0000" air_time_end_utc="20261217033500 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">BABY LOONEY TUNES</title>
-    <sub-title lang="pt">Episódio 64</sub-title>
-    <sub-title lang="en">BABY-GATE</sub-title>
-    <desc lang="pt">Aí vêm eles, os pequeninos Looney Tunes. Eles estão prontos para aprender e ainda farão você rir muito. Nesta série, você verá personagens famosos como Pernalonga, Lola, Patolino, Taz, Frajola e muitos outros. Os Baby Looney Tunes são muito curiosos e têm muito a aprender com a Vovó. Prepare-se para dar altas gargalhadas!</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.31.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/9CFCemMeTKyhYRCVmFqZifOlPD0.jpg" />
-  </programme>
-  <programme start="20261217003500 -0300" stop="20261217005800 -0300" air_time_start="20261217003500 -0300" air_time_end="20261217005800 -0300" start_utc="20261217033500 +0000" stop_utc="20261217035800 +0000" air_time_start_utc="20261217033500 +0000" air_time_end_utc="20261217035800 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">SCOOBY-DOO ¿DÓNDE ESTÁS?</title>
-    <sub-title lang="es">Falla Divertida en los Juegos Mecánicos</sub-title>
-    <sub-title lang="en">Foul Play in Funland</sub-title>
-    <desc lang="es">Un extraño robot parece acechar un parque de diversiones abandonado. Los chicos van a investigar pero terminan defendiéndose entre sí del humanoide, que se comporta de un modo muy raro.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.6907.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/cckNf7fiS8NccsX0lN2GlDQ3BH9.jpg" />
-  </programme>
-  <programme start="20261217003500 -0300" stop="20261217005800 -0300" air_time_start="20261217003500 -0300" air_time_end="20261217005800 -0300" start_utc="20261217033500 +0000" stop_utc="20261217035800 +0000" air_time_start_utc="20261217033500 +0000" air_time_end_utc="20261217035800 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">SCOOBY-DOO: CADÊ VOCÊ?</title>
-    <sub-title lang="pt">Aventura no Parque</sub-title>
-    <sub-title lang="en">Foul Play in Funland</sub-title>
-    <desc lang="pt">Um parque de diversões abandonado está sendo assombrado por uma assustadora figura robótica. A gangue parte para investigar, mas acaba tendo de se defender do estranho humanoide.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.6907.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/cckNf7fiS8NccsX0lN2GlDQ3BH9.jpg" />
-  </programme>
-  <programme start="20261217005800 -0300" stop="20261217011900 -0300" air_time_start="20261217005800 -0300" air_time_end="20261217011900 -0300" start_utc="20261217035800 +0000" stop_utc="20261217041900 +0000" air_time_start_utc="20261217035800 +0000" air_time_end_utc="20261217041900 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">SCOOBY-DOO ¿DÓNDE ESTÁS?</title>
-    <sub-title lang="es">What The Hex is Goin On?</sub-title>
-    <desc lang="es">Los chicos visitan a su amiga Sharon Weatherby, cuyo tío Stuart vive acosado por el fantasma de Elías Kingston. Cuando Stuart desaparece, los chicos de Misterio S.A. se aventuran en la abandonada mansión Kingston, supuestamente hechizada, en busca del tío Stuart y del fantasma.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.6905.</episode-num>
-  </programme>
-  <programme start="20261217005800 -0300" stop="20261217011900 -0300" air_time_start="20261217005800 -0300" air_time_end="20261217011900 -0300" start_utc="20261217035800 +0000" stop_utc="20261217041900 +0000" air_time_start_utc="20261217035800 +0000" air_time_end_utc="20261217041900 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">SCOOBY-DOO: CADÊ VOCÊ?</title>
-    <sub-title lang="pt">What The Hex is Goin On?</sub-title>
-    <desc lang="pt">A galera faz uma visita à amiga Sharon Weatherby, cujo tio Stuart está sendo perseguido pelo fantasma de Elias Kingston. Quando Stuart desaparece, a Mistério S/A se aventura na abandonada e supostamente assombrada mansão Kingston.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.6905.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/cgf9FAwi6ldFJYbEtaCuSB4rkg6.jpg" />
-  </programme>
-  <programme start="20261217011900 -0300" stop="20261217014100 -0300" air_time_start="20261217011900 -0300" air_time_end="20261217014100 -0300" start_utc="20261217041900 +0000" stop_utc="20261217044100 +0000" air_time_start_utc="20261217041900 +0000" air_time_end_utc="20261217044100 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">SCOOBY-DOO! MISTERIOS S.A.</title>
-    <sub-title lang="es">El Canto de la Sirena</sub-title>
-    <sub-title lang="en">THE SIREN'S SONG</sub-title>
-    <desc lang="es">Velma se siente sola sin su pandilla ni sus amigos. Cuando recibe un mensaje sobre "peces monstruosos" en los alrededores de una plataforma petrolera, decide investigar por su cuenta y descubre a la sirena que le envió el mensaje.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/buksTJtjxDqeqVIIz5lLd6L0Ye5.jpg" />
-  </programme>
-  <programme start="20261217011900 -0300" stop="20261217014100 -0300" air_time_start="20261217011900 -0300" air_time_end="20261217014100 -0300" start_utc="20261217041900 +0000" stop_utc="20261217044100 +0000" air_time_start_utc="20261217041900 +0000" air_time_end_utc="20261217044100 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">SCOOBY-DOO! MISTÉRIO S/A</title>
-    <sub-title lang="pt">A Canção da Sereia</sub-title>
-    <sub-title lang="en">THE SIREN'S SONG</sub-title>
-    <desc lang="pt">Velma sente-se sozinha longe da gangue e dos amigos. E então recebe uma mensagem sobre criaturas estranhas na área e sobre uma plataforma de petróleo abandonada. Ela decide investigar sozinha e encontra uma sereia que lhe mandou a mensagem.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">0.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/buksTJtjxDqeqVIIz5lLd6L0Ye5.jpg" />
-  </programme>
-  <programme start="20261217014100 -0300" stop="20261217020400 -0300" air_time_start="20261217014100 -0300" air_time_end="20261217020400 -0300" start_utc="20261217044100 +0000" stop_utc="20261217050400 +0000" air_time_start_utc="20261217044100 +0000" air_time_end_utc="20261217050400 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">SCOOBY-DOO! MISTERIOS S.A.</title>
-    <sub-title lang="es">Pesadilla en Rojo</sub-title>
-    <sub-title lang="en">NIGHTMARE IN RED</sub-title>
-    <desc lang="es">Nuestros héroes permiten que los hipnoticen para poder entrar al mundo de los sueños.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Comedia</category>
-    <episode-num system="xmltv_ns">1.47.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/4Jpfr2FWDFGY5hmpNYaQLk2BbQF.jpg" />
-  </programme>
-  <programme start="20261217014100 -0300" stop="20261217020400 -0300" air_time_start="20261217014100 -0300" air_time_end="20261217020400 -0300" start_utc="20261217044100 +0000" stop_utc="20261217050400 +0000" air_time_start_utc="20261217044100 +0000" air_time_end_utc="20261217050400 +0000" is_live="false" channel="TOONLA_BR.br">
-    <title lang="pt">SCOOBY-DOO! MISTÉRIO S/A</title>
-    <sub-title lang="pt">Pesadelo em Vermelho</sub-title>
-    <sub-title lang="en">NIGHTMARE IN RED</sub-title>
-    <desc lang="pt">Nossos heróis se permitem ser hipnotizados para poder entrar no mundo dos sonhos.</desc>
-    <category lang="pt">Animação</category>
-    <category lang="pt">Comédia</category>
-    <episode-num system="xmltv_ns">1.47.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/4Jpfr2FWDFGY5hmpNYaQLk2BbQF.jpg" />
-  </programme>
   <programme start="20261217020400 -0300" stop="20261217023000 -0300" air_time_start="20261217020400 -0300" air_time_end="20261217023000 -0300" start_utc="20261217050400 +0000" stop_utc="20261217053000 +0000" air_time_start_utc="20261217050400 +0000" air_time_end_utc="20261217053000 +0000" is_live="false" channel="TOONLA_PAN.co">
     <title lang="es">DON GATO Y SU PANDILLA</title>
     <sub-title lang="es">Don Gato se enamora</sub-title>
@@ -7605,17 +7492,6 @@
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/nLSl1jMgoH55ukGXdkelroS33Em.jpg" />
   </programme>
-  <programme start="20261220100200 -0300" stop="20261220100300 -0300" air_time_start="20261220100200 -0300" air_time_end="20261220100300 -0300" start_utc="20261220130200 +0000" stop_utc="20261220130300 +0000" air_time_start_utc="20261220130200 +0000" air_time_end_utc="20261220130300 +0000" is_live="false" channel="TOONLA_PAN.co">
-    <title lang="es">Sheep en la gran ciudad</title>
-    <sub-title lang="es">Ven a buscar-meee al café</sub-title>
-    <sub-title lang="en">ANVIL REPERTORY ENSEMBLE TROUPE PLAYERS GROUP, THE</sub-title>
-    <desc lang="es">Sheep en la gran ciudad cuenta las aventuras de una oveja que escapa de su granja y se va a vivir a la gran ciudad pero es constantemente perseguida por un militar obsesionado con su pelaje, ya que es lo que necesita para hacer funcionar un rayo láser que se alimenta de "energía ovina".</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Sheep En La Gran Ciudad</category>
-    <franchise>Sheep En La Gran Ciudad</franchise>
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/qAhH2BzgBJYdO4QA2NUoI1sautI.jpg" />
-  </programme>
   <programme start="20261220100200 -0300" stop="20261220100300 -0300" air_time_start="20261220100200 -0300" air_time_end="20261220100300 -0300" start_utc="20261220130200 +0000" stop_utc="20261220130300 +0000" air_time_start_utc="20261220130200 +0000" air_time_end_utc="20261220130300 +0000" is_live="false" channel="TOONLA_BR.br">
     <title lang="pt">SHEEP NA CIDADE GRANDE</title>
     <sub-title lang="pt">Episódio 3</sub-title>
@@ -7625,14 +7501,25 @@
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <icon src="https://media.themoviedb.org/t/p/w500/nLSl1jMgoH55ukGXdkelroS33Em.jpg" />
   </programme>
+  <programme start="20261220100200 -0300" stop="20261220100300 -0300" air_time_start="20261220100200 -0300" air_time_end="20261220100300 -0300" start_utc="20261220130200 +0000" stop_utc="20261220130300 +0000" air_time_start_utc="20261220130200 +0000" air_time_end_utc="20261220130300 +0000" is_live="false" channel="TOONLA_PAN.co">
+    <title lang="es">Sheep en la gran ciudad</title>
+    <sub-title lang="es">Fueron los meee-jores tiempos</sub-title>
+    <sub-title lang="en">11 O'CLOCK NOSE</sub-title>
+    <desc lang="es">Sheep en la gran ciudad cuenta las aventuras de una oveja que escapa de su granja y se va a vivir a la gran ciudad pero es constantemente perseguida por un militar obsesionado con su pelaje, ya que es lo que necesita para hacer funcionar un rayo láser que se alimenta de "energía ovina".</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Sheep En La Gran Ciudad</category>
+    <franchise>Sheep En La Gran Ciudad</franchise>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/nLSl1jMgoH55ukGXdkelroS33Em.jpg" />
+  </programme>
   <programme start="20261220100200 -0300" stop="20261220100300 -0300" air_time_start="20261220100200 -0300" air_time_end="20261220100300 -0300" start_utc="20261220130200 +0000" stop_utc="20261220130300 +0000" air_time_start_utc="20261220130200 +0000" air_time_end_utc="20261220130300 +0000" is_live="false" channel="TOONLA_BR.br">
     <title lang="pt">SHEEP NA CIDADE GRANDE</title>
-    <sub-title lang="pt">Episódio 9</sub-title>
-    <sub-title lang="en">ANVIL REPERTORY ENSEMBLE TROUPE PLAYERS GROUP, THE</sub-title>
+    <sub-title lang="pt">Episódio 3</sub-title>
+    <sub-title lang="en">11 O'CLOCK NOSE</sub-title>
     <desc lang="pt">A série foca a vida de um carneiro fugitivo, Sheep (Sheep, aliás, é carneiro em inglês), na Cidade Grande.</desc>
     <category lang="pt">Animação</category>
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/qAhH2BzgBJYdO4QA2NUoI1sautI.jpg" />
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/nLSl1jMgoH55ukGXdkelroS33Em.jpg" />
   </programme>
   <programme start="20261220100300 -0300" stop="20261220100700 -0300" air_time_start="20261220100300 -0300" air_time_end="20261220100700 -0300" start_utc="20261220130300 +0000" stop_utc="20261220130700 +0000" air_time_start_utc="20261220130300 +0000" air_time_end_utc="20261220130700 +0000" is_live="false" channel="TOONLA_PAN.co">
     <title lang="es">Sheep en la gran ciudad</title>

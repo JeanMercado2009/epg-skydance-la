@@ -15,23 +15,6 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261216201200 -0600" stop="20261216215900 -0600" air_time_start="20261216201200 -0600" air_time_end="20261216215900 -0600" start_utc="20261217021200 +0000" stop_utc="20261217035900 +0000" air_time_start_utc="20261217021200 +0000" air_time_end_utc="20261217035900 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Anaconda</title>
-    <sub-title lang="es">Abra Abatí / Cupido Estúpido</sub-title>
-    <sub-title lang="en">Anaconda</sub-title>
-    <desc lang="es">Johnny intenta hacer un acto de magia, pero cuando su asistente falla, Angela y Nanette compiten por el puesto. / Angela intenta hacer de cupido para Gordy, pero termina causando un romance desastroso entre la madre de Gina y el entrenador.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/swxhEJsAWms6X1fDZ4HdbvYBSf9.jpg" />
-  </programme>
-  <programme start="20261216215900 -0400" stop="20261216234400 -0400" air_time_start="20261216215900 -0400" air_time_end="20261216234400 -0400" start_utc="20261217015900 +0000" stop_utc="20261217034400 +0000" air_time_start_utc="20261217015900 +0000" air_time_end_utc="20261217034400 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Drop</title>
-    <desc lang="es">Cuando Deb, una bella pero hueca aspirante a modelo muere en un accidente de auto, su alma reencarna en el personaje de Jane, una abogada obesa que es brillante, el opuesto total a Deb. Ahora, por un giro del destino, Deb tiene que aceptar la idea de la falta de su figura esbelta, en el máximo enfrentamiento entre la inteligencia y la belleza.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/akBGSguhkAj1TXOdZUcL11e1hpH.jpg" />
-  </programme>
   <programme start="20261216215900 -0600" stop="20261216234600 -0600" air_time_start="20261216215900 -0600" air_time_end="20261216234600 -0600" start_utc="20261217035900 +0000" stop_utc="20261217054600 +0000" air_time_start_utc="20261217035900 +0000" air_time_end_utc="20261217054600 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Papá a Cargo</title>
     <sub-title lang="es">The Breadwinner</sub-title>
@@ -39,14 +22,6 @@
     <category lang="es">Comedia</category>
     <category lang="es">Familiar</category>
     <icon src="https://media.themoviedb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg" />
-  </programme>
-  <programme start="20261216234300 -0300" stop="20261217013600 -0300" air_time_start="20261216234300 -0300" air_time_end="20261217013600 -0300" start_utc="20261217024300 +0000" stop_utc="20261217043600 +0000" air_time_start_utc="20261217024300 +0000" air_time_end_utc="20261217043600 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Evil Dead: En Llamas</title>
-    <sub-title lang="es">Evil Dead Burn</sub-title>
-    <desc lang="es">Secuela de la saga de películas "Evil Dead". Ash ha pasado los últimos treinta años evitando madurar y luchando contra los horrores surgidos del Necronomicón. Sigue siendo el mismo malhablado sabelotodo de siempre pero de repente se encuentra con que debe volver a coger su motosierra para luchar contra una plaga de Deadites que amenaza con destruir toda la humanidad mientras intenta reconciliarse con su pasado.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg" />
   </programme>
   <programme start="20261216234400 -0400" stop="20261217013500 -0400" air_time_start="20261216234400 -0400" air_time_end="20261217013500 -0400" start_utc="20261217034400 +0000" stop_utc="20261217053500 +0000" air_time_start_utc="20261217034400 +0000" air_time_end_utc="20261217053500 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Never Let Go</title>
@@ -57,23 +32,6 @@
     <icon src="https://media.themoviedb.org/t/p/w500/ppf18IfACeWmkObqyjrhmNiL6G4.jpg" />
   </programme>
   <programme start="20261216234600 -0600" stop="20261217013500 -0600" air_time_start="20261216234600 -0600" air_time_end="20261217013500 -0600" start_utc="20261217054600 +0000" stop_utc="20261217073500 +0000" air_time_start_utc="20261217054600 +0000" air_time_end_utc="20261217073500 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">No Te Sueltes</title>
-    <sub-title lang="es">Never Let Go</sub-title>
-    <desc lang="es">Una familia atormentada por años por un espíritu maligno que se apoderó del mundo, cuya veracidad es cuestionada por el hijo de ellos. Generando dudas sobre su seguridad y entorno.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/l8OyAXEp5FKZWmDhqJMbiwAEvz.jpg" />
-  </programme>
-  <programme start="20261216234700 -0300" stop="20261217015000 -0300" air_time_start="20261216234700 -0300" air_time_end="20261217015000 -0300" start_utc="20261217024700 +0000" stop_utc="20261217045000 +0000" air_time_start_utc="20261217024700 +0000" air_time_end_utc="20261217045000 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Podres de Ricos</title>
-    <sub-title lang="pt">Crazy Rich Asians</sub-title>
-    <desc lang="pt">Rachel Chu é uma professora de economia nos EUA e namora com Nick Young há algum tempo. Quando Nick convida Rachel para ir no casamento do melhor amigo, em Singapura, ele esquece de avisar à namorada que, como herdeiro de uma fortuna, ele é um dos solteiros mais cobiçados do local, colocando Rachel na mira de outras candidatas e da mãe de Nick, que desaprova o namoro.</desc>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Romance</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zeHB7aP46Xs3u4aFLuAq2GFeUGb.jpg" />
-  </programme>
-  <programme start="20261216235500 -0300" stop="20261217014400 -0300" air_time_start="20261216235500 -0300" air_time_end="20261217014400 -0300" start_utc="20261217025500 +0000" stop_utc="20261217044400 +0000" air_time_start_utc="20261217025500 +0000" air_time_end_utc="20261217044400 +0000" is_live="false" channel="HBO_CHO.cl">
     <title lang="es">No Te Sueltes</title>
     <sub-title lang="es">Never Let Go</sub-title>
     <desc lang="es">Una familia atormentada por años por un espíritu maligno que se apoderó del mundo, cuya veracidad es cuestionada por el hijo de ellos. Generando dudas sobre su seguridad y entorno.</desc>
