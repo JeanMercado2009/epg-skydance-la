@@ -18,622 +18,7 @@
   <channel id="TNT_CL.cl">
     <display-name>TNT Chile</display-name>
   </channel>
-  <programme start="20261223233900 -0600" stop="20261224012600 -0600" air_time_start="20261223233900 -0600" air_time_end="20261224012600 -0600" start_utc="20261224053900 +0000" stop_utc="20261224072600 +0000" air_time_start_utc="20261224053900 +0000" air_time_end_utc="20261224072600 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">Una chica bonita como tú</title>
-    <sub-title lang="es">A Nice Girl Like You</sub-title>
-    <desc lang="es">Cuando su ex la acusa de ser demasiado inhibida, una violinista decide tachar todos los pendientes en su vida sexual y se embarca en una experiencia de autodescubrimiento, amistad y nuevos amores.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Romance</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/2HiL1H8VjqYwcTjxC2WIAGJHFx0.jpg" />
-  </programme>
-  <programme start="20261223234300 -0500" stop="20261224012300 -0500" air_time_start="20261223234300 -0500" air_time_end="20261224012300 -0500" start_utc="20261224044300 +0000" stop_utc="20261224062300 +0000" air_time_start_utc="20261224044300 +0000" air_time_end_utc="20261224062300 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">Una chica bonita como tú</title>
-    <sub-title lang="es">A Nice Girl Like You</sub-title>
-    <desc lang="es">Cuando su ex la acusa de ser demasiado inhibida, una violinista decide tachar todos los pendientes en su vida sexual y se embarca en una experiencia de autodescubrimiento, amistad y nuevos amores.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Romance</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/2HiL1H8VjqYwcTjxC2WIAGJHFx0.jpg" />
-  </programme>
-  <programme start="20261224010800 -0500" stop="20261224032500 -0500" air_time_start="20261224010800 -0500" air_time_end="20261224032500 -0500" start_utc="20261224060800 +0000" stop_utc="20261224082500 +0000" air_time_start_utc="20261224060800 +0000" air_time_end_utc="20261224082500 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">TODO EN TODAS PARTES AL MISMO TIEMPO</title>
-    <sub-title lang="es">EVERYTHING EVERYWHERE ALL AT ONCE</sub-title>
-    <desc lang="es">Cuando una ruptura interdimensional altera la realidad, Evelyn Wang, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que solo ella puede salvar el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg" />
-  </programme>
-  <programme start="20261224012300 -0500" stop="20261224034400 -0500" air_time_start="20261224012300 -0500" air_time_end="20261224034400 -0500" start_utc="20261224062300 +0000" stop_utc="20261224084400 +0000" air_time_start_utc="20261224062300 +0000" air_time_end_utc="20261224084400 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">TODO EN TODAS PARTES AL MISMO TIEMPO</title>
-    <sub-title lang="es">EVERYTHING EVERYWHERE ALL AT ONCE</sub-title>
-    <desc lang="es">Cuando una ruptura interdimensional altera la realidad, Evelyn Wang, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que solo ella puede salvar el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg" />
-  </programme>
-  <programme start="20261224012600 -0600" stop="20261224035100 -0600" air_time_start="20261224012600 -0600" air_time_end="20261224035100 -0600" start_utc="20261224072600 +0000" stop_utc="20261224095100 +0000" air_time_start_utc="20261224072600 +0000" air_time_end_utc="20261224095100 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">TODO EN TODAS PARTES AL MISMO TIEMPO</title>
-    <sub-title lang="es">EVERYTHING EVERYWHERE ALL AT ONCE</sub-title>
-    <desc lang="es">Cuando una ruptura interdimensional altera la realidad, Evelyn Wang, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que solo ella puede salvar el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg" />
-  </programme>
-  <programme start="20261224012700 -0300" stop="20261224034400 -0300" air_time_start="20261224012700 -0300" air_time_end="20261224034400 -0300" start_utc="20261224042700 +0000" stop_utc="20261224064400 +0000" air_time_start_utc="20261224042700 +0000" air_time_end_utc="20261224064400 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">TODO EN TODAS PARTES AL MISMO TIEMPO</title>
-    <sub-title lang="es">EVERYTHING EVERYWHERE ALL AT ONCE</sub-title>
-    <desc lang="es">Cuando una ruptura interdimensional altera la realidad, Evelyn Wang, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que solo ella puede salvar el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg" />
-  </programme>
-  <programme start="20261224014500 -0400" stop="20261224040700 -0400" air_time_start="20261224014500 -0400" air_time_end="20261224040700 -0400" start_utc="20261224054500 +0000" stop_utc="20261224080700 +0000" air_time_start_utc="20261224054500 +0000" air_time_end_utc="20261224080700 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">TODO EN TODAS PARTES AL MISMO TIEMPO</title>
-    <sub-title lang="es">EVERYTHING EVERYWHERE ALL AT ONCE</sub-title>
-    <desc lang="es">Cuando una ruptura interdimensional altera la realidad, Evelyn Wang, una inmigrante china en Estados Unidos, se ve envuelta en una aventura salvaje en la que solo ella puede salvar el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg" />
-  </programme>
-  <programme start="20261224030300 -0300" stop="20261224043900 -0300" air_time_start="20261224030300 -0300" air_time_end="20261224043900 -0300" start_utc="20261224060300 +0000" stop_utc="20261224073900 +0000" air_time_start_utc="20261224060300 +0000" air_time_end_utc="20261224073900 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">A SOGRA</title>
-    <sub-title lang="pt">Monster-in-Law</sub-title>
-    <desc lang="pt">Após uma ausência de 15 anos, a diva Jane Fonda volta às telas nesta divertida comédia romântica co-estrelada por Jennifer Lopez e Michael Vartan. A série de tentativas fracassadas no amor não impediu Charlie (Lopez) de continuar procurando seu príncipe encantado. E ela finalmente parece ter encontrado o homem de sua vida: Dr Kevin Fields, bem-sucedido, inteligente, carinhoso, fiel e atraente. Perfeito. Até Charlie conhecer a sogra e se dar conta de que, para segurar o príncipe, terá de enfrentar a megera Viola Fields.</desc>
-    <category lang="pt">Comédia</category>
-    <category lang="pt">Romance</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/FjqN9Aaqxd63Bfjoft6APu4Fua.jpg" />
-  </programme>
-  <programme start="20261224032500 -0500" stop="20261224045800 -0500" air_time_start="20261224032500 -0500" air_time_end="20261224045800 -0500" start_utc="20261224082500 +0000" stop_utc="20261224095800 +0000" air_time_start_utc="20261224082500 +0000" air_time_end_utc="20261224095800 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">Una chica bonita como tú</title>
-    <sub-title lang="es">A Nice Girl Like You</sub-title>
-    <desc lang="es">Cuando su ex la acusa de ser demasiado inhibida, una violinista decide tachar todos los pendientes en su vida sexual y se embarca en una experiencia de autodescubrimiento, amistad y nuevos amores.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Romance</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/2HiL1H8VjqYwcTjxC2WIAGJHFx0.jpg" />
-  </programme>
-  <programme start="20261224034400 -0300" stop="20261224052000 -0300" air_time_start="20261224034400 -0300" air_time_end="20261224052000 -0300" start_utc="20261224064400 +0000" stop_utc="20261224082000 +0000" air_time_start_utc="20261224064400 +0000" air_time_end_utc="20261224082000 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">Una chica bonita como tú</title>
-    <sub-title lang="es">A Nice Girl Like You</sub-title>
-    <desc lang="es">Cuando su ex la acusa de ser demasiado inhibida, una violinista decide tachar todos los pendientes en su vida sexual y se embarca en una experiencia de autodescubrimiento, amistad y nuevos amores.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Romance</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/2HiL1H8VjqYwcTjxC2WIAGJHFx0.jpg" />
-  </programme>
-  <programme start="20261224034400 -0500" stop="20261224052000 -0500" air_time_start="20261224034400 -0500" air_time_end="20261224052000 -0500" start_utc="20261224084400 +0000" stop_utc="20261224102000 +0000" air_time_start_utc="20261224084400 +0000" air_time_end_utc="20261224102000 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">Una chica bonita como tú</title>
-    <sub-title lang="es">A Nice Girl Like You</sub-title>
-    <desc lang="es">Cuando su ex la acusa de ser demasiado inhibida, una violinista decide tachar todos los pendientes en su vida sexual y se embarca en una experiencia de autodescubrimiento, amistad y nuevos amores.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Romance</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/2HiL1H8VjqYwcTjxC2WIAGJHFx0.jpg" />
-  </programme>
-  <programme start="20261224035100 -0600" stop="20261224052700 -0600" air_time_start="20261224035100 -0600" air_time_end="20261224052700 -0600" start_utc="20261224095100 +0000" stop_utc="20261224112700 +0000" air_time_start_utc="20261224095100 +0000" air_time_end_utc="20261224112700 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">Una chica bonita como tú</title>
-    <sub-title lang="es">A Nice Girl Like You</sub-title>
-    <desc lang="es">Cuando su ex la acusa de ser demasiado inhibida, una violinista decide tachar todos los pendientes en su vida sexual y se embarca en una experiencia de autodescubrimiento, amistad y nuevos amores.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Romance</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/2HiL1H8VjqYwcTjxC2WIAGJHFx0.jpg" />
-  </programme>
-  <programme start="20261224040700 -0400" stop="20261224054400 -0400" air_time_start="20261224040700 -0400" air_time_end="20261224054400 -0400" start_utc="20261224080700 +0000" stop_utc="20261224094400 +0000" air_time_start_utc="20261224080700 +0000" air_time_end_utc="20261224094400 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">Una chica bonita como tú</title>
-    <sub-title lang="es">A Nice Girl Like You</sub-title>
-    <desc lang="es">Cuando su ex la acusa de ser demasiado inhibida, una violinista decide tachar todos los pendientes en su vida sexual y se embarca en una experiencia de autodescubrimiento, amistad y nuevos amores.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Romance</category>
-    <category lang="es">PELÍCULA TNT</category>
-    <franchise>PELÍCULA TNT</franchise>
-    <icon src="https://media.themoviedb.org/t/p/w500/2HiL1H8VjqYwcTjxC2WIAGJHFx0.jpg" />
-  </programme>
-  <programme start="20261224043900 -0300" stop="20261224051400 -0300" air_time_start="20261224043900 -0300" air_time_end="20261224051400 -0300" start_utc="20261224073900 +0000" stop_utc="20261224081400 +0000" air_time_start_utc="20261224073900 +0000" air_time_end_utc="20261224081400 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="pt">Variedades</category>
-    <episode-num system="xmltv_ns">.19.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224045800 -0500" stop="20261224054100 -0500" air_time_start="20261224045800 -0500" air_time_end="20261224054100 -0500" start_utc="20261224095800 +0000" stop_utc="20261224104100 +0000" air_time_start_utc="20261224095800 +0000" air_time_end_utc="20261224104100 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">FALLING SKIES</title>
-    <sub-title lang="es">Tregua</sub-title>
-    <sub-title lang="en">RESPITE</sub-title>
-    <desc lang="es">Cuando Tom, después de resultar herido, se refugia con una familia excepcional que se ha distanciado de la lucha, logra darse una idea de cómo era la vida en tiempos de paz. Mientras Isabella y Hal se dedican a buscar a Tom, el romance entre ambos crece cada vez más. Mientras tanto, la 2nd Mass encuentra un dispositivo Espheni que podría ser la clave para ganar la guerra, siempre y cuando logren averiguar cómo usarlo. Maggie toma una decisión que tendrá consecuencias tanto para ella como para todos los que conforman la 2nd Mass.</desc>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">4.5.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/taC5VYqIK06BCKZIzfgC2Swcv9c.jpg" />
-  </programme>
-  <programme start="20261224051400 -0300" stop="20261224054900 -0300" air_time_start="20261224051400 -0300" air_time_end="20261224054900 -0300" start_utc="20261224081400 +0000" stop_utc="20261224084900 +0000" air_time_start_utc="20261224081400 +0000" air_time_end_utc="20261224084900 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="pt">Variedades</category>
-    <episode-num system="xmltv_ns">.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224052000 -0300" stop="20261224053300 -0300" air_time_start="20261224052000 -0300" air_time_end="20261224053300 -0300" start_utc="20261224082000 +0000" stop_utc="20261224083300 +0000" air_time_start_utc="20261224082000 +0000" air_time_end_utc="20261224083300 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.48.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224052000 -0500" stop="20261224060000 -0500" air_time_start="20261224052000 -0500" air_time_end="20261224060000 -0500" start_utc="20261224102000 +0000" stop_utc="20261224110000 +0000" air_time_start_utc="20261224102000 +0000" air_time_end_utc="20261224110000 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="es">Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.16.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224052700 -0600" stop="20261224053500 -0600" air_time_start="20261224052700 -0600" air_time_end="20261224053500 -0600" start_utc="20261224112700 +0000" stop_utc="20261224113500 +0000" air_time_start_utc="20261224112700 +0000" air_time_end_utc="20261224113500 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.52.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224053300 -0300" stop="20261224054300 -0300" air_time_start="20261224053300 -0300" air_time_end="20261224054300 -0300" start_utc="20261224083300 +0000" stop_utc="20261224084300 +0000" air_time_start_utc="20261224083300 +0000" air_time_end_utc="20261224084300 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.52.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224053500 -0600" stop="20261224054600 -0600" air_time_start="20261224053500 -0600" air_time_end="20261224054600 -0600" start_utc="20261224113500 +0000" stop_utc="20261224114600 +0000" air_time_start_utc="20261224113500 +0000" air_time_end_utc="20261224114600 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.53.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224054100 -0500" stop="20261224055000 -0500" air_time_start="20261224054100 -0500" air_time_end="20261224055000 -0500" start_utc="20261224104100 +0000" stop_utc="20261224105000 +0000" air_time_start_utc="20261224104100 +0000" air_time_end_utc="20261224105000 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.64.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224054300 -0300" stop="20261224060000 -0300" air_time_start="20261224054300 -0300" air_time_end="20261224060000 -0300" start_utc="20261224084300 +0000" stop_utc="20261224090000 +0000" air_time_start_utc="20261224084300 +0000" air_time_end_utc="20261224090000 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.57.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224054400 -0400" stop="20261224055500 -0400" air_time_start="20261224054400 -0400" air_time_end="20261224055500 -0400" start_utc="20261224094400 +0000" stop_utc="20261224095500 +0000" air_time_start_utc="20261224094400 +0000" air_time_end_utc="20261224095500 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.52.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224054600 -0600" stop="20261224060000 -0600" air_time_start="20261224054600 -0600" air_time_end="20261224060000 -0600" start_utc="20261224114600 +0000" stop_utc="20261224120000 +0000" air_time_start_utc="20261224114600 +0000" air_time_end_utc="20261224120000 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.60.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224054900 -0300" stop="20261224060000 -0300" air_time_start="20261224054900 -0300" air_time_end="20261224060000 -0300" start_utc="20261224084900 +0000" stop_utc="20261224090000 +0000" air_time_start_utc="20261224084900 +0000" air_time_end_utc="20261224090000 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
-    <category lang="pt">Talk Show</category>
-    <category lang="pt">Notícias De Entretenimento</category>
-    <episode-num system="xmltv_ns">.52.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224055000 -0500" stop="20261224060000 -0500" air_time_start="20261224055000 -0500" air_time_end="20261224060000 -0500" start_utc="20261224105000 +0000" stop_utc="20261224110000 +0000" air_time_start_utc="20261224105000 +0000" air_time_end_utc="20261224110000 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.52.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224055500 -0400" stop="20261224060000 -0400" air_time_start="20261224055500 -0400" air_time_end="20261224060000 -0400" start_utc="20261224095500 +0000" stop_utc="20261224100000 +0000" air_time_start_utc="20261224095500 +0000" air_time_end_utc="20261224100000 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">14.134.</episode-num>
-  </programme>
-  <programme start="20261224060000 -0300" stop="20261224061300 -0300" air_time_start="20261224060000 -0300" air_time_end="20261224061300 -0300" start_utc="20261224090000 +0000" stop_utc="20261224091300 +0000" air_time_start_utc="20261224090000 +0000" air_time_end_utc="20261224091300 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
-    <category lang="pt">Talk Show</category>
-    <category lang="pt">Notícias De Entretenimento</category>
-    <episode-num system="xmltv_ns">.51.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224060000 -0300" stop="20261224063700 -0300" air_time_start="20261224060000 -0300" air_time_end="20261224063700 -0300" start_utc="20261224090000 +0000" stop_utc="20261224093700 +0000" air_time_start_utc="20261224090000 +0000" air_time_end_utc="20261224093700 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="es">Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224060000 -0400" stop="20261224063800 -0400" air_time_start="20261224060000 -0400" air_time_end="20261224063800 -0400" start_utc="20261224100000 +0000" stop_utc="20261224103800 +0000" air_time_start_utc="20261224100000 +0000" air_time_end_utc="20261224103800 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="es">Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.18.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224060000 -0500" stop="20261224073600 -0500" air_time_start="20261224060000 -0500" air_time_end="20261224073600 -0500" start_utc="20261224110000 +0000" stop_utc="20261224123600 +0000" air_time_start_utc="20261224110000 +0000" air_time_end_utc="20261224123600 +0000" is_live="false" channel="TNT_CO.co">
-    <category lang="es">Acción</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Policial</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-  </programme>
-  <programme start="20261224060000 -0500" stop="20261224064000 -0500" air_time_start="20261224060000 -0500" air_time_end="20261224064000 -0500" start_utc="20261224110000 +0000" stop_utc="20261224114000 +0000" air_time_start_utc="20261224110000 +0000" air_time_end_utc="20261224114000 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
-    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
-    <category lang="es">Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.20.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224060000 -0600" stop="20261224061000 -0600" air_time_start="20261224060000 -0600" air_time_end="20261224061000 -0600" start_utc="20261224120000 +0000" stop_utc="20261224121000 +0000" air_time_start_utc="20261224120000 +0000" air_time_end_utc="20261224121000 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.53.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224061000 -0600" stop="20261224070000 -0600" air_time_start="20261224061000 -0600" air_time_end="20261224070000 -0600" start_utc="20261224121000 +0000" stop_utc="20261224130000 +0000" air_time_start_utc="20261224121000 +0000" air_time_end_utc="20261224130000 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">FALLING SKIES</title>
-    <sub-title lang="es">Fantasma en la máquina</sub-title>
-    <sub-title lang="en">GHOST IN THE MACHINE</sub-title>
-    <desc lang="es">Los masones deben forjar nuevas relaciones y habilidades para poder sobrevivir.  Matt descubre que el enemigo más peligroso podría tratarse de alguien más que un alien...</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Ciencia Ficción</category>
-    <category lang="es">Suspenso</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">3.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/iGFHaODIhGzfQ90tACp3tlUo8Mt.jpg" />
-  </programme>
-  <programme start="20261224061300 -0300" stop="20261224062200 -0300" air_time_start="20261224061300 -0300" air_time_end="20261224062200 -0300" start_utc="20261224091300 +0000" stop_utc="20261224092200 +0000" air_time_start_utc="20261224091300 +0000" air_time_end_utc="20261224092200 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
-    <category lang="pt">Talk Show</category>
-    <category lang="pt">Notícias De Entretenimento</category>
-    <episode-num system="xmltv_ns">.52.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224062200 -0300" stop="20261224085900 -0300" air_time_start="20261224062200 -0300" air_time_end="20261224085900 -0300" start_utc="20261224092200 +0000" stop_utc="20261224115900 +0000" air_time_start_utc="20261224092200 +0000" air_time_end_utc="20261224115900 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HARRY POTTER E A PEDRA FILOSOFAL</title>
-    <sub-title lang="pt">Harry Potter and the Philosopher's Stone</sub-title>
-    <desc lang="pt">Harry Potter (Daniel Radcliffe) é um garoto de 11 anos, triste e órfão, que vive num pequeno cômodo debaixo da escada na casa dos tios. Quando recebe um estranho convite para estudar em Hogwarts, uma escola de magia, finalmente descobre sua verdadeira identidade de bruxo. E ao lado de seus novos amigos, Rony (Rupert Grint) e Hermione (Emma Watson), o garoto viverá grandes aventuras. Baseado em livro de J.K. Rowling, o filme recebeu três indicações ao Oscar.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg" />
-  </programme>
-  <programme start="20261224063700 -0300" stop="20261224064800 -0300" air_time_start="20261224063700 -0300" air_time_end="20261224064800 -0300" start_utc="20261224093700 +0000" stop_utc="20261224094800 +0000" air_time_start_utc="20261224093700 +0000" air_time_end_utc="20261224094800 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HOLLYWOOD ONE ON ONE</title>
-    <category lang="es">Entrevistas</category>
-    <category lang="es">Noticias De Entretenimiento</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">.61.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
-  </programme>
-  <programme start="20261224063800 -0400" stop="20261224092700 -0400" air_time_start="20261224063800 -0400" air_time_end="20261224092700 -0400" start_utc="20261224103800 +0000" stop_utc="20261224132700 +0000" air_time_start_utc="20261224103800 +0000" air_time_end_utc="20261224132700 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HARRY POTTER Y LA PIEDRA FILOSOFAL</title>
-    <sub-title lang="es">HARRY POTTER AND THE SORCERER'S STONE</sub-title>
-    <desc lang="es">Este es el primer film de la ya famosa saga cinematográfica, adaptación de la popular serie de best-sellers de la autora J.K. Rowling. El pobre Harry de 11 años (Daniel Radcliffe) vive bajo las escaleras del hogar de sus mezquinos tíos. Un día recibe una invitación para asistir al Colegio Hogwarts de Magia y Hechicería. Allí Harry descubre su verdadera identidad de mago, hace nuevos amigos (Emma Watson, Rupert Grint) y junto a ellos pone al descubierto el diabólico plan de un profesor de Hogwarts. Esta emocionante novela fantástica, maravillosamente filmada, fue nominada a tres Academy Awards y desencadenó furor en todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg" />
-  </programme>
-  <programme start="20261224064000 -0500" stop="20261224092500 -0500" air_time_start="20261224064000 -0500" air_time_end="20261224092500 -0500" start_utc="20261224114000 +0000" stop_utc="20261224142500 +0000" air_time_start_utc="20261224114000 +0000" air_time_end_utc="20261224142500 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HARRY POTTER Y LA PIEDRA FILOSOFAL</title>
-    <sub-title lang="es">HARRY POTTER AND THE SORCERER'S STONE</sub-title>
-    <desc lang="es">Este es el primer film de la ya famosa saga cinematográfica, adaptación de la popular serie de best-sellers de la autora J.K. Rowling. El pobre Harry de 11 años (Daniel Radcliffe) vive bajo las escaleras del hogar de sus mezquinos tíos. Un día recibe una invitación para asistir al Colegio Hogwarts de Magia y Hechicería. Allí Harry descubre su verdadera identidad de mago, hace nuevos amigos (Emma Watson, Rupert Grint) y junto a ellos pone al descubierto el diabólico plan de un profesor de Hogwarts. Esta emocionante novela fantástica, maravillosamente filmada, fue nominada a tres Academy Awards y desencadenó furor en todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg" />
-  </programme>
-  <programme start="20261224064800 -0300" stop="20261224065300 -0300" air_time_start="20261224064800 -0300" air_time_end="20261224065300 -0300" start_utc="20261224094800 +0000" stop_utc="20261224095300 +0000" air_time_start_utc="20261224094800 +0000" air_time_end_utc="20261224095300 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">14.119.</episode-num>
-  </programme>
-  <programme start="20261224065300 -0300" stop="20261224093200 -0300" air_time_start="20261224065300 -0300" air_time_end="20261224093200 -0300" start_utc="20261224095300 +0000" stop_utc="20261224123200 +0000" air_time_start_utc="20261224095300 +0000" air_time_end_utc="20261224123200 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HARRY POTTER Y LA PIEDRA FILOSOFAL</title>
-    <sub-title lang="es">HARRY POTTER AND THE SORCERER'S STONE</sub-title>
-    <desc lang="es">Este es el primer film de la ya famosa saga cinematográfica, adaptación de la popular serie de best-sellers de la autora J.K. Rowling. El pobre Harry de 11 años (Daniel Radcliffe) vive bajo las escaleras del hogar de sus mezquinos tíos. Un día recibe una invitación para asistir al Colegio Hogwarts de Magia y Hechicería. Allí Harry descubre su verdadera identidad de mago, hace nuevos amigos (Emma Watson, Rupert Grint) y junto a ellos pone al descubierto el diabólico plan de un profesor de Hogwarts. Esta emocionante novela fantástica, maravillosamente filmada, fue nominada a tres Academy Awards y desencadenó furor en todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg" />
-  </programme>
-  <programme start="20261224070000 -0600" stop="20261224094600 -0600" air_time_start="20261224070000 -0600" air_time_end="20261224094600 -0600" start_utc="20261224130000 +0000" stop_utc="20261224154600 +0000" air_time_start_utc="20261224130000 +0000" air_time_end_utc="20261224154600 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HARRY POTTER Y LA PIEDRA FILOSOFAL</title>
-    <sub-title lang="es">HARRY POTTER AND THE SORCERER'S STONE</sub-title>
-    <desc lang="es">Este es el primer film de la ya famosa saga cinematográfica, adaptación de la popular serie de best-sellers de la autora J.K. Rowling. El pobre Harry de 11 años (Daniel Radcliffe) vive bajo las escaleras del hogar de sus mezquinos tíos. Un día recibe una invitación para asistir al Colegio Hogwarts de Magia y Hechicería. Allí Harry descubre su verdadera identidad de mago, hace nuevos amigos (Emma Watson, Rupert Grint) y junto a ellos pone al descubierto el diabólico plan de un profesor de Hogwarts. Esta emocionante novela fantástica, maravillosamente filmada, fue nominada a tres Academy Awards y desencadenó furor en todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg" />
-  </programme>
-  <programme start="20261224073600 -0500" stop="20261224073900 -0500" air_time_start="20261224073600 -0500" air_time_end="20261224073900 -0500" start_utc="20261224123600 +0000" stop_utc="20261224123900 +0000" air_time_start_utc="20261224123600 +0000" air_time_end_utc="20261224123900 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">14.128.</episode-num>
-  </programme>
-  <programme start="20261224073900 -0500" stop="20261224074000 -0500" air_time_start="20261224073900 -0500" air_time_end="20261224074000 -0500" start_utc="20261224123900 +0000" stop_utc="20261224124000 +0000" air_time_start_utc="20261224123900 +0000" air_time_end_utc="20261224124000 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">TNT BUZZ</title>
-    <category lang="es">Animación</category>
-    <category lang="es">HOLLYWOOD ONE ON ONE</category>
-    <franchise>HOLLYWOOD ONE ON ONE</franchise>
-    <episode-num system="xmltv_ns">14.127.</episode-num>
-  </programme>
-  <programme start="20261224074000 -0500" stop="20261224080300 -0500" air_time_start="20261224074000 -0500" air_time_end="20261224080300 -0500" start_utc="20261224124000 +0000" stop_utc="20261224130300 +0000" air_time_start_utc="20261224124000 +0000" air_time_end_utc="20261224130300 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">YO SOY BETTY LA FEA</title>
-    <desc lang="es">Beatriz Pinzón, una brillante economista, tiene el defecto de ser muy fea y está resignada a envejecer al lado de sus padres porque ha perdido toda esperanza con los hombres. Pero la fealdad no le impide a Betty soñar y, desde que empezó a trabajar en Eco Moda, imagina lo que sería vivir una historia de amor con Armando, el presidente de la compañía. Pero para él no existe como mujer, Betty es su consejera y cómplice ya que lo encubre ante su novia. No obstante, la vida le dará a Betty la oportunidad que estaba esperando y gracias a su inteligencia demostrará a todos que es una mujer digna de ser amada por cualquier hombre.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Romance</category>
-    <episode-num system="xmltv_ns">.38.</episode-num>
-  </programme>
-  <programme start="20261224080300 -0500" stop="20261224103400 -0500" air_time_start="20261224080300 -0500" air_time_end="20261224103400 -0500" start_utc="20261224130300 +0000" stop_utc="20261224153400 +0000" air_time_start_utc="20261224130300 +0000" air_time_end_utc="20261224153400 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HARRY POTTER Y LA PIEDRA FILOSOFAL</title>
-    <sub-title lang="es">HARRY POTTER AND THE SORCERER'S STONE</sub-title>
-    <desc lang="es">Este es el primer film de la ya famosa saga cinematográfica, adaptación de la popular serie de best-sellers de la autora J.K. Rowling. El pobre Harry de 11 años (Daniel Radcliffe) vive bajo las escaleras del hogar de sus mezquinos tíos. Un día recibe una invitación para asistir al Colegio Hogwarts de Magia y Hechicería. Allí Harry descubre su verdadera identidad de mago, hace nuevos amigos (Emma Watson, Rupert Grint) y junto a ellos pone al descubierto el diabólico plan de un profesor de Hogwarts. Esta emocionante novela fantástica, maravillosamente filmada, fue nominada a tres Academy Awards y desencadenó furor en todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg" />
-  </programme>
-  <programme start="20261224085900 -0300" stop="20261224115000 -0300" air_time_start="20261224085900 -0300" air_time_end="20261224115000 -0300" start_utc="20261224115900 +0000" stop_utc="20261224145000 +0000" air_time_start_utc="20261224115900 +0000" air_time_end_utc="20261224145000 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HARRY POTTER E A CÂMARA SECRETA</title>
-    <sub-title lang="pt">Harry Potter and the Chamber of Secrets</sub-title>
-    <desc lang="pt">O bruxo de maior sucesso do cinema está de volta na tela da TNT em Harry Potter e a Câmara Secreta (Harry Potter and The Chamber of Secrets). Harry Potter (Daniel Radcliffe) ignora o aviso que recebeu de Dobby, um elfo doméstico, de não voltar à Escola de Magia Hogwarts. Fatos estranhos estão acontecendo por lá. Mas, mesmo assim, o bruxo decide entrar para o 2º ano e rever seus amigos. A maior novidade é o professor Gilderoy Lockhart (Kenneth Branagh), mestre na Defesa Contra as Artes das Trevas. Entre uma aula e outra, a profecia do pequeno elfo começar a se realizar. Alunos estão sendo petrificados e Harry Potter pode ser o próximo da lista.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg" />
-  </programme>
-  <programme start="20261224092500 -0500" stop="20261224122000 -0500" air_time_start="20261224092500 -0500" air_time_end="20261224122000 -0500" start_utc="20261224142500 +0000" stop_utc="20261224172000 +0000" air_time_start_utc="20261224142500 +0000" air_time_end_utc="20261224172000 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HARRY POTTER Y LA CÁMARA SECRETA</title>
-    <sub-title lang="es">HARRY POTTER AND THE CHAMBER OF SECRETS</sub-title>
-    <desc lang="es">En Harry Potter y la Cámara Secreta -segunda entrega de la saga-, Harry recibe advertencias sobrenaturales de no regresar a Hogwarts, la escuela de magia y hechicería. Por supuesto, prefiere ignorarlas y se atreve a continuar su formación en las artes mágicas.  Al llegar, voces amenazadoras que provienen de los oscuros corredores de Hogwart le dan la bienvenida. Pronto,  se desencadenan sucesos espantosos. El siempre valiente Harry y sus seguidores buscan la causa del peligro, enfrentando a una misteriosa criatura y a una fuerza maligna que pertenece a la escuela. La gran destreza actoral de Kenneth Branagh y Miranda Richardson constituye la columna vertebral del elenco, sosteniendo el talento en ciernes de Daniel Radcliffe (Harry) y Emma Watson (Hermione).</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg" />
-  </programme>
-  <programme start="20261224092700 -0400" stop="20261224122800 -0400" air_time_start="20261224092700 -0400" air_time_end="20261224122800 -0400" start_utc="20261224132700 +0000" stop_utc="20261224162800 +0000" air_time_start_utc="20261224132700 +0000" air_time_end_utc="20261224162800 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HARRY POTTER Y LA CÁMARA SECRETA</title>
-    <sub-title lang="es">HARRY POTTER AND THE CHAMBER OF SECRETS</sub-title>
-    <desc lang="es">En Harry Potter y la Cámara Secreta -segunda entrega de la saga-, Harry recibe advertencias sobrenaturales de no regresar a Hogwarts, la escuela de magia y hechicería. Por supuesto, prefiere ignorarlas y se atreve a continuar su formación en las artes mágicas.  Al llegar, voces amenazadoras que provienen de los oscuros corredores de Hogwart le dan la bienvenida. Pronto,  se desencadenan sucesos espantosos. El siempre valiente Harry y sus seguidores buscan la causa del peligro, enfrentando a una misteriosa criatura y a una fuerza maligna que pertenece a la escuela. La gran destreza actoral de Kenneth Branagh y Miranda Richardson constituye la columna vertebral del elenco, sosteniendo el talento en ciernes de Daniel Radcliffe (Harry) y Emma Watson (Hermione).</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg" />
-  </programme>
-  <programme start="20261224093200 -0300" stop="20261224122400 -0300" air_time_start="20261224093200 -0300" air_time_end="20261224122400 -0300" start_utc="20261224123200 +0000" stop_utc="20261224152400 +0000" air_time_start_utc="20261224123200 +0000" air_time_end_utc="20261224152400 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HARRY POTTER Y LA CÁMARA SECRETA</title>
-    <sub-title lang="es">HARRY POTTER AND THE CHAMBER OF SECRETS</sub-title>
-    <desc lang="es">En Harry Potter y la Cámara Secreta -segunda entrega de la saga-, Harry recibe advertencias sobrenaturales de no regresar a Hogwarts, la escuela de magia y hechicería. Por supuesto, prefiere ignorarlas y se atreve a continuar su formación en las artes mágicas.  Al llegar, voces amenazadoras que provienen de los oscuros corredores de Hogwart le dan la bienvenida. Pronto,  se desencadenan sucesos espantosos. El siempre valiente Harry y sus seguidores buscan la causa del peligro, enfrentando a una misteriosa criatura y a una fuerza maligna que pertenece a la escuela. La gran destreza actoral de Kenneth Branagh y Miranda Richardson constituye la columna vertebral del elenco, sosteniendo el talento en ciernes de Daniel Radcliffe (Harry) y Emma Watson (Hermione).</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg" />
-  </programme>
-  <programme start="20261224094600 -0600" stop="20261224123900 -0600" air_time_start="20261224094600 -0600" air_time_end="20261224123900 -0600" start_utc="20261224154600 +0000" stop_utc="20261224183900 +0000" air_time_start_utc="20261224154600 +0000" air_time_end_utc="20261224183900 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HARRY POTTER Y LA CÁMARA SECRETA</title>
-    <sub-title lang="es">HARRY POTTER AND THE CHAMBER OF SECRETS</sub-title>
-    <desc lang="es">En Harry Potter y la Cámara Secreta -segunda entrega de la saga-, Harry recibe advertencias sobrenaturales de no regresar a Hogwarts, la escuela de magia y hechicería. Por supuesto, prefiere ignorarlas y se atreve a continuar su formación en las artes mágicas.  Al llegar, voces amenazadoras que provienen de los oscuros corredores de Hogwart le dan la bienvenida. Pronto,  se desencadenan sucesos espantosos. El siempre valiente Harry y sus seguidores buscan la causa del peligro, enfrentando a una misteriosa criatura y a una fuerza maligna que pertenece a la escuela. La gran destreza actoral de Kenneth Branagh y Miranda Richardson constituye la columna vertebral del elenco, sosteniendo el talento en ciernes de Daniel Radcliffe (Harry) y Emma Watson (Hermione).</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg" />
-  </programme>
-  <programme start="20261224103400 -0500" stop="20261224131500 -0500" air_time_start="20261224103400 -0500" air_time_end="20261224131500 -0500" start_utc="20261224153400 +0000" stop_utc="20261224181500 +0000" air_time_start_utc="20261224153400 +0000" air_time_end_utc="20261224181500 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HARRY POTTER Y LA CÁMARA SECRETA</title>
-    <sub-title lang="es">HARRY POTTER AND THE CHAMBER OF SECRETS</sub-title>
-    <desc lang="es">En Harry Potter y la Cámara Secreta -segunda entrega de la saga-, Harry recibe advertencias sobrenaturales de no regresar a Hogwarts, la escuela de magia y hechicería. Por supuesto, prefiere ignorarlas y se atreve a continuar su formación en las artes mágicas.  Al llegar, voces amenazadoras que provienen de los oscuros corredores de Hogwart le dan la bienvenida. Pronto,  se desencadenan sucesos espantosos. El siempre valiente Harry y sus seguidores buscan la causa del peligro, enfrentando a una misteriosa criatura y a una fuerza maligna que pertenece a la escuela. La gran destreza actoral de Kenneth Branagh y Miranda Richardson constituye la columna vertebral del elenco, sosteniendo el talento en ciernes de Daniel Radcliffe (Harry) y Emma Watson (Hermione).</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zuYEvft5fuzBDOeq4ClYpiu9LlO.jpg" />
-  </programme>
-  <programme start="20261224115000 -0300" stop="20261224141400 -0300" air_time_start="20261224115000 -0300" air_time_end="20261224141400 -0300" start_utc="20261224145000 +0000" stop_utc="20261224171400 +0000" air_time_start_utc="20261224145000 +0000" air_time_end_utc="20261224171400 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HARRY POTTER E O PRISIONEIRO DE AZKABAN</title>
-    <sub-title lang="pt">Harry Potter and the Prisoner of Azkaban</sub-title>
-    <desc lang="pt">É o início do terceiro ano na escola de bruxaria Hogwarts. Harry Potter (Daniel Radcliffe), Ron Weasley (Rupert Grint) e Hermione Granger (Emma Watson) têm muito o que aprender: como se aproximar de um hipogrifo, como transformar bichos-papões em risadas e até mesmo como voltar no tempo. Mas uma ameaça ronda a escola e ela se chama Sirius Black (Gary Oldman). Após doze anos encarcerado na prisão de Azkaban, ele consegue escapar e volta para vingar seu mestre, Lord Voldemort. Para piorar, os Dementores, guardas supostamente enviados para proteger Hogwarts e seguir os passos de Black, parecem ser ameaças ainda mais perigosas. Dirigida pelo mexicano Alfonso Cuarón, a terceira aventura de Harry Potter tem um final surpreendente.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg" />
-  </programme>
-  <programme start="20261224122000 -0500" stop="20261224144800 -0500" air_time_start="20261224122000 -0500" air_time_end="20261224144800 -0500" start_utc="20261224172000 +0000" stop_utc="20261224194800 +0000" air_time_start_utc="20261224172000 +0000" air_time_end_utc="20261224194800 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HARRY POTTER Y EL PRISIONERO DE AZKABAN</title>
-    <sub-title lang="es">HARRY POTTER AND THE PRISONER OF AZKABAN</sub-title>
-    <desc lang="es">Un verano más con los Dursley para Harry Potter (Daniel Radcliffe), que con  13 años ha perdido la paciencia a sus insoportables parientes. Así que, cuando llega de visita la tía Marge (Pam Ferris), no tiene mejor idea que hacer un truco que la mandá a volar, literalmente. Así que no le queda otra que huir, para evitar una serie de reprimendas. Primero sube al autobús Noc-támbulo, que lo lleva al pub del Caldero Chorreante, donde es recibido por el Ministro Cornelius Fudge (Robert Hardy), quien no lo castiga por haber usado su magia fuera de la escuela, sino que lo invita a pasar la noche en el lugar. ¿La razón? Resguardarlo del peligroso y enigmático mago Sirius Black (Gary Oldman), quien ha escapado de la Prisión de Azkaban y ahora busca a Harry para... ¿matarlo? El mejor lugar para ocultarse para estar en Hogwarts, pero allí se alojan también los aterradores guardas de Azkaban, los Dementores, que no lo dejarán tranquilo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg" />
-  </programme>
-  <programme start="20261224122400 -0300" stop="20261224145200 -0300" air_time_start="20261224122400 -0300" air_time_end="20261224145200 -0300" start_utc="20261224152400 +0000" stop_utc="20261224175200 +0000" air_time_start_utc="20261224152400 +0000" air_time_end_utc="20261224175200 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HARRY POTTER Y EL PRISIONERO DE AZKABAN</title>
-    <sub-title lang="es">HARRY POTTER AND THE PRISONER OF AZKABAN</sub-title>
-    <desc lang="es">Un verano más con los Dursley para Harry Potter (Daniel Radcliffe), que con  13 años ha perdido la paciencia a sus insoportables parientes. Así que, cuando llega de visita la tía Marge (Pam Ferris), no tiene mejor idea que hacer un truco que la mandá a volar, literalmente. Así que no le queda otra que huir, para evitar una serie de reprimendas. Primero sube al autobús Noc-támbulo, que lo lleva al pub del Caldero Chorreante, donde es recibido por el Ministro Cornelius Fudge (Robert Hardy), quien no lo castiga por haber usado su magia fuera de la escuela, sino que lo invita a pasar la noche en el lugar. ¿La razón? Resguardarlo del peligroso y enigmático mago Sirius Black (Gary Oldman), quien ha escapado de la Prisión de Azkaban y ahora busca a Harry para... ¿matarlo? El mejor lugar para ocultarse para estar en Hogwarts, pero allí se alojan también los aterradores guardas de Azkaban, los Dementores, que no lo dejarán tranquilo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg" />
-  </programme>
-  <programme start="20261224122800 -0400" stop="20261224145900 -0400" air_time_start="20261224122800 -0400" air_time_end="20261224145900 -0400" start_utc="20261224162800 +0000" stop_utc="20261224185900 +0000" air_time_start_utc="20261224162800 +0000" air_time_end_utc="20261224185900 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HARRY POTTER Y EL PRISIONERO DE AZKABAN</title>
-    <sub-title lang="es">HARRY POTTER AND THE PRISONER OF AZKABAN</sub-title>
-    <desc lang="es">Un verano más con los Dursley para Harry Potter (Daniel Radcliffe), que con  13 años ha perdido la paciencia a sus insoportables parientes. Así que, cuando llega de visita la tía Marge (Pam Ferris), no tiene mejor idea que hacer un truco que la mandá a volar, literalmente. Así que no le queda otra que huir, para evitar una serie de reprimendas. Primero sube al autobús Noc-támbulo, que lo lleva al pub del Caldero Chorreante, donde es recibido por el Ministro Cornelius Fudge (Robert Hardy), quien no lo castiga por haber usado su magia fuera de la escuela, sino que lo invita a pasar la noche en el lugar. ¿La razón? Resguardarlo del peligroso y enigmático mago Sirius Black (Gary Oldman), quien ha escapado de la Prisión de Azkaban y ahora busca a Harry para... ¿matarlo? El mejor lugar para ocultarse para estar en Hogwarts, pero allí se alojan también los aterradores guardas de Azkaban, los Dementores, que no lo dejarán tranquilo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg" />
-  </programme>
-  <programme start="20261224123900 -0600" stop="20261224150800 -0600" air_time_start="20261224123900 -0600" air_time_end="20261224150800 -0600" start_utc="20261224183900 +0000" stop_utc="20261224210800 +0000" air_time_start_utc="20261224183900 +0000" air_time_end_utc="20261224210800 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HARRY POTTER Y EL PRISIONERO DE AZKABAN</title>
-    <sub-title lang="es">HARRY POTTER AND THE PRISONER OF AZKABAN</sub-title>
-    <desc lang="es">Un verano más con los Dursley para Harry Potter (Daniel Radcliffe), que con  13 años ha perdido la paciencia a sus insoportables parientes. Así que, cuando llega de visita la tía Marge (Pam Ferris), no tiene mejor idea que hacer un truco que la mandá a volar, literalmente. Así que no le queda otra que huir, para evitar una serie de reprimendas. Primero sube al autobús Noc-támbulo, que lo lleva al pub del Caldero Chorreante, donde es recibido por el Ministro Cornelius Fudge (Robert Hardy), quien no lo castiga por haber usado su magia fuera de la escuela, sino que lo invita a pasar la noche en el lugar. ¿La razón? Resguardarlo del peligroso y enigmático mago Sirius Black (Gary Oldman), quien ha escapado de la Prisión de Azkaban y ahora busca a Harry para... ¿matarlo? El mejor lugar para ocultarse para estar en Hogwarts, pero allí se alojan también los aterradores guardas de Azkaban, los Dementores, que no lo dejarán tranquilo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg" />
-  </programme>
-  <programme start="20261224131500 -0500" stop="20261224153000 -0500" air_time_start="20261224131500 -0500" air_time_end="20261224153000 -0500" start_utc="20261224181500 +0000" stop_utc="20261224203000 +0000" air_time_start_utc="20261224181500 +0000" air_time_end_utc="20261224203000 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HARRY POTTER Y EL PRISIONERO DE AZKABAN</title>
-    <sub-title lang="es">HARRY POTTER AND THE PRISONER OF AZKABAN</sub-title>
-    <desc lang="es">Un verano más con los Dursley para Harry Potter (Daniel Radcliffe), que con  13 años ha perdido la paciencia a sus insoportables parientes. Así que, cuando llega de visita la tía Marge (Pam Ferris), no tiene mejor idea que hacer un truco que la mandá a volar, literalmente. Así que no le queda otra que huir, para evitar una serie de reprimendas. Primero sube al autobús Noc-támbulo, que lo lleva al pub del Caldero Chorreante, donde es recibido por el Ministro Cornelius Fudge (Robert Hardy), quien no lo castiga por haber usado su magia fuera de la escuela, sino que lo invita a pasar la noche en el lugar. ¿La razón? Resguardarlo del peligroso y enigmático mago Sirius Black (Gary Oldman), quien ha escapado de la Prisión de Azkaban y ahora busca a Harry para... ¿matarlo? El mejor lugar para ocultarse para estar en Hogwarts, pero allí se alojan también los aterradores guardas de Azkaban, los Dementores, que no lo dejarán tranquilo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/htmYEfH7TQgzsXHCnNXxmoYKQtL.jpg" />
-  </programme>
-  <programme start="20261224141400 -0300" stop="20261224165400 -0300" air_time_start="20261224141400 -0300" air_time_end="20261224165400 -0300" start_utc="20261224171400 +0000" stop_utc="20261224195400 +0000" air_time_start_utc="20261224171400 +0000" air_time_end_utc="20261224195400 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HARRY POTTER E O CÁLICE DE FOGO</title>
-    <sub-title lang="pt">Harry Potter and the Goblet of Fire</sub-title>
-    <desc lang="pt">Harry Potter volta a Hogwarts para o seu quarto ano. Enquanto isso, um torneio mágico entre três célebres escolas de magia está prestes a começar. O competidor de cada escola é escolhido pelo Cálice de Fogo e todos ficam surpresos quando Harry, que tem 14 anos e três anos a menos do que a idade mínima para competir, é chamado. O jovem bruxo terá de enfrentar os perigosos desafios da competição, ao mesmo tempo em que continua sua luta contra as forças obscuras, já que Lord Voldemort reapareceu e ameaça sua vida.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg" />
-  </programme>
-  <programme start="20261224144800 -0500" stop="20261224173500 -0500" air_time_start="20261224144800 -0500" air_time_end="20261224173500 -0500" start_utc="20261224194800 +0000" stop_utc="20261224223500 +0000" air_time_start_utc="20261224194800 +0000" air_time_end_utc="20261224223500 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HARRY POTTER Y EL CÁLIZ DE FUEGO</title>
-    <sub-title lang="es">HARRY POTTER AND THE GOBLET OF FIRE</sub-title>
-    <desc lang="es">Harry Potter regresa a Hogwarts por cuarto año consecutivo, y el Torneo de los Tres Magos, una competencia entre tres famosas escuelas de magia, está a punto de comenzar. El candidato de cada escuela es elegido por el cáliz de fuego, y todo el mundo se sorprende cuando Harry, quien es aun muy joven para participar, es incluido entre los competidores. El joven mago deberá enfrentarse al peligro para superar los numerosos desafíos que pondrán en riesgo su vida, mientras su lucha contra el lado oscuro continúa, tras la reaparición de Lord Voldemort.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg" />
-  </programme>
-  <programme start="20261224145200 -0300" stop="20261224173600 -0300" air_time_start="20261224145200 -0300" air_time_end="20261224173600 -0300" start_utc="20261224175200 +0000" stop_utc="20261224203600 +0000" air_time_start_utc="20261224175200 +0000" air_time_end_utc="20261224203600 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HARRY POTTER Y EL CÁLIZ DE FUEGO</title>
-    <sub-title lang="es">HARRY POTTER AND THE GOBLET OF FIRE</sub-title>
-    <desc lang="es">Harry Potter regresa a Hogwarts por cuarto año consecutivo, y el Torneo de los Tres Magos, una competencia entre tres famosas escuelas de magia, está a punto de comenzar. El candidato de cada escuela es elegido por el cáliz de fuego, y todo el mundo se sorprende cuando Harry, quien es aun muy joven para participar, es incluido entre los competidores. El joven mago deberá enfrentarse al peligro para superar los numerosos desafíos que pondrán en riesgo su vida, mientras su lucha contra el lado oscuro continúa, tras la reaparición de Lord Voldemort.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg" />
-  </programme>
-  <programme start="20261224145900 -0400" stop="20261224174700 -0400" air_time_start="20261224145900 -0400" air_time_end="20261224174700 -0400" start_utc="20261224185900 +0000" stop_utc="20261224214700 +0000" air_time_start_utc="20261224185900 +0000" air_time_end_utc="20261224214700 +0000" is_live="false" channel="TNT_CL.cl">
-    <title lang="es">HARRY POTTER Y EL CÁLIZ DE FUEGO</title>
-    <sub-title lang="es">HARRY POTTER AND THE GOBLET OF FIRE</sub-title>
-    <desc lang="es">Harry Potter regresa a Hogwarts por cuarto año consecutivo, y el Torneo de los Tres Magos, una competencia entre tres famosas escuelas de magia, está a punto de comenzar. El candidato de cada escuela es elegido por el cáliz de fuego, y todo el mundo se sorprende cuando Harry, quien es aun muy joven para participar, es incluido entre los competidores. El joven mago deberá enfrentarse al peligro para superar los numerosos desafíos que pondrán en riesgo su vida, mientras su lucha contra el lado oscuro continúa, tras la reaparición de Lord Voldemort.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg" />
-  </programme>
-  <programme start="20261224150800 -0600" stop="20261224175600 -0600" air_time_start="20261224150800 -0600" air_time_end="20261224175600 -0600" start_utc="20261224210800 +0000" stop_utc="20261224235600 +0000" air_time_start_utc="20261224210800 +0000" air_time_end_utc="20261224235600 +0000" is_live="false" channel="TNT_MX.mx">
-    <title lang="es">HARRY POTTER Y EL CÁLIZ DE FUEGO</title>
-    <sub-title lang="es">HARRY POTTER AND THE GOBLET OF FIRE</sub-title>
-    <desc lang="es">Harry Potter regresa a Hogwarts por cuarto año consecutivo, y el Torneo de los Tres Magos, una competencia entre tres famosas escuelas de magia, está a punto de comenzar. El candidato de cada escuela es elegido por el cáliz de fuego, y todo el mundo se sorprende cuando Harry, quien es aun muy joven para participar, es incluido entre los competidores. El joven mago deberá enfrentarse al peligro para superar los numerosos desafíos que pondrán en riesgo su vida, mientras su lucha contra el lado oscuro continúa, tras la reaparición de Lord Voldemort.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg" />
-  </programme>
-  <programme start="20261224153000 -0500" stop="20261224180100 -0500" air_time_start="20261224153000 -0500" air_time_end="20261224180100 -0500" start_utc="20261224203000 +0000" stop_utc="20261224230100 +0000" air_time_start_utc="20261224203000 +0000" air_time_end_utc="20261224230100 +0000" is_live="false" channel="TNT_CO.co">
-    <title lang="es">HARRY POTTER Y EL CÁLIZ DE FUEGO</title>
-    <sub-title lang="es">HARRY POTTER AND THE GOBLET OF FIRE</sub-title>
-    <desc lang="es">Harry Potter regresa a Hogwarts por cuarto año consecutivo, y el Torneo de los Tres Magos, una competencia entre tres famosas escuelas de magia, está a punto de comenzar. El candidato de cada escuela es elegido por el cáliz de fuego, y todo el mundo se sorprende cuando Harry, quien es aun muy joven para participar, es incluido entre los competidores. El joven mago deberá enfrentarse al peligro para superar los numerosos desafíos que pondrán en riesgo su vida, mientras su lucha contra el lado oscuro continúa, tras la reaparición de Lord Voldemort.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/8f9dnOtpArDrOMEylpSN9Sc6fuz.jpg" />
-  </programme>
-  <programme start="20261224165400 -0300" stop="20261224191500 -0300" air_time_start="20261224165400 -0300" air_time_end="20261224191500 -0300" start_utc="20261224195400 +0000" stop_utc="20261224221500 +0000" air_time_start_utc="20261224195400 +0000" air_time_end_utc="20261224221500 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HARRY POTTER E A ORDEM DA FÊNIX</title>
-    <sub-title lang="pt">Harry Potter and the Order of the Phoenix</sub-title>
-    <desc lang="pt">Após um verão desastroso, Harry volta para o seu quinto ano em Hogwarts, um dos mais difíceis que terá de encarar. Pouquíssimos alunos e pais acreditam nele ou em Dumbledore sobre a volta de Voldemort, e uma série interminável de artigos circula dizendo que eles estão completamente malucos. Ainda por cima, Dolores Umbridge, a nova professora de Defesa Contra as Artes das Trevas, prova ser a pessoa mais repugnante que Harry já conheceu.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/9svsJni0pNROt53QBEj9JqZMuEK.jpg" />
-  </programme>
   <programme start="20261224173500 -0500" stop="20261224201700 -0500" air_time_start="20261224173500 -0500" air_time_end="20261224201700 -0500" start_utc="20261224223500 +0000" stop_utc="20261225011700 +0000" air_time_start_utc="20261224223500 +0000" air_time_end_utc="20261225011700 +0000" is_live="false" channel="TNT_PAN.co">
-    <title lang="es">HARRY POTTER Y LA ORDEN DEL FÉNIX</title>
-    <sub-title lang="es">HARRY POTTER: THE ORDER OF THE PHOENIX</sub-title>
-    <desc lang="es">Después de un verano desastroso, Harry vuelve para emprender su quinto año en Hogwarts, uno de los más difíciles que deberá enfrentar. Poquísimos alumnos y padres le creen a él y a Dumbledore sobre el retorno de Voldemort. Circula  una serie interminable de artículos diciendo que están completamente locos. Para peor, Dolores Umbridge, la nueva profesora de Defensa Contra las Artes Oscuras, prueba ser la persona más repugnante que Harry haya conocido.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/9svsJni0pNROt53QBEj9JqZMuEK.jpg" />
-  </programme>
-  <programme start="20261224173600 -0300" stop="20261224200400 -0300" air_time_start="20261224173600 -0300" air_time_end="20261224200400 -0300" start_utc="20261224203600 +0000" stop_utc="20261224230400 +0000" air_time_start_utc="20261224203600 +0000" air_time_end_utc="20261224230400 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">HARRY POTTER Y LA ORDEN DEL FÉNIX</title>
-    <sub-title lang="es">HARRY POTTER: THE ORDER OF THE PHOENIX</sub-title>
-    <desc lang="es">Después de un verano desastroso, Harry vuelve para emprender su quinto año en Hogwarts, uno de los más difíciles que deberá enfrentar. Poquísimos alumnos y padres le creen a él y a Dumbledore sobre el retorno de Voldemort. Circula  una serie interminable de artículos diciendo que están completamente locos. Para peor, Dolores Umbridge, la nueva profesora de Defensa Contra las Artes Oscuras, prueba ser la persona más repugnante que Harry haya conocido.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/9svsJni0pNROt53QBEj9JqZMuEK.jpg" />
-  </programme>
-  <programme start="20261224174700 -0400" stop="20261224203700 -0400" air_time_start="20261224174700 -0400" air_time_end="20261224203700 -0400" start_utc="20261224214700 +0000" stop_utc="20261225003700 +0000" air_time_start_utc="20261224214700 +0000" air_time_end_utc="20261225003700 +0000" is_live="false" channel="TNT_CL.cl">
     <title lang="es">HARRY POTTER Y LA ORDEN DEL FÉNIX</title>
     <sub-title lang="es">HARRY POTTER: THE ORDER OF THE PHOENIX</sub-title>
     <desc lang="es">Después de un verano desastroso, Harry vuelve para emprender su quinto año en Hogwarts, uno de los más difíciles que deberá enfrentar. Poquísimos alumnos y padres le creen a él y a Dumbledore sobre el retorno de Voldemort. Circula  una serie interminable de artículos diciendo que están completamente locos. Para peor, Dolores Umbridge, la nueva profesora de Defensa Contra las Artes Oscuras, prueba ser la persona más repugnante que Harry haya conocido.</desc>
@@ -662,22 +47,6 @@
     <category lang="es">Familiar</category>
     <category lang="es">Fantasía</category>
     <icon src="https://media.themoviedb.org/t/p/w500/9svsJni0pNROt53QBEj9JqZMuEK.jpg" />
-  </programme>
-  <programme start="20261224191500 -0300" stop="20261224220000 -0300" air_time_start="20261224191500 -0300" air_time_end="20261224220000 -0300" start_utc="20261224221500 +0000" stop_utc="20261225010000 +0000" air_time_start_utc="20261224221500 +0000" air_time_end_utc="20261225010000 +0000" is_live="false" channel="TNT_BR.br">
-    <title lang="pt">HARRY POTTER E O ENIGMA DO PRÍNCIPE</title>
-    <sub-title lang="pt">Harry Potter and the Half-Blood Prince</sub-title>
-    <desc lang="pt">Harry Potter está de volta a Hogwarts para cursar o sexto ano. E irá encarar uma ameaça capaz de superar seus grandes poderes mágicos. Enquanto os Comensais da Morte, incentivados pela volta de Lord Voldemort, provocam o caos tanto no mundo dos Trouxas quanto dos Mágicos, Harry desconfia que um novo perigo assola Hogwarts. Dumbledore, que se apressa para preparar Harry para uma batalha final que ele sabe que se aproxima, o envia a uma arriscada missão para desbloquear as defesas de Voldemort. Enquanto isso, os alunos sofrem ataques de outro adversário, já que os hormônios da adolescência estão borbulhando: a amizade de Harry com Ginny Weasley se torna algo mais, Lavender Brown se declara para Ron, Hermione morre de ciúme... e uma caixa de chocolates do amor acaba nas mãos erradas.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/mITJS77BV4TSqdFB5FPGBc7JKXj.jpg" />
-  </programme>
-  <programme start="20261224200400 -0300" stop="20261224212800 -0300" air_time_start="20261224200400 -0300" air_time_end="20261224212800 -0300" start_utc="20261224230400 +0000" stop_utc="20261225002800 +0000" air_time_start_utc="20261224230400 +0000" air_time_end_utc="20261225002800 +0000" is_live="false" channel="TNT_AR.ar">
-    <title lang="es">MASTERCHEF CELEBRITY ARGENTINA</title>
-    <desc lang="es">¡Se encienden las hornallas! Bajo la conducción de Wanda Nara, llega la nueva temporada de esta intensa competencia de sabores, donde distintas celebridades despliegan su talento culinario ante un exigente jurado de chefs. Damián Betular, Maru Botana y Germán Martitegui serán los encargados de evaluar cada plato y definir quiénes tienen lo necesario para seguir en competencia y quienes deberán que entregar su delantal.</desc>
-    <category lang="es">Animación</category>
-    <episode-num system="xmltv_ns">.58.</episode-num>
   </programme>
   <programme start="20261224201600 -0500" stop="20261224225100 -0500" air_time_start="20261224201600 -0500" air_time_end="20261224225100 -0500" start_utc="20261225011600 +0000" stop_utc="20261225035100 +0000" air_time_start_utc="20261225011600 +0000" air_time_end_utc="20261225035100 +0000" is_live="false" channel="TNT_CO.co">
     <title lang="es">HARRY POTTER Y EL MISTERIO DEL PRÍNCIPE</title>
@@ -3744,5 +3113,1036 @@
     <category lang="es">HOLLYWOOD ONE ON ONE</category>
     <franchise>HOLLYWOOD ONE ON ONE</franchise>
     <episode-num system="xmltv_ns">14.131.</episode-num>
+  </programme>
+  <programme start="20261228060000 -0300" stop="20261228060900 -0300" air_time_start="20261228060000 -0300" air_time_end="20261228060900 -0300" start_utc="20261228090000 +0000" stop_utc="20261228090900 +0000" air_time_start_utc="20261228090000 +0000" air_time_end_utc="20261228090900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.49.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228060000 -0300" stop="20261228063600 -0300" air_time_start="20261228060000 -0300" air_time_end="20261228063600 -0300" start_utc="20261228090000 +0000" stop_utc="20261228093600 +0000" air_time_start_utc="20261228090000 +0000" air_time_end_utc="20261228093600 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <episode-num system="xmltv_ns">.21.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228060000 -0400" stop="20261228064200 -0400" air_time_start="20261228060000 -0400" air_time_end="20261228064200 -0400" start_utc="20261228100000 +0000" stop_utc="20261228104200 +0000" air_time_start_utc="20261228100000 +0000" air_time_end_utc="20261228104200 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <episode-num system="xmltv_ns">.16.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228060000 -0500" stop="20261228074600 -0500" air_time_start="20261228060000 -0500" air_time_end="20261228074600 -0500" start_utc="20261228110000 +0000" stop_utc="20261228124600 +0000" air_time_start_utc="20261228110000 +0000" air_time_end_utc="20261228124600 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">FUGA DE PRETORIA</title>
+    <sub-title lang="es">ESCAPE FROM PRETORIA</sub-title>
+    <desc lang="es">La extraordinaria historia real de dos hombres sudafricanos blancos catalogados terroristas y encarcelados en 1978 por su participación en operaciones encubiertas anti-apartheid. Juntos deciden escapar de la prisión de máxima seguridad de Pretoria.</desc>
+    <category lang="es">Drama</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/vwbmp3vvX4U0VjinaQktYOBt5kW.jpg" />
+  </programme>
+  <programme start="20261228060000 -0500" stop="20261228064500 -0500" air_time_start="20261228060000 -0500" air_time_end="20261228064500 -0500" start_utc="20261228110000 +0000" stop_utc="20261228114500 +0000" air_time_start_utc="20261228110000 +0000" air_time_end_utc="20261228114500 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <episode-num system="xmltv_ns">.17.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228060000 -0600" stop="20261228060300 -0600" air_time_start="20261228060000 -0600" air_time_end="20261228060300 -0600" start_utc="20261228120000 +0000" stop_utc="20261228120300 +0000" air_time_start_utc="20261228120000 +0000" air_time_end_utc="20261228120300 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">14.109.</episode-num>
+  </programme>
+  <programme start="20261228060300 -0600" stop="20261228060600 -0600" air_time_start="20261228060300 -0600" air_time_end="20261228060600 -0600" start_utc="20261228120300 +0000" stop_utc="20261228120600 +0000" air_time_start_utc="20261228120300 +0000" air_time_end_utc="20261228120600 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">14.111.</episode-num>
+  </programme>
+  <programme start="20261228060600 -0600" stop="20261228060700 -0600" air_time_start="20261228060600 -0600" air_time_end="20261228060700 -0600" start_utc="20261228120600 +0000" stop_utc="20261228120700 +0000" air_time_start_utc="20261228120600 +0000" air_time_end_utc="20261228120700 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">14.113.</episode-num>
+  </programme>
+  <programme start="20261228060700 -0600" stop="20261228074400 -0600" air_time_start="20261228060700 -0600" air_time_end="20261228074400 -0600" start_utc="20261228120700 +0000" stop_utc="20261228134400 +0000" air_time_start_utc="20261228120700 +0000" air_time_end_utc="20261228134400 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">MUERTE EN UN FUNERAL</title>
+    <desc lang="es">Lidiar con la muerte nunca es algo fácil... principalmente cuando reúnes, en el entierro de tu padre, familiares que están completamente locos. Daniel es un sujeto decente que se encarga de organizar el entierro de su padre. Entra en contacto con parientes y amigos y, en la fatídica mañana, está listo para recibirlos. Pero preservar la dignidad que se espera en una situación como esa será difícil. ¿Qué puede hacer él con un agente funerario que no sabe ejecutar su trabajo, con el retorno de su hermano famoso y egoísta, con el prometido de su prima que tomó drogas accidentalmente, con un idiota que quiere aprovecharse de la tragedia para acostarse con una mujer... y con un enano misterioso al que nadie conoce?</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/lIXNL1uoEyuTLqaTAqtBYoc71WF.jpg" />
+  </programme>
+  <programme start="20261228060900 -0300" stop="20261228061800 -0300" air_time_start="20261228060900 -0300" air_time_end="20261228061800 -0300" start_utc="20261228090900 +0000" stop_utc="20261228091800 +0000" air_time_start_utc="20261228090900 +0000" air_time_end_utc="20261228091800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.52.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228061800 -0300" stop="20261228062800 -0300" air_time_start="20261228061800 -0300" air_time_end="20261228062800 -0300" start_utc="20261228091800 +0000" stop_utc="20261228092800 +0000" air_time_start_utc="20261228091800 +0000" air_time_end_utc="20261228092800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.53.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228062800 -0300" stop="20261228080900 -0300" air_time_start="20261228062800 -0300" air_time_end="20261228080900 -0300" start_utc="20261228092800 +0000" stop_utc="20261228110900 +0000" air_time_start_utc="20261228092800 +0000" air_time_end_utc="20261228110900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">VIZINHOS</title>
+    <sub-title lang="pt">Neighbors</sub-title>
+    <desc lang="pt">Mac e Kelly Radner acabaram de se tornar pais de primeira viagem e, naturalmente, só pensam no bem-estar e no futuro do bebê. Após uma extensa pesquisa, eles estão certos de que encontraram o lugar ideal para começar a nova vida. Mas para a surpresa do casal, o local não é o paraíso que imaginavam e o motivo de toda a perturbação tem nome e sobrenome: Teddy Sanders. O vizinho festeiro vive aprontando confusões com a ajuda dos jovens do bairro e logo acaba se tornando o inimigo número um da dupla. Mas acabar com a festa dessa figura não será tarefa fácil e, se eles quiserem recuperar a paz na nova casa e eliminar de vez essa dor de cabeça, terão que usar as suas mais sofisticadas armas e planos mirabolantes.</desc>
+    <category lang="pt">Comédia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/hwn0kQiRXhF8G1bEA8NqhIApkXd.jpg" />
+  </programme>
+  <programme start="20261228063600 -0300" stop="20261228071300 -0300" air_time_start="20261228063600 -0300" air_time_end="20261228071300 -0300" start_utc="20261228093600 +0000" stop_utc="20261228101300 +0000" air_time_start_utc="20261228093600 +0000" air_time_end_utc="20261228101300 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <episode-num system="xmltv_ns">.22.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228064200 -0400" stop="20261228065600 -0400" air_time_start="20261228064200 -0400" air_time_end="20261228065600 -0400" start_utc="20261228104200 +0000" stop_utc="20261228105600 +0000" air_time_start_utc="20261228104200 +0000" air_time_end_utc="20261228105600 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <episode-num system="xmltv_ns">.63.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228064500 -0500" stop="20261228084800 -0500" air_time_start="20261228064500 -0500" air_time_end="20261228084800 -0500" start_utc="20261228114500 +0000" stop_utc="20261228134800 +0000" air_time_start_utc="20261228114500 +0000" air_time_end_utc="20261228134800 +0000" is_live="false" channel="TNT_PAN.co">
+    <sub-title lang="es">DC LEAGUE OF SUPER-PETS</sub-title>
+    <category lang="es">Acción</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+  </programme>
+  <programme start="20261228065600 -0400" stop="20261228085800 -0400" air_time_start="20261228065600 -0400" air_time_end="20261228085800 -0400" start_utc="20261228105600 +0000" stop_utc="20261228125800 +0000" air_time_start_utc="20261228105600 +0000" air_time_end_utc="20261228125800 +0000" is_live="false" channel="TNT_CL.cl">
+    <sub-title lang="es">DC LEAGUE OF SUPER-PETS</sub-title>
+    <category lang="es">Acción</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+  </programme>
+  <programme start="20261228071300 -0300" stop="20261228072600 -0300" air_time_start="20261228071300 -0300" air_time_end="20261228072600 -0300" start_utc="20261228101300 +0000" stop_utc="20261228102600 +0000" air_time_start_utc="20261228101300 +0000" air_time_end_utc="20261228102600 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <episode-num system="xmltv_ns">.62.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228072600 -0300" stop="20261228092200 -0300" air_time_start="20261228072600 -0300" air_time_end="20261228092200 -0300" start_utc="20261228102600 +0000" stop_utc="20261228122200 +0000" air_time_start_utc="20261228102600 +0000" air_time_end_utc="20261228122200 +0000" is_live="false" channel="TNT_AR.ar">
+    <sub-title lang="es">DC LEAGUE OF SUPER-PETS</sub-title>
+    <category lang="es">Acción</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+  </programme>
+  <programme start="20261228074400 -0600" stop="20261228094400 -0600" air_time_start="20261228074400 -0600" air_time_end="20261228094400 -0600" start_utc="20261228134400 +0000" stop_utc="20261228154400 +0000" air_time_start_utc="20261228134400 +0000" air_time_end_utc="20261228154400 +0000" is_live="false" channel="TNT_MX.mx">
+    <sub-title lang="es">DC LEAGUE OF SUPER-PETS</sub-title>
+    <category lang="es">Acción</category>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">Fantasía</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+  </programme>
+  <programme start="20261228074600 -0500" stop="20261228082100 -0500" air_time_start="20261228074600 -0500" air_time_end="20261228082100 -0500" start_utc="20261228124600 +0000" stop_utc="20261228132100 +0000" air_time_start_utc="20261228124600 +0000" air_time_end_utc="20261228132100 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">.21.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261228080900 -0300" stop="20261228100900 -0300" air_time_start="20261228080900 -0300" air_time_end="20261228100900 -0300" start_utc="20261228110900 +0000" stop_utc="20261228130900 +0000" air_time_start_utc="20261228110900 +0000" air_time_end_utc="20261228130900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">GOLPE BAIXO</title>
+    <sub-title lang="pt">The Longest Yard</sub-title>
+    <desc lang="pt">Em 1974, Burt Reynolds estrelou Golpe Baixo como o ex-jogador de futebol americano que vai para a cadeia após abusar do álcool e se envolver em um acidente. Neste remake de 2005, o ator volta como um técnico do esporte, enquanto o papel principal fica com Adam Sandler, na pele de Paul Crewe. Um guarda do presídio, fanático por futebol, organiza um time e desafia o ex-astro a formar sua equipe. Crewe aceita o desafio e, com a ajuda do companheiro Caretaker (Chris Rock) e do treinador Nate (Reynolds), agora está à frente de uma importante disputa, que lhe ensinará valores essenciais sobre a vida.</desc>
+    <category lang="pt">Comédia</category>
+    <category lang="pt">Esporte</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/rITYqIRinKD8xHR0WXSObvQONDb.jpg" />
+  </programme>
+  <programme start="20261228082100 -0500" stop="20261228082400 -0500" air_time_start="20261228082100 -0500" air_time_end="20261228082400 -0500" start_utc="20261228132100 +0000" stop_utc="20261228132400 +0000" air_time_start_utc="20261228132100 +0000" air_time_end_utc="20261228132400 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">14.126.</episode-num>
+  </programme>
+  <programme start="20261228082400 -0500" stop="20261228082600 -0500" air_time_start="20261228082400 -0500" air_time_end="20261228082600 -0500" start_utc="20261228132400 +0000" stop_utc="20261228132600 +0000" air_time_start_utc="20261228132400 +0000" air_time_end_utc="20261228132600 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">14.128.</episode-num>
+  </programme>
+  <programme start="20261228082600 -0500" stop="20261228084900 -0500" air_time_start="20261228082600 -0500" air_time_end="20261228084900 -0500" start_utc="20261228132600 +0000" stop_utc="20261228134900 +0000" air_time_start_utc="20261228132600 +0000" air_time_end_utc="20261228134900 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">YO SOY BETTY LA FEA</title>
+    <desc lang="es">Beatriz Pinzón, una brillante economista, tiene el defecto de ser muy fea y está resignada a envejecer al lado de sus padres porque ha perdido toda esperanza con los hombres. Pero la fealdad no le impide a Betty soñar y, desde que empezó a trabajar en Eco Moda, imagina lo que sería vivir una historia de amor con Armando, el presidente de la compañía. Pero para él no existe como mujer, Betty es su consejera y cómplice ya que lo encubre ante su novia. No obstante, la vida le dará a Betty la oportunidad que estaba esperando y gracias a su inteligencia demostrará a todos que es una mujer digna de ser amada por cualquier hombre.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <episode-num system="xmltv_ns">.40.</episode-num>
+  </programme>
+  <programme start="20261228084800 -0500" stop="20261228104100 -0500" air_time_start="20261228084800 -0500" air_time_end="20261228104100 -0500" start_utc="20261228134800 +0000" stop_utc="20261228154100 +0000" air_time_start_utc="20261228134800 +0000" air_time_end_utc="20261228154100 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">MEGAMENTE</title>
+    <sub-title lang="es">Megamente contra Dude Monkey</sub-title>
+    <sub-title lang="en">MEGAMIND</sub-title>
+    <desc lang="es">Cuando el supervillano Megamente logra por fin vencer a su archienemigo, se da cuenta de que ya nada tiene sentido. Con la llegada de un nuevo villano que trae caos y destrucción a la ciudad, ¿podrá esta gran mente convertirse en héroe?</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/irpJXGiVr539uuspcQcNdkhS2lq.jpg" />
+  </programme>
+  <programme start="20261228084900 -0500" stop="20261228102100 -0500" air_time_start="20261228084900 -0500" air_time_end="20261228102100 -0500" start_utc="20261228134900 +0000" stop_utc="20261228152100 +0000" air_time_start_utc="20261228134900 +0000" air_time_end_utc="20261228152100 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">EL PASEO 3</title>
+    <desc lang="es">Llegó el final de las vacaciones, pero Álvaro Crespo no está dispuesto a permitir un solo minuto de aburrimiento para su particular familia. Es así como planea una inolvidable  travesía  de regreso  a casa  pero que lejos está de ser un viaje tranquilo y placentero para convertirse en un verdadero desafío, que por agua, tierra y aire los llevará al encuentro con lo desconocido.   Más allá del realismo mágico que Álvaro imagina, esta familia se verá involucrada en un robo, gracias al encuentro fortuito con unos elegantes estafadores, encuentro que será el detonante de la más increíble aventura en donde como el gato y el ratón, policías y ladrones jugaran a atrapar a la familia Crespo, quienes deberán hacer gala de sus insólitos talentos, para intentar escapar de la más increíble persecución policial.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/zom5FcMfSbATdpH1gDAFbkR7MnR.jpg" />
+  </programme>
+  <programme start="20261228085800 -0400" stop="20261228104200 -0400" air_time_start="20261228085800 -0400" air_time_end="20261228104200 -0400" start_utc="20261228125800 +0000" stop_utc="20261228144200 +0000" air_time_start_utc="20261228125800 +0000" air_time_end_utc="20261228144200 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">MEGAMENTE</title>
+    <sub-title lang="es">Megamente contra Dude Monkey</sub-title>
+    <sub-title lang="en">MEGAMIND</sub-title>
+    <desc lang="es">Cuando el supervillano Megamente logra por fin vencer a su archienemigo, se da cuenta de que ya nada tiene sentido. Con la llegada de un nuevo villano que trae caos y destrucción a la ciudad, ¿podrá esta gran mente convertirse en héroe?</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/irpJXGiVr539uuspcQcNdkhS2lq.jpg" />
+  </programme>
+  <programme start="20261228092200 -0300" stop="20261228111100 -0300" air_time_start="20261228092200 -0300" air_time_end="20261228111100 -0300" start_utc="20261228122200 +0000" stop_utc="20261228141100 +0000" air_time_start_utc="20261228122200 +0000" air_time_end_utc="20261228141100 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">MEGAMENTE</title>
+    <sub-title lang="es">Megamente contra Dude Monkey</sub-title>
+    <sub-title lang="en">MEGAMIND</sub-title>
+    <desc lang="es">Cuando el supervillano Megamente logra por fin vencer a su archienemigo, se da cuenta de que ya nada tiene sentido. Con la llegada de un nuevo villano que trae caos y destrucción a la ciudad, ¿podrá esta gran mente convertirse en héroe?</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/irpJXGiVr539uuspcQcNdkhS2lq.jpg" />
+  </programme>
+  <programme start="20261228094400 -0600" stop="20261228113400 -0600" air_time_start="20261228094400 -0600" air_time_end="20261228113400 -0600" start_utc="20261228154400 +0000" stop_utc="20261228173400 +0000" air_time_start_utc="20261228154400 +0000" air_time_end_utc="20261228173400 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">MEGAMENTE</title>
+    <sub-title lang="es">Megamente contra Dude Monkey</sub-title>
+    <sub-title lang="en">MEGAMIND</sub-title>
+    <desc lang="es">Cuando el supervillano Megamente logra por fin vencer a su archienemigo, se da cuenta de que ya nada tiene sentido. Con la llegada de un nuevo villano que trae caos y destrucción a la ciudad, ¿podrá esta gran mente convertirse en héroe?</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/irpJXGiVr539uuspcQcNdkhS2lq.jpg" />
+  </programme>
+  <programme start="20261228100900 -0300" stop="20261228103600 -0300" air_time_start="20261228100900 -0300" air_time_end="20261228103600 -0300" start_utc="20261228130900 +0000" stop_utc="20261228133600 +0000" air_time_start_utc="20261228130900 +0000" air_time_end_utc="20261228133600 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">O Primeiro Encontro</sub-title>
+    <sub-title lang="en">JUST INFATUATION</sub-title>
+    <desc lang="pt">Will e Carlton espionam Ashley quando ela sai para o seu "primeiro encontro" com um famoso cantor de rap chamado Little T.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.23.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/n3UWdEVAtBpGWgeZyrKSDZMyWjO.jpg" />
+  </programme>
+  <programme start="20261228102100 -0500" stop="20261228120300 -0500" air_time_start="20261228102100 -0500" air_time_end="20261228120300 -0500" start_utc="20261228152100 +0000" stop_utc="20261228170300 +0000" air_time_start_utc="20261228152100 +0000" air_time_end_utc="20261228170300 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">MEGAMENTE</title>
+    <sub-title lang="es">Megamente contra Dude Monkey</sub-title>
+    <sub-title lang="en">MEGAMIND</sub-title>
+    <desc lang="es">Cuando el supervillano Megamente logra por fin vencer a su archienemigo, se da cuenta de que ya nada tiene sentido. Con la llegada de un nuevo villano que trae caos y destrucción a la ciudad, ¿podrá esta gran mente convertirse en héroe?</desc>
+    <category lang="es">Animación</category>
+    <category lang="es">Aventuras</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/irpJXGiVr539uuspcQcNdkhS2lq.jpg" />
+  </programme>
+  <programme start="20261228103600 -0300" stop="20261228110200 -0300" air_time_start="20261228103600 -0300" air_time_end="20261228110200 -0300" start_utc="20261228133600 +0000" stop_utc="20261228140200 +0000" air_time_start_utc="20261228133600 +0000" air_time_end_utc="20261228140200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Faz Parte do Meu Plano</sub-title>
+    <sub-title lang="en">WORKING IT OUT</sub-title>
+    <desc lang="pt">Para manter seu novo emprego como assistente pessoal de uma estrela do cinema (Queen Latifah), Hilary tem que aceitar sair com Jazz, melhor amigo de Will.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.24.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/fXCfqkkQgQJIjC0cpwqq049agk3.jpg" />
+  </programme>
+  <programme start="20261228104100 -0500" stop="20261228122300 -0500" air_time_start="20261228104100 -0500" air_time_end="20261228122300 -0500" start_utc="20261228154100 +0000" stop_utc="20261228172300 +0000" air_time_start_utc="20261228154100 +0000" air_time_end_utc="20261228172300 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">¿QUÉ PASÓ AYER? PARTE II</title>
+    <desc lang="es">¿Listo para otra ronda? en la secuela de esta exitosa comedia, Phil, Stu, Alan y Doug viajan a la exótica Tailandia para la boda de Stu. Después de la inolvidable fiesta de despedida de soltero de Doug en Las Vegas, Stu no quiere correr ningún riesgo y ha optado por tener un tranquilo brunch antes de la boda. Sin embargo, las cosas no siempre salen como un quiere. Lo que pasa en Las Vegas podrá quedarse en Las Vegas, pero lo que pasa en Bangkok, es inimaginable... ¡piensa en monos, tatuajes y el regreso de Mr. Chow!</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/aGmsekNU5cMOkJMpbdRutkvmVMl.jpg" />
+  </programme>
+  <programme start="20261228104200 -0400" stop="20261228122500 -0400" air_time_start="20261228104200 -0400" air_time_end="20261228122500 -0400" start_utc="20261228144200 +0000" stop_utc="20261228162500 +0000" air_time_start_utc="20261228144200 +0000" air_time_end_utc="20261228162500 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">¿QUÉ PASÓ AYER? PARTE II</title>
+    <desc lang="es">¿Listo para otra ronda? en la secuela de esta exitosa comedia, Phil, Stu, Alan y Doug viajan a la exótica Tailandia para la boda de Stu. Después de la inolvidable fiesta de despedida de soltero de Doug en Las Vegas, Stu no quiere correr ningún riesgo y ha optado por tener un tranquilo brunch antes de la boda. Sin embargo, las cosas no siempre salen como un quiere. Lo que pasa en Las Vegas podrá quedarse en Las Vegas, pero lo que pasa en Bangkok, es inimaginable... ¡piensa en monos, tatuajes y el regreso de Mr. Chow!</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/aGmsekNU5cMOkJMpbdRutkvmVMl.jpg" />
+  </programme>
+  <programme start="20261228110200 -0300" stop="20261228112900 -0300" air_time_start="20261228110200 -0300" air_time_end="20261228112900 -0300" start_utc="20261228140200 +0000" stop_utc="20261228142900 +0000" air_time_start_utc="20261228140200 +0000" air_time_end_utc="20261228142900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Movendo Céus e Terra</sub-title>
+    <sub-title lang="en">DID THE EARTH MOVE FOR YOU?</sub-title>
+    <desc lang="pt">Os relacionamentos na família de Will passam por estranhas mudanças depois que um terremoto acomete a cidade.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/fVm2oTF46lofsJsEdZxa053KhMN.jpg" />
+  </programme>
+  <programme start="20261228111100 -0300" stop="20261228125200 -0300" air_time_start="20261228111100 -0300" air_time_end="20261228125200 -0300" start_utc="20261228141100 +0000" stop_utc="20261228155200 +0000" air_time_start_utc="20261228141100 +0000" air_time_end_utc="20261228155200 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">¿QUÉ PASÓ AYER? PARTE II</title>
+    <desc lang="es">¿Listo para otra ronda? en la secuela de esta exitosa comedia, Phil, Stu, Alan y Doug viajan a la exótica Tailandia para la boda de Stu. Después de la inolvidable fiesta de despedida de soltero de Doug en Las Vegas, Stu no quiere correr ningún riesgo y ha optado por tener un tranquilo brunch antes de la boda. Sin embargo, las cosas no siempre salen como un quiere. Lo que pasa en Las Vegas podrá quedarse en Las Vegas, pero lo que pasa en Bangkok, es inimaginable... ¡piensa en monos, tatuajes y el regreso de Mr. Chow!</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/aGmsekNU5cMOkJMpbdRutkvmVMl.jpg" />
+  </programme>
+  <programme start="20261228112900 -0300" stop="20261228115300 -0300" air_time_start="20261228112900 -0300" air_time_end="20261228115300 -0300" start_utc="20261228142900 +0000" stop_utc="20261228145300 +0000" air_time_start_utc="20261228142900 +0000" air_time_end_utc="20261228145300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">A Mãe de Todas as Batalhas</sub-title>
+    <sub-title lang="en">THE MOTHER OF ALL BATTLES</sub-title>
+    <desc lang="pt">Uma verdadeira guerra começa entre os pais de Ashley - Philip e Vivian - e os pais de uma garota que tem a importunado.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/i8VZoVnDVx6JRpR73fN3oaeM6Ra.jpg" />
+  </programme>
+  <programme start="20261228113400 -0600" stop="20261228131900 -0600" air_time_start="20261228113400 -0600" air_time_end="20261228131900 -0600" start_utc="20261228173400 +0000" stop_utc="20261228191900 +0000" air_time_start_utc="20261228173400 +0000" air_time_end_utc="20261228191900 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">LA HERENCIA DEL SR. DEEDS</title>
+    <sub-title lang="es">MR. DEEDS</sub-title>
+    <desc lang="es">El señor Deeds (Adam Sandler) es un tipo adorable que lleva una vida sencilla a la vez que feliz en la pequeña aldea de Mandrake Falls. Deeds, conocido propietario de la única pizzería del pueblo, se ha convertido en una especie de celebridad por su particular manera de entretener a sus clientes recitándoles sus insólitos y divertidos poemas. La vida es fácil en el pequeño restaurante del pueblo hasta que el magnate y empresario Chuck Cedar (Peter Gallagher) llega con la novedad de que Deeds está a punto cobrar una fortuna. Un fallecido pariente lejano, Preston Blake (Harve Presnell) le ha dejado una herencia de 40 billones de dólares junto a una cadena de medios de comunicación, un equipo de fútbol, un equipo de baloncesto y un helicóptero privado listo para llevárselo volando a la América de los negocios.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7P3VyWQTnZOYIQnk5seM0YQ9ucg.jpg" />
+  </programme>
+  <programme start="20261228115300 -0300" stop="20261228121600 -0300" air_time_start="20261228115300 -0300" air_time_end="20261228121600 -0300" start_utc="20261228145300 +0000" stop_utc="20261228151600 +0000" air_time_start_utc="20261228145300 +0000" air_time_end_utc="20261228151600 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/oFUd9z4U959lbogZElzO5wtSPB7.jpg" />
+  </programme>
+  <programme start="20261228120300 -0500" stop="20261228133600 -0500" air_time_start="20261228120300 -0500" air_time_end="20261228133600 -0500" start_utc="20261228170300 +0000" stop_utc="20261228183600 +0000" air_time_start_utc="20261228170300 +0000" air_time_end_utc="20261228183600 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">¿QUÉ PASÓ AYER? PARTE II</title>
+    <desc lang="es">¿Listo para otra ronda? en la secuela de esta exitosa comedia, Phil, Stu, Alan y Doug viajan a la exótica Tailandia para la boda de Stu. Después de la inolvidable fiesta de despedida de soltero de Doug en Las Vegas, Stu no quiere correr ningún riesgo y ha optado por tener un tranquilo brunch antes de la boda. Sin embargo, las cosas no siempre salen como un quiere. Lo que pasa en Las Vegas podrá quedarse en Las Vegas, pero lo que pasa en Bangkok, es inimaginable... ¡piensa en monos, tatuajes y el regreso de Mr. Chow!</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/aGmsekNU5cMOkJMpbdRutkvmVMl.jpg" />
+  </programme>
+  <programme start="20261228121600 -0300" stop="20261228124000 -0300" air_time_start="20261228121600 -0300" air_time_end="20261228124000 -0300" start_utc="20261228151600 +0000" stop_utc="20261228154000 +0000" air_time_start_utc="20261228151600 +0000" air_time_end_utc="20261228154000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/zThuwxhVzeSBkjEOr3e5sM860zn.jpg" />
+  </programme>
+  <programme start="20261228122300 -0500" stop="20261228140800 -0500" air_time_start="20261228122300 -0500" air_time_end="20261228140800 -0500" start_utc="20261228172300 +0000" stop_utc="20261228190800 +0000" air_time_start_utc="20261228172300 +0000" air_time_end_utc="20261228190800 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">LA HERENCIA DEL SR. DEEDS</title>
+    <sub-title lang="es">MR. DEEDS</sub-title>
+    <desc lang="es">El señor Deeds (Adam Sandler) es un tipo adorable que lleva una vida sencilla a la vez que feliz en la pequeña aldea de Mandrake Falls. Deeds, conocido propietario de la única pizzería del pueblo, se ha convertido en una especie de celebridad por su particular manera de entretener a sus clientes recitándoles sus insólitos y divertidos poemas. La vida es fácil en el pequeño restaurante del pueblo hasta que el magnate y empresario Chuck Cedar (Peter Gallagher) llega con la novedad de que Deeds está a punto cobrar una fortuna. Un fallecido pariente lejano, Preston Blake (Harve Presnell) le ha dejado una herencia de 40 billones de dólares junto a una cadena de medios de comunicación, un equipo de fútbol, un equipo de baloncesto y un helicóptero privado listo para llevárselo volando a la América de los negocios.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7P3VyWQTnZOYIQnk5seM0YQ9ucg.jpg" />
+  </programme>
+  <programme start="20261228122500 -0400" stop="20261228141300 -0400" air_time_start="20261228122500 -0400" air_time_end="20261228141300 -0400" start_utc="20261228162500 +0000" stop_utc="20261228181300 +0000" air_time_start_utc="20261228162500 +0000" air_time_end_utc="20261228181300 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">LA HERENCIA DEL SR. DEEDS</title>
+    <sub-title lang="es">MR. DEEDS</sub-title>
+    <desc lang="es">El señor Deeds (Adam Sandler) es un tipo adorable que lleva una vida sencilla a la vez que feliz en la pequeña aldea de Mandrake Falls. Deeds, conocido propietario de la única pizzería del pueblo, se ha convertido en una especie de celebridad por su particular manera de entretener a sus clientes recitándoles sus insólitos y divertidos poemas. La vida es fácil en el pequeño restaurante del pueblo hasta que el magnate y empresario Chuck Cedar (Peter Gallagher) llega con la novedad de que Deeds está a punto cobrar una fortuna. Un fallecido pariente lejano, Preston Blake (Harve Presnell) le ha dejado una herencia de 40 billones de dólares junto a una cadena de medios de comunicación, un equipo de fútbol, un equipo de baloncesto y un helicóptero privado listo para llevárselo volando a la América de los negocios.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7P3VyWQTnZOYIQnk5seM0YQ9ucg.jpg" />
+  </programme>
+  <programme start="20261228124000 -0300" stop="20261228130400 -0300" air_time_start="20261228124000 -0300" air_time_end="20261228130400 -0300" start_utc="20261228154000 +0000" stop_utc="20261228160400 +0000" air_time_start_utc="20261228154000 +0000" air_time_end_utc="20261228160400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">O apartamento é arrombado e Julius e Rochelle decidem que seria uma boa ideia ter um cachorro, algo que Chris sempre quis. Infelizmente, Julius só está pensando na segurança e não na diversão, por isso, Chris receberá a tarefa de treinar o cachorro para ser um cão de ataque. Sem televisão para passar o tempo, Drew e Tonya encontram novas formas de se divertir, inclusive passar trotes pelo telefone.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.3.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/caHnn5yCGvvw75x3e7IM60eL89B.jpg" />
+  </programme>
+  <programme start="20261228125200 -0300" stop="20261228143700 -0300" air_time_start="20261228125200 -0300" air_time_end="20261228143700 -0300" start_utc="20261228155200 +0000" stop_utc="20261228173700 +0000" air_time_start_utc="20261228155200 +0000" air_time_end_utc="20261228173700 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">LA HERENCIA DEL SR. DEEDS</title>
+    <sub-title lang="es">MR. DEEDS</sub-title>
+    <desc lang="es">El señor Deeds (Adam Sandler) es un tipo adorable que lleva una vida sencilla a la vez que feliz en la pequeña aldea de Mandrake Falls. Deeds, conocido propietario de la única pizzería del pueblo, se ha convertido en una especie de celebridad por su particular manera de entretener a sus clientes recitándoles sus insólitos y divertidos poemas. La vida es fácil en el pequeño restaurante del pueblo hasta que el magnate y empresario Chuck Cedar (Peter Gallagher) llega con la novedad de que Deeds está a punto cobrar una fortuna. Un fallecido pariente lejano, Preston Blake (Harve Presnell) le ha dejado una herencia de 40 billones de dólares junto a una cadena de medios de comunicación, un equipo de fútbol, un equipo de baloncesto y un helicóptero privado listo para llevárselo volando a la América de los negocios.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7P3VyWQTnZOYIQnk5seM0YQ9ucg.jpg" />
+  </programme>
+  <programme start="20261228130400 -0300" stop="20261228132900 -0300" air_time_start="20261228130400 -0300" air_time_end="20261228132900 -0300" start_utc="20261228160400 +0000" stop_utc="20261228162900 +0000" air_time_start_utc="20261228160400 +0000" air_time_end_utc="20261228162900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Sem atividades extracurriculares no seu nome, Chris decide se unir ao grupo de redatores do jornal escolar. Mas como as suas habilidades na escrita deixam a desejar, Chris trama uma história fictícia sobre um serial killer solto nas ruas de Bed-Stuy. A história acaba parando nas manchetes de um jornal local do Brooklyn, causando pânico na comunidade.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/hr56wadiCsQlKPdB0dFEszfGCr.jpg" />
+  </programme>
+  <programme start="20261228131900 -0600" stop="20261228150100 -0600" air_time_start="20261228131900 -0600" air_time_end="20261228150100 -0600" start_utc="20261228191900 +0000" stop_utc="20261228210100 +0000" air_time_start_utc="20261228191900 +0000" air_time_end_utc="20261228210100 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">¿QUÉ PASÓ AYER? PARTE II</title>
+    <desc lang="es">¿Listo para otra ronda? en la secuela de esta exitosa comedia, Phil, Stu, Alan y Doug viajan a la exótica Tailandia para la boda de Stu. Después de la inolvidable fiesta de despedida de soltero de Doug en Las Vegas, Stu no quiere correr ningún riesgo y ha optado por tener un tranquilo brunch antes de la boda. Sin embargo, las cosas no siempre salen como un quiere. Lo que pasa en Las Vegas podrá quedarse en Las Vegas, pero lo que pasa en Bangkok, es inimaginable... ¡piensa en monos, tatuajes y el regreso de Mr. Chow!</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/aGmsekNU5cMOkJMpbdRutkvmVMl.jpg" />
+  </programme>
+  <programme start="20261228132900 -0300" stop="20261228135300 -0300" air_time_start="20261228132900 -0300" air_time_end="20261228135300 -0300" start_utc="20261228162900 +0000" stop_utc="20261228165300 +0000" air_time_start_utc="20261228162900 +0000" air_time_end_utc="20261228165300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Quando Chris descobre que Tasha (atriz convidada Paige Hurd), sua paixão de longa data, gosta de bad boys, ele decide que está na hora de deixar de lado a sua imagem de bonzinho e conquistar a garota dos seus sonhos. Enquanto isso, a família inteira está animada com o fato de Julius ter sido eleito funcionário do mês e ter ganho um jantar gratuito para toda a família em um restaurante caro. Mas, ao que parece, o presente tem algumas restrições inesperadas.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/2legEhLFWUdeX2RnGbj88rcWtUB.jpg" />
+  </programme>
+  <programme start="20261228133600 -0500" stop="20261228151200 -0500" air_time_start="20261228133600 -0500" air_time_end="20261228151200 -0500" start_utc="20261228183600 +0000" stop_utc="20261228201200 +0000" air_time_start_utc="20261228183600 +0000" air_time_end_utc="20261228201200 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">LA HERENCIA DEL SR. DEEDS</title>
+    <sub-title lang="es">MR. DEEDS</sub-title>
+    <desc lang="es">El señor Deeds (Adam Sandler) es un tipo adorable que lleva una vida sencilla a la vez que feliz en la pequeña aldea de Mandrake Falls. Deeds, conocido propietario de la única pizzería del pueblo, se ha convertido en una especie de celebridad por su particular manera de entretener a sus clientes recitándoles sus insólitos y divertidos poemas. La vida es fácil en el pequeño restaurante del pueblo hasta que el magnate y empresario Chuck Cedar (Peter Gallagher) llega con la novedad de que Deeds está a punto cobrar una fortuna. Un fallecido pariente lejano, Preston Blake (Harve Presnell) le ha dejado una herencia de 40 billones de dólares junto a una cadena de medios de comunicación, un equipo de fútbol, un equipo de baloncesto y un helicóptero privado listo para llevárselo volando a la América de los negocios.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7P3VyWQTnZOYIQnk5seM0YQ9ucg.jpg" />
+  </programme>
+  <programme start="20261228135300 -0300" stop="20261228154100 -0300" air_time_start="20261228135300 -0300" air_time_end="20261228154100 -0300" start_utc="20261228165300 +0000" stop_utc="20261228184100 +0000" air_time_start_utc="20261228165300 +0000" air_time_end_utc="20261228184100 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">MEGAMENTE</title>
+    <sub-title lang="pt">Megamente vs. Moleque Macaco</sub-title>
+    <sub-title lang="en">Megamind</sub-title>
+    <desc lang="pt">Quando o super-vilão Megamente finalmente derrota seu arqui-inimigo, percebe que a vida como um vilão perdeu seu propósito. Mas com a chegada de um novo vilão, o caos corre desenfreado na cidade. Será que Megamente consegue salvar o dia?</desc>
+    <category lang="pt">Animação</category>
+    <category lang="pt">Aventura</category>
+    <category lang="pt">Família</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/irpJXGiVr539uuspcQcNdkhS2lq.jpg" />
+  </programme>
+  <programme start="20261228140800 -0500" stop="20261228161600 -0500" air_time_start="20261228140800 -0500" air_time_end="20261228161600 -0500" start_utc="20261228190800 +0000" stop_utc="20261228211600 +0000" air_time_start_utc="20261228190800 +0000" air_time_end_utc="20261228211600 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">GOLPE BAJO: EL JUEGO FINAL</title>
+    <sub-title lang="es">THE LONGEST YARD</sub-title>
+    <desc lang="es">Filmada en una cárcel de Nuevo México, escenario de uno de los motines más graves en la historia de los  Estados Unidos, Peter Segal vuelve a dirigir a Adam Sandler, como lo hizo en "Locos de ira" y "Como si fuera la primera vez". En esta remake de un film de 1974, Paul Crece (Sandler), un famoso jugador de fútbol americano, es encarcelado por provocar un accidente de tránsito. En prisión conoce a un oficial que le propone un reto muy singular: que forme un equipo entre los prisioneros para enfrentarse al suyo, integrado por guardias. Un veterano entrenador -interpretado por Burt Reynolds, quien protagonizó la versión original- será su guía en un juego, duro y divertido (para el espectador), que puede ser el último.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Deporte</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/rITYqIRinKD8xHR0WXSObvQONDb.jpg" />
+  </programme>
+  <programme start="20261228141300 -0400" stop="20261228161800 -0400" air_time_start="20261228141300 -0400" air_time_end="20261228161800 -0400" start_utc="20261228181300 +0000" stop_utc="20261228201800 +0000" air_time_start_utc="20261228181300 +0000" air_time_end_utc="20261228201800 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">GOLPE BAJO: EL JUEGO FINAL</title>
+    <sub-title lang="es">THE LONGEST YARD</sub-title>
+    <desc lang="es">Filmada en una cárcel de Nuevo México, escenario de uno de los motines más graves en la historia de los  Estados Unidos, Peter Segal vuelve a dirigir a Adam Sandler, como lo hizo en "Locos de ira" y "Como si fuera la primera vez". En esta remake de un film de 1974, Paul Crece (Sandler), un famoso jugador de fútbol americano, es encarcelado por provocar un accidente de tránsito. En prisión conoce a un oficial que le propone un reto muy singular: que forme un equipo entre los prisioneros para enfrentarse al suyo, integrado por guardias. Un veterano entrenador -interpretado por Burt Reynolds, quien protagonizó la versión original- será su guía en un juego, duro y divertido (para el espectador), que puede ser el último.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Deporte</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/rITYqIRinKD8xHR0WXSObvQONDb.jpg" />
+  </programme>
+  <programme start="20261228143700 -0300" stop="20261228163700 -0300" air_time_start="20261228143700 -0300" air_time_end="20261228163700 -0300" start_utc="20261228173700 +0000" stop_utc="20261228193700 +0000" air_time_start_utc="20261228173700 +0000" air_time_end_utc="20261228193700 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">GOLPE BAJO: EL JUEGO FINAL</title>
+    <sub-title lang="es">THE LONGEST YARD</sub-title>
+    <desc lang="es">Filmada en una cárcel de Nuevo México, escenario de uno de los motines más graves en la historia de los  Estados Unidos, Peter Segal vuelve a dirigir a Adam Sandler, como lo hizo en "Locos de ira" y "Como si fuera la primera vez". En esta remake de un film de 1974, Paul Crece (Sandler), un famoso jugador de fútbol americano, es encarcelado por provocar un accidente de tránsito. En prisión conoce a un oficial que le propone un reto muy singular: que forme un equipo entre los prisioneros para enfrentarse al suyo, integrado por guardias. Un veterano entrenador -interpretado por Burt Reynolds, quien protagonizó la versión original- será su guía en un juego, duro y divertido (para el espectador), que puede ser el último.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Deporte</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/rITYqIRinKD8xHR0WXSObvQONDb.jpg" />
+  </programme>
+  <programme start="20261228150100 -0600" stop="20261228170500 -0600" air_time_start="20261228150100 -0600" air_time_end="20261228170500 -0600" start_utc="20261228210100 +0000" stop_utc="20261228230500 +0000" air_time_start_utc="20261228210100 +0000" air_time_end_utc="20261228230500 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">GOLPE BAJO: EL JUEGO FINAL</title>
+    <sub-title lang="es">THE LONGEST YARD</sub-title>
+    <desc lang="es">Filmada en una cárcel de Nuevo México, escenario de uno de los motines más graves en la historia de los  Estados Unidos, Peter Segal vuelve a dirigir a Adam Sandler, como lo hizo en "Locos de ira" y "Como si fuera la primera vez". En esta remake de un film de 1974, Paul Crece (Sandler), un famoso jugador de fútbol americano, es encarcelado por provocar un accidente de tránsito. En prisión conoce a un oficial que le propone un reto muy singular: que forme un equipo entre los prisioneros para enfrentarse al suyo, integrado por guardias. Un veterano entrenador -interpretado por Burt Reynolds, quien protagonizó la versión original- será su guía en un juego, duro y divertido (para el espectador), que puede ser el último.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Deporte</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/rITYqIRinKD8xHR0WXSObvQONDb.jpg" />
+  </programme>
+  <programme start="20261228151200 -0500" stop="20261228170500 -0500" air_time_start="20261228151200 -0500" air_time_end="20261228170500 -0500" start_utc="20261228201200 +0000" stop_utc="20261228220500 +0000" air_time_start_utc="20261228201200 +0000" air_time_end_utc="20261228220500 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">GOLPE BAJO: EL JUEGO FINAL</title>
+    <sub-title lang="es">THE LONGEST YARD</sub-title>
+    <desc lang="es">Filmada en una cárcel de Nuevo México, escenario de uno de los motines más graves en la historia de los  Estados Unidos, Peter Segal vuelve a dirigir a Adam Sandler, como lo hizo en "Locos de ira" y "Como si fuera la primera vez". En esta remake de un film de 1974, Paul Crece (Sandler), un famoso jugador de fútbol americano, es encarcelado por provocar un accidente de tránsito. En prisión conoce a un oficial que le propone un reto muy singular: que forme un equipo entre los prisioneros para enfrentarse al suyo, integrado por guardias. Un veterano entrenador -interpretado por Burt Reynolds, quien protagonizó la versión original- será su guía en un juego, duro y divertido (para el espectador), que puede ser el último.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Deporte</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/rITYqIRinKD8xHR0WXSObvQONDb.jpg" />
+  </programme>
+  <programme start="20261228154100 -0300" stop="20261228172200 -0300" air_time_start="20261228154100 -0300" air_time_end="20261228172200 -0300" start_utc="20261228184100 +0000" stop_utc="20261228202200 +0000" air_time_start_utc="20261228184100 +0000" air_time_end_utc="20261228202200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">COMO SE FOSSE A PRIMEIRA VEZ</title>
+    <sub-title lang="pt">50 First Dates</sub-title>
+    <desc lang="pt">Adam Sandler e Drew Barrymore provaram que funcionam muito bem como par romântico em "Afinado no Amor" (1998). Em "Como Se Fosse a Primeira Vez", eles demonstram que a química ainda permanece intacta. Sandler vive o biólogo marinho Henry Roth, um conquistador que divide seu tempo entre os animais de um aquário no Havaí e encontros furtivos com turistas. Ele desconhece completamente a palavra compromisso, principalmente agora que está prestes a realizar seu sonho de viajar ao Alasca para estudar o comportamento das morsas. Mas, quando seu barco sofre uma avaria e ele desembarca em uma ilha, conhece Lucy, uma bela e sensível garota que tem apenas um problema¿ ela perde a memória todas as noites e amanhece o dia como se fosse viver tudo pela primeira vez. Esse será um tremendo desafio para o Don Juan, que deverá usar todo o seu charme para conquistá-la e reconquistá-la¿ e reconquistá-la...</desc>
+    <category lang="pt">Comédia</category>
+    <category lang="pt">Drama</category>
+    <category lang="pt">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/v8lPo8UWKyP2tIXD8N64HfNP4Pw.jpg" />
+  </programme>
+  <programme start="20261228161600 -0500" stop="20261228180400 -0500" air_time_start="20261228161600 -0500" air_time_end="20261228180400 -0500" start_utc="20261228211600 +0000" stop_utc="20261228230400 +0000" air_time_start_utc="20261228211600 +0000" air_time_end_utc="20261228230400 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">COMO SI FUERA LA PRIMERA VEZ</title>
+    <desc lang="es">Adam Sandler y Drew Barrymore dieron románticas muestras de que funcionan como pareja en "La mejor de mis bodas" (1998). El film "Como si fuera la primera vez" vuelve a unirlos en la ficción y la química entre ellos, se nota, se mantiene intacta. El biólogo marino Henry Roth divide su tiempo entre los animales de un acuario de Hawai y furtivas citas con turistas. Su vida sentimental no conoce el compromiso, menos ahora que está por cumplirse su sueño de viajar a Alaska a estudiar el comportamiento de las morsas. Pero cuando su barco sufre una avería y debe desembarcar en una isla, allí encuentra a Lucy, una bella joven que cada noche pierde la memoria y amanece sin recuerdos. Ahora este Don Juan a la deriva deberá conquistarla cada día como si fuera el primero.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/v8lPo8UWKyP2tIXD8N64HfNP4Pw.jpg" />
+  </programme>
+  <programme start="20261228161800 -0400" stop="20261228180700 -0400" air_time_start="20261228161800 -0400" air_time_end="20261228180700 -0400" start_utc="20261228201800 +0000" stop_utc="20261228220700 +0000" air_time_start_utc="20261228201800 +0000" air_time_end_utc="20261228220700 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">COMO SI FUERA LA PRIMERA VEZ</title>
+    <desc lang="es">Adam Sandler y Drew Barrymore dieron románticas muestras de que funcionan como pareja en "La mejor de mis bodas" (1998). El film "Como si fuera la primera vez" vuelve a unirlos en la ficción y la química entre ellos, se nota, se mantiene intacta. El biólogo marino Henry Roth divide su tiempo entre los animales de un acuario de Hawai y furtivas citas con turistas. Su vida sentimental no conoce el compromiso, menos ahora que está por cumplirse su sueño de viajar a Alaska a estudiar el comportamiento de las morsas. Pero cuando su barco sufre una avería y debe desembarcar en una isla, allí encuentra a Lucy, una bella joven que cada noche pierde la memoria y amanece sin recuerdos. Ahora este Don Juan a la deriva deberá conquistarla cada día como si fuera el primero.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/v8lPo8UWKyP2tIXD8N64HfNP4Pw.jpg" />
+  </programme>
+  <programme start="20261228163700 -0300" stop="20261228182800 -0300" air_time_start="20261228163700 -0300" air_time_end="20261228182800 -0300" start_utc="20261228193700 +0000" stop_utc="20261228212800 +0000" air_time_start_utc="20261228193700 +0000" air_time_end_utc="20261228212800 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">COMO SI FUERA LA PRIMERA VEZ</title>
+    <desc lang="es">Adam Sandler y Drew Barrymore dieron románticas muestras de que funcionan como pareja en "La mejor de mis bodas" (1998). El film "Como si fuera la primera vez" vuelve a unirlos en la ficción y la química entre ellos, se nota, se mantiene intacta. El biólogo marino Henry Roth divide su tiempo entre los animales de un acuario de Hawai y furtivas citas con turistas. Su vida sentimental no conoce el compromiso, menos ahora que está por cumplirse su sueño de viajar a Alaska a estudiar el comportamiento de las morsas. Pero cuando su barco sufre una avería y debe desembarcar en una isla, allí encuentra a Lucy, una bella joven que cada noche pierde la memoria y amanece sin recuerdos. Ahora este Don Juan a la deriva deberá conquistarla cada día como si fuera el primero.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/v8lPo8UWKyP2tIXD8N64HfNP4Pw.jpg" />
+  </programme>
+  <programme start="20261228170500 -0500" stop="20261228184300 -0500" air_time_start="20261228170500 -0500" air_time_end="20261228184300 -0500" start_utc="20261228220500 +0000" stop_utc="20261228234300 +0000" air_time_start_utc="20261228220500 +0000" air_time_end_utc="20261228234300 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">COMO SI FUERA LA PRIMERA VEZ</title>
+    <desc lang="es">Adam Sandler y Drew Barrymore dieron románticas muestras de que funcionan como pareja en "La mejor de mis bodas" (1998). El film "Como si fuera la primera vez" vuelve a unirlos en la ficción y la química entre ellos, se nota, se mantiene intacta. El biólogo marino Henry Roth divide su tiempo entre los animales de un acuario de Hawai y furtivas citas con turistas. Su vida sentimental no conoce el compromiso, menos ahora que está por cumplirse su sueño de viajar a Alaska a estudiar el comportamiento de las morsas. Pero cuando su barco sufre una avería y debe desembarcar en una isla, allí encuentra a Lucy, una bella joven que cada noche pierde la memoria y amanece sin recuerdos. Ahora este Don Juan a la deriva deberá conquistarla cada día como si fuera el primero.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/v8lPo8UWKyP2tIXD8N64HfNP4Pw.jpg" />
+  </programme>
+  <programme start="20261228170500 -0600" stop="20261228185300 -0600" air_time_start="20261228170500 -0600" air_time_end="20261228185300 -0600" start_utc="20261228230500 +0000" stop_utc="20261229005300 +0000" air_time_start_utc="20261228230500 +0000" air_time_end_utc="20261229005300 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">COMO SI FUERA LA PRIMERA VEZ</title>
+    <desc lang="es">Adam Sandler y Drew Barrymore dieron románticas muestras de que funcionan como pareja en "La mejor de mis bodas" (1998). El film "Como si fuera la primera vez" vuelve a unirlos en la ficción y la química entre ellos, se nota, se mantiene intacta. El biólogo marino Henry Roth divide su tiempo entre los animales de un acuario de Hawai y furtivas citas con turistas. Su vida sentimental no conoce el compromiso, menos ahora que está por cumplirse su sueño de viajar a Alaska a estudiar el comportamiento de las morsas. Pero cuando su barco sufre una avería y debe desembarcar en una isla, allí encuentra a Lucy, una bella joven que cada noche pierde la memoria y amanece sin recuerdos. Ahora este Don Juan a la deriva deberá conquistarla cada día como si fuera el primero.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Drama</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/v8lPo8UWKyP2tIXD8N64HfNP4Pw.jpg" />
+  </programme>
+  <programme start="20261228172200 -0300" stop="20261228185800 -0300" air_time_start="20261228172200 -0300" air_time_end="20261228185800 -0300" start_utc="20261228202200 +0000" stop_utc="20261228215800 +0000" air_time_start_utc="20261228202200 +0000" air_time_end_utc="20261228215800 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">QUERO FICAR COM POLLY</title>
+    <sub-title lang="pt">Along Came Polly</sub-title>
+    <desc lang="pt">"Como filmar a teoria sobre a atração dos opostos e fazer rir ao mesmo tempo? Pergunte a Jay Roach, diretor de ""Entrando Numa Fria"" e desta divertida comédia romântica. Reuben Feffer (Ben Stiller) é um corretor de seguros avesso a investimentos de riscos. Tudo em sua vida é calculado e qualquer ação cotidiana, como comer uma simples porção de amendoim, tem uma estatística delineada. Mas, apesar de ser extremamente competente no trabalho, ele logo descobre que, às vezes, a vida é avessa às regras. Quando a mulher com quem pensava ficar para sempre o abandona na lua-de-mel, tudo desmorona ao seu redor. Mas, em uma festa, Reuben conhece Polly (Jennifer Aniston), uma garçonete desorganizada e descompromissada que vai mudar sua vida. "</desc>
+    <category lang="pt">Comédia</category>
+    <category lang="pt">Romance</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/d0oHN3xA6TxOvADW64OiyYFpLOf.jpg" />
+  </programme>
+  <programme start="20261228180400 -0500" stop="20261228195400 -0500" air_time_start="20261228180400 -0500" air_time_end="20261228195400 -0500" start_utc="20261228230400 +0000" stop_utc="20261229005400 +0000" air_time_start_utc="20261228230400 +0000" air_time_end_utc="20261229005400 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">MI NOVIA POLLY</title>
+    <desc lang="es">"¿Cómo filmar la teoría sobre la atracción de los polos opuestos y hacer reír en el intento? El director de ""La familia de mi novia"", ""Zoolander"" y ""Los Fockers: la familia de mi esposo"" tuvo la respuesta. Reuben (Ben Stiller) es un asesor de riesgos para una empresa de seguros. Todo en su vida es mensurable y en cualquier hecho cotidiano, como comer maní de un plato en un bar, tiene delineada una estadística. Sin embargo, a pesar de ser excelente en su trabajo, pronto descubrirá que la vida se maneja por otras reglas, ajenas a él por completo. Cuando la mujer que pensaba ""para siempre"" lo abandona en la Luna de miel, todo parece desvanecerse. Pero en un una fiesta conocerá a Polly (Jennifer Aniston), una camarera desordenada y sin compromisos.    "</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/d0oHN3xA6TxOvADW64OiyYFpLOf.jpg" />
+  </programme>
+  <programme start="20261228180700 -0400" stop="20261228201000 -0400" air_time_start="20261228180700 -0400" air_time_end="20261228201000 -0400" start_utc="20261228220700 +0000" stop_utc="20261229001000 +0000" air_time_start_utc="20261228220700 +0000" air_time_end_utc="20261229001000 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">SON COMO NIÑOS</title>
+    <sub-title lang="es">GROWN UPS</sub-title>
+    <desc lang="es">Un grupo de amigos de la infancia se reúne el fin de semana del 4 de julio para rendirle tributo a su recién fallecido entrenador de basquetbol del colegio. Si bien estos cinco amigos ahora son hombres de negocios y padres de familia, nada impedirá que dejen salir a su niño interior para disfrutar a lo grande y revivir los buenos viejos tiempos. Pronto descubrirán que envejecer no significa necesariamente haber madurado.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/kARonxQpuSZdFraTKlCThWOBCtu.jpg" />
+  </programme>
+  <programme start="20261228182800 -0300" stop="20261228201100 -0300" air_time_start="20261228182800 -0300" air_time_end="20261228201100 -0300" start_utc="20261228212800 +0000" stop_utc="20261228231100 +0000" air_time_start_utc="20261228212800 +0000" air_time_end_utc="20261228231100 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">MI NOVIA POLLY</title>
+    <desc lang="es">"¿Cómo filmar la teoría sobre la atracción de los polos opuestos y hacer reír en el intento? El director de ""La familia de mi novia"", ""Zoolander"" y ""Los Fockers: la familia de mi esposo"" tuvo la respuesta. Reuben (Ben Stiller) es un asesor de riesgos para una empresa de seguros. Todo en su vida es mensurable y en cualquier hecho cotidiano, como comer maní de un plato en un bar, tiene delineada una estadística. Sin embargo, a pesar de ser excelente en su trabajo, pronto descubrirá que la vida se maneja por otras reglas, ajenas a él por completo. Cuando la mujer que pensaba ""para siempre"" lo abandona en la Luna de miel, todo parece desvanecerse. Pero en un una fiesta conocerá a Polly (Jennifer Aniston), una camarera desordenada y sin compromisos.    "</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/d0oHN3xA6TxOvADW64OiyYFpLOf.jpg" />
+  </programme>
+  <programme start="20261228184300 -0500" stop="20261228201700 -0500" air_time_start="20261228184300 -0500" air_time_end="20261228201700 -0500" start_utc="20261228234300 +0000" stop_utc="20261229011700 +0000" air_time_start_utc="20261228234300 +0000" air_time_end_utc="20261229011700 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">MI NOVIA POLLY</title>
+    <desc lang="es">"¿Cómo filmar la teoría sobre la atracción de los polos opuestos y hacer reír en el intento? El director de ""La familia de mi novia"", ""Zoolander"" y ""Los Fockers: la familia de mi esposo"" tuvo la respuesta. Reuben (Ben Stiller) es un asesor de riesgos para una empresa de seguros. Todo en su vida es mensurable y en cualquier hecho cotidiano, como comer maní de un plato en un bar, tiene delineada una estadística. Sin embargo, a pesar de ser excelente en su trabajo, pronto descubrirá que la vida se maneja por otras reglas, ajenas a él por completo. Cuando la mujer que pensaba ""para siempre"" lo abandona en la Luna de miel, todo parece desvanecerse. Pero en un una fiesta conocerá a Polly (Jennifer Aniston), una camarera desordenada y sin compromisos.    "</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/d0oHN3xA6TxOvADW64OiyYFpLOf.jpg" />
+  </programme>
+  <programme start="20261228185300 -0600" stop="20261228203700 -0600" air_time_start="20261228185300 -0600" air_time_end="20261228203700 -0600" start_utc="20261229005300 +0000" stop_utc="20261229023700 +0000" air_time_start_utc="20261229005300 +0000" air_time_end_utc="20261229023700 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">MI NOVIA POLLY</title>
+    <desc lang="es">"¿Cómo filmar la teoría sobre la atracción de los polos opuestos y hacer reír en el intento? El director de ""La familia de mi novia"", ""Zoolander"" y ""Los Fockers: la familia de mi esposo"" tuvo la respuesta. Reuben (Ben Stiller) es un asesor de riesgos para una empresa de seguros. Todo en su vida es mensurable y en cualquier hecho cotidiano, como comer maní de un plato en un bar, tiene delineada una estadística. Sin embargo, a pesar de ser excelente en su trabajo, pronto descubrirá que la vida se maneja por otras reglas, ajenas a él por completo. Cuando la mujer que pensaba ""para siempre"" lo abandona en la Luna de miel, todo parece desvanecerse. Pero en un una fiesta conocerá a Polly (Jennifer Aniston), una camarera desordenada y sin compromisos.    "</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Romance</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/d0oHN3xA6TxOvADW64OiyYFpLOf.jpg" />
+  </programme>
+  <programme start="20261228185800 -0300" stop="20261228195200 -0300" air_time_start="20261228185800 -0300" air_time_end="20261228195200 -0300" start_utc="20261228215800 +0000" stop_utc="20261228225200 +0000" air_time_start_utc="20261228215800 +0000" air_time_end_utc="20261228225200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">OPERAÇÃO TRANSPLANTE</title>
+    <sub-title lang="pt">Entre a Vida e a Morte</sub-title>
+    <desc lang="pt">Um novo fígado é a última esperança para um paciente que enfrenta repetidas internações e uma equipe opera mãe e filha, em transplante intervivos.</desc>
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/2oCmJ5jbipnLOnHTPSZzd8Z0XW2.jpg" />
+  </programme>
+  <programme start="20261228195200 -0300" stop="20261228214200 -0300" air_time_start="20261228195200 -0300" air_time_end="20261228214200 -0300" start_utc="20261228225200 +0000" stop_utc="20261229004200 +0000" air_time_start_utc="20261228225200 +0000" air_time_end_utc="20261229004200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">GENTE GRANDE</title>
+    <sub-title lang="pt">Grown Ups</sub-title>
+    <desc lang="pt">Após trinta anos, cinco amigos se reencontram para curtir um fim de semana com as respectivas famílias. Lenny, Kurt, Eric, Marcus e Rob terão que confrontar o fato de não serem mais tão jovens.</desc>
+    <category lang="pt">Comédia</category>
+    <category lang="pt">Família</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/kARonxQpuSZdFraTKlCThWOBCtu.jpg" />
+  </programme>
+  <programme start="20261228195400 -0500" stop="20261228220000 -0500" air_time_start="20261228195400 -0500" air_time_end="20261228220000 -0500" start_utc="20261229005400 +0000" stop_utc="20261229030000 +0000" air_time_start_utc="20261229005400 +0000" air_time_end_utc="20261229030000 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">SON COMO NIÑOS</title>
+    <sub-title lang="es">GROWN UPS</sub-title>
+    <desc lang="es">Un grupo de amigos de la infancia se reúne el fin de semana del 4 de julio para rendirle tributo a su recién fallecido entrenador de basquetbol del colegio. Si bien estos cinco amigos ahora son hombres de negocios y padres de familia, nada impedirá que dejen salir a su niño interior para disfrutar a lo grande y revivir los buenos viejos tiempos. Pronto descubrirán que envejecer no significa necesariamente haber madurado.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/kARonxQpuSZdFraTKlCThWOBCtu.jpg" />
+  </programme>
+  <programme start="20261228201000 -0400" stop="20261228220000 -0400" air_time_start="20261228201000 -0400" air_time_end="20261228220000 -0400" start_utc="20261229001000 +0000" stop_utc="20261229020000 +0000" air_time_start_utc="20261229001000 +0000" air_time_end_utc="20261229020000 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">MASTERCHEF CHILE</title>
+    <desc lang="es">La cocina más famosa del mundo abre sus puertas en Chile, donde cocineros aficionados compiten para convertirse en el próximo MasterChef.</desc>
+    <category lang="es">Entretenimiento</category>
+    <episode-num system="xmltv_ns">4.58.</episode-num>
+  </programme>
+  <programme start="20261228201100 -0300" stop="20261228220000 -0300" air_time_start="20261228201100 -0300" air_time_end="20261228220000 -0300" start_utc="20261228231100 +0000" stop_utc="20261229010000 +0000" air_time_start_utc="20261228231100 +0000" air_time_end_utc="20261229010000 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">SON COMO NIÑOS</title>
+    <sub-title lang="es">GROWN UPS</sub-title>
+    <desc lang="es">Un grupo de amigos de la infancia se reúne el fin de semana del 4 de julio para rendirle tributo a su recién fallecido entrenador de basquetbol del colegio. Si bien estos cinco amigos ahora son hombres de negocios y padres de familia, nada impedirá que dejen salir a su niño interior para disfrutar a lo grande y revivir los buenos viejos tiempos. Pronto descubrirán que envejecer no significa necesariamente haber madurado.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/kARonxQpuSZdFraTKlCThWOBCtu.jpg" />
+  </programme>
+  <programme start="20261228201700 -0500" stop="20261228220000 -0500" air_time_start="20261228201700 -0500" air_time_end="20261228220000 -0500" start_utc="20261229011700 +0000" stop_utc="20261229030000 +0000" air_time_start_utc="20261229011700 +0000" air_time_end_utc="20261229030000 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">SON COMO NIÑOS</title>
+    <sub-title lang="es">GROWN UPS</sub-title>
+    <desc lang="es">Un grupo de amigos de la infancia se reúne el fin de semana del 4 de julio para rendirle tributo a su recién fallecido entrenador de basquetbol del colegio. Si bien estos cinco amigos ahora son hombres de negocios y padres de familia, nada impedirá que dejen salir a su niño interior para disfrutar a lo grande y revivir los buenos viejos tiempos. Pronto descubrirán que envejecer no significa necesariamente haber madurado.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/kARonxQpuSZdFraTKlCThWOBCtu.jpg" />
+  </programme>
+  <programme start="20261228203700 -0600" stop="20261228223000 -0600" air_time_start="20261228203700 -0600" air_time_end="20261228223000 -0600" start_utc="20261229023700 +0000" stop_utc="20261229043000 +0000" air_time_start_utc="20261229023700 +0000" air_time_end_utc="20261229043000 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">SON COMO NIÑOS</title>
+    <sub-title lang="es">GROWN UPS</sub-title>
+    <desc lang="es">Un grupo de amigos de la infancia se reúne el fin de semana del 4 de julio para rendirle tributo a su recién fallecido entrenador de basquetbol del colegio. Si bien estos cinco amigos ahora son hombres de negocios y padres de familia, nada impedirá que dejen salir a su niño interior para disfrutar a lo grande y revivir los buenos viejos tiempos. Pronto descubrirán que envejecer no significa necesariamente haber madurado.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">Familiar</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/kARonxQpuSZdFraTKlCThWOBCtu.jpg" />
+  </programme>
+  <programme start="20261228214200 -0300" stop="20261228233000 -0300" air_time_start="20261228214200 -0300" air_time_end="20261228233000 -0300" start_utc="20261229004200 +0000" stop_utc="20261229023000 +0000" air_time_start_utc="20261229004200 +0000" air_time_end_utc="20261229023000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">GENTE GRANDE 2</title>
+    <sub-title lang="pt">Grown Ups 2</sub-title>
+    <desc lang="pt">Os amigos Lenny, Eric, Kurt e Marcus voltam a morar na mesma cidade. Suas vidas seguem o curso natural até a coisa complicar, quando os marmanjos pretendiam matar a saudade num dia de folga e acabam encarando os jovens da região, que agora dominam o lugar e acabam tendo que enfrentar alguns fantasmas do passado, entre eles o bullyng na escola.</desc>
+    <category lang="pt">Comédia</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/7JhsJxNmdW0y4IyNrHy10cECrAz.jpg" />
+  </programme>
+  <programme start="20261228220000 -0300" stop="20261228234600 -0300" air_time_start="20261228220000 -0300" air_time_end="20261228234600 -0300" start_utc="20261229010000 +0000" stop_utc="20261229024600 +0000" air_time_start_utc="20261229010000 +0000" air_time_end_utc="20261229024600 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">SON COMO NIÑOS 2</title>
+    <desc lang="es">Luego de haber vivido el mejor momento de su vida tres años atrás en su pueblo natal de Stanton, Connecticut, Lenny Feder decide dejar la ciudad de Los Ángeles y mudarse allí con su familia. Pero la vida en un pueblo chico es muy diferente a la vida de ciudad, y tanto Lenny como su familia y sus amigos de la infancia deberán enfrentarse a ciervos invasores, a matones del pasado y del presente, a fiestas temáticas fuera de control y también a los típicos problemas que atraviesa cualquier familia.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7JhsJxNmdW0y4IyNrHy10cECrAz.jpg" />
+  </programme>
+  <programme start="20261228220000 -0400" stop="20261229000300 -0400" air_time_start="20261228220000 -0400" air_time_end="20261229000300 -0400" start_utc="20261229020000 +0000" stop_utc="20261229040300 +0000" air_time_start_utc="20261229020000 +0000" air_time_end_utc="20261229040300 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">SON COMO NIÑOS 2</title>
+    <desc lang="es">Luego de haber vivido el mejor momento de su vida tres años atrás en su pueblo natal de Stanton, Connecticut, Lenny Feder decide dejar la ciudad de Los Ángeles y mudarse allí con su familia. Pero la vida en un pueblo chico es muy diferente a la vida de ciudad, y tanto Lenny como su familia y sus amigos de la infancia deberán enfrentarse a ciervos invasores, a matones del pasado y del presente, a fiestas temáticas fuera de control y también a los típicos problemas que atraviesa cualquier familia.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7JhsJxNmdW0y4IyNrHy10cECrAz.jpg" />
+  </programme>
+  <programme start="20261228220000 -0500" stop="20261228233900 -0500" air_time_start="20261228220000 -0500" air_time_end="20261228233900 -0500" start_utc="20261229030000 +0000" stop_utc="20261229043900 +0000" air_time_start_utc="20261229030000 +0000" air_time_end_utc="20261229043900 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">SON COMO NIÑOS 2</title>
+    <desc lang="es">Luego de haber vivido el mejor momento de su vida tres años atrás en su pueblo natal de Stanton, Connecticut, Lenny Feder decide dejar la ciudad de Los Ángeles y mudarse allí con su familia. Pero la vida en un pueblo chico es muy diferente a la vida de ciudad, y tanto Lenny como su familia y sus amigos de la infancia deberán enfrentarse a ciervos invasores, a matones del pasado y del presente, a fiestas temáticas fuera de control y también a los típicos problemas que atraviesa cualquier familia.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7JhsJxNmdW0y4IyNrHy10cECrAz.jpg" />
+  </programme>
+  <programme start="20261228220000 -0500" stop="20261228235300 -0500" air_time_start="20261228220000 -0500" air_time_end="20261228235300 -0500" start_utc="20261229030000 +0000" stop_utc="20261229045300 +0000" air_time_start_utc="20261229030000 +0000" air_time_end_utc="20261229045300 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">SON COMO NIÑOS 2</title>
+    <desc lang="es">Luego de haber vivido el mejor momento de su vida tres años atrás en su pueblo natal de Stanton, Connecticut, Lenny Feder decide dejar la ciudad de Los Ángeles y mudarse allí con su familia. Pero la vida en un pueblo chico es muy diferente a la vida de ciudad, y tanto Lenny como su familia y sus amigos de la infancia deberán enfrentarse a ciervos invasores, a matones del pasado y del presente, a fiestas temáticas fuera de control y también a los típicos problemas que atraviesa cualquier familia.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7JhsJxNmdW0y4IyNrHy10cECrAz.jpg" />
+  </programme>
+  <programme start="20261228223000 -0600" stop="20261229001900 -0600" air_time_start="20261228223000 -0600" air_time_end="20261229001900 -0600" start_utc="20261229043000 +0000" stop_utc="20261229061900 +0000" air_time_start_utc="20261229043000 +0000" air_time_end_utc="20261229061900 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">SON COMO NIÑOS 2</title>
+    <desc lang="es">Luego de haber vivido el mejor momento de su vida tres años atrás en su pueblo natal de Stanton, Connecticut, Lenny Feder decide dejar la ciudad de Los Ángeles y mudarse allí con su familia. Pero la vida en un pueblo chico es muy diferente a la vida de ciudad, y tanto Lenny como su familia y sus amigos de la infancia deberán enfrentarse a ciervos invasores, a matones del pasado y del presente, a fiestas temáticas fuera de control y también a los típicos problemas que atraviesa cualquier familia.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/7JhsJxNmdW0y4IyNrHy10cECrAz.jpg" />
+  </programme>
+  <programme start="20261228233000 -0300" stop="20261228235400 -0300" air_time_start="20261228233000 -0300" air_time_end="20261228235400 -0300" start_utc="20261229023000 +0000" stop_utc="20261229025400 +0000" air_time_start_utc="20261229023000 +0000" air_time_end_utc="20261229025400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/oFUd9z4U959lbogZElzO5wtSPB7.jpg" />
+  </programme>
+  <programme start="20261228233900 -0500" stop="20261229011700 -0500" air_time_start="20261228233900 -0500" air_time_end="20261229011700 -0500" start_utc="20261229043900 +0000" stop_utc="20261229061700 +0000" air_time_start_utc="20261229043900 +0000" air_time_end_utc="20261229061700 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">BUENOS VECINOS</title>
+    <sub-title lang="es">NEIGHBORS</sub-title>
+    <desc lang="es">Mac y Kelly Radner son una joven pareja que intenta criar a su pequeña hija Stella en su casa en los suburbios. De repente, una fraternidad liderada por Teddy Sanders y Pete Regazolli se muda a la casa de al lado. Al comienzo, Mac y Kelly hacen buenas migas con los Delta Psi, pero cuando una noche, al no poder dormir debido a una fiesta en la casa de al lado, Mac llama a la policía, Teddy y Pete les declaran la guerra.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/hwn0kQiRXhF8G1bEA8NqhIApkXd.jpg" />
+  </programme>
+  <programme start="20261228234600 -0300" stop="20261229012900 -0300" air_time_start="20261228234600 -0300" air_time_end="20261229012900 -0300" start_utc="20261229024600 +0000" stop_utc="20261229042900 +0000" air_time_start_utc="20261229024600 +0000" air_time_end_utc="20261229042900 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">BUENOS VECINOS</title>
+    <sub-title lang="es">NEIGHBORS</sub-title>
+    <desc lang="es">Mac y Kelly Radner son una joven pareja que intenta criar a su pequeña hija Stella en su casa en los suburbios. De repente, una fraternidad liderada por Teddy Sanders y Pete Regazolli se muda a la casa de al lado. Al comienzo, Mac y Kelly hacen buenas migas con los Delta Psi, pero cuando una noche, al no poder dormir debido a una fiesta en la casa de al lado, Mac llama a la policía, Teddy y Pete les declaran la guerra.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/hwn0kQiRXhF8G1bEA8NqhIApkXd.jpg" />
+  </programme>
+  <programme start="20261228235300 -0500" stop="20261229013400 -0500" air_time_start="20261228235300 -0500" air_time_end="20261229013400 -0500" start_utc="20261229045300 +0000" stop_utc="20261229063400 +0000" air_time_start_utc="20261229045300 +0000" air_time_end_utc="20261229063400 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">BUENOS VECINOS</title>
+    <sub-title lang="es">NEIGHBORS</sub-title>
+    <desc lang="es">Mac y Kelly Radner son una joven pareja que intenta criar a su pequeña hija Stella en su casa en los suburbios. De repente, una fraternidad liderada por Teddy Sanders y Pete Regazolli se muda a la casa de al lado. Al comienzo, Mac y Kelly hacen buenas migas con los Delta Psi, pero cuando una noche, al no poder dormir debido a una fiesta en la casa de al lado, Mac llama a la policía, Teddy y Pete les declaran la guerra.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/hwn0kQiRXhF8G1bEA8NqhIApkXd.jpg" />
+  </programme>
+  <programme start="20261228235400 -0300" stop="20261229001900 -0300" air_time_start="20261228235400 -0300" air_time_end="20261229001900 -0300" start_utc="20261229025400 +0000" stop_utc="20261229031900 +0000" air_time_start_utc="20261229025400 +0000" air_time_end_utc="20261229031900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Inspirado pelas experiências da sua infância, o comediante Chris Rock narra sua adolescência, no começo dos anos 80, como o mais velho de três irmãos do Brooklyn. Nascido e criado em um bairro da classe trabalhadora, Chris é enviado pra estudar em um colégio dominado por brancos, onde deve se esforçar para encontrar seu lugar, ao mesmo tempo em que precisa cuidar dos seus irmãos em casa.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.2.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/zThuwxhVzeSBkjEOr3e5sM860zn.jpg" />
+  </programme>
+  <programme start="20261229000300 -0400" stop="20261229015400 -0400" air_time_start="20261229000300 -0400" air_time_end="20261229015400 -0400" start_utc="20261229040300 +0000" stop_utc="20261229055400 +0000" air_time_start_utc="20261229040300 +0000" air_time_end_utc="20261229055400 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">BUENOS VECINOS</title>
+    <sub-title lang="es">NEIGHBORS</sub-title>
+    <desc lang="es">Mac y Kelly Radner son una joven pareja que intenta criar a su pequeña hija Stella en su casa en los suburbios. De repente, una fraternidad liderada por Teddy Sanders y Pete Regazolli se muda a la casa de al lado. Al comienzo, Mac y Kelly hacen buenas migas con los Delta Psi, pero cuando una noche, al no poder dormir debido a una fiesta en la casa de al lado, Mac llama a la policía, Teddy y Pete les declaran la guerra.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/hwn0kQiRXhF8G1bEA8NqhIApkXd.jpg" />
+  </programme>
+  <programme start="20261229001900 -0300" stop="20261229004300 -0300" air_time_start="20261229001900 -0300" air_time_end="20261229004300 -0300" start_utc="20261229031900 +0000" stop_utc="20261229034300 +0000" air_time_start_utc="20261229031900 +0000" air_time_end_utc="20261229034300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">O apartamento é arrombado e Julius e Rochelle decidem que seria uma boa ideia ter um cachorro, algo que Chris sempre quis. Infelizmente, Julius só está pensando na segurança e não na diversão, por isso, Chris receberá a tarefa de treinar o cachorro para ser um cão de ataque. Sem televisão para passar o tempo, Drew e Tonya encontram novas formas de se divertir, inclusive passar trotes pelo telefone.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.3.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/caHnn5yCGvvw75x3e7IM60eL89B.jpg" />
+  </programme>
+  <programme start="20261229001900 -0600" stop="20261229020100 -0600" air_time_start="20261229001900 -0600" air_time_end="20261229020100 -0600" start_utc="20261229061900 +0000" stop_utc="20261229080100 +0000" air_time_start_utc="20261229061900 +0000" air_time_end_utc="20261229080100 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">BUENOS VECINOS</title>
+    <sub-title lang="es">NEIGHBORS</sub-title>
+    <desc lang="es">Mac y Kelly Radner son una joven pareja que intenta criar a su pequeña hija Stella en su casa en los suburbios. De repente, una fraternidad liderada por Teddy Sanders y Pete Regazolli se muda a la casa de al lado. Al comienzo, Mac y Kelly hacen buenas migas con los Delta Psi, pero cuando una noche, al no poder dormir debido a una fiesta en la casa de al lado, Mac llama a la policía, Teddy y Pete les declaran la guerra.</desc>
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/hwn0kQiRXhF8G1bEA8NqhIApkXd.jpg" />
+  </programme>
+  <programme start="20261229004300 -0300" stop="20261229010700 -0300" air_time_start="20261229004300 -0300" air_time_end="20261229010700 -0300" start_utc="20261229034300 +0000" stop_utc="20261229040700 +0000" air_time_start_utc="20261229034300 +0000" air_time_end_utc="20261229040700 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Sem atividades extracurriculares no seu nome, Chris decide se unir ao grupo de redatores do jornal escolar. Mas como as suas habilidades na escrita deixam a desejar, Chris trama uma história fictícia sobre um serial killer solto nas ruas de Bed-Stuy. A história acaba parando nas manchetes de um jornal local do Brooklyn, causando pânico na comunidade.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.4.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/hr56wadiCsQlKPdB0dFEszfGCr.jpg" />
+  </programme>
+  <programme start="20261229010700 -0300" stop="20261229013000 -0300" air_time_start="20261229010700 -0300" air_time_end="20261229013000 -0300" start_utc="20261229040700 +0000" stop_utc="20261229043000 +0000" air_time_start_utc="20261229040700 +0000" air_time_end_utc="20261229043000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TODO MUNDO ODEIA O CHRIS</title>
+    <sub-title lang="pt">Todo Mundo Odeia o Natal</sub-title>
+    <sub-title lang="en">EVERYBODY HATES CHRIS</sub-title>
+    <desc lang="pt">Quando Chris descobre que Tasha (atriz convidada Paige Hurd), sua paixão de longa data, gosta de bad boys, ele decide que está na hora de deixar de lado a sua imagem de bonzinho e conquistar a garota dos seus sonhos. Enquanto isso, a família inteira está animada com o fato de Julius ter sido eleito funcionário do mês e ter ganho um jantar gratuito para toda a família em um restaurante caro. Mas, ao que parece, o presente tem algumas restrições inesperadas.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">2.5.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/2legEhLFWUdeX2RnGbj88rcWtUB.jpg" />
+  </programme>
+  <programme start="20261229011700 -0500" stop="20261229031000 -0500" air_time_start="20261229011700 -0500" air_time_end="20261229031000 -0500" start_utc="20261229061700 +0000" stop_utc="20261229081000 +0000" air_time_start_utc="20261229061700 +0000" air_time_end_utc="20261229081000 +0000" is_live="false" channel="TNT_CO.co">
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+  </programme>
+  <programme start="20261229012900 -0300" stop="20261229032200 -0300" air_time_start="20261229012900 -0300" air_time_end="20261229032200 -0300" start_utc="20261229042900 +0000" stop_utc="20261229062200 +0000" air_time_start_utc="20261229042900 +0000" air_time_end_utc="20261229062200 +0000" is_live="false" channel="TNT_AR.ar">
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+  </programme>
+  <programme start="20261229013000 -0300" stop="20261229015300 -0300" air_time_start="20261229013000 -0300" air_time_end="20261229015300 -0300" start_utc="20261229043000 +0000" stop_utc="20261229045300 +0000" air_time_start_utc="20261229043000 +0000" air_time_end_utc="20261229045300 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">O Primeiro Encontro</sub-title>
+    <sub-title lang="en">JUST INFATUATION</sub-title>
+    <desc lang="pt">Will e Carlton espionam Ashley quando ela sai para o seu "primeiro encontro" com um famoso cantor de rap chamado Little T.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.23.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/n3UWdEVAtBpGWgeZyrKSDZMyWjO.jpg" />
+  </programme>
+  <programme start="20261229013400 -0500" stop="20261229032700 -0500" air_time_start="20261229013400 -0500" air_time_end="20261229032700 -0500" start_utc="20261229063400 +0000" stop_utc="20261229082700 +0000" air_time_start_utc="20261229063400 +0000" air_time_end_utc="20261229082700 +0000" is_live="false" channel="TNT_PAN.co">
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+  </programme>
+  <programme start="20261229015300 -0300" stop="20261229021700 -0300" air_time_start="20261229015300 -0300" air_time_end="20261229021700 -0300" start_utc="20261229045300 +0000" stop_utc="20261229051700 +0000" air_time_start_utc="20261229045300 +0000" air_time_end_utc="20261229051700 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Faz Parte do Meu Plano</sub-title>
+    <sub-title lang="en">WORKING IT OUT</sub-title>
+    <desc lang="pt">Para manter seu novo emprego como assistente pessoal de uma estrela do cinema (Queen Latifah), Hilary tem que aceitar sair com Jazz, melhor amigo de Will.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">0.24.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/fXCfqkkQgQJIjC0cpwqq049agk3.jpg" />
+  </programme>
+  <programme start="20261229015400 -0400" stop="20261229034900 -0400" air_time_start="20261229015400 -0400" air_time_end="20261229034900 -0400" start_utc="20261229055400 +0000" stop_utc="20261229074900 +0000" air_time_start_utc="20261229055400 +0000" air_time_end_utc="20261229074900 +0000" is_live="false" channel="TNT_CL.cl">
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+  </programme>
+  <programme start="20261229020100 -0600" stop="20261229035500 -0600" air_time_start="20261229020100 -0600" air_time_end="20261229035500 -0600" start_utc="20261229080100 +0000" stop_utc="20261229095500 +0000" air_time_start_utc="20261229080100 +0000" air_time_end_utc="20261229095500 +0000" is_live="false" channel="TNT_MX.mx">
+    <category lang="es">Comedia</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+  </programme>
+  <programme start="20261229021700 -0300" stop="20261229023900 -0300" air_time_start="20261229021700 -0300" air_time_end="20261229023900 -0300" start_utc="20261229051700 +0000" stop_utc="20261229053900 +0000" air_time_start_utc="20261229051700 +0000" air_time_end_utc="20261229053900 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">Movendo Céus e Terra</sub-title>
+    <sub-title lang="en">DID THE EARTH MOVE FOR YOU?</sub-title>
+    <desc lang="pt">Os relacionamentos na família de Will passam por estranhas mudanças depois que um terremoto acomete a cidade.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">1.0.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/fVm2oTF46lofsJsEdZxa053KhMN.jpg" />
+  </programme>
+  <programme start="20261229023900 -0300" stop="20261229030100 -0300" air_time_start="20261229023900 -0300" air_time_end="20261229030100 -0300" start_utc="20261229053900 +0000" stop_utc="20261229060100 +0000" air_time_start_utc="20261229053900 +0000" air_time_end_utc="20261229060100 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">UM MALUCO NO PEDAÇO</title>
+    <sub-title lang="pt">A Mãe de Todas as Batalhas</sub-title>
+    <sub-title lang="en">THE MOTHER OF ALL BATTLES</sub-title>
+    <desc lang="pt">Uma verdadeira guerra começa entre os pais de Ashley - Philip e Vivian - e os pais de uma garota que tem a importunado.</desc>
+    <category lang="pt">Comédia</category>
+    <episode-num system="xmltv_ns">1.1.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/i8VZoVnDVx6JRpR73fN3oaeM6Ra.jpg" />
+  </programme>
+  <programme start="20261229030100 -0300" stop="20261229050200 -0300" air_time_start="20261229030100 -0300" air_time_end="20261229050200 -0300" start_utc="20261229060100 +0000" stop_utc="20261229080200 +0000" air_time_start_utc="20261229060100 +0000" air_time_end_utc="20261229080200 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">O PROTETOR 2</title>
+    <sub-title lang="pt">The Equalizer 2</sub-title>
+    <desc lang="pt">O Protetor 2 conta a história de Robert McCall (Denzel Washington), um homem que agora trabalha como motorista e ajuda as pessoas que enfrentam dificuldades decorrentes de injustiças, em Massachusetts, Estados Unidos. Quando sua amiga Susan Plummer (Melissa Leo) é morta durante a investigação de um assassinato na Bélgica, ele decide sair do anonimato e encontrar seu antigo parceiro, Dave (Pedro Pascal), no intuito de encontrar pistas sobre o autor do crime.</desc>
+    <category lang="pt">Crime</category>
+    <category lang="pt">Policial</category>
+    <category lang="pt">Suspense</category>
+    <icon src="https://media.themoviedb.org/t/p/w500/z7noaCJ4KtmhwHw7QcNtnMMo4Qy.jpg" />
+  </programme>
+  <programme start="20261229031000 -0500" stop="20261229050700 -0500" air_time_start="20261229031000 -0500" air_time_end="20261229050700 -0500" start_utc="20261229081000 +0000" stop_utc="20261229100700 +0000" air_time_start_utc="20261229081000 +0000" air_time_end_utc="20261229100700 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">EL JUSTICIERO 2</title>
+    <sub-title lang="es">THE EQUALIZER 2</sub-title>
+    <desc lang="es">El ex Marine y espía de la Agencia de Inteligencia de la Defensa Robert McCall vive hoy en un complejo de departamentos en Massachusetts. Trabaja como chofer y ayuda a los menos afortunados con la ayuda de su amiga Susan Plummer. Cuando Susan es asesinada, McCall sale en busca de venganza, y deberá enfrentarse a un grupo de asesinos profesionales bien entrenados que no pararán hasta destruirlo.</desc>
+    <category lang="es">Crimen</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/z7noaCJ4KtmhwHw7QcNtnMMo4Qy.jpg" />
+  </programme>
+  <programme start="20261229032200 -0300" stop="20261229052200 -0300" air_time_start="20261229032200 -0300" air_time_end="20261229052200 -0300" start_utc="20261229062200 +0000" stop_utc="20261229082200 +0000" air_time_start_utc="20261229062200 +0000" air_time_end_utc="20261229082200 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">EL JUSTICIERO 2</title>
+    <sub-title lang="es">THE EQUALIZER 2</sub-title>
+    <desc lang="es">El ex Marine y espía de la Agencia de Inteligencia de la Defensa Robert McCall vive hoy en un complejo de departamentos en Massachusetts. Trabaja como chofer y ayuda a los menos afortunados con la ayuda de su amiga Susan Plummer. Cuando Susan es asesinada, McCall sale en busca de venganza, y deberá enfrentarse a un grupo de asesinos profesionales bien entrenados que no pararán hasta destruirlo.</desc>
+    <category lang="es">Crimen</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/z7noaCJ4KtmhwHw7QcNtnMMo4Qy.jpg" />
+  </programme>
+  <programme start="20261229032700 -0500" stop="20261229052400 -0500" air_time_start="20261229032700 -0500" air_time_end="20261229052400 -0500" start_utc="20261229082700 +0000" stop_utc="20261229102400 +0000" air_time_start_utc="20261229082700 +0000" air_time_end_utc="20261229102400 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">EL JUSTICIERO 2</title>
+    <sub-title lang="es">THE EQUALIZER 2</sub-title>
+    <desc lang="es">El ex Marine y espía de la Agencia de Inteligencia de la Defensa Robert McCall vive hoy en un complejo de departamentos en Massachusetts. Trabaja como chofer y ayuda a los menos afortunados con la ayuda de su amiga Susan Plummer. Cuando Susan es asesinada, McCall sale en busca de venganza, y deberá enfrentarse a un grupo de asesinos profesionales bien entrenados que no pararán hasta destruirlo.</desc>
+    <category lang="es">Crimen</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/z7noaCJ4KtmhwHw7QcNtnMMo4Qy.jpg" />
+  </programme>
+  <programme start="20261229034900 -0400" stop="20261229055200 -0400" air_time_start="20261229034900 -0400" air_time_end="20261229055200 -0400" start_utc="20261229074900 +0000" stop_utc="20261229095200 +0000" air_time_start_utc="20261229074900 +0000" air_time_end_utc="20261229095200 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">EL JUSTICIERO 2</title>
+    <sub-title lang="es">THE EQUALIZER 2</sub-title>
+    <desc lang="es">El ex Marine y espía de la Agencia de Inteligencia de la Defensa Robert McCall vive hoy en un complejo de departamentos en Massachusetts. Trabaja como chofer y ayuda a los menos afortunados con la ayuda de su amiga Susan Plummer. Cuando Susan es asesinada, McCall sale en busca de venganza, y deberá enfrentarse a un grupo de asesinos profesionales bien entrenados que no pararán hasta destruirlo.</desc>
+    <category lang="es">Crimen</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/z7noaCJ4KtmhwHw7QcNtnMMo4Qy.jpg" />
+  </programme>
+  <programme start="20261229035500 -0600" stop="20261229055700 -0600" air_time_start="20261229035500 -0600" air_time_end="20261229055700 -0600" start_utc="20261229095500 +0000" stop_utc="20261229115700 +0000" air_time_start_utc="20261229095500 +0000" air_time_end_utc="20261229115700 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">EL JUSTICIERO 2</title>
+    <sub-title lang="es">THE EQUALIZER 2</sub-title>
+    <desc lang="es">El ex Marine y espía de la Agencia de Inteligencia de la Defensa Robert McCall vive hoy en un complejo de departamentos en Massachusetts. Trabaja como chofer y ayuda a los menos afortunados con la ayuda de su amiga Susan Plummer. Cuando Susan es asesinada, McCall sale en busca de venganza, y deberá enfrentarse a un grupo de asesinos profesionales bien entrenados que no pararán hasta destruirlo.</desc>
+    <category lang="es">Crimen</category>
+    <category lang="es">Policial</category>
+    <category lang="es">Suspenso</category>
+    <category lang="es">PELÍCULA TNT</category>
+    <franchise>PELÍCULA TNT</franchise>
+    <icon src="https://media.themoviedb.org/t/p/w500/z7noaCJ4KtmhwHw7QcNtnMMo4Qy.jpg" />
+  </programme>
+  <programme start="20261229050200 -0300" stop="20261229053700 -0300" air_time_start="20261229050200 -0300" air_time_end="20261229053700 -0300" start_utc="20261229080200 +0000" stop_utc="20261229083700 +0000" air_time_start_utc="20261229080200 +0000" air_time_end_utc="20261229083700 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="pt">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="pt">Variedades</category>
+    <episode-num system="xmltv_ns">.17.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261229050700 -0500" stop="20261229055000 -0500" air_time_start="20261229050700 -0500" air_time_end="20261229055000 -0500" start_utc="20261229100700 +0000" stop_utc="20261229105000 +0000" air_time_start_utc="20261229100700 +0000" air_time_end_utc="20261229105000 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">FALLING SKIES</title>
+    <sub-title lang="es">Todos tienen sus razones</sub-title>
+    <sub-title lang="en">EVERYBODY HAS THEIR REASONS</sub-title>
+    <desc lang="es">La 2nd Mass encuentra refugio en una base militar que está bajo el mando de la capitana Katie Marshall, un antiguo amor de Weaver. A medida que los dos grupos planean el ataque final contra los Espheni, la 2nd Mass comienza a darse cuenta de que las cosas no son exactamente lo que parecen.</desc>
+    <category lang="es">Ciencia Ficción</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">4.6.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/tvvyFaYB3DlRJd99mTnxmeB5XvO.jpg" />
+  </programme>
+  <programme start="20261229052200 -0300" stop="20261229060000 -0300" air_time_start="20261229052200 -0300" air_time_end="20261229060000 -0300" start_utc="20261229082200 +0000" stop_utc="20261229090000 +0000" air_time_start_utc="20261229082200 +0000" air_time_end_utc="20261229090000 +0000" is_live="false" channel="TNT_AR.ar">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">.21.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261229052400 -0500" stop="20261229060000 -0500" air_time_start="20261229052400 -0500" air_time_end="20261229060000 -0500" start_utc="20261229102400 +0000" stop_utc="20261229110000 +0000" air_time_start_utc="20261229102400 +0000" air_time_end_utc="20261229110000 +0000" is_live="false" channel="TNT_PAN.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE 2026</title>
+    <sub-title lang="es">HOLLYWOOD ONE ON ONE</sub-title>
+    <category lang="es">Entretenimiento</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">.18.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261229053700 -0300" stop="20261229055100 -0300" air_time_start="20261229053700 -0300" air_time_end="20261229055100 -0300" start_utc="20261229083700 +0000" stop_utc="20261229085100 +0000" air_time_start_utc="20261229083700 +0000" air_time_end_utc="20261229085100 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">HOLLYWOOD ONE ON ONE</title>
+    <category lang="pt">Talk Show</category>
+    <category lang="pt">Notícias De Entretenimento</category>
+    <episode-num system="xmltv_ns">.63.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261229055000 -0500" stop="20261229060000 -0500" air_time_start="20261229055000 -0500" air_time_end="20261229060000 -0500" start_utc="20261229105000 +0000" stop_utc="20261229110000 +0000" air_time_start_utc="20261229105000 +0000" air_time_end_utc="20261229110000 +0000" is_live="false" channel="TNT_CO.co">
+    <title lang="es">HOLLYWOOD ONE ON ONE</title>
+    <category lang="es">Entrevistas</category>
+    <category lang="es">Noticias De Entretenimiento</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">.52.</episode-num>
+    <icon src="https://media.themoviedb.org/t/p/w500/smcIgOTLVAEmHtM3gI2hamM3Ezi.jpg" />
+  </programme>
+  <programme start="20261229055100 -0300" stop="20261229055400 -0300" air_time_start="20261229055100 -0300" air_time_end="20261229055400 -0300" start_utc="20261229085100 +0000" stop_utc="20261229085400 +0000" air_time_start_utc="20261229085100 +0000" air_time_end_utc="20261229085400 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TNT BUZZ</title>
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">14.114.</episode-num>
+  </programme>
+  <programme start="20261229055200 -0400" stop="20261229055500 -0400" air_time_start="20261229055200 -0400" air_time_end="20261229055500 -0400" start_utc="20261229095200 +0000" stop_utc="20261229095500 +0000" air_time_start_utc="20261229095200 +0000" air_time_end_utc="20261229095500 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">14.127.</episode-num>
+  </programme>
+  <programme start="20261229055400 -0300" stop="20261229055600 -0300" air_time_start="20261229055400 -0300" air_time_end="20261229055600 -0300" start_utc="20261229085400 +0000" stop_utc="20261229085600 +0000" air_time_start_utc="20261229085400 +0000" air_time_end_utc="20261229085600 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TNT BUZZ</title>
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">14.115.</episode-num>
+  </programme>
+  <programme start="20261229055500 -0400" stop="20261229055700 -0400" air_time_start="20261229055500 -0400" air_time_end="20261229055700 -0400" start_utc="20261229095500 +0000" stop_utc="20261229095700 +0000" air_time_start_utc="20261229095500 +0000" air_time_end_utc="20261229095700 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">14.129.</episode-num>
+  </programme>
+  <programme start="20261229055600 -0300" stop="20261229060000 -0300" air_time_start="20261229055600 -0300" air_time_end="20261229060000 -0300" start_utc="20261229085600 +0000" stop_utc="20261229090000 +0000" air_time_start_utc="20261229085600 +0000" air_time_end_utc="20261229090000 +0000" is_live="false" channel="TNT_BR.br">
+    <title lang="pt">TNT BUZZ</title>
+    <category lang="pt">Animación</category>
+    <episode-num system="xmltv_ns">14.116.</episode-num>
+  </programme>
+  <programme start="20261229055700 -0400" stop="20261229060000 -0400" air_time_start="20261229055700 -0400" air_time_end="20261229060000 -0400" start_utc="20261229095700 +0000" stop_utc="20261229100000 +0000" air_time_start_utc="20261229095700 +0000" air_time_end_utc="20261229100000 +0000" is_live="false" channel="TNT_CL.cl">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">14.131.</episode-num>
+  </programme>
+  <programme start="20261229055700 -0600" stop="20261229060000 -0600" air_time_start="20261229055700 -0600" air_time_end="20261229060000 -0600" start_utc="20261229115700 +0000" stop_utc="20261229120000 +0000" air_time_start_utc="20261229115700 +0000" air_time_end_utc="20261229120000 +0000" is_live="false" channel="TNT_MX.mx">
+    <title lang="es">TNT BUZZ</title>
+    <category lang="es">Animación</category>
+    <category lang="es">HOLLYWOOD ONE ON ONE</category>
+    <franchise>HOLLYWOOD ONE ON ONE</franchise>
+    <episode-num system="xmltv_ns">14.119.</episode-num>
   </programme>
 </tv>
