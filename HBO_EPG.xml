@@ -15,55 +15,6 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261226201100 -0600" stop="20261226220000 -0600" air_time_start="20261226201100 -0600" air_time_end="20261226220000 -0600" start_utc="20261227021100 +0000" stop_utc="20261227040000 +0000" air_time_start_utc="20261227021100 +0000" air_time_end_utc="20261227040000 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Una Película de Minecraft</title>
-    <sub-title lang="es">A Minecraft Movie</sub-title>
-    <desc lang="es">Henry, Natalie, Dawn y Garrett, cuatro inadaptados, son arrastrados a un misterioso portal hacia el extraño y cúbico mundo principal. Para volver a casa, tendrán que dominar este mundo con la ayuda de un artesano inesperado y experto llamado, Steve, mientras se embarcan en una búsqueda mágica.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg" />
-  </programme>
-  <programme start="20261226220000 -0600" stop="20261226234100 -0600" air_time_start="20261226220000 -0600" air_time_end="20261226234100 -0600" start_utc="20261227040000 +0000" stop_utc="20261227054100 +0000" air_time_start_utc="20261227040000 +0000" air_time_end_utc="20261227054100 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Resident Evil: Noche Cero</title>
-    <sub-title lang="es">Resident Evil</sub-title>
-    <desc lang="es">Años después de que una epidemia viral causara un apocalipsis mundial, Jade Wesker jura hundir a los responsables... mientras libra una batalla de supervivencia.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/3icyRAqgakNcQn6aDVz9libFmBA.jpg" />
-  </programme>
-  <programme start="20261226223900 -0400" stop="20261227003100 -0400" air_time_start="20261226223900 -0400" air_time_end="20261227003100 -0400" start_utc="20261227023900 +0000" stop_utc="20261227043100 +0000" air_time_start_utc="20261227023900 +0000" air_time_end_utc="20261227043100 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Supergirl</title>
-    <sub-title lang="es">Las aventuras de Supergirl</sub-title>
-    <sub-title lang="en">Supergirl</sub-title>
-    <desc lang="es">Cuando una nueva amenaza emerge en National City, Kara / Supergirl forma equipo con su primo, Clark Kent / Superman, para detenerla. Kara se siente emocionada de tener familia en la ciudad pero eso deja a Alex sintiéndose un poco desplazada. Mientras tanto, Hank y Supergirl están sorprendidos por la nave que llegó a la Tierra.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/54KIfdTEzOliHDKx0OkzYGqAICx.jpg" />
-  </programme>
-  <programme start="20261226234000 -0300" stop="20261227014000 -0300" air_time_start="20261226234000 -0300" air_time_end="20261227014000 -0300" start_utc="20261227024000 +0000" stop_utc="20261227044000 +0000" air_time_start_utc="20261227024000 +0000" air_time_end_utc="20261227044000 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Mortal Kombat II</title>
-    <desc lang="es">Los campeones favoritos de los fans —ahora acompañados por el mismísimo Johnny Cage— se enfrentan entre sí en la batalla definitiva, sangrienta y sin reglas, para derrotar el oscuro dominio de Shao Kahn, que amenaza con destruir el Reino de la Tierra y a sus defensores.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/kKffDryQNDBNvj1tllxKDrAUZ3w.jpg" />
-  </programme>
-  <programme start="20261226234000 -0300" stop="20261227012100 -0300" air_time_start="20261226234000 -0300" air_time_end="20261227012100 -0300" start_utc="20261227024000 +0000" stop_utc="20261227042100 +0000" air_time_start_utc="20261227024000 +0000" air_time_end_utc="20261227042100 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Resident Evil: Noche Cero</title>
-    <sub-title lang="es">Resident Evil</sub-title>
-    <desc lang="es">Años después de que una epidemia viral causara un apocalipsis mundial, Jade Wesker jura hundir a los responsables... mientras libra una batalla de supervivencia.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/3icyRAqgakNcQn6aDVz9libFmBA.jpg" />
-  </programme>
-  <programme start="20261226234100 -0300" stop="20261227013100 -0300" air_time_start="20261226234100 -0300" air_time_end="20261227013100 -0300" start_utc="20261227024100 +0000" stop_utc="20261227043100 +0000" air_time_start_utc="20261227024100 +0000" air_time_end_utc="20261227043100 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Sobrenatural: Agora Entre Nós</title>
-    <sub-title lang="pt">Insidious: Out of the Further</sub-title>
-    <desc lang="pt">Os irmãos Dean e Sam vasculham o país em busca de atividades paranormais, brigando com demônios, fantasmas e monstros no caminho.</desc>
-    <category lang="pt">Suspense</category>
-    <category lang="pt">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/w2xDGa1252imRPgCbiY48AbkRBn.jpg" />
-  </programme>
   <programme start="20261226234100 -0600" stop="20261227013500 -0600" air_time_start="20261226234100 -0600" air_time_end="20261227013500 -0600" start_utc="20261227054100 +0000" stop_utc="20261227073500 +0000" air_time_start_utc="20261227054100 +0000" air_time_end_utc="20261227073500 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Supergirl</title>
     <sub-title lang="es">Las aventuras de Supergirl</sub-title>
@@ -73,31 +24,6 @@
     <category lang="es">Aventuras</category>
     <icon src="https://media.themoviedb.org/t/p/w500/54KIfdTEzOliHDKx0OkzYGqAICx.jpg" />
   </programme>
-  <programme start="20261227003100 -0400" stop="20261227020700 -0400" air_time_start="20261227003100 -0400" air_time_end="20261227020700 -0400" start_utc="20261227043100 +0000" stop_utc="20261227060700 +0000" air_time_start_utc="20261227043100 +0000" air_time_end_utc="20261227060700 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">A Sacrifice</title>
-    <desc lang="es">Ben, un escritor y psicólogo social, se traslada a Berlín para investigar el poder de las sectas. Mazzy, su hija, se enamora de un chico con siniestras intenciones. La situación se vuelve aterradora cuando una peligrosa secta amenaza sus vidas.</desc>
-    <category lang="es">Drama</category>
-    <category lang="es">Policial</category>
-    <category lang="es">Suspenso</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/ch0kqAxTI6VMgDNPWCiN0ZFCwfs.jpg" />
-  </programme>
-  <programme start="20261227012100 -0300" stop="20261227034000 -0300" air_time_start="20261227012100 -0300" air_time_end="20261227034000 -0300" start_utc="20261227042100 +0000" stop_utc="20261227064000 +0000" air_time_start_utc="20261227042100 +0000" air_time_end_utc="20261227064000 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Jurassic World: Renace</title>
-    <sub-title lang="es">Jurassic World: Rebirth</sub-title>
-    <desc lang="es">La pandilla del Campamento Cretácico se reúne para develar un misterio y descubre una conspiración mundial que amenaza a los dinosaurios... y a ellos mismos.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/zNriRTr0kWwyaXPzdg1EIxf0BWk.jpg" />
-  </programme>
-  <programme start="20261227013100 -0300" stop="20261227034900 -0300" air_time_start="20261227013100 -0300" air_time_end="20261227034900 -0300" start_utc="20261227043100 +0000" stop_utc="20261227064900 +0000" air_time_start_utc="20261227043100 +0000" air_time_end_utc="20261227064900 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Capitão Phillips</title>
-    <sub-title lang="pt">Captain Phillips</sub-title>
-    <desc lang="pt">O filme conta a verdadeira história do capitão Richard Phillips e o sequestro do MV Maersk Alabama em 2009 por piratas somalis, o primeiro navio de carga norte-americano a ser sequestrado em duzentos anos.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Drama</category>
-    <category lang="pt">Suspense</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/fLrGQzvfhTwn9m7AqlJh65FMFfG.jpg" />
-  </programme>
   <programme start="20261227013500 -0600" stop="20261227031600 -0600" air_time_start="20261227013500 -0600" air_time_end="20261227031600 -0600" start_utc="20261227073500 +0000" stop_utc="20261227091600 +0000" air_time_start_utc="20261227073500 +0000" air_time_end_utc="20261227091600 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">La Secta</title>
     <sub-title lang="es">A Sacrifice</sub-title>
@@ -106,14 +32,6 @@
     <category lang="es">Policial</category>
     <category lang="es">Suspenso</category>
     <icon src="https://media.themoviedb.org/t/p/w500/6jHy9XtLzs4aR5vC5Y18lRmoQp4.jpg" />
-  </programme>
-  <programme start="20261227014000 -0300" stop="20261227034800 -0300" air_time_start="20261227014000 -0300" air_time_end="20261227034800 -0300" start_utc="20261227044000 +0000" stop_utc="20261227064800 +0000" air_time_start_utc="20261227044000 +0000" air_time_end_utc="20261227064800 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">La Huérfana</title>
-    <sub-title lang="es">Orphan</sub-title>
-    <desc lang="es">Algo pasa con Esther y jamás imaginarás su secreto. Kate y John adoptan a Esther, una niña de nueve años, encantadora y muy madura para su edad. Todo parece marchar bien hasta que empiezan a ocurrir situaciones extrañas. Kate notará que la niña esconde algo terrible y hará todo lo que esté a su alcance para salvar a su marido y sus otros dos hijos de la retorcida pequeña. Un thriller terrorífico, protagonizado por Vera Farmiga (Los infiltrados), Peter Sarsgaard (Plan de Vuelo) e Isabelle Fuhrman (Los juegos del hambre). Una niña, un secreto, una familia en peligro. El mal tiene un nuevo nombre y es Esther.</desc>
-    <category lang="es">Suspenso</category>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/hHlFspcHTLGFo8BwOSCsX9eHtbY.jpg" />
   </programme>
   <programme start="20261227020700 -0400" stop="20261227044400 -0400" air_time_start="20261227020700 -0400" air_time_end="20261227044400 -0400" start_utc="20261227060700 +0000" stop_utc="20261227084400 +0000" air_time_start_utc="20261227060700 +0000" air_time_end_utc="20261227084400 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">The Dark Knight</title>
