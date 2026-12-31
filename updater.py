@@ -92,6 +92,10 @@ def is_generic_synopsis(text):
         "sinopsisporconfirmar",
         "porconfirmar",
         "nohaydisponibleunasinopsis",
+        "craigysusdosmejoresamigoskelseyjppasanpor",
+        "craigysusdosmejoresamigoskelseyypasanpor",
+        "craigysusdosmejoresamigoskelseyyjpvivenunaaventura",
+        "enlosagrestessuburbiosdelbosque",
     ]
     if any(pat in s for pat in generic_patterns):
         return True
@@ -121,30 +125,78 @@ def _get_tmdb_langs(lang="es"):
     return ["es-MX", "es-ES"]
 
 
+SERIES_ALIASES = {
+    "el mundo de craig": ["Craig of the Creek", "El mundo de Craig"],
+    "o mundo de craig": ["Craig of the Creek", "O Mundo de Craig"],
+    "los jovenes titanes en accion": ["Teen Titans Go!"],
+    "los jóvenes titanes en acción": ["Teen Titans Go!"],
+    "el increible mundo de gumball": ["The Amazing World of Gumball"],
+    "el increíble mundo de gumball": ["The Amazing World of Gumball"],
+    "el maravillosamente extrano mundo de gumball": ["The Wonderfully Weird World of Gumball"],
+    "el maravillosamente extraño mundo de gumball": ["The Wonderfully Weird World of Gumball"],
+    "un show mas": ["Regular Show"],
+    "un show más": ["Regular Show"],
+    "escandalosos": ["We Bare Bears"],
+    "escandalositos": ["We Bare Bears"],
+}
+
+
 def _resolve_tv_id(series_title, headers, langs_to_try):
     series_title = clean_unicode(series_title)
     cache_key = f"{series_title}|{','.join(langs_to_try)}|tv_id"
     if cache_key in tmdb_show_cache:
         return tmdb_show_cache[cache_key]
 
-    search_queries = [series_title]
-    clean_title = re.sub(r"[:\-].*", "", series_title).strip()
-    if clean_title and clean_title.lower() != series_title.lower():
-        search_queries.append(clean_title)
+    norm_series = normalize_title(series_title)
+    search_queries = []
+    for alias in SERIES_ALIASES.get(re.sub(r"\s+", " ", re.sub(r"[^a-z0-9áéíóúñ\s]", "", series_title.lower())).strip(), []):
+        if alias not in search_queries:
+            search_queries.append(alias)
+    for q in [series_title, re.sub(r"[:\-].*", "", series_title).strip()]:
+        q = clean_unicode(q)
+        if q and q not in search_queries:
+            search_queries.append(q)
+
+    best_match = None
+    best_score = -1
 
     for tmdb_lang in langs_to_try + ["en-US"]:
         for query in search_queries:
             data = _tmdb_get("https://api.themoviedb.org/3/search/tv", headers, {"query": query, "language": tmdb_lang})
             results = data.get("results") or []
-            if results:
-                tv_id = results[0].get("id")
-                num_seasons = 10
-                if tv_id:
-                    det = _tmdb_get(f"https://api.themoviedb.org/3/tv/{tv_id}", headers, {})
-                    if det.get("number_of_seasons"):
-                        num_seasons = min(int(det["number_of_seasons"]), 15)
-                tmdb_show_cache[cache_key] = (tv_id, num_seasons)
-                return (tv_id, num_seasons)
+            for item in results[:5]:
+                name = clean_unicode(item.get("name") or "")
+                orig_name = clean_unicode(item.get("original_name") or "")
+                n_name = normalize_title(name)
+                n_orig = normalize_title(orig_name)
+                n_q = normalize_title(query)
+                score = 0
+                if norm_series and (n_name == norm_series or n_orig == norm_series):
+                    score += 100
+                if n_q and (n_name == n_q or n_orig == n_q):
+                    score += 80
+                if "craig" in norm_series and ("craig" in n_name or "craig" in n_orig):
+                    score += 50
+                if item.get("first_air_date", "").startswith("2018"):
+                    score += 20
+                score += min(float(item.get("popularity") or 0) / 10.0, 20)
+                if score > best_score:
+                    best_score = score
+                    best_match = item
+            if best_match and best_score >= 140:
+                break
+        if best_match and best_score >= 140:
+            break
+
+    if best_match:
+        tv_id = best_match.get("id")
+        num_seasons = 10
+        if tv_id:
+            det = _tmdb_get(f"https://api.themoviedb.org/3/tv/{tv_id}", headers, {})
+            if det.get("number_of_seasons"):
+                num_seasons = min(int(det["number_of_seasons"]), 15)
+        tmdb_show_cache[cache_key] = (tv_id, num_seasons)
+        return (tv_id, num_seasons)
 
     tmdb_show_cache[cache_key] = (None, 0)
     return (None, 0)
@@ -245,6 +297,11 @@ def fetch_tmdb_episode_details(series_title, season_str, ep_str, ep_title_en="",
     best_title = ""
     best_overview = ""
     norm_curr_es = normalize_title(ep_title_es) if ep_title_es and not is_generic_ep_label(ep_title_es) else ""
+
+    if matched_season is None and s_num is not None:
+        matched_season = s_num
+    if matched_ep_num is None and e_num is not None:
+        matched_ep_num = e_num
 
     if matched_season is not None and matched_ep_num is not None:
         for tmdb_lang in langs_to_try:
@@ -921,14 +978,12 @@ def process_daily_feed(root, feed_cfg, xls_path, monthly_meta=None, token=None):
             pass
 
         if not desc_es:
-            if col_ep_desc and pd.notna(row.get(col_ep_desc)) and clean_unicode(row.get(col_ep_desc)):
-                cand_ep_desc = clean_unicode(row.get(col_ep_desc))
-                if not is_generic_synopsis(cand_ep_desc):
-                    desc_es = cand_ep_desc
-            if not desc_es and col_desc and pd.notna(row.get(col_desc)) and clean_unicode(row.get(col_desc)):
-                cand_desc = clean_unicode(row.get(col_desc))
-                if not is_generic_synopsis(cand_desc):
-                    desc_es = cand_desc
+            for d_col in (col_ep_desc, col_desc):
+                if d_col and pd.notna(row.get(d_col)):
+                    cand_desc = clean_unicode(row.get(d_col))
+                    if cand_desc and not is_generic_synopsis(cand_desc):
+                        desc_es = cand_desc
+                        break
 
         sub_es = "" if is_generic_ep_label(ep_name_val) else ep_name_val
         sub_en = "" if is_generic_ep_label(ep_name_en_val) else ep_name_en_val
