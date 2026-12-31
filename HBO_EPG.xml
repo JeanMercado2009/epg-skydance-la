@@ -15,246 +15,10 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261227190000 -0600" stop="20261227200100 -0600" air_time_start="20261227190000 -0600" air_time_end="20261227200100 -0600" start_utc="20261228010000 +0000" stop_utc="20261228020100 +0000" air_time_start_utc="20261228010000 +0000" air_time_end_utc="20261228020100 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 01</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261227200100 -0600" stop="20261227210900 -0600" air_time_start="20261227200100 -0600" air_time_end="20261227210900 -0600" start_utc="20261228020100 +0000" stop_utc="20261228030900 +0000" air_time_start_utc="20261228020100 +0000" air_time_end_utc="20261228030900 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Sombrero Seleccionador</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 02</sub-title>
-    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261227210000 -0400" stop="20261227220100 -0400" air_time_start="20261227210000 -0400" air_time_end="20261227220100 -0400" start_utc="20261228010000 +0000" stop_utc="20261228020100 +0000" air_time_start_utc="20261228010000 +0000" air_time_end_utc="20261228020100 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Harry Potter and the Philosophers Stone</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 01</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261227210900 -0600" stop="20261227230700 -0600" air_time_start="20261227210900 -0600" air_time_end="20261227230700 -0600" start_utc="20261228030900 +0000" stop_utc="20261228050700 +0000" air_time_start_utc="20261228030900 +0000" air_time_end_utc="20261228050700 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Barbie</title>
-    <desc lang="es">Las mejores amigas Malibu y Brooklyn convierten su pódcast de viajes en uno de misterio, en el que narran sus aventuras mientras resuelven misterios por todo el mundo.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg" />
-  </programme>
-  <programme start="20261227220000 -0300" stop="20261227230100 -0300" air_time_start="20261227220000 -0300" air_time_end="20261227230100 -0300" start_utc="20261228010000 +0000" stop_utc="20261228020100 +0000" air_time_start_utc="20261228010000 +0000" air_time_end_utc="20261228020100 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">The Boy Who Lived</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261227220000 -0300" stop="20261227230100 -0300" air_time_start="20261227220000 -0300" air_time_end="20261227230100 -0300" start_utc="20261228010000 +0000" stop_utc="20261228020100 +0000" air_time_start_utc="20261228010000 +0000" air_time_end_utc="20261228020100 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">The Boy Who Lived</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261227220100 -0400" stop="20261227230900 -0400" air_time_start="20261227220100 -0400" air_time_end="20261227230900 -0400" start_utc="20261228020100 +0000" stop_utc="20261228030900 +0000" air_time_start_utc="20261228020100 +0000" air_time_end_utc="20261228030900 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Harry Potter and the Philosophers Stone</title>
-    <sub-title lang="es">El Sombrero Seleccionador</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 02</sub-title>
-    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261227220200 -0300" stop="20261227230300 -0300" air_time_start="20261227220200 -0300" air_time_end="20261227230300 -0300" start_utc="20261228010200 +0000" stop_utc="20261228020300 +0000" air_time_start_utc="20261228010200 +0000" air_time_end_utc="20261228020300 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Harry Potter e a Pedra Filosofal</title>
-    <sub-title lang="pt">O Menino Que Sobreviveu</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 01</sub-title>
-    <desc lang="pt">Em meio a celebrações mágicas pela morte de "Você-Sabe-Quem", o bebê órfão Harry é deixado aos cuidados de seus parentes, os Dursley. Dez anos depois, o tio Válter faz de tudo para impedir que Harry receba uma carta misteriosa.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261227230100 -0300" stop="20261228000800 -0300" air_time_start="20261227230100 -0300" air_time_end="20261228000800 -0300" start_utc="20261228020100 +0000" stop_utc="20261228030800 +0000" air_time_start_utc="20261228020100 +0000" air_time_end_utc="20261228030800 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Sombrero Seleccionador</sub-title>
-    <sub-title lang="en">The Sorting Hat</sub-title>
-    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261227230100 -0300" stop="20261228001300 -0300" air_time_start="20261227230100 -0300" air_time_end="20261228001300 -0300" start_utc="20261228020100 +0000" stop_utc="20261228031300 +0000" air_time_start_utc="20261228020100 +0000" air_time_end_utc="20261228031300 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Sombrero Seleccionador</sub-title>
-    <sub-title lang="en">The Sorting Hat</sub-title>
-    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261227230300 -0300" stop="20261228001200 -0300" air_time_start="20261227230300 -0300" air_time_end="20261228001200 -0300" start_utc="20261228020300 +0000" stop_utc="20261228031200 +0000" air_time_start_utc="20261228020300 +0000" air_time_end_utc="20261228031200 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Harry Potter e a Pedra Filosofal</title>
-    <sub-title lang="pt">O Chapéu Seletor</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 02</sub-title>
-    <desc lang="pt">Depois de uma visita ao Beco Diagonal com Hagrid, Harry logo faz amizade com Rony no Expresso de Hogwarts, enquanto Hermione ajuda Neville.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261227230700 -0600" stop="20261228000800 -0600" air_time_start="20261227230700 -0600" air_time_end="20261228000800 -0600" start_utc="20261228050700 +0000" stop_utc="20261228060800 +0000" air_time_start_utc="20261228050700 +0000" air_time_end_utc="20261228060800 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 01</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261227230900 -0400" stop="20261228001000 -0400" air_time_start="20261227230900 -0400" air_time_end="20261228001000 -0400" start_utc="20261228030900 +0000" stop_utc="20261228041000 +0000" air_time_start_utc="20261228030900 +0000" air_time_end_utc="20261228041000 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Harry Potter and the Philosophers Stone</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 01</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261228000800 -0300" stop="20261228011000 -0300" air_time_start="20261228000800 -0300" air_time_end="20261228011000 -0300" start_utc="20261228030800 +0000" stop_utc="20261228041000 +0000" air_time_start_utc="20261228030800 +0000" air_time_end_utc="20261228041000 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">The Boy Who Lived</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
   <programme start="20261228000800 -0600" stop="20261228011500 -0600" air_time_start="20261228000800 -0600" air_time_end="20261228011500 -0600" start_utc="20261228060800 +0000" stop_utc="20261228071500 +0000" air_time_start_utc="20261228060800 +0000" air_time_end_utc="20261228071500 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Harry Potter y la Piedra Filosofal</title>
     <sub-title lang="es">El Sombrero Seleccionador</sub-title>
     <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 02</sub-title>
-    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261228001000 -0400" stop="20261228012100 -0400" air_time_start="20261228001000 -0400" air_time_end="20261228012100 -0400" start_utc="20261228041000 +0000" stop_utc="20261228052100 +0000" air_time_start_utc="20261228041000 +0000" air_time_end_utc="20261228052100 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Harry Potter and the Philosophers Stone</title>
-    <sub-title lang="es">El Sombrero Seleccionador</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 02</sub-title>
-    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261228001200 -0300" stop="20261228011300 -0300" air_time_start="20261228001200 -0300" air_time_end="20261228011300 -0300" start_utc="20261228031200 +0000" stop_utc="20261228041300 +0000" air_time_start_utc="20261228031200 +0000" air_time_end_utc="20261228041300 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Harry Potter e a Pedra Filosofal</title>
-    <sub-title lang="pt">O Menino Que Sobreviveu</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 01</sub-title>
-    <desc lang="pt">Em meio a celebrações mágicas pela morte de "Você-Sabe-Quem", o bebê órfão Harry é deixado aos cuidados de seus parentes, os Dursley. Dez anos depois, o tio Válter faz de tudo para impedir que Harry receba uma carta misteriosa.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261228001300 -0300" stop="20261228011500 -0300" air_time_start="20261228001300 -0300" air_time_end="20261228011500 -0300" start_utc="20261228031300 +0000" stop_utc="20261228041500 +0000" air_time_start_utc="20261228031300 +0000" air_time_end_utc="20261228041500 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">The Boy Who Lived</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261228011000 -0300" stop="20261228021300 -0300" air_time_start="20261228011000 -0300" air_time_end="20261228021300 -0300" start_utc="20261228041000 +0000" stop_utc="20261228051300 +0000" air_time_start_utc="20261228041000 +0000" air_time_end_utc="20261228051300 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Sombrero Seleccionador</sub-title>
-    <sub-title lang="en">The Sorting Hat</sub-title>
-    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261228011300 -0300" stop="20261228022100 -0300" air_time_start="20261228011300 -0300" air_time_end="20261228022100 -0300" start_utc="20261228041300 +0000" stop_utc="20261228052100 +0000" air_time_start_utc="20261228041300 +0000" air_time_end_utc="20261228052100 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Harry Potter e a Pedra Filosofal</title>
-    <sub-title lang="pt">O Chapéu Seletor</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 02</sub-title>
-    <desc lang="pt">Depois de uma visita ao Beco Diagonal com Hagrid, Harry logo faz amizade com Rony no Expresso de Hogwarts, enquanto Hermione ajuda Neville.</desc>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <category lang="pt">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261228011500 -0300" stop="20261228022200 -0300" air_time_start="20261228011500 -0300" air_time_end="20261228022200 -0300" start_utc="20261228041500 +0000" stop_utc="20261228052200 +0000" air_time_start_utc="20261228041500 +0000" air_time_end_utc="20261228052200 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Sombrero Seleccionador</sub-title>
-    <sub-title lang="en">The Sorting Hat</sub-title>
     <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
     <category lang="es">Aventuras</category>
     <category lang="es">Familiar</category>
@@ -2644,7 +2408,7 @@
     <category lang="es">Fantasía</category>
     <category lang="es">Infantil</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/67E2WjCOlNkwN8WPFLCY7vvFacY.jpg" />
+    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
   </programme>
   <programme start="20261231205600 -0400" stop="20261231215800 -0400" air_time_start="20261231205600 -0400" air_time_end="20261231215800 -0400" start_utc="20270101005600 +0000" stop_utc="20270101015800 +0000" air_time_start_utc="20270101005600 +0000" air_time_end_utc="20270101015800 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Harry Potter and the Philosophers Stone</title>
@@ -2656,7 +2420,7 @@
     <category lang="es">Fantasía</category>
     <category lang="es">Infantil</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/67E2WjCOlNkwN8WPFLCY7vvFacY.jpg" />
+    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
   </programme>
   <programme start="20261231205700 -0300" stop="20261231220000 -0300" air_time_start="20261231205700 -0300" air_time_end="20261231220000 -0300" start_utc="20261231235700 +0000" stop_utc="20270101010000 +0000" air_time_start_utc="20261231235700 +0000" air_time_end_utc="20270101010000 +0000" is_live="false" channel="HBO_CHO.cl">
     <title lang="es">Harry Potter y la Piedra Filosofal</title>
@@ -2668,7 +2432,7 @@
     <category lang="es">Fantasía</category>
     <category lang="es">Infantil</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/67E2WjCOlNkwN8WPFLCY7vvFacY.jpg" />
+    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
   </programme>
   <programme start="20261231210800 -0300" stop="20261231221800 -0300" air_time_start="20261231210800 -0300" air_time_end="20261231221800 -0300" start_utc="20270101000800 +0000" stop_utc="20270101011800 +0000" air_time_start_utc="20270101000800 +0000" air_time_end_utc="20270101011800 +0000" is_live="false" channel="HBO_BBO.br">
     <title lang="pt">Harry Potter e a Pedra Filosofal</title>
@@ -2680,7 +2444,7 @@
     <category lang="pt">Fantasia</category>
     <category lang="pt">Infantil</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/8EleEJBILcFlEdNMoxZVWeTluET.jpg" />
+    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
   </programme>
   <programme start="20261231215800 -0400" stop="20261231230400 -0400" air_time_start="20261231215800 -0400" air_time_end="20261231230400 -0400" start_utc="20270101015800 +0000" stop_utc="20270101030400 +0000" air_time_start_utc="20270101015800 +0000" air_time_end_utc="20270101030400 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Harry Potter and the Philosophers Stone</title>
@@ -2692,7 +2456,7 @@
     <category lang="es">Fantasía</category>
     <category lang="es">Infantil</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/8EleEJBILcFlEdNMoxZVWeTluET.jpg" />
+    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
   </programme>
   <programme start="20261231215800 -0600" stop="20261231230400 -0600" air_time_start="20261231215800 -0600" air_time_end="20261231230400 -0600" start_utc="20270101035800 +0000" stop_utc="20270101050400 +0000" air_time_start_utc="20270101035800 +0000" air_time_end_utc="20270101050400 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Harry Potter y la Piedra Filosofal</title>
@@ -2704,7 +2468,7 @@
     <category lang="es">Fantasía</category>
     <category lang="es">Infantil</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/8EleEJBILcFlEdNMoxZVWeTluET.jpg" />
+    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
   </programme>
   <programme start="20261231220000 -0300" stop="20261231230700 -0300" air_time_start="20261231220000 -0300" air_time_end="20261231230700 -0300" start_utc="20270101010000 +0000" stop_utc="20270101020700 +0000" air_time_start_utc="20270101010000 +0000" air_time_end_utc="20270101020700 +0000" is_live="false" channel="HBO_CHO.cl">
     <title lang="es">Harry Potter y la Piedra Filosofal</title>
@@ -2716,7 +2480,7 @@
     <category lang="es">Fantasía</category>
     <category lang="es">Infantil</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/8EleEJBILcFlEdNMoxZVWeTluET.jpg" />
+    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
   </programme>
   <programme start="20261231220000 -0300" stop="20261231230300 -0300" air_time_start="20261231220000 -0300" air_time_end="20261231230300 -0300" start_utc="20270101010000 +0000" stop_utc="20270101020300 +0000" air_time_start_utc="20270101010000 +0000" air_time_end_utc="20270101020300 +0000" is_live="false" channel="HBO_PAO.co">
     <title lang="es">Harry Potter y la Piedra Filosofal</title>
@@ -2728,7 +2492,7 @@
     <category lang="es">Fantasía</category>
     <category lang="es">Infantil</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/67E2WjCOlNkwN8WPFLCY7vvFacY.jpg" />
+    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
   </programme>
   <programme start="20261231221800 -0300" stop="20270101000500 -0300" air_time_start="20261231221800 -0300" air_time_end="20270101000500 -0300" start_utc="20270101011800 +0000" stop_utc="20270101030500 +0000" air_time_start_utc="20270101011800 +0000" air_time_end_utc="20270101030500 +0000" is_live="false" channel="HBO_BBO.br">
     <title lang="pt">Sobrenatural: Agora Entre Nós</title>
@@ -2748,7 +2512,7 @@
     <category lang="es">Fantasía</category>
     <category lang="es">Infantil</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/8EleEJBILcFlEdNMoxZVWeTluET.jpg" />
+    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
   </programme>
   <programme start="20261231230400 -0400" stop="20270101012200 -0400" air_time_start="20261231230400 -0400" air_time_end="20270101012200 -0400" start_utc="20270101030400 +0000" stop_utc="20270101052200 +0000" air_time_start_utc="20270101030400 +0000" air_time_end_utc="20270101052200 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Jurassic World: Rebirth</title>
