@@ -15,161 +15,6 @@
   <channel id="HBO_BBO.br">
     <display-name lang="pt">HBO Brasil</display-name>
   </channel>
-  <programme start="20261228193900 -0600" stop="20261228201800 -0600" air_time_start="20261228193900 -0600" air_time_end="20261228201800 -0600" start_utc="20261229013900 +0000" stop_utc="20261229021800 +0000" air_time_start_utc="20261229013900 +0000" air_time_end_utc="20261229021800 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Cómo Se Crea la Magia: Temporada 1</title>
-    <sub-title lang="es">Making Magic 01 eps 02</sub-title>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261228201800 -0600" stop="20261228223400 -0600" air_time_start="20261228201800 -0600" air_time_end="20261228223400 -0600" start_utc="20261229021800 +0000" stop_utc="20261229043400 +0000" air_time_start_utc="20261229021800 +0000" air_time_end_utc="20261229043400 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Hechizo de Amor: La Magia Continúa</title>
-    <sub-title lang="es">Practical Magic 2</sub-title>
-    <desc lang="es">Como consecuencia de la maldición lanzada por uno de sus antepasados, todas las mujeres de la familia a la que pertenecen las hermanas Sally y Gilliam, han sufrido a lo largo de la historia la muerte trágica de los hombre de quienes se han enamorado. Ahora viven con sus tías, que son brujas, pero Sally, más rebelde que Gilliam, está dispuesta a alejarse de ellas para vivir con el amor de su vida.</desc>
-    <category lang="es">Comedia</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Romance</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/nUcauJ000dFBYkgGpxyxJ5aWEH2.jpg" />
-  </programme>
-  <programme start="20261228214200 -0400" stop="20261228222000 -0400" air_time_start="20261228214200 -0400" air_time_end="20261228222000 -0400" start_utc="20261229014200 +0000" stop_utc="20261229022000 +0000" air_time_start_utc="20261229014200 +0000" air_time_end_utc="20261229022000 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Making Magic: Season 1</title>
-    <sub-title lang="es">Making Magic 01 eps 02</sub-title>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261228222000 -0400" stop="20261229000400 -0400" air_time_start="20261228222000 -0400" air_time_end="20261229000400 -0400" start_utc="20261229022000 +0000" stop_utc="20261229040400 +0000" air_time_start_utc="20261229022000 +0000" air_time_end_utc="20261229040400 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">The End of Oak Street</title>
-    <desc lang="es">Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg" />
-  </programme>
-  <programme start="20261228223400 -0600" stop="20261229001900 -0600" air_time_start="20261228223400 -0600" air_time_end="20261229001900 -0600" start_utc="20261229043400 +0000" stop_utc="20261229061900 +0000" air_time_start_utc="20261229043400 +0000" air_time_end_utc="20261229061900 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">El Final de la Calle Oak</title>
-    <sub-title lang="es">The End of Oak Street</sub-title>
-    <desc lang="es">Tras un misterioso suceso cósmico que arranca Oak Street de sus suburbios y transporta su vecindario a un lugar desconocido, la familia Platt pronto se adaptarán a un entorno ahora irreconocible.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Ciencia Ficción</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/w9AiymbmQGt3jdtsm78HdfKkChy.jpg" />
-  </programme>
-  <programme start="20261228223800 -0300" stop="20261228231900 -0300" air_time_start="20261228223800 -0300" air_time_end="20261228231900 -0300" start_utc="20261229013800 +0000" stop_utc="20261229021900 +0000" air_time_start_utc="20261229013800 +0000" air_time_end_utc="20261229021900 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Cómo Se Crea la Magia: Temporada 1</title>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261228224200 -0300" stop="20261228231700 -0300" air_time_start="20261228224200 -0300" air_time_end="20261228231700 -0300" start_utc="20261229014200 +0000" stop_utc="20261229021700 +0000" air_time_start_utc="20261229014200 +0000" air_time_end_utc="20261229021700 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Cómo Se Crea la Magia: Temporada 1</title>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261228224200 -0300" stop="20261228232000 -0300" air_time_start="20261228224200 -0300" air_time_end="20261228232000 -0300" start_utc="20261229014200 +0000" stop_utc="20261229022000 +0000" air_time_start_utc="20261229014200 +0000" air_time_end_utc="20261229022000 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Como a Magia É Feita: Temporada 1</title>
-    <sub-title lang="pt">Making Magic 01 eps 02</sub-title>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261228231700 -0300" stop="20261229010900 -0300" air_time_start="20261228231700 -0300" air_time_end="20261229010900 -0300" start_utc="20261229021700 +0000" stop_utc="20261229040900 +0000" air_time_start_utc="20261229021700 +0000" air_time_end_utc="20261229040900 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">Supergirl</title>
-    <sub-title lang="es">Las aventuras de Supergirl</sub-title>
-    <sub-title lang="en">Supergirl</sub-title>
-    <desc lang="es">Cuando una nueva amenaza emerge en National City, Kara / Supergirl forma equipo con su primo, Clark Kent / Superman, para detenerla. Kara se siente emocionada de tener familia en la ciudad pero eso deja a Alex sintiéndose un poco desplazada. Mientras tanto, Hank y Supergirl están sorprendidos por la nave que llegó a la Tierra.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Aventuras</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/54KIfdTEzOliHDKx0OkzYGqAICx.jpg" />
-  </programme>
-  <programme start="20261228231900 -0300" stop="20261229010100 -0300" air_time_start="20261228231900 -0300" air_time_end="20261229010100 -0300" start_utc="20261229021900 +0000" stop_utc="20261229040100 +0000" air_time_start_utc="20261229021900 +0000" air_time_end_utc="20261229040100 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Super Mario Galaxy: La Película</title>
-    <sub-title lang="es">The Super Mario Galaxy Movie</sub-title>
-    <desc lang="es">Mario y Luigi se enfrentan una nueva amenaza: Bowser Jr., quién está decidido liberar a su padre del cautiverio y restaurar el legado familiar. Junto con nuevos y viejos compañeros, los hermanos viajan a través de las estrellas para detener la cruzada del joven heredero.</desc>
-    <category lang="es">Animación</category>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Comedia</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg" />
-  </programme>
-  <programme start="20261228232000 -0300" stop="20261229005600 -0300" air_time_start="20261228232000 -0300" air_time_end="20261229005600 -0300" start_utc="20261229022000 +0000" stop_utc="20261229035600 +0000" air_time_start_utc="20261229022000 +0000" air_time_end_utc="20261229035600 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Hypnotic - Ameaça Invisível</title>
-    <sub-title lang="pt">Hypnotic</sub-title>
-    <desc lang="pt">Um detetive se envolve em um mistério envolvendo sua filha desaparecida e um programa secreto do governo enquanto investiga uma série de crimes que distorcem a realidade.</desc>
-    <category lang="pt">Ação</category>
-    <category lang="pt">Policial</category>
-    <category lang="pt">Suspense</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/d1Vu0DRCeJ43YX98UKMi9xJNwrR.jpg" />
-  </programme>
-  <programme start="20261229000400 -0400" stop="20261229010600 -0400" air_time_start="20261229000400 -0400" air_time_end="20261229010600 -0400" start_utc="20261229040400 +0000" stop_utc="20261229050600 +0000" air_time_start_utc="20261229040400 +0000" air_time_end_utc="20261229050600 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Harry Potter and the Philosophers Stone</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 01</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261229001900 -0600" stop="20261229012200 -0600" air_time_start="20261229001900 -0600" air_time_end="20261229012200 -0600" start_utc="20261229061900 +0000" stop_utc="20261229072200 +0000" air_time_start_utc="20261229061900 +0000" air_time_end_utc="20261229072200 +0000" is_live="false" channel="HBO_BMO.mx">
-    <title lang="es">Harry Potter y la Piedra Filosofal</title>
-    <sub-title lang="es">El Niño que Sobrevivió</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 01</sub-title>
-    <desc lang="es">Diez años después de quedar al cuidado de sus parientes tan solo siendo un bebé, Harry recibe una misteriosa carta con una relevación asombrosa.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/ttmNx6dxCA0hIuQwPWuRsTDR2sf.jpg" />
-  </programme>
-  <programme start="20261229005600 -0300" stop="20261229024900 -0300" air_time_start="20261229005600 -0300" air_time_end="20261229024900 -0300" start_utc="20261229035600 +0000" stop_utc="20261229054900 +0000" air_time_start_utc="20261229035600 +0000" air_time_end_utc="20261229054900 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">A Morte do Demônio: Em Chamas</title>
-    <sub-title lang="pt">Evil Dead Burn</sub-title>
-    <desc lang="pt">Após a perda do marido, uma mulher busca consolo com seus sogros em sua casa isolada. À medida que, um a um, eles são transformados em Deadites — transformando o encontro em uma reunião familiar infernal —, ela descobre que os votos que fez em vida... continuam vivos mesmo após a morte.</desc>
-    <category lang="pt">Suspense</category>
-    <category lang="pt">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg" />
-  </programme>
-  <programme start="20261229010100 -0300" stop="20261229033600 -0300" air_time_start="20261229010100 -0300" air_time_end="20261229033600 -0300" start_utc="20261229040100 +0000" stop_utc="20261229063600 +0000" air_time_start_utc="20261229040100 +0000" air_time_end_utc="20261229063600 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Batman: El Caballero de la Noche</title>
-    <sub-title lang="es">The Dark Knight</sub-title>
-    <desc lang="es">Christian Bale y el director Christopher Nolan vuelven a trabajar juntos después del éxito de Batman Comienza. Esta vez, Heath Ledger se une al elenco como El Guasón y Aaron Eckhart como Harvey Dent en una nueva aventura de El Caballero Oscuro. Con la ayuda del Teniente Gordon (Gary Oldman) y del nuevo Fiscal de Distrito, Harvey Dent (Eckhart - Thank You for Smoking), Batman debe destruir al crimen organizado en Ciudad Gótica de una vez por todas. Los tres logran anotarse un éxito al principio, pero muy pronto se verán persiguiendo a una nueva mente criminal conocida como El Guasón (Ledger - Brokeback Mountain), quien sume a Ciudad Gótica en la anarquía, forzando a Batman a cruzar la línea entre ser un héroe y un vigilante.</desc>
-    <category lang="es">Acción</category>
-    <category lang="es">Crimen</category>
-    <category lang="es">Drama</category>
-    <category lang="es">Suspenso</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/cfT29Im5VDvjE0RpyKOSdCKZal7.jpg" />
-  </programme>
-  <programme start="20261229010600 -0400" stop="20261229021300 -0400" air_time_start="20261229010600 -0400" air_time_end="20261229021300 -0400" start_utc="20261229050600 +0000" stop_utc="20261229061300 +0000" air_time_start_utc="20261229050600 +0000" air_time_end_utc="20261229061300 +0000" is_live="false" channel="HBO_BCO.co">
-    <title lang="es">Harry Potter and the Philosophers Stone</title>
-    <sub-title lang="es">El Sombrero Seleccionador</sub-title>
-    <sub-title lang="en">Harry Potter and the Philosophers Stone 01 eps 02</sub-title>
-    <desc lang="es">Tras una visita al callejón Diagon con Hagrid, Harry se hace amigo de Ron en el Expreso de Hogwarts, mientras que Hermione ayuda a Neville.</desc>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <category lang="es">Infantil</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <icon src="https://media.themoviedb.org/t/p/w500/dMr5jQ60UQANq5ib0SjtclH7SY2.jpg" />
-  </programme>
-  <programme start="20261229010900 -0300" stop="20261229032800 -0300" air_time_start="20261229010900 -0300" air_time_end="20261229032800 -0300" start_utc="20261229040900 +0000" stop_utc="20261229062800 +0000" air_time_start_utc="20261229040900 +0000" air_time_end_utc="20261229062800 +0000" is_live="false" channel="HBO_CHO.cl">
-    <title lang="es">La Posesión de la Momia</title>
-    <sub-title lang="es">Lee Cronin's The Mummy</sub-title>
-    <desc lang="es">La joven hija de un periodista desaparece en el desierto sin dejar rastro. Ocho años después, la familia rota se sorprende cuando ella regresa con ellos, mientras lo que debería ser una reunión alegre se convierte en una pesadilla viviente.</desc>
-    <category lang="es">Terror</category>
-    <icon src="https://media.themoviedb.org/t/p/w500/wr8k3DsJvqlFeR3xE1xfIsasNUb.jpg" />
-  </programme>
   <programme start="20261229012200 -0600" stop="20261229023100 -0600" air_time_start="20261229012200 -0600" air_time_end="20261229023100 -0600" start_utc="20261229072200 +0000" stop_utc="20261229083100 +0000" air_time_start_utc="20261229072200 +0000" air_time_end_utc="20261229083100 +0000" is_live="false" channel="HBO_BMO.mx">
     <title lang="es">Harry Potter y la Piedra Filosofal</title>
     <sub-title lang="es">El Sombrero Seleccionador</sub-title>
@@ -199,14 +44,6 @@
     <category lang="es">Policial</category>
     <icon src="https://media.themoviedb.org/t/p/w500/dMARcKLrv0T7kVJ4iQR3vqTTdtT.jpg" />
   </programme>
-  <programme start="20261229024900 -0300" stop="20261229033100 -0300" air_time_start="20261229024900 -0300" air_time_end="20261229033100 -0300" start_utc="20261229054900 +0000" stop_utc="20261229063100 +0000" air_time_start_utc="20261229054900 +0000" air_time_end_utc="20261229063100 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Como a Magia É Feita: Temporada 1</title>
-    <sub-title lang="pt">Making Magic 01 eps 01</sub-title>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-  </programme>
   <programme start="20261229032800 -0300" stop="20261229060000 -0300" air_time_start="20261229032800 -0300" air_time_end="20261229060000 -0300" start_utc="20261229062800 +0000" stop_utc="20261229090000 +0000" air_time_start_utc="20261229062800 +0000" air_time_end_utc="20261229090000 +0000" is_live="false" channel="HBO_CHO.cl">
     <title lang="es">Bad Boys II: Vuelven Más Rebeldes</title>
     <sub-title lang="es">Bad Boys II</sub-title>
@@ -216,21 +53,6 @@
     <category lang="es">Crimen</category>
     <category lang="es">Policial</category>
     <icon src="https://media.themoviedb.org/t/p/w500/gxSVZCUlDd8upT1G2wdrUdz2hxG.jpg" />
-  </programme>
-  <programme start="20261229033100 -0300" stop="20261229040900 -0300" air_time_start="20261229033100 -0300" air_time_end="20261229040900 -0300" start_utc="20261229063100 +0000" stop_utc="20261229070900 +0000" air_time_start_utc="20261229063100 +0000" air_time_end_utc="20261229070900 +0000" is_live="false" channel="HBO_BBO.br">
-    <title lang="pt">Como a Magia É Feita: Temporada 1</title>
-    <sub-title lang="pt">Making Magic 01 eps 02</sub-title>
-    <category lang="pt">Aventura</category>
-    <category lang="pt">Família</category>
-    <category lang="pt">Fantasia</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-  </programme>
-  <programme start="20261229033600 -0300" stop="20261229041900 -0300" air_time_start="20261229033600 -0300" air_time_end="20261229041900 -0300" start_utc="20261229063600 +0000" stop_utc="20261229071900 +0000" air_time_start_utc="20261229063600 +0000" air_time_end_utc="20261229071900 +0000" is_live="false" channel="HBO_PAO.co">
-    <title lang="es">Cómo Se Crea la Magia: Temporada 1</title>
-    <category lang="es">Aventuras</category>
-    <category lang="es">Familiar</category>
-    <category lang="es">Fantasía</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
   </programme>
   <programme start="20261229040400 -0400" stop="20261229060000 -0400" air_time_start="20261229040400 -0400" air_time_end="20261229060000 -0400" start_utc="20261229080400 +0000" stop_utc="20261229100000 +0000" air_time_start_utc="20261229080400 +0000" air_time_end_utc="20261229100000 +0000" is_live="false" channel="HBO_BCO.co">
     <title lang="es">Safe House</title>
